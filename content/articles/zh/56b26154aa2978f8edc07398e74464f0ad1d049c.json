@@ -1,0 +1,45 @@
+{
+  "id": "56b26154aa2978f8edc07398e74464f0ad1d049c",
+  "canonicalId": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+  "slug": "hugging-face-恶意-gguf-模型据称波及-2400-名受害者",
+  "date": "2026-11-29",
+  "publishedAt": "2026-11-28T11:57:00Z",
+  "lang": "zh",
+  "title": "Hugging Face 恶意 GGUF 模型据称波及 2400 名受害者",
+  "summary": "据 Malspark 博客报道，Hugging Face 上带有隐藏恶意内容的 GGUF 模型据称已波及约 2400 名受害者。该事件被归为模型分发环节的供应链安全问题，风险集中在下载和运行第三方模型时的沙箱隔离。现有材料未给出可独立核验的攻击载荷、受影响模型清单或受害范围细节，相关数字仍应视为原始报告的说法。",
+  "score": 7,
+  "tags": [
+    "AI security",
+    "supply chain security",
+    "Hugging Face",
+    "GGUF",
+    "LLM sandboxing"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "homarp",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676752"
+    }
+  ],
+  "originalUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "originalSite": "malspark.com",
+  "context": "GGUF 文件会把模型权重与聊天模板等元数据打包在一起，推理工具读取模板后会将其作为对话提示的一部分处理，因此恶意指令可以藏在模板文本而非权重中。已有 gguf-radar 这类工具专门检查本地 .gguf 文件、Hugging Face 模型链接，以及 Safetensors 和 PyTorch 模型的聊天模板。",
+  "discussion": "有评论者认为，这类事件暴露的是部署方式本身不安全，而不是推理引擎漏洞；攻击可藏在聊天模板中，也可能直接编码进权重，因此只能靠足够强的沙箱隔离来限制代理。另一位用户称自己在虚拟机中运行 llama.cpp，只允许受控连接，并提醒伪装成量化的恶意模型同样值得警惕。",
+  "references": [
+    {
+      "title": "Root0ne/ gguf -radar: Checks LLM model files for hidden malware and...",
+      "url": "https://github.com/Root0ne/gguf-radar"
+    },
+    {
+      "title": "Malicious GGUF File RCE: llama.cpp Parser Flaws 2026",
+      "url": "https://www.stingrai.io/blog/malicious-gguf-file-llama-cpp-parser-rce"
+    },
+    {
+      "title": "A GGUF file&#x27;s chat template can be a server-side template ...",
+      "url": "https://dev.to/munimv2/a-gguf-files-chat-template-can-be-a-server-side-template-injection-a-static-check-for-5hji"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

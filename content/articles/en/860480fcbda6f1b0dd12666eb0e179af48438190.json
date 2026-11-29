@@ -1,0 +1,30 @@
+{
+  "id": "860480fcbda6f1b0dd12666eb0e179af48438190",
+  "canonicalId": "5ccfd6998054fe455119e390733de2d705ffbfa2",
+  "slug": "why-sean-goedecke-favors-the-smartest-affordable-llm",
+  "date": "2026-11-29",
+  "publishedAt": "2026-12-01T00:00:00Z",
+  "lang": "en",
+  "title": "Why Sean Goedecke Favors the Smartest Affordable LLM",
+  "summary": "rss · Sean Goedecke · Dec 1, 00:00\n\n**「Background」** Each new LLM prompts claims that existing models are already smart enough and that choosing the smallest sufficient model is a core AI skill; Sean Goedecke rejects this, arguing that practitioners should generally pick the most capable model they can afford.\n\n**「Solution」** His central insight is to judge model choice by cost per solved problem rather than cost per token: a model five times as expensive per token can be twice as cost-efficient if it needs one-tenth the tokens, with batch data processing and mechanical large-scale rewrites as exceptions. He also argues that real problems conceal further problems—a sporadic signup bug may mask an under-provisioned database, accidentally working code, and dropped signups—so a model that can address the whole stack is more valuable than one that fixes only the symptom. Intelligence, in his view, is a difference in quality rather than quantity, akin to a small team of excellent engineers outperforming a much larger group of merely adequate ones. The argument is built mainly on analogy and personal experience—he says he can feel a smart model&\\#x27;s value minute by minute and works to identify the best model or combination—rather than systematic measurement.\n\n**「Takeaway」** The larger point is to direct as much intelligence as you can afford at a problem—your own, your smartest colleagues&\\#x27;, and the strongest LLM—because quality can dominate quantity and per-token pricing can obscure the cheaper path to a solution.\n\n**Tags**: `#LLM model selection`, `#AI cost efficiency`, `#AI-assisted software development`, `#engineering judgment`",
+  "score": 5,
+  "tags": [
+    "LLM model selection",
+    "AI cost efficiency",
+    "AI-assisted software development",
+    "engineering judgment"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/just-pick-the-smarter-model/",
+  "originalSite": "seangoedecke.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "83a7fbde31100eede67ab225974773ae2509511e",
+  "canonicalId": "ca4e9f354a7ff419aa5b2f740d9d63046b4ea929",
+  "slug": "谷歌要求-ai-代理经-mcp-接入-workspace",
+  "date": "2026-11-29",
+  "publishedAt": "2026-11-29T03:00:00Z",
+  "lang": "zh",
+  "title": "谷歌要求 AI 代理经 MCP 接入 Workspace",
+  "summary": "据 The Information 报道，谷歌要求开发者从明年 2 月起，让 AI 代理通过 MCP 服务器接入 Gmail 等 Workspace 应用，不再直接调用 REST API。新规覆盖整个 Workspace 系列，AI 代理读取用户邮件和文档的入口将转到谷歌的 MCP 服务器。报道称开发者中已出现明显反对声音；目前披露的信息尚未包含具体技术条款和迁移细节。",
+  "score": 7,
+  "tags": [
+    "Google Workspace",
+    "MCP",
+    "AI agents",
+    "API policy",
+    "developer backlash"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+  "originalSite": "theinformation.com",
+  "context": "11 月 24 日，谷歌将八个 Workspace MCP 服务器转为正式可用，并在 API 条款中新增要求：任何由 AI 代理驱动的工具都必须通过这些 MCP 服务器（或 CLI）访问 Gmail、Drive、Calendar 等 Workspace 应用，而不能沿用传统 REST API。该要求的技术执行从 2027 年 2 月 1 日开始，这表明此次接入方式调整是既有条款的落地，并非临时起意。",
+  "discussion": "已经通过 REST API 让 AI 代理读取 Gmail 或 Workspace 文档的开发者，需要把集成入口改造为谷歌的 MCP 服务器。现有 REST 集成在截止日期后是否仍受支持尚未说明，这是开发者在迁移前需要确认的兼容性问题。",
+  "references": [
+    {
+      "title": "Google Will Make AI Agents Use Its Workspace MCP Servers .",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    },
+    {
+      "title": "Built for trust and control: New AI agent protections and developer ...",
+      "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

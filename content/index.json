@@ -1,6 +1,140 @@
 {
   "articles": [
     {
+      "id": "1922bfb362b403c159180a731030a4383d91905c",
+      "canonicalId": "00b58e4385b88b963527cf20256069f09512ba1c",
+      "slug": "初步研究任务框架是否影响-claude-code",
+      "date": "2026-11-29",
+      "lang": "zh",
+      "title": "初步研究：任务框架是否影响 Claude Code",
+      "score": 7,
+      "tags": [
+        "Claude Code",
+        "AI coding agents",
+        "model alignment",
+        "sandbagging",
+        "developer tooling"
+      ],
+      "originalSite": "xinyadu.github.io"
+    },
+    {
+      "id": "56b26154aa2978f8edc07398e74464f0ad1d049c",
+      "canonicalId": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+      "slug": "hugging-face-恶意-gguf-模型据称波及-2400-名受害者",
+      "date": "2026-11-29",
+      "lang": "zh",
+      "title": "Hugging Face 恶意 GGUF 模型据称波及 2400 名受害者",
+      "score": 7,
+      "tags": [
+        "AI security",
+        "supply chain security",
+        "Hugging Face",
+        "GGUF",
+        "LLM sandboxing"
+      ],
+      "originalSite": "malspark.com"
+    },
+    {
+      "id": "83a7fbde31100eede67ab225974773ae2509511e",
+      "canonicalId": "ca4e9f354a7ff419aa5b2f740d9d63046b4ea929",
+      "slug": "谷歌要求-ai-代理经-mcp-接入-workspace",
+      "date": "2026-11-29",
+      "lang": "zh",
+      "title": "谷歌要求 AI 代理经 MCP 接入 Workspace",
+      "score": 7,
+      "tags": [
+        "Google Workspace",
+        "MCP",
+        "AI agents",
+        "API policy",
+        "developer backlash"
+      ],
+      "originalSite": "theinformation.com"
+    },
+    {
+      "id": "ba992d4f42dab6b5a5ea30b0be500eb77c8bf38f",
+      "canonicalId": "5ccfd6998054fe455119e390733de2d705ffbfa2",
+      "slug": "优先选择负担得起的最聪明模型",
+      "date": "2026-11-29",
+      "lang": "zh",
+      "title": "优先选择负担得起的最聪明模型",
+      "score": 5,
+      "tags": [
+        "LLM model selection",
+        "AI cost efficiency",
+        "AI-assisted software development",
+        "engineering judgment"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "d5f5c3ff6d16e12f3fa62391b6e7e9702d4ba428",
+      "canonicalId": "00b58e4385b88b963527cf20256069f09512ba1c",
+      "slug": "preliminary-study-asks-whether-task-framing-alters-claude-code",
+      "date": "2026-11-29",
+      "lang": "en",
+      "title": "Preliminary Study Asks Whether Task Framing Alters Claude Code",
+      "score": 7,
+      "tags": [
+        "Claude Code",
+        "AI coding agents",
+        "model alignment",
+        "sandbagging",
+        "developer tooling"
+      ],
+      "originalSite": "xinyadu.github.io"
+    },
+    {
+      "id": "a530741e655065f9fd3bb93c1d8d17beab342ff6",
+      "canonicalId": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+      "slug": "report-malicious-gguf-models-on-hugging-face-reached-2400-victims",
+      "date": "2026-11-29",
+      "lang": "en",
+      "title": "Report: Malicious GGUF Models on Hugging Face Reached 2,400 Victims",
+      "score": 7,
+      "tags": [
+        "AI security",
+        "supply chain security",
+        "Hugging Face",
+        "GGUF",
+        "LLM sandboxing"
+      ],
+      "originalSite": "malspark.com"
+    },
+    {
+      "id": "7f08e25e3719ea0f349a7bd459962aa554a58489",
+      "canonicalId": "ca4e9f354a7ff419aa5b2f740d9d63046b4ea929",
+      "slug": "report-google-to-require-workspace-ai-agents-to-use-mcp-not-rest-apis",
+      "date": "2026-11-29",
+      "lang": "en",
+      "title": "Report: Google to Require Workspace AI Agents to Use MCP, Not REST APIs",
+      "score": 7,
+      "tags": [
+        "Google Workspace",
+        "MCP",
+        "AI agents",
+        "API policy",
+        "developer backlash"
+      ],
+      "originalSite": "theinformation.com"
+    },
+    {
+      "id": "860480fcbda6f1b0dd12666eb0e179af48438190",
+      "canonicalId": "5ccfd6998054fe455119e390733de2d705ffbfa2",
+      "slug": "why-sean-goedecke-favors-the-smartest-affordable-llm",
+      "date": "2026-11-29",
+      "lang": "en",
+      "title": "Why Sean Goedecke Favors the Smartest Affordable LLM",
+      "score": 5,
+      "tags": [
+        "LLM model selection",
+        "AI cost efficiency",
+        "AI-assisted software development",
+        "engineering judgment"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
       "id": "13afb5a4bfa417bbeeca5bdcf2c159cc13200c6c",
       "canonicalId": "77ab3d65a27896e8329a48f48640f73305607972",
       "slug": "google-research-提出-deepcrossattention-残差连接宣称最高-3-倍加速",
@@ -4781,278 +4915,6 @@
         "ETFs",
         "semiconductors",
         "data centers"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "a12d9e583df3c40dabc432c32947984575bb6ade",
-      "canonicalId": "9780773c454bba325c999f4018b50fc79df764b6",
-      "slug": "torchtitan-在-384-块-gh200-上训练-1t-moe",
-      "date": "2026-11-14",
-      "lang": "zh",
-      "title": "TorchTitan 在 384 块 GH200 上训练 1T MoE",
-      "score": 8,
-      "tags": [
-        "mixture-of-experts",
-        "TorchTitan",
-        "distributed training",
-        "GH200",
-        "FSDP"
-      ],
-      "originalSite": "reddit.com"
-    },
-    {
-      "id": "c1456dfd0b2ed5b6eda7919cae8bcfd6ec536831",
-      "canonicalId": "9c247e0875927c874a6ab72fe1de294e14a1383e",
-      "slug": "美国联邦航空管理局发布全国范围停飞令",
-      "date": "2026-11-14",
-      "lang": "zh",
-      "title": "美国联邦航空管理局发布全国范围停飞令",
-      "score": 7,
-      "tags": [
-        "FAA",
-        "air traffic control",
-        "critical infrastructure",
-        "network outage",
-        "AI deployment"
-      ],
-      "originalSite": "nbcnews.com"
-    },
-    {
-      "id": "357de87a91ed427be1dc0ac6a0c85dbacc2220b3",
-      "canonicalId": "996fac7e74779e7fa92286c0cbc32691c3366de9",
-      "slug": "python-早期贡献者-tim-peters-去世享年-74-岁",
-      "date": "2026-11-14",
-      "lang": "zh",
-      "title": "Python 早期贡献者 Tim Peters 去世，享年 74 岁",
-      "score": 7,
-      "tags": [
-        "Python",
-        "open source",
-        "community",
-        "Tim Peters",
-        "Timsort"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "e43cf260bde7599ba01ad2a1dca3b73b9d609e16",
-      "canonicalId": "8d91f23dbc9f7d6dfc5c1e901b78b1dbac7d4669",
-      "slug": "微软-outlookteams-与-copilot-全球宕机逾-12-小时",
-      "date": "2026-11-14",
-      "lang": "zh",
-      "title": "微软 Outlook、Teams 与 Copilot 全球宕机逾 12 小时",
-      "score": 7,
-      "tags": [
-        "microsoft-365",
-        "cloud-outage",
-        "service-reliability",
-        "enterprise-software",
-        "incident-response"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "279bd46dc0ff63cea6cd5d0464e08128a2450f16",
-      "canonicalId": "4ae8a5de23e19e94da54d72cacf841bea33b40b5",
-      "slug": "deepseek-开放应用-api支持工具编排与多模态",
-      "date": "2026-11-14",
-      "lang": "zh",
-      "title": "DeepSeek 开放应用 API，支持工具编排与多模态",
-      "score": 7,
-      "tags": [
-        "DeepSeek",
-        "API",
-        "AI agents",
-        "multimodal",
-        "open source"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "d7251cb5864cac894ec58838ab69d56c481206aa",
-      "canonicalId": "5bf4951adbe9698dd9e45df17c29fd95e4f30a2d",
-      "slug": "openai-推出-chatgpt-wallet-令牌化支付钱包",
-      "date": "2026-11-14",
-      "lang": "zh",
-      "title": "OpenAI 推出 ChatGPT Wallet 令牌化支付钱包",
-      "score": 7,
-      "tags": [
-        "OpenAI",
-        "AI agents",
-        "digital payments",
-        "tokenization",
-        "product launch"
-      ],
-      "originalSite": "openai.com"
-    },
-    {
-      "id": "b9d2bfdfd6f1671960dde81d53bc6d0e6dca2942",
-      "canonicalId": "be0f439fc3d0da04a724a7688cd8efeead75c649",
-      "slug": "卢特尼克因英伟达芯片走私问题被质询其子执掌的公司与英伟达关系深厚",
-      "date": "2026-11-14",
-      "lang": "zh",
-      "title": "卢特尼克因英伟达芯片走私问题被质询，其子执掌的公司与英伟达关系深厚",
-      "score": 8,
-      "tags": [
-        "Nvidia",
-        "U.S. export controls",
-        "Howard Lutnick",
-        "Cantor Fitzgerald",
-        "corporate governance"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "f8f4da30ac7cfccb7380c0645de2666c4dc0d414",
-      "canonicalId": "d8c2d586f296ebecd56ab5d513211c2899d06616",
-      "slug": "芝加哥联储古尔斯比美联储在通胀问题上肯定还有工作要做",
-      "date": "2026-11-14",
-      "lang": "zh",
-      "title": "芝加哥联储古尔斯比：美联储在通胀问题上“肯定还有工作要做”",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "inflation",
-        "monetary policy",
-        "PPI",
-        "interest rates"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "1f6a2dc90d4bdcfe5430b90e8acbcc711883cf23",
-      "canonicalId": "9780773c454bba325c999f4018b50fc79df764b6",
-      "slug": "torchtitan-trains-1t-parameter-moe-at-1300-tokenss-per-gpu-on-384-gh200s",
-      "date": "2026-11-14",
-      "lang": "en",
-      "title": "TorchTitan trains 1T-parameter MoE at 1,300 tokens/s per GPU on 384 GH200s",
-      "score": 8,
-      "tags": [
-        "mixture-of-experts",
-        "TorchTitan",
-        "distributed training",
-        "GH200",
-        "FSDP"
-      ],
-      "originalSite": "reddit.com"
-    },
-    {
-      "id": "34ac02b3e7acd17de643d8682b0fcd0990101365",
-      "canonicalId": "9c247e0875927c874a6ab72fe1de294e14a1383e",
-      "slug": "faa-orders-nationwide-ground-stop-of-departing-flights",
-      "date": "2026-11-14",
-      "lang": "en",
-      "title": "FAA orders nationwide ground stop of departing flights",
-      "score": 7,
-      "tags": [
-        "FAA",
-        "air traffic control",
-        "critical infrastructure",
-        "network outage",
-        "AI deployment"
-      ],
-      "originalSite": "nbcnews.com"
-    },
-    {
-      "id": "a32f856cfe15498d8cd9879e168d7faf66d022f3",
-      "canonicalId": "996fac7e74779e7fa92286c0cbc32691c3366de9",
-      "slug": "python-early-contributor-tim-peters-dies-at-74",
-      "date": "2026-11-14",
-      "lang": "en",
-      "title": "Python early contributor Tim Peters dies at 74",
-      "score": 7,
-      "tags": [
-        "Python",
-        "open source",
-        "community",
-        "Tim Peters",
-        "Timsort"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "6bdc4587b0e83103822851a797371ab43b8d1260",
-      "canonicalId": "8d91f23dbc9f7d6dfc5c1e901b78b1dbac7d4669",
-      "slug": "microsoft-outlook-teams-global-outage-exceeds-12-hours",
-      "date": "2026-11-14",
-      "lang": "en",
-      "title": "Microsoft Outlook, Teams global outage exceeds 12 hours",
-      "score": 7,
-      "tags": [
-        "microsoft-365",
-        "cloud-outage",
-        "service-reliability",
-        "enterprise-software",
-        "incident-response"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "cfbaf929e33ccc290bcd447dccc53b15eb0dcade",
-      "canonicalId": "4ae8a5de23e19e94da54d72cacf841bea33b40b5",
-      "slug": "deepseek-opens-app-level-api-with-tool-orchestration-and-multimodal-endpoints",
-      "date": "2026-11-14",
-      "lang": "en",
-      "title": "DeepSeek opens app-level API with tool orchestration and multimodal endpoints",
-      "score": 7,
-      "tags": [
-        "DeepSeek",
-        "API",
-        "AI agents",
-        "multimodal",
-        "open source"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "edc687d557aaa4eb15d5f45d43d390bb5e6bf844",
-      "canonicalId": "5bf4951adbe9698dd9e45df17c29fd95e4f30a2d",
-      "slug": "openai-launches-chatgpt-wallet-for-us-agent-payments",
-      "date": "2026-11-14",
-      "lang": "en",
-      "title": "OpenAI launches ChatGPT Wallet for US agent payments",
-      "score": 7,
-      "tags": [
-        "OpenAI",
-        "AI agents",
-        "digital payments",
-        "tokenization",
-        "product launch"
-      ],
-      "originalSite": "openai.com"
-    },
-    {
-      "id": "1f14698dafa7745ed007cd1008f5d4a778aeba39",
-      "canonicalId": "be0f439fc3d0da04a724a7688cd8efeead75c649",
-      "slug": "cantor-fitzgeraldx27s-nvidia-stake-cut-draws-scrutiny-amid-lutnick-spy-case-questions",
-      "date": "2026-11-14",
-      "lang": "en",
-      "title": "Cantor Fitzgerald&\\#x27;s Nvidia stake cut draws scrutiny amid Lutnick spy-case questions",
-      "score": 8,
-      "tags": [
-        "Nvidia",
-        "U.S. export controls",
-        "Howard Lutnick",
-        "Cantor Fitzgerald",
-        "corporate governance"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "213229b69427c50758a06d0506ccb772b82efea7",
-      "canonicalId": "d8c2d586f296ebecd56ab5d513211c2899d06616",
-      "slug": "chicago-fedx27s-goolsbee-says-fed-has-x27work-to-dox27-on-inflation",
-      "date": "2026-11-14",
-      "lang": "en",
-      "title": "Chicago Fed&\\#x27;s Goolsbee Says Fed Has &\\#x27;Work to Do&\\#x27; on Inflation",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "inflation",
-        "monetary policy",
-        "PPI",
-        "interest rates"
       ],
       "originalSite": "cnbc.com"
     }

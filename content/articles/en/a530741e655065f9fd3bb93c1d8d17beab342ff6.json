@@ -1,0 +1,45 @@
+{
+  "id": "a530741e655065f9fd3bb93c1d8d17beab342ff6",
+  "canonicalId": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+  "slug": "report-malicious-gguf-models-on-hugging-face-reached-2400-victims",
+  "date": "2026-11-29",
+  "publishedAt": "2026-11-28T11:57:00Z",
+  "lang": "en",
+  "title": "Report: Malicious GGUF Models on Hugging Face Reached 2,400 Victims",
+  "summary": "A report alleges that malicious GGUF models distributed through Hugging Face reached 2,400 victims, framing the incident as a supply-chain and sandboxing problem for people who download and run community-uploaded LLM weights. The supplied material does not identify the affected models, give a time frame, or independently verify the victim count. It also does not establish whether the payload lived in model weights, metadata, or chat templates.",
+  "score": 7,
+  "tags": [
+    "AI security",
+    "supply chain security",
+    "Hugging Face",
+    "GGUF",
+    "LLM sandboxing"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "homarp",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676752"
+    }
+  ],
+  "originalUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "originalSite": "malspark.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face ... | Malspark",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "title": "GGUF Malware: 5 Models, 2,428 HF Downloads (Nov 2026 ...",
+      "url": "https://explainx.ai/blog/gguf-malware-hugging-face-chat-template-gguf-radar-november-2026"
+    },
+    {
+      "title": "A GGUF file&#x27;s chat template can be a server-side template ...",
+      "url": "https://dev.to/munimv2/a-gguf-files-chat-template-can-be-a-server-side-template-injection-a-static-check-for-5hji"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

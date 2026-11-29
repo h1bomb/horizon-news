@@ -1,0 +1,30 @@
+{
+  "id": "ba992d4f42dab6b5a5ea30b0be500eb77c8bf38f",
+  "canonicalId": "5ccfd6998054fe455119e390733de2d705ffbfa2",
+  "slug": "优先选择负担得起的最聪明模型",
+  "date": "2026-11-29",
+  "publishedAt": "2026-12-01T00:00:00Z",
+  "lang": "zh",
+  "title": "优先选择负担得起的最聪明模型",
+  "summary": "rss · Sean Goedecke · 12月1日 00:00\n\n**「背景」** 每逢新模型发布，总有人称现有模型已经足够聪明，选择任务所需的最小模型甚至被视为一项 AI 技能。作者反对这种看法，认为除批处理或大规模机械重写外，几乎总是应选自己负担得起的最聪明模型。\n\n**「方案」** 他的第一条理由是计费方式：模型按 token 收费而非按解决的问题收费，所以单价贵五倍的模型若只用十分之一 token 完成同一任务，单位问题成本反而只有一半。更关键的是，现实问题通常包裹着一层隐藏复杂度，例如“注册偶尔报错”背后可能是数据库资源不足、代码只是碰巧能跑，或系统在悄悄丢弃注册请求；刚好够用的模型能处理表面症状，更强模型才更可能拆开并解决下面那堆问题。作者还用招聘作类比：少量真正优秀的工程师能提出普通大团队无论花多少时间都想不到的解法，智能带来的是质量差异而非数量差异，因此应把尽可能多的智能——自己的、最聪明同事的、最强 LLM 的——投向问题。文章也承认这是基于个人体验和类比的论点，并以假设的成本比例说明，而非严格测量。\n\n**「启示」** 其核心结论是，模型选择应看解决每个问题所需的成本，而不是只看每 token 价格；在多数非机械任务上，为更强智能多付单价，往往比省 token 更划算。\n\n**标签**: `#LLM model selection`, `#AI cost efficiency`, `#AI-assisted software development`, `#engineering judgment`",
+  "score": 5,
+  "tags": [
+    "LLM model selection",
+    "AI cost efficiency",
+    "AI-assisted software development",
+    "engineering judgment"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/just-pick-the-smarter-model/",
+  "originalSite": "seangoedecke.com",
+  "context": "每逢新模型发布，总有人称现有模型已经足够聪明，选择任务所需的最小模型甚至被视为一项 AI 技能。作者反对这种看法，认为除批处理或大规模机械重写外，几乎总是应选自己负担得起的最聪明模型。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
