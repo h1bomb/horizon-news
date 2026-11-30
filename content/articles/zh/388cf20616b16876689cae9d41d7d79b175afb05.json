@@ -1,0 +1,37 @@
+{
+  "id": "388cf20616b16876689cae9d41d7d79b175afb05",
+  "canonicalId": "cdbe3076906c74edb5f1f7a2f6baf165200b3167",
+  "slug": "expressvpn-报告称近-20-亿条登录凭据暴露于公开数据库",
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-29T17:26:00Z",
+  "lang": "zh",
+  "title": "ExpressVPN 报告称近 20 亿条登录凭据暴露于公开数据库",
+  "summary": "ExpressVPN 的研究报告称，一个可公开访问的数据库暴露了近 20 亿条登录凭据。该报告来自供应商研究团队，社区对其是否为既往泄露数据的汇总仍存疑；在缺乏独立验证的情况下，这应被视为一项待核实的披露，而不是已确认的单一新泄露事件。",
+  "score": 7,
+  "tags": [
+    "cybersecurity",
+    "data breach",
+    "credentials",
+    "privacy",
+    "security research"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "basilgohar",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50690043"
+    }
+  ],
+  "originalUrl": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+  "originalSite": "expressvpn.com",
+  "context": "公开可访问数据库是指未启用密码保护或加密、可被互联网直接读取的存储实例。此次发现由安全研究员 Jeremiah Fowler 完成，并与 ExpressVPN 共同披露；对于这类大规模凭据数据集，首先需要区分它是新的泄露，还是以往泄露记录的重新打包。",
+  "discussion": "评论者最关心该数据集能否被 Have I Been Pwned 收录，以及事件是否会进入主流新闻；有人指出，若无法确定它是否只是既往泄露的汇总，就难以判断实际影响。另有评论提到用 Syncthing 配合 KeePass 管理密码，但这属于个人做法，未形成共识。",
+  "references": [
+    {
+      "title": "2 billion passwords are exposed , and multiple malware strains are...",
+      "url": "https://www.howtogeek.com/2-billion-passwords-are-exposed-and-multiple-malware-strains-behind-the-leak/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

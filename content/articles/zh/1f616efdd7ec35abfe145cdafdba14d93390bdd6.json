@@ -1,0 +1,40 @@
+{
+  "id": "1f616efdd7ec35abfe145cdafdba14d93390bdd6",
+  "canonicalId": "3f9d7022b2a924a01bf9f1dbf15a2730944890b2",
+  "slug": "蚂蚁集团开源-60-亿参数设计模型-ming-image-02-design",
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-29T13:08:00Z",
+  "lang": "zh",
+  "title": "蚂蚁集团开源 60 亿参数设计模型 Ming-Image-0.2-Design",
+  "summary": "蚂蚁集团旗下 inclusionAI 以 MIT 许可证开源了 60 亿参数的视觉设计模型 Ming-Image-0.2-Design，称其改进了复杂构图、光照和文字渲染，可生成电商主图、UI 设计稿和空间效果图。该模型在 Artificial Analysis 文生图榜单的初步评测中以 1095 Elo 位列开放权重模型首位，不过这一排名来自初步评测，并非独立复现的结果。团队还计划下周开源配套的分层模型，该模型可将人物图像按部件拆分为独立图层。",
+  "score": 7,
+  "tags": [
+    "开源AI",
+    "文生图",
+    "视觉设计",
+    "蚂蚁集团",
+    "多模态模型"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+  "originalSite": "huggingface.co",
+  "context": "Artificial Analysis 的文生图榜单按 Elo 分数排序，分数来自模型两两对比的人工偏好投票；因此来源所说的“初步评测”意味着排名会随投票样本继续增加而变动，尚非稳定定论。MIT 许可证则允许使用者修改模型权重与代码并用于商业用途，这与部分开放权重模型只限研究使用的条款不同。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "AA- Image -T2I v2.1 Leaderboard - Top AI Image ... | Artificial Analysis",
+      "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+    },
+    {
+      "title": "inclusionAI/ Ming - Image - 0 . 2 - Design · Hugging Face",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

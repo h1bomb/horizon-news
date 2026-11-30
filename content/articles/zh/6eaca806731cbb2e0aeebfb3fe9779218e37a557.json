@@ -1,0 +1,36 @@
+{
+  "id": "6eaca806731cbb2e0aeebfb3fe9779218e37a557",
+  "canonicalId": "83b224cc34a45afbf2158144671962b095cbe5d3",
+  "slug": "ut-dallas-团队在活人体细胞中实现可加密-dna-存储",
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-30T02:05:00Z",
+  "lang": "zh",
+  "title": "UT Dallas 团队在活人体细胞中实现可加密 DNA 存储",
+  "summary": "美国得克萨斯大学达拉斯分校团队提出“DNA CODEC”方法，把数字信息编码进活体人体细胞的基因组，并将存储与加密结合，论文发表于《自然·通讯》。在概念验证中，团队把一首歌曲的 272 个字符写入人体肾细胞；细胞连续分裂 10 轮、历时约一个月，每轮分裂后仍能准确读取，但读取需使用另行保存的遮蔽序列作为密钥。团队称，无密钥时可能存在超过 10 的 179 次方种还原结果，并估算不足一滴雨滴大小的细胞群体可存数百兆字节，多位点写入可达数吉字节，用于为基因工程细胞建立可追溯遗传档案。上述容量为研究团队的估算，当前实际写入规模仍只有 272 个字符。",
+  "score": 8,
+  "tags": [
+    "DNA数据存储",
+    "合成生物学",
+    "加密技术",
+    "活细胞存储",
+    "Nature Communications"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/",
+  "originalSite": "news.utdallas.edu",
+  "context": "DNA 数据存储的基本原理，是把数字比特映射为 A、T、C、G 四种碱基序列，再通过测序读取；如果要把数据存入活细胞，还需要让序列整合进细胞基因组，并在细胞分裂过程中稳定保留。此次的 DNA CODEC 采用遮蔽序列作为解码密钥，读取时必须配合单独保存的密钥细胞群。",
+  "discussion": "若该方法后续可用，首先受影响的是需要长期追踪工程化细胞来源与改造记录的实验室和生物制造团队：信息可随细胞分裂传递，但读取依赖单独保管的密钥，密钥丢失或遮蔽序列管理不善会导致数据无法还原，因此需要把密钥管理与细胞谱系记录一并设计。",
+  "references": [
+    {
+      "title": "DNA storage system holds data in living human cells and protects...",
+      "url": "https://phys.org/news/2026-11-dna-storage-human-cells-access.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

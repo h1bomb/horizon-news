@@ -1,0 +1,31 @@
+{
+  "id": "19f7db1a514b24f51aced8b47a33936fb602c3f6",
+  "canonicalId": "a4b07d97f1cc5f62d6e48767cb0a1d510a89aa70",
+  "slug": "minimax-内部模型复刻闭源反编译软件拟限制克隆能力",
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-29T05:11:00Z",
+  "lang": "zh",
+  "title": "MiniMax 内部模型复刻闭源反编译软件，拟限制克隆能力",
+  "summary": "MiniMax 于 11 月 28 日公布一项内部评估：其内部模型在隔离环境中自主调度 2000 个子智能体会话，生成约 200 万行 Rust 代码，复刻了一款知名闭源二进制反编译软件的大部分功能，重编译出的核心共享库可与原版程序实现二进制级接口兼容。在 100 个虚拟化与混淆测试样本上，单次自主还原成功率为 70%，经 8 次采样并结合验证器反馈后升至 94%，VMProtect 3.x 与 Themida 保护的样本组还原率超过 90%。MiniMax 称正审慎考虑在正式发布版中限制或移除端到端软件克隆能力，并说明测试使用的是内部版本，生成代码仅为核心模块的实验性验证，距脱离原版宿主做出商业级产品仍有巨大差距。",
+  "score": 8,
+  "tags": [
+    "AI agents",
+    "reverse engineering",
+    "software protection",
+    "code generation",
+    "MiniMax"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+  "originalSite": "mp.weixin.qq.com",
+  "context": "二进制反编译是指从已编译程序中恢复较高级别的代码结构，其结果通常不等同于原始源码。经过虚拟化与混淆的程序会改变指令形态和控制流，使还原难度上升；MiniMax 的评估因此把普通样本与 VMProtect 3.x、Themida 保护的样本分开统计。",
+  "discussion": "对依赖 VMProtect 3.x 或 Themida 等虚拟化、混淆保护的软件厂商来说，这项内部评估给出的样本组还原率超过 90%，意味着现有保护在该测试条件下难以阻止自动化还原；而 MiniMax 正考虑在正式版限制或移除端到端克隆能力，外部开发者目前不能把这一能力当作可用的公开工具来规划。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
