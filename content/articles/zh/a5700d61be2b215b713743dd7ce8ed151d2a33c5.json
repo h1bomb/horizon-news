@@ -1,0 +1,41 @@
+{
+  "id": "a5700d61be2b215b713743dd7ce8ed151d2a33c5",
+  "canonicalId": "79b71893e69dee6b7286f0331e269c733d918c8c",
+  "slug": "cloudflare-开放-clairic-system-one-文档提取模型权重",
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T03:08:00Z",
+  "lang": "zh",
+  "title": "Cloudflare 开放 Clairic System One 文档提取模型权重",
+  "summary": "Cloudflare 已将 Clairic System One 文档提取模型以 Apache 许可证开放权重，面向构建文档 AI 与 OCR 流水线的开发者。现有材料确认了许可证与开放权重，但没有给出模型规模、下载方式或服务条款等细节。社区反馈称，其准确率已与 Scaledown 接近，但 flash 和 full 版本的价格分别约为对比对象的 2 倍和 5 倍；多对象提取能力仍待确认。",
+  "score": 7,
+  "tags": [
+    "document-ai",
+    "open-weights",
+    "ocr",
+    "model-release",
+    "cloudflare"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "reddmachine",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50710269"
+    }
+  ],
+  "originalUrl": "https://blog.cloudflare.com/open-clairic/",
+  "originalSite": "blog.cloudflare.com",
+  "context": "Clairic 此前以预览形式在 Cloudflare Workers AI 上提供，Clairic-flash 则是此次一同加入的新模型；当时 Cloudflare 只承诺“即将开放权重”，并未给出时间表或许可证。据 Anchor Terminal 在 2026 年 10 月 20 日的记录，Hugging Face 上还没有 Clairic 仓库，开放权重仍是未兑现的承诺。此次发布兑现了该承诺，并明确采用 Apache 许可证。",
+  "discussion": "对希望自托管或修改文档提取模型的团队，Apache 许可的开放权重提供了除托管 API 之外的部署路径；实际选型仍需核对模型权重获取方式，并验证收据等场景中的多对象提取是否满足需求。\n\n有评论者指出，自己的提取任务需要从文档中抽取数量未知的对象列表，并质疑 Clairic 是否支持这种做法；另一名用户报告，相比此前的预览版，当前准确率已与 Scaledown 相当，但 flash 和 full 版本的价格分别是对比对象的 2 倍和 5 倍。还有用户分享了用 Paddle、Granite Docling 和自定义后处理搭建本地 OCR 流水线的替代方案。",
+  "references": [
+    {
+      "title": "An updated Clairic and Clairic -flash are now open - weight , from the...",
+      "url": "https://blog.cloudflare.com/open-clairic/"
+    },
+    {
+      "title": "Clairic review (2026): pricing , alternatives and grade B",
+      "url": "https://www.anchorterminal.com/tools/cloudflare-clairic"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

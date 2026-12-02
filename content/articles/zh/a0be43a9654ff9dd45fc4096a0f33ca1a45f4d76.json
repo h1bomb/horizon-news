@@ -1,0 +1,41 @@
+{
+  "id": "a0be43a9654ff9dd45fc4096a0f33ca1a45f4d76",
+  "canonicalId": "bb62c582697b91f8522974f4db870c7cce73d454",
+  "slug": "nvdrivernvidia-gpu-的洁净室开源-rust-内核驱动",
+  "date": "2026-12-01",
+  "publishedAt": "2026-11-30T12:24:00Z",
+  "lang": "zh",
+  "title": "Nvdriver：Nvidia GPU 的洁净室开源 Rust 内核驱动",
+  "summary": "GitHub 上出现了名为 nvdriver 的项目，自称是面向 Nvidia GPU 的洁净室、开源 Rust Linux 内核驱动。现有信息仅包含项目公告与社区讨论，未给出支持的 GPU 型号、Linux 内核版本、已实现功能或可运行状态，因此它目前不能被认定为可用的驱动替代品。",
+  "score": 7,
+  "tags": [
+    "open-source",
+    "Rust",
+    "Nvidia",
+    "Linux kernel",
+    "GPU drivers"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "rreyes1979",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50698903"
+    }
+  ],
+  "originalUrl": "https://github.com/QuixiAI/nvdriver",
+  "originalSite": "github.com",
+  "context": "洁净室实现指开发者在不复制现有驱动源码的前提下，依据公开接口和可观察行为重写驱动；面对 Nvidia 大量未公开的硬件细节，这正是该项目采取的方式。项目发起者表示，他是在尝试使用 V100 时发现无法使用 Nvidia 的开源驱动，才决定进行反向工程。",
+  "discussion": "对 Linux 用户和驱动开发者来说，在项目公布支持的 GPU 型号、内核版本和已实现功能之前，不能把 nvdriver 当作 Nvidia 专有驱动或官方 open-gpu-kernel-modules 的可用替代，否则可能面临兼容性和功能缺失风险。\n\n有曾参与 GPU 驱动开发的评论者质疑其可行性，称驱动代码依赖大量未公开的微架构控制项和“chicken bits”，这些设置往往在很长操作链之后才以崩溃等形式暴露问题。另有评论者追问 nvdriver 与 Nvidia 已发布的 open-gpu-kernel-modules 有何区别，并把讨论延伸到洁净室开发的合法性。",
+  "references": [
+    {
+      "title": "GitHub - QuixiAI /nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "title": "Eric Hartford (@ QuixiAI ) / X",
+      "url": "https://x.com/QuixiAI"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "c7ca308c11049a2d11d7ad8cc3613c941e2139a9",
+  "canonicalId": "9d33bd6feb27be8783dee7e7d7b459715d54338e",
+  "slug": "homomorphic-llama-31-8b-inference-reported-at-17-tokenss",
+  "date": "2026-12-01",
+  "publishedAt": "2026-11-30T22:27:00Z",
+  "lang": "en",
+  "title": "Homomorphic Llama 3.1 8B inference reported at 1.7 tokens/s",
+  "summary": "A project reports homomorphically encrypted inference of Llama 3.1 8B at 1.7 tokens per second, giving privacy-focused users a concrete data point for running a dense 8B model while intended to keep inputs hidden from the inference host. The item does not provide hardware, FHE scheme, or benchmark methodology details, so the throughput figure should be treated as a project claim rather than an independently verified result. At 1.7 tokens/s, the reported rate is far below conventional LLM serving speeds, and the discussion identifies message-length leakage as a remaining limitation.",
+  "score": 8,
+  "tags": [
+    "homomorphic encryption",
+    "LLM inference",
+    "privacy-preserving ML",
+    "Llama 3.1",
+    "secure computation"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "solyin",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50707490"
+    }
+  ],
+  "originalUrl": "https://bel.belfortlabs.com/",
+  "originalSite": "bel.belfortlabs.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

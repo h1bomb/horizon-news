@@ -1,0 +1,32 @@
+{
+  "id": "d7f5cc6878c1eef36a8d945fdfce66370c2ec1a5",
+  "canonicalId": "0e3bf56e0ae9b22b00dc143b7e5b995d78588f55",
+  "slug": "anthropic-格密码论文称-ml-kemml-dsa-无实际威胁",
+  "date": "2026-12-01",
+  "publishedAt": "2026-11-30T22:55:00Z",
+  "lang": "zh",
+  "title": "Anthropic 格密码论文称 ML-KEM/ML-DSA 无实际威胁",
+  "summary": "Anthropic 发布四篇格密码理论论文，其中一篇提出一种量子算法，声称能在后量子标准 ML-KEM 和 ML-DSA 所依赖的部分结构化格问题上取得更快的渐近求解速度；但这些优势只在密钥规模远超实际部署时成立，在现实密钥长度下反而比现有方法慢得多。Anthropic 表示，未能将该算法扩展为实际攻击，仍认为 ML-KEM/ML-DSA 属于最强公钥算法之列；这些结果由未发布的 Claude 模型发现，对当今安全系统没有现实后果，草稿已交外部密码学家和美国政府审阅。CIRG 的初步评估也认为，这影响的是假想中参数更大的结构化格方案，并未动摇主流非结构化格的安全性，而且目前不存在密码学相关量子计算机。",
+  "score": 7,
+  "tags": [
+    "post-quantum cryptography",
+    "lattice cryptography",
+    "quantum algorithms",
+    "cryptographic security",
+    "ML-KEM/ML-DSA"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "nwcs",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50707834"
+    }
+  ],
+  "originalUrl": "https://cirg.org/statements/1/",
+  "originalSite": "cirg.org",
+  "context": "ML-KEM 和 ML-DSA 是现有的后量子标准，其安全性建立在结构化格的数学假设上；非结构化格则是另一类候选基础。Anthropic 的新量子算法之所以只被视为理论结果，是因为它针对的是结构化格，并且只在密钥长度远超实际使用的参数范围内取得渐近加速。",
+  "discussion": "对正在部署后量子密码的组织而言，目前没有证据要求因这项结果立即更换 ML-KEM/ML-DSA；Anthropic 的建议仍是继续向后量子密码迁移，采用混合方案和可快速切换的系统。\n\n评论者 BoppreH 将其称为面向量子计算机的“银河算法”，强调它只针对假想中参数大得多的 PQC 版本，且现实中尚无密码学相关量子计算机，同时还有未受影响的 PQC 算法可用。thomascountz 则指出，没有任何 NIST 安全目标被哪怕理论上攻破；被打破的是结构化格能抵御渐近量子捷径的假设，而不是实际密钥安全。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

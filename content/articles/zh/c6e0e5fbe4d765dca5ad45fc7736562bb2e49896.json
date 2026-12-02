@@ -1,0 +1,45 @@
+{
+  "id": "c6e0e5fbe4d765dca5ad45fc7736562bb2e49896",
+  "canonicalId": "1ce9d49b2793cc519d7d88204d518f3f43cf6e84",
+  "slug": "agent-harness-视觉指南架构梳理清晰但未涉及实现细节",
+  "date": "2026-12-01",
+  "publishedAt": "2026-11-30T16:45:00Z",
+  "lang": "zh",
+  "title": "《Agent Harness 视觉指南》：架构梳理清晰，但未涉及实现细节",
+  "summary": "一篇题为《A Visual Guide to Agent Harnesses》的图解文章于 11 月 30 日发布，用示意图拆解 LLM agent 的 harness 架构，面向希望理解 agent 各组件如何协作的开发者。文章定位为概念性总览，覆盖整体结构而非代码级实现，因此没有给出插件边界、扩展机制等落地细节。这属于解释性内容，不包含新产品发布或实测结果。",
+  "score": 7,
+  "tags": [
+    "AI agents",
+    "agent harnesses",
+    "LLM tooling",
+    "software architecture",
+    "technical guide"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mariuz",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50702171"
+    }
+  ],
+  "originalUrl": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "originalSite": "newsletter.maartengrootendorst.com",
+  "context": "",
+  "discussion": "对于准备自行搭建 harness 的团队，这篇文章适合作为架构对齐的入门材料，但无法替代实现层面的设计文档。评论者指出，插件化与扩展点是决定 harness 生命周期的关键，而文章并未展开这一点。\n\n评论者 Maverick073 认为，harness 的每个基础组件都应当做成插件，以便随着模型能力演进而替换；他还估计，自定义 harness 的 shelf-life（可用寿命）只有约三个月。PaulKeeble 则表示，harness 的选择会显著影响 LLM 的表现，并指出有些 harness 允许 agent 自行编辑自己、按需添加技能，而文章的图示没有体现这一点。另有读者 dz0707 质疑 ReAct 是否仍有必要，因为当前模型已经能通过原生 tool calling 完成类似流程。",
+  "references": [
+    {
+      "title": "A Visual Guide to Agent Harnesses - by Maarten Grootendorst",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+    },
+    {
+      "title": "A Visual Guide to LLM Agents - by Maarten Grootendorst",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-llm-agents"
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses - by Maarten Grootendorst",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

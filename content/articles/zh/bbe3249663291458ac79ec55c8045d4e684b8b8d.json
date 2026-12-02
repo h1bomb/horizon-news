@@ -1,0 +1,31 @@
+{
+  "id": "bbe3249663291458ac79ec55c8045d4e684b8b8d",
+  "canonicalId": "41cb249fa2790442c7f662c5deedb7efbb7ce483",
+  "slug": "用好大模型需要敢于说不",
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T00:00:00Z",
+  "lang": "zh",
+  "title": "用好大模型，需要敢于说不",
+  "summary": "rss · Sean Goedecke · 12月1日 00:00\n\n**「背景」** 大语言模型在许多领域比使用者知道得更多，还会以权威口吻给出看似可靠的答案。真正的难点在于：使用者如何在依赖它的同时，不被它牵着走。\n\n**「方案」** 作者的核心观点是，用好 LLM 的关键不在智力，而在意志和 ego：既要敢把任务大幅交出去，又要在审查时持续提出异议。他以哲学家 Graham Priest 打断讲座、坚持“听不懂就是讲者没讲清”为例，说明面对模型给出的大段 diff 或一长串建议，用户也要能直接说“不信，重做简单点”，或只挑少数几条。若盲目信任，模型会按自身偏好把代码改成充满兜底和互斥锁、难以合并的版本，或让作者背离原本目标；但完全不放手，又浪费了 LLM 作为力量倍增器的价值。作者的个人做法是把所有博客草稿交给多个模型审阅：约八成文章至少有一处模型力劝修改，他仍坚持自己的品味，并给出经验规则——永远不要接受超过一半的 AI 建议。需要说明，这些比例来自作者的个人感受，而非测量。\n\n**「启示」** 作者最终强调的是：AI 再强，责任和品味仍属于使用者；能否持续不同意、并为结果负责，才是把模型能力转化为自己成果的前提。\n\n**标签**: `#LLM workflows`, `#AI-assisted coding`, `#human-AI collaboration`, `#developer productivity`, `#trust and verification`",
+  "score": 6,
+  "tags": [
+    "LLM workflows",
+    "AI-assisted coding",
+    "human-AI collaboration",
+    "developer productivity",
+    "trust and verification"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/",
+  "originalSite": "seangoedecke.com",
+  "context": "大语言模型在许多领域比使用者知道得更多，还会以权威口吻给出看似可靠的答案。真正的难点在于：使用者如何在依赖它的同时，不被它牵着走。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

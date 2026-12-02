@@ -1,0 +1,45 @@
+{
+  "id": "4ea65b06c0c2b9b3f19934d17ae70737e53e8be8",
+  "canonicalId": "008e79103fab3d630b87133f21de1e4f7a5577d0",
+  "slug": "银河级准多项式格量子算法论文发布",
+  "date": "2026-12-01",
+  "publishedAt": "2026-11-30T23:00:00Z",
+  "lang": "zh",
+  "title": "银河级准多项式格量子算法论文发布",
+  "summary": "GitHub 的 anthropics/formal-math 仓库发布论文《Galactic quasi-polynomial quantum algorithms for integral and module lattices》，作为 Lean 4 形式化成果的一部分，提出针对整数格与模格的“银河级”准多项式量子算法。论文将这些算法明确限定为渐近结果：运行时间界是渐近的，且不适用于 ML-KEM 和 ML-DSA 的参数集。因此，这项结果目前不构成对这两种后量子加密方案的直接实用攻击，其意义主要在格密码分析与形式化验证研究。",
+  "score": 9,
+  "tags": [
+    "quantum algorithms",
+    "lattice cryptography",
+    "Lean 4",
+    "formal verification",
+    "AI for mathematics"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "Skrillor",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50707904"
+    }
+  ],
+  "originalUrl": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+  "originalSite": "github.com",
+  "context": "“Galactic”算法指渐进复杂度看似优越、但常数或低阶项大到无法在现实输入上运行的算法；这篇论文中的准多项式量子算法也只是渐进时间界，并不是对 ML-KEM/ML-DSA 实际参数集的可行攻击。论文针对整数格与模格，而 Lean 4 形式化是把相关定义、定理和证明写成可由机器检查的代码，该 PDF 属于 Anthropic 在 GitHub 的 formal-math 仓库中放出的格相关材料。",
+  "discussion": "评论者 pelican0 指出，同批发布的还有另外三篇格相关论文，合称“四篇关于格的论文：一个 Lean 4 形式化”；ks2048 则把当前输出与 2015 年 RNN 只能生成“几乎可编译”的 LaTeX 作对比，称如今已能产出 283 页的量子算法重要结果新证明。这些是评论者的观察和类比，并非对论文结论的独立验证。",
+  "references": [
+    {
+      "title": "Contribute to anthropics/ formal - math development by creating an...",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+    },
+    {
+      "title": "Claude AI Finds Quantum Attack on ML - KEM and ML - DSA Math, but...",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+    },
+    {
+      "title": "Post- quantum cryptography is still safe | Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

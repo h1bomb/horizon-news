@@ -1,0 +1,45 @@
+{
+  "id": "6b2f86c75fb85e67f65b24f68530a26aa49457f1",
+  "canonicalId": "79b71893e69dee6b7286f0331e269c733d918c8c",
+  "slug": "cloudflare-open-weights-clairic-system-one-document-extraction-models",
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T03:08:00Z",
+  "lang": "en",
+  "title": "Cloudflare open-weights Clairic System One document extraction models",
+  "summary": "Cloudflare has released the weights of its Clairic System One document-extraction models under an Apache license, giving developers a self-hostable option for document AI and OCR pipelines. The supplied material does not include independent benchmark data; the available discussion focuses on accuracy, pricing, and extraction limits. Commenters compared Clairic with Scaledown and raised concerns about cost and about extracting an unknown number of objects from a document.",
+  "score": 7,
+  "tags": [
+    "document-ai",
+    "open-weights",
+    "ocr",
+    "model-release",
+    "cloudflare"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "reddmachine",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50710269"
+    }
+  ],
+  "originalUrl": "https://blog.cloudflare.com/open-clairic/",
+  "originalSite": "blog.cloudflare.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Cloudflare Clairic API Pricing &amp; Benchmarks | LMSpeed",
+      "url": "https://lmspeed.net/model/clairic"
+    },
+    {
+      "title": "An updated Clairic and Clairic -flash are now open - weight , from the...",
+      "url": "https://blog.cloudflare.com/open-clairic/"
+    },
+    {
+      "title": "Clairic review (2026): pricing , alternatives and grade B",
+      "url": "https://www.anchorterminal.com/tools/cloudflare-clairic"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

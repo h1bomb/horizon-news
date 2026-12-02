@@ -1,0 +1,32 @@
+{
+  "id": "e7b2ccb5471ad656b0cf9faa3ef852eb2d6aedd3",
+  "canonicalId": "9d33bd6feb27be8783dee7e7d7b459715d54338e",
+  "slug": "项目称同态加密-llama-31-8b-推理达-17-tokenss",
+  "date": "2026-12-01",
+  "publishedAt": "2026-11-30T22:27:00Z",
+  "lang": "zh",
+  "title": "项目称同态加密 Llama 3.1 8B 推理达 1.7 tokens/s",
+  "summary": "项目称 Llama 3.1 8B 已可在同态加密下推理，吞吐为 1.7 tokens/s；这是项目方公布的数字，尚非独立复测结果。对需要在云端处理敏感提示的用户，这意味着计算可在加密状态下进行，但当前速度仍只适合对延迟不敏感的负载。评论还指出，该方案未隐藏每条消息的长度，恶意模型提供方仍可能据此推断信息，且能否扩展到更大的 MoE 模型仍不明确。",
+  "score": 8,
+  "tags": [
+    "homomorphic encryption",
+    "LLM inference",
+    "privacy-preserving ML",
+    "Llama 3.1",
+    "secure computation"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "solyin",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50707490"
+    }
+  ],
+  "originalUrl": "https://bel.belfortlabs.com/",
+  "originalSite": "bel.belfortlabs.com",
+  "context": "",
+  "discussion": "对需要在不可信环境中处理敏感提示的用户，1.7 tokens/s 的吞吐意味着必须按低交互速度设计应用，例如离线批处理或异步查询；直接替换普通云端推理接口会带来明显的延迟和超时问题。\n\n有评论者认为 1.7 tokens/s 虽低于预期，但仍是进展，并质疑 FHE 能否高效扩展到更大的 MoE 模型；他们同时把机密计算视为隐私性相近、依赖可信证明的替代路线。另有评论指出，模型提供方仍能获知每条消息的长度，恶意方可能利用长度侧信道推断信息。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "344732e3b96372f3ac31f2be664fb4286ecfbf91",
+  "canonicalId": "4ee521ffb06d842b6694ef6946a16ace09e67679",
+  "slug": "usb2shell-gains-linux-root-via-crafted-usb-device",
+  "date": "2026-12-01",
+  "publishedAt": "2026-11-30T21:26:00Z",
+  "lang": "en",
+  "title": "Usb2shell Gains Linux Root via Crafted USB Device",
+  "summary": "Usb2shell is a published exploit that gains root on Linux by plugging in a crafted USB device, attacking the kernel&\\#x27;s SCSI handling rather than merely impersonating a keyboard or mouse. According to Hacker News discussion, an attacker with one or two minutes of physical access can obtain root even when the machine is locked or no user is logged in. The linked page supplies little technical detail, and the item lists no affected kernel versions or advisory; a commenter reports the flaw was fixed in version 7.2.8, with 7.2.15 released on November 1, so maintained distributions updated since then likely already carry the fix. Those patch and version claims come from commenters, not from the project page or an independent advisory.",
+  "score": 7,
+  "tags": [
+    "Linux security",
+    "USB attacks",
+    "kernel exploit",
+    "SCSI",
+    "physical access"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "matanyall",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50706614"
+    }
+  ],
+  "originalUrl": "https://usb2shell.com/",
+  "originalSite": "usb2shell.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "usb2shell : Root on Linux from a USB Plug-In (CVE-2026-98232)",
+      "url": "https://usb2shell.com/"
+    },
+    {
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root...",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

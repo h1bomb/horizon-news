@@ -1,0 +1,41 @@
+{
+  "id": "8d883b50d93ac6383086c5aad486e33df404b888",
+  "canonicalId": "4ee521ffb06d842b6694ef6946a16ace09e67679",
+  "slug": "usb2shell特制-usb-设备可获-linux-root-权限",
+  "date": "2026-12-01",
+  "publishedAt": "2026-11-30T21:26:00Z",
+  "lang": "zh",
+  "title": "usb2shell：特制 USB 设备可获 Linux root 权限",
+  "summary": "usb2shell 是一个针对 Linux 的物理接触提权项目：攻击者插入特制 USB 设备，利用内核的 SCSI 处理路径获取 root 权限，而不是仅伪装成键盘或鼠标。评论区称，取得物理访问的人可在一两分钟内完成提权，系统锁屏或无人登录时也可能生效，但这仍不同于可远程利用的漏洞。现有材料未给出完整利用细节或独立复现结果；有评论者称修复已进入 Linux 7.2.8，并称 7.2.15（11 月 1 日发布）已包含该修复。",
+  "score": 7,
+  "tags": [
+    "Linux security",
+    "USB attacks",
+    "kernel exploit",
+    "SCSI",
+    "physical access"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "matanyall",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50706614"
+    }
+  ],
+  "originalUrl": "https://usb2shell.com/",
+  "originalSite": "usb2shell.com",
+  "context": "usb2shell 针对的是 Linux 内核在 USB 存储设备插入时、用户登录前就自动扫描设备的机制；据 Drivesec 披露，恶意设备可借此以 root 执行命令，漏洞编号为 CVE-2026-98232。相关报道称该缺陷已于 9 月在内核中修复，因此是否受影响取决于内核或发行版是否已包含该修复。",
+  "discussion": "对需要防范短暂物理接触的 Linux 设备，管理员应确认内核已包含评论所称的 7.2.8 及之后修复，并限制未知 USB 设备接入；评论还提醒，锁屏或无人登录本身不足以阻断此类攻击。\n\njcul 认为这比普通 Rubber Ducky 攻击更严重，因为它是针对 SCSI 驱动的真正内核利用，能在短暂物理接触下悄无声息地取得 root；rpdillon 则称修复已在 7.2.8 中合入，运行 7.2.15 的维护发行版用户大概率已经更新。negura 还以 QubesOS 的 USB 隔离模型说明如何把此类内核利用限制在非特权虚拟机内。",
+  "references": [
+    {
+      "title": "usb2shell : Root on Linux from a USB Plug-In (CVE-2026-98232)",
+      "url": "https://usb2shell.com/"
+    },
+    {
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root...",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

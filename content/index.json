@@ -1,6 +1,516 @@
 {
   "articles": [
     {
+      "id": "4ea65b06c0c2b9b3f19934d17ae70737e53e8be8",
+      "canonicalId": "008e79103fab3d630b87133f21de1e4f7a5577d0",
+      "slug": "银河级准多项式格量子算法论文发布",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "银河级准多项式格量子算法论文发布",
+      "score": 9,
+      "tags": [
+        "quantum algorithms",
+        "lattice cryptography",
+        "Lean 4",
+        "formal verification",
+        "AI for mathematics"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "e7b2ccb5471ad656b0cf9faa3ef852eb2d6aedd3",
+      "canonicalId": "9d33bd6feb27be8783dee7e7d7b459715d54338e",
+      "slug": "项目称同态加密-llama-31-8b-推理达-17-tokenss",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "项目称同态加密 Llama 3.1 8B 推理达 1.7 tokens/s",
+      "score": 8,
+      "tags": [
+        "homomorphic encryption",
+        "LLM inference",
+        "privacy-preserving ML",
+        "Llama 3.1",
+        "secure computation"
+      ],
+      "originalSite": "bel.belfortlabs.com"
+    },
+    {
+      "id": "d7f5cc6878c1eef36a8d945fdfce66370c2ec1a5",
+      "canonicalId": "0e3bf56e0ae9b22b00dc143b7e5b995d78588f55",
+      "slug": "anthropic-格密码论文称-ml-kemml-dsa-无实际威胁",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "Anthropic 格密码论文称 ML-KEM/ML-DSA 无实际威胁",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "lattice cryptography",
+        "quantum algorithms",
+        "cryptographic security",
+        "ML-KEM/ML-DSA"
+      ],
+      "originalSite": "cirg.org"
+    },
+    {
+      "id": "4aa6c58705682f7d9bdab5d94324d77b312e5bd6",
+      "canonicalId": "60f2d6dce4a9ad23e50c2ae7e07f7002c9885dc6",
+      "slug": "netflix-详解-glownet把低画质素材转为制作级-hdr",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "Netflix 详解 GlowNet：把低画质素材转为制作级 HDR",
+      "score": 7,
+      "tags": [
+        "AI upscaling",
+        "HDR video",
+        "media processing",
+        "Netflix engineering",
+        "machine learning"
+      ],
+      "originalSite": "netflixtechblog.com"
+    },
+    {
+      "id": "c6e0e5fbe4d765dca5ad45fc7736562bb2e49896",
+      "canonicalId": "1ce9d49b2793cc519d7d88204d518f3f43cf6e84",
+      "slug": "agent-harness-视觉指南架构梳理清晰但未涉及实现细节",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "《Agent Harness 视觉指南》：架构梳理清晰，但未涉及实现细节",
+      "score": 7,
+      "tags": [
+        "AI agents",
+        "agent harnesses",
+        "LLM tooling",
+        "software architecture",
+        "technical guide"
+      ],
+      "originalSite": "newsletter.maartengrootendorst.com"
+    },
+    {
+      "id": "7070fb074de2a927e8ec5e3ec77845166d02ad66",
+      "canonicalId": "de02bad551da1e579b03d38151020b0621f5e92c",
+      "slug": "llm-时代论文与设计文档不再是能力信号",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "LLM 时代论文与设计文档不再是能力信号",
+      "score": 7,
+      "tags": [
+        "LLMs",
+        "academic publishing",
+        "signaling and evaluation",
+        "software engineering",
+        "AI impact"
+      ],
+      "originalSite": "lemire.me"
+    },
+    {
+      "id": "a0be43a9654ff9dd45fc4096a0f33ca1a45f4d76",
+      "canonicalId": "bb62c582697b91f8522974f4db870c7cce73d454",
+      "slug": "nvdrivernvidia-gpu-的洁净室开源-rust-内核驱动",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "Nvdriver：Nvidia GPU 的洁净室开源 Rust 内核驱动",
+      "score": 7,
+      "tags": [
+        "open-source",
+        "Rust",
+        "Nvidia",
+        "Linux kernel",
+        "GPU drivers"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "a5700d61be2b215b713743dd7ce8ed151d2a33c5",
+      "canonicalId": "79b71893e69dee6b7286f0331e269c733d918c8c",
+      "slug": "cloudflare-开放-clairic-system-one-文档提取模型权重",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "Cloudflare 开放 Clairic System One 文档提取模型权重",
+      "score": 7,
+      "tags": [
+        "document-ai",
+        "open-weights",
+        "ocr",
+        "model-release",
+        "cloudflare"
+      ],
+      "originalSite": "blog.cloudflare.com"
+    },
+    {
+      "id": "aa50abebd8189e81adb27a91752c726f1dd0b185",
+      "canonicalId": "e357eaaae9c80a4cc11c1f2ee94a57db81671150",
+      "slug": "amodei-续文主张为前沿-ai-定速引发激烈争论",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "Amodei 续文主张为前沿 AI 定速，引发激烈争论",
+      "score": 7,
+      "tags": [
+        "AI safety",
+        "AI policy",
+        "frontier models",
+        "Anthropic",
+        "Hacker News"
+      ],
+      "originalSite": "darioamodei.com"
+    },
+    {
+      "id": "8d883b50d93ac6383086c5aad486e33df404b888",
+      "canonicalId": "4ee521ffb06d842b6694ef6946a16ace09e67679",
+      "slug": "usb2shell特制-usb-设备可获-linux-root-权限",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "usb2shell：特制 USB 设备可获 Linux root 权限",
+      "score": 7,
+      "tags": [
+        "Linux security",
+        "USB attacks",
+        "kernel exploit",
+        "SCSI",
+        "physical access"
+      ],
+      "originalSite": "usb2shell.com"
+    },
+    {
+      "id": "5ae420eaf7ab52cfd22b3f7e11ee167d3d69faa6",
+      "canonicalId": "5f048030b85f35627a74f03952b1cc921a4b9911",
+      "slug": "英伟达扩大出口管制合规计划非美新型云服务商须用设备核验工具",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "英伟达扩大出口管制合规计划，非美新型云服务商须用设备核验工具",
+      "score": 7,
+      "tags": [
+        "export controls",
+        "NVIDIA",
+        "AI infrastructure",
+        "cloud computing",
+        "compliance"
+      ],
+      "originalSite": "nvidianews.nvidia.com"
+    },
+    {
+      "id": "dfc04274d46ca7b901f602f4957600fce9375bd9",
+      "canonicalId": "88f56ba25051fddfd18c7aa01c12da7952c704c3",
+      "slug": "马来西亚要求美国提供英伟达芯片买家名单",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "👁️ 马来西亚要求美国提供英伟达芯片买家名单",
+      "score": 7,
+      "tags": [
+        "AI chips",
+        "export controls",
+        "Nvidia",
+        "semiconductor supply chain",
+        "Malaysia"
+      ],
+      "originalSite": "bloomberg.com"
+    },
+    {
+      "id": "bbe3249663291458ac79ec55c8045d4e684b8b8d",
+      "canonicalId": "41cb249fa2790442c7f662c5deedb7efbb7ce483",
+      "slug": "用好大模型需要敢于说不",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "用好大模型，需要敢于说不",
+      "score": 6,
+      "tags": [
+        "LLM workflows",
+        "AI-assisted coding",
+        "human-AI collaboration",
+        "developer productivity",
+        "trust and verification"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "6086513c2dee75734e33503022eca9e455846ef1",
+      "canonicalId": "ff1a5d92515cf69926ff2f13bf5d88faf5ef8af7",
+      "slug": "中国将限制大型人形机器人及相关技术出口",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "中国将限制大型人形机器人及相关技术出口",
+      "score": 8,
+      "tags": [
+        "China export controls",
+        "humanoid robots",
+        "robotics industry",
+        "national security",
+        "tech regulation"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "973ce310281739dd4f6b9474e01ae11f16aeff55",
+      "canonicalId": "282a9af44c1ee7fe91d543cca273f9138d6691ef",
+      "slug": "nscale-与腾讯字节跳动签算力租约估值约-30-亿美元并进入美出口审查",
+      "date": "2026-12-01",
+      "lang": "zh",
+      "title": "Nscale 与腾讯、字节跳动签算力租约，估值约 30 亿美元并进入美出口审查",
+      "score": 8,
+      "tags": [
+        "AI算力租赁",
+        "出口管制",
+        "数据中心",
+        "腾讯",
+        "字节跳动"
+      ],
+      "originalSite": "ft.com"
+    },
+    {
+      "id": "1f3757a680fe7d1ce3a30d08652bdc111da4e89f",
+      "canonicalId": "008e79103fab3d630b87133f21de1e4f7a5577d0",
+      "slug": "galactic-lattice-quantum-algorithms-paper-released-in-anthropic-formal-math-drop",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Galactic lattice quantum algorithms paper released in Anthropic formal-math drop",
+      "score": 9,
+      "tags": [
+        "quantum algorithms",
+        "lattice cryptography",
+        "Lean 4",
+        "formal verification",
+        "AI for mathematics"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "c7ca308c11049a2d11d7ad8cc3613c941e2139a9",
+      "canonicalId": "9d33bd6feb27be8783dee7e7d7b459715d54338e",
+      "slug": "homomorphic-llama-31-8b-inference-reported-at-17-tokenss",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Homomorphic Llama 3.1 8B inference reported at 1.7 tokens/s",
+      "score": 8,
+      "tags": [
+        "homomorphic encryption",
+        "LLM inference",
+        "privacy-preserving ML",
+        "Llama 3.1",
+        "secure computation"
+      ],
+      "originalSite": "bel.belfortlabs.com"
+    },
+    {
+      "id": "46b05d27937fd7408522a7f1db4b7a214556d830",
+      "canonicalId": "0e3bf56e0ae9b22b00dc143b7e5b995d78588f55",
+      "slug": "anthropic-lattice-crypto-papers-show-theoretical-quantum-speedup-not-a-practical-break",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Anthropic lattice-crypto papers show theoretical quantum speedup, not a practical break",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "lattice cryptography",
+        "quantum algorithms",
+        "cryptographic security",
+        "ML-KEM/ML-DSA"
+      ],
+      "originalSite": "cirg.org"
+    },
+    {
+      "id": "4d1aa9fd60380a4b969cfbd1e208dede5eef8fa2",
+      "canonicalId": "60f2d6dce4a9ad23e50c2ae7e07f7002c9885dc6",
+      "slug": "netflix-details-glownet-for-converting-low-fidelity-media-to-hdr",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Netflix details GlowNet for converting low-fidelity media to HDR",
+      "score": 7,
+      "tags": [
+        "AI upscaling",
+        "HDR video",
+        "media processing",
+        "Netflix engineering",
+        "machine learning"
+      ],
+      "originalSite": "netflixtechblog.com"
+    },
+    {
+      "id": "83607b2254d14450ac9b1d8281a6bd96c6f22c5c",
+      "canonicalId": "1ce9d49b2793cc519d7d88204d518f3f43cf6e84",
+      "slug": "a-visual-guide-to-agent-harnesses-a-conceptual-overview",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "A Visual Guide to Agent Harnesses: A Conceptual Overview",
+      "score": 7,
+      "tags": [
+        "AI agents",
+        "agent harnesses",
+        "LLM tooling",
+        "software architecture",
+        "technical guide"
+      ],
+      "originalSite": "newsletter.maartengrootendorst.com"
+    },
+    {
+      "id": "b276bb87d489c411bf0e0c63c3279ce9de9c2b93",
+      "canonicalId": "de02bad551da1e579b03d38151020b0621f5e92c",
+      "slug": "essay-argues-paper-writing-no-longer-signals-understanding-in-llm-era",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Essay argues paper writing no longer signals understanding in LLM era",
+      "score": 7,
+      "tags": [
+        "LLMs",
+        "academic publishing",
+        "signaling and evaluation",
+        "software engineering",
+        "AI impact"
+      ],
+      "originalSite": "lemire.me"
+    },
+    {
+      "id": "b54cf9b927f08e4a8cc8b2ecf5a36ef7f4999ea9",
+      "canonicalId": "bb62c582697b91f8522974f4db870c7cce73d454",
+      "slug": "nvdriver-clean-room-rust-nvidia-linux-kernel-driver-announced",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "nvdriver: clean-room Rust Nvidia Linux kernel driver announced",
+      "score": 7,
+      "tags": [
+        "open-source",
+        "Rust",
+        "Nvidia",
+        "Linux kernel",
+        "GPU drivers"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "6b2f86c75fb85e67f65b24f68530a26aa49457f1",
+      "canonicalId": "79b71893e69dee6b7286f0331e269c733d918c8c",
+      "slug": "cloudflare-open-weights-clairic-system-one-document-extraction-models",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Cloudflare open-weights Clairic System One document extraction models",
+      "score": 7,
+      "tags": [
+        "document-ai",
+        "open-weights",
+        "ocr",
+        "model-release",
+        "cloudflare"
+      ],
+      "originalSite": "blog.cloudflare.com"
+    },
+    {
+      "id": "b24f69d0bef79b10ad46495e6098f7d3d2794e74",
+      "canonicalId": "e357eaaae9c80a4cc11c1f2ee94a57db81671150",
+      "slug": "dario-amodei-argues-for-pacing-frontier-ai-in-quotwe-must-pace-the-frontier-part-2quot",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Dario Amodei Argues for Pacing Frontier AI in &quot;We Must Pace the Frontier, Part 2&quot;",
+      "score": 7,
+      "tags": [
+        "AI safety",
+        "AI policy",
+        "frontier models",
+        "Anthropic",
+        "Hacker News"
+      ],
+      "originalSite": "darioamodei.com"
+    },
+    {
+      "id": "344732e3b96372f3ac31f2be664fb4286ecfbf91",
+      "canonicalId": "4ee521ffb06d842b6694ef6946a16ace09e67679",
+      "slug": "usb2shell-gains-linux-root-via-crafted-usb-device",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Usb2shell Gains Linux Root via Crafted USB Device",
+      "score": 7,
+      "tags": [
+        "Linux security",
+        "USB attacks",
+        "kernel exploit",
+        "SCSI",
+        "physical access"
+      ],
+      "originalSite": "usb2shell.com"
+    },
+    {
+      "id": "72d8461ab298bf40dae9638f5cdd776b285377a9",
+      "canonicalId": "5f048030b85f35627a74f03952b1cc921a4b9911",
+      "slug": "nvidia-expands-export-control-compliance-requiring-device-verification-for-non-us-cloud-providers",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "NVIDIA expands export-control compliance, requiring device verification for non-US cloud providers",
+      "score": 7,
+      "tags": [
+        "export controls",
+        "NVIDIA",
+        "AI infrastructure",
+        "cloud computing",
+        "compliance"
+      ],
+      "originalSite": "nvidianews.nvidia.com"
+    },
+    {
+      "id": "6ce27dcf6a6598e3a781afc44b854e1c98566a45",
+      "canonicalId": "88f56ba25051fddfd18c7aa01c12da7952c704c3",
+      "slug": "马来西亚要求美国提供英伟达芯片买家名单",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "👁️ 马来西亚要求美国提供英伟达芯片买家名单",
+      "score": 7,
+      "tags": [
+        "AI chips",
+        "export controls",
+        "Nvidia",
+        "semiconductor supply chain",
+        "Malaysia"
+      ],
+      "originalSite": "bloomberg.com"
+    },
+    {
+      "id": "db33d2cb3c6773205c18d3dbdc6294b0334f032a",
+      "canonicalId": "41cb249fa2790442c7f662c5deedb7efbb7ce483",
+      "slug": "using-ai-well-requires-the-will-to-disagree",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Using AI Well Requires the Will to Disagree",
+      "score": 6,
+      "tags": [
+        "LLM workflows",
+        "AI-assisted coding",
+        "human-AI collaboration",
+        "developer productivity",
+        "trust and verification"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "317d4ccf12de13e8558619a1e5dbfc5fb80b62eb",
+      "canonicalId": "ff1a5d92515cf69926ff2f13bf5d88faf5ef8af7",
+      "slug": "china-to-require-licenses-for-large-humanoid-robot-exports",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "China to Require Licenses for Large Humanoid Robot Exports",
+      "score": 8,
+      "tags": [
+        "China export controls",
+        "humanoid robots",
+        "robotics industry",
+        "national security",
+        "tech regulation"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "d154116c1d7300c4e7ce837047daff1ce248f47d",
+      "canonicalId": "282a9af44c1ee7fe91d543cca273f9138d6691ef",
+      "slug": "nscale-signs-compute-leases-with-tencent-and-bytedance-ft-estimates-3bn-value",
+      "date": "2026-12-01",
+      "lang": "en",
+      "title": "Nscale signs compute leases with Tencent and ByteDance, FT estimates $3bn value",
+      "score": 8,
+      "tags": [
+        "AI算力租赁",
+        "出口管制",
+        "数据中心",
+        "腾讯",
+        "字节跳动"
+      ],
+      "originalSite": "ft.com"
+    },
+    {
       "id": "19f7db1a514b24f51aced8b47a33936fb602c3f6",
       "canonicalId": "a4b07d97f1cc5f62d6e48767cb0a1d510a89aa70",
       "slug": "minimax-内部模型复刻闭源反编译软件拟限制克隆能力",
@@ -4649,310 +5159,6 @@
         "semiconductors"
       ],
       "originalSite": "investing.com"
-    },
-    {
-      "id": "5df2dc1165b2dea711f84ae232eabcddf8d9704b",
-      "canonicalId": "85b327ef34b9e9c995cf1a52efa7e0b51ddac425",
-      "slug": "meta-fair-与-nyu视觉编码器预训练可选专属参数必需",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "Meta FAIR 与 NYU：视觉编码器预训练可选、专属参数必需",
-      "score": 8,
-      "tags": [
-        "multimodal learning",
-        "vision encoders",
-        "MLLM training",
-        "model architecture",
-        "research preprint"
-      ],
-      "originalSite": "reddit.com"
-    },
-    {
-      "id": "eb9e861e297cf9fca9da27761e2452033038855f",
-      "canonicalId": "6fc6bc2d3ff2654d4f57b2ec9a8b06d714bedab5",
-      "slug": "美团开源-longcat-2516-万亿参数称全程用升腾训练",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "美团开源 LongCat-2.5：1.6 万亿参数，称全程用升腾训练",
-      "score": 8,
-      "tags": [
-        "open-source AI",
-        "large language models",
-        "Huawei Ascend",
-        "AI agents",
-        "model benchmarks"
-      ],
-      "originalSite": "the-decoder.com"
-    },
-    {
-      "id": "76daba9be83275b3b79a1fe15cd841d6d19664df",
-      "canonicalId": "966523945edb28bbdc2e3dc0dd7fb4e838a51ba5",
-      "slug": "protomaps自托管地图瓦片变得便宜又简单",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "Protomaps：自托管地图瓦片变得便宜又简单",
-      "score": 7,
-      "tags": [
-        "protomaps",
-        "map-tiles",
-        "self-hosting",
-        "open-source",
-        "pmtiles"
-      ],
-      "originalSite": "bruceroettgers.eu"
-    },
-    {
-      "id": "94d348800b45028d41b5dfa8625a34048581ca7e",
-      "canonicalId": "950ac38f23f2d5a7b62eb3e171ad86cac2083969",
-      "slug": "现代-llm-位置嵌入实现解释与群表示视角",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "现代 LLM 位置嵌入：实现解释与群表示视角",
-      "score": 7,
-      "tags": [
-        "positional embeddings",
-        "LLMs",
-        "transformer architectures",
-        "deep learning theory"
-      ],
-      "originalSite": "magazine.sebastianraschka.com"
-    },
-    {
-      "id": "3b70d93f5af479147a61f3862ad19b75c0ee2290",
-      "canonicalId": "b8c0d8bf4f3051d3aa45ca4b3565ca46cbebedb0",
-      "slug": "开源工具称将-b300-上页式-cudamemcpy-提速约-5-倍",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "开源工具称将 B300 上页式 cudaMemcpy 提速约 5 倍",
-      "score": 7,
-      "tags": [
-        "cuda",
-        "gpu-memory-transfer",
-        "performance-optimization",
-        "ml-systems",
-        "open-source-tools"
-      ],
-      "originalSite": "reddit.com"
-    },
-    {
-      "id": "3e50ad099778b59bf576984fd891855f91f16c15",
-      "canonicalId": "64e82a8f8aca1818bca73d05d769825c67d054a4",
-      "slug": "华为云-maas-上线-openpangu-21-pro",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "华为云 MaaS 上线 openPangu-2.1-Pro",
-      "score": 7,
-      "tags": [
-        "Huawei Cloud",
-        "Pangu",
-        "open-source LLM",
-        "AI agents",
-        "AI coding"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "85f94e16876429a363fabeb82ec6d2d7973816f3",
-      "canonicalId": "db53abe02dfac117928ca2a2cf2f553910e6c6d5",
-      "slug": "中美俄领导人计划在深圳-apec-场边举行三方会晤",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "中美俄领导人计划在深圳 APEC 场边举行三方会晤",
-      "score": 8,
-      "tags": [
-        "geopolitics",
-        "US-China-Russia",
-        "APEC",
-        "diplomacy",
-        "market risk"
-      ],
-      "originalSite": "apnews.com"
-    },
-    {
-      "id": "707d122c7b97d161c9275c1ddca18b308f9d0d81",
-      "canonicalId": "be0f439fc3d0da04a724a7688cd8efeead75c649",
-      "slug": "卢特尼克因英伟达关系受审视cantor-申报持股降约-49",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "卢特尼克因英伟达关系受审视，Cantor 申报持股降约 49%",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "US-China tech",
-        "export controls",
-        "ethics/conflicts",
-        "semiconductor policy"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "226403ba3c39bf92fa94e0733bd72b4fde657da7",
-      "canonicalId": "5d036594fd6c66c50c5a31b4deeaac58508133e5",
-      "slug": "美法官驳回美光三星sk-海力士-dram-价格操纵案撤诉动议",
-      "date": "2026-11-16",
-      "lang": "zh",
-      "title": "美法官驳回美光、三星、SK 海力士 DRAM 价格操纵案撤诉动议",
-      "score": 7,
-      "tags": [
-        "DRAM",
-        "antitrust litigation",
-        "semiconductor industry",
-        "price-fixing",
-        "Micron/Samsung/SK Hynix"
-      ],
-      "originalSite": "tomshardware.com"
-    },
-    {
-      "id": "88c8ae8a68d79503a6ff301aeaa0f988fd746a74",
-      "canonicalId": "85b327ef34b9e9c995cf1a52efa7e0b51ddac425",
-      "slug": "meta-fairnyu-200-mllms-show-encoder-pretraining-optional-vision-only-parameters-required",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "Meta FAIR/NYU: 200+ MLLMs show encoder pretraining optional, vision-only parameters required",
-      "score": 8,
-      "tags": [
-        "multimodal learning",
-        "vision encoders",
-        "MLLM training",
-        "model architecture",
-        "research preprint"
-      ],
-      "originalSite": "reddit.com"
-    },
-    {
-      "id": "76a65f8d68d3c502ccc72d1654eeec043c977eaa",
-      "canonicalId": "6fc6bc2d3ff2654d4f57b2ec9a8b06d714bedab5",
-      "slug": "meituan-open-sources-longcat-25-a-16t-parameter-agent-model-trained-on-huawei-ascend",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "Meituan open-sources LongCat-2.5, a 1.6T-parameter agent model trained on Huawei Ascend",
-      "score": 8,
-      "tags": [
-        "open-source AI",
-        "large language models",
-        "Huawei Ascend",
-        "AI agents",
-        "model benchmarks"
-      ],
-      "originalSite": "the-decoder.com"
-    },
-    {
-      "id": "402202da2485654966dc70d39c736a4669020baf",
-      "canonicalId": "966523945edb28bbdc2e3dc0dd7fb4e838a51ba5",
-      "slug": "protomaps-makes-self-hosted-map-tiles-cheap-and-easy-blog-argues",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "Protomaps makes self-hosted map tiles cheap and easy, blog argues",
-      "score": 7,
-      "tags": [
-        "protomaps",
-        "map-tiles",
-        "self-hosting",
-        "open-source",
-        "pmtiles"
-      ],
-      "originalSite": "bruceroettgers.eu"
-    },
-    {
-      "id": "06b0b8b56ba87601d19b1937a62542a74c87e485",
-      "canonicalId": "950ac38f23f2d5a7b62eb3e171ad86cac2083969",
-      "slug": "positional-embeddings-explainer-prompts-group-theory-framing-on-hacker-news",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "Positional embeddings explainer prompts group-theory framing on Hacker News",
-      "score": 7,
-      "tags": [
-        "positional embeddings",
-        "LLMs",
-        "transformer architectures",
-        "deep learning theory"
-      ],
-      "originalSite": "magazine.sebastianraschka.com"
-    },
-    {
-      "id": "7f7eaf7d602d85cb982ad4fd8ca114ea2259412c",
-      "canonicalId": "b8c0d8bf4f3051d3aa45ca4b3565ca46cbebedb0",
-      "slug": "tool-claims-5x-faster-pageable-cudamemcpy-on-nvidia-b300",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "Tool claims 5x faster pageable cudaMemcpy on NVIDIA B300",
-      "score": 7,
-      "tags": [
-        "cuda",
-        "gpu-memory-transfer",
-        "performance-optimization",
-        "ml-systems",
-        "open-source-tools"
-      ],
-      "originalSite": "reddit.com"
-    },
-    {
-      "id": "cda938fff1a002ca61e0ccffecef8ca07ce8412b",
-      "canonicalId": "64e82a8f8aca1818bca73d05d769825c67d054a4",
-      "slug": "huawei-cloud-launches-openpangu-21-pro-on-maas-with-token-pricing",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "Huawei Cloud launches openPangu-2.1-Pro on MaaS with token pricing",
-      "score": 7,
-      "tags": [
-        "Huawei Cloud",
-        "Pangu",
-        "open-source LLM",
-        "AI agents",
-        "AI coding"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "1daa130bf24c8991f67bf9909a087b4e47a9a1bf",
-      "canonicalId": "db53abe02dfac117928ca2a2cf2f553910e6c6d5",
-      "slug": "china-says-us-chinese-and-russian-leaders-to-hold-first-trilateral-meeting-at-apec",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "China Says US, Chinese and Russian Leaders to Hold First Trilateral Meeting at APEC",
-      "score": 8,
-      "tags": [
-        "geopolitics",
-        "US-China-Russia",
-        "APEC",
-        "diplomacy",
-        "market risk"
-      ],
-      "originalSite": "apnews.com"
-    },
-    {
-      "id": "e93b211264c53c57b88e2cb52c9c80f851342011",
-      "canonicalId": "be0f439fc3d0da04a724a7688cd8efeead75c649",
-      "slug": "lutnick-faces-questions-over-cantor-fitzgeraldx27s-nvidia-holdings",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "Lutnick Faces Questions Over Cantor Fitzgerald&\\#x27;s Nvidia Holdings",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "US-China tech",
-        "export controls",
-        "ethics/conflicts",
-        "semiconductor policy"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "250f8f3e43c342ad497abab3e1a72497898deb67",
-      "canonicalId": "5d036594fd6c66c50c5a31b4deeaac58508133e5",
-      "slug": "us-judge-denies-micron-samsung-and-sk-hynix-bid-to-dismiss-dram-price-fixing-lawsuit",
-      "date": "2026-11-16",
-      "lang": "en",
-      "title": "U.S. judge denies Micron, Samsung and SK Hynix bid to dismiss DRAM price-fixing lawsuit",
-      "score": 7,
-      "tags": [
-        "DRAM",
-        "antitrust litigation",
-        "semiconductor industry",
-        "price-fixing",
-        "Micron/Samsung/SK Hynix"
-      ],
-      "originalSite": "tomshardware.com"
     }
   ]
 }
