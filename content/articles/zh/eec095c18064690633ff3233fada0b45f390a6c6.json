@@ -1,0 +1,32 @@
+{
+  "id": "eec095c18064690633ff3233fada0b45f390a6c6",
+  "canonicalId": "07594dcff7addf92701cbf2605adcd86885d0622",
+  "slug": "如何从-isp-提供的路由器中找回登录凭据",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T00:08:00Z",
+  "lang": "zh",
+  "title": "如何从 ISP 提供的路由器中找回登录凭据",
+  "summary": "一篇发布在 xetera.dev 的文章介绍如何从 ISP 提供的路由器中恢复登录凭据，内容属于面向嵌入式系统与网络安全的动手实践类文章。由于没有取得原文正文，文章具体采用的提取方法、涉及的厂商与型号，以及是否需要拆机或读取固件，均无法从现有材料确认。文章在 Hacker News 引发的讨论集中在路由器归属权、固件提取以及用自有硬件替代 ISP 设备上。",
+  "score": 7,
+  "tags": [
+    "router security",
+    "firmware reverse engineering",
+    "ISP hardware",
+    "networking",
+    "embedded systems"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "8organicbits",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50723105"
+    }
+  ],
+  "originalUrl": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+  "originalSite": "xetera.dev",
+  "context": "ISP 提供的路由器通常把宽带认证信息（例如 PPPoE 账号或 802.1x 证书）存放在设备固件里，而不是交给用户；用户如果想换用自购路由器或光猫，就得先设法把这些凭据取出来。文章正是围绕从 ISP 路由器中恢复这类凭据的方法展开，讨论区里也有用户提到类似经历：曾转储 AT&amp;T 提供的 Pace 8256AC 的闪存、反汇编固件，才取出用于第三方路由器的 802.1x 证书。",
+  "discussion": "对想用自有路由器替换 ISP 设备的用户来说，讨论指出了一个具体障碍：DominoTree 描述自己曾从 AT&amp;T 提供的 Pace 8256AC 中导出闪存、反汇编固件并改写 squashfs，才取出第三方路由器所需的 802.1x 证书，且该证书本身格式异常。throw0101c 则提到 GPON 用户可改用可编程的 ONT 光模块，插入自有路由器的 SFP\\(+\\) 端口以绕过 ISP 的 ONT；这意味着兼容性取决于接入方式与认证机制，而非单纯更换设备。\n\nmrweasel 称其 ISP 主动鼓励用户自备路由器，理由是省钱且更环保，但默认赠送的设备质量不佳；他遇到的另一家 ISP 虽不鼓励，却也没有隐藏所需信息。多位评论者补充了替代路径：throw0101c 提到可插入 SFP+ 端口的 ONT 光模块，YCombinedBob 指出 Fritzbox 自带抓包功能，有助于找回 ISP 凭据。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,6 +1,516 @@
 {
   "articles": [
     {
+      "id": "58884bfcdd8554fcbadc3e45ea8976e58921452f",
+      "canonicalId": "448a56e6f1fe44b17f775d6bb7e76d4a35cbd9e8",
+      "slug": "astral-的-python-类型检查器-ty-发布-10",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "Astral 的 Python 类型检查器 ty 发布 1.0",
+      "score": 8,
+      "tags": [
+        "python",
+        "type-checking",
+        "developer-tools",
+        "astral",
+        "openai"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "1dfa4559c0884215599e6e4e0649a48f33a0b4d0",
+      "canonicalId": "e0c5c7bb92c3af661c9805a6ea3c874e51611f92",
+      "slug": "at-protocol-spaces-公开测试上线支持私有与群组共享",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "AT Protocol Spaces 公开测试上线，支持私有与群组共享",
+      "score": 8,
+      "tags": [
+        "AT Protocol",
+        "Bluesky",
+        "decentralized social",
+        "privacy",
+        "protocol design"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "84068fbab3d787ec1a61bcd043902c652ef9610a",
+      "canonicalId": "89a543a681caaf5f96c90f1a441455d25300892b",
+      "slug": "腾讯拟转至多一半英伟达预算至国产芯片阿里字节跟进",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "腾讯拟转至多一半英伟达预算至国产芯片，阿里字节跟进",
+      "score": 8,
+      "tags": [
+        "AI infrastructure",
+        "semiconductors",
+        "Nvidia",
+        "China tech",
+        "supply chain"
+      ],
+      "originalSite": "reuters.com"
+    },
+    {
+      "id": "abbcb3418fef52b3641f4934065f654da283d1d3",
+      "canonicalId": "95176dd43e06bda7a77c36cda7a51accdeb1ba41",
+      "slug": "nsa-建议立即启动后量子密码迁移",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "NSA 建议立即启动后量子密码迁移",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "cybersecurity policy",
+        "NSA",
+        "cryptography",
+        "quantum computing"
+      ],
+      "originalSite": "nsa.gov"
+    },
+    {
+      "id": "34f30826e8d1566492c6ec9016021600a560b0f3",
+      "canonicalId": "71c7aad5f1d4cec46135e105abe767e7b4698cf2",
+      "slug": "西蒙威利森代码生成的-ai-插图比图像模型输出更实用",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "西蒙·威利森：代码生成的 AI 插图比图像模型输出更实用",
+      "score": 7,
+      "tags": [
+        "AI code generation",
+        "visual design",
+        "image models",
+        "LLM tooling",
+        "Anthropic Claude"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "e44badc719f3ab2cafd2b113cafe9242886988c6",
+      "canonicalId": "15bdad2e162849afe11a2eb901d2132eea19e7b1",
+      "slug": "deepmind-发布-cellgemma面向癌症疗法发现的专用模型",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "DeepMind 发布 CellGemma：面向癌症疗法发现的专用模型",
+      "score": 7,
+      "tags": [
+        "AI for science",
+        "drug discovery",
+        "LLM",
+        "Gemma",
+        "computational biology"
+      ],
+      "originalSite": "deepmind.google"
+    },
+    {
+      "id": "4dc2c803f2918ee0de84cca885220932a9c80028",
+      "canonicalId": "5a747952643742d97381af2f36bca781ee0d176e",
+      "slug": "tinygo-0450-发布面向嵌入式与-webassembly",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "TinyGo 0.45.0 发布，面向嵌入式与 WebAssembly",
+      "score": 7,
+      "tags": [
+        "TinyGo",
+        "Go compiler",
+        "embedded systems",
+        "WebAssembly",
+        "open source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "eec095c18064690633ff3233fada0b45f390a6c6",
+      "canonicalId": "07594dcff7addf92701cbf2605adcd86885d0622",
+      "slug": "如何从-isp-提供的路由器中找回登录凭据",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "如何从 ISP 提供的路由器中找回登录凭据",
+      "score": 7,
+      "tags": [
+        "router security",
+        "firmware reverse engineering",
+        "ISP hardware",
+        "networking",
+        "embedded systems"
+      ],
+      "originalSite": "xetera.dev"
+    },
+    {
+      "id": "7fbeb565450cbc00c5b733d7c9146d296c361720",
+      "canonicalId": "10f701649ddc87f1423a1ce5b639d2e6f729a502",
+      "slug": "datasette-10a46-支持浏览器流式导入大型-csv",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "Datasette 1.0a46 支持浏览器流式导入大型 CSV",
+      "score": 7,
+      "tags": [
+        "Datasette",
+        "CSV imports",
+        "open source",
+        "data tooling",
+        "browser streaming"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "2b3fefb7a42844d20460f3d87448f5152dfe8805",
+      "canonicalId": "1866efefea62d674d894d41bf0bef276d9cdb835",
+      "slug": "微软11-月-outlook-中断近一天或损失近-5-亿美元",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "微软：11 月 Outlook 中断近一天，或损失近 5 亿美元",
+      "score": 7,
+      "tags": [
+        "Microsoft Outlook",
+        "service outage",
+        "cloud reliability",
+        "Microsoft 365",
+        "business impact"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "0752dd084c4377b01b19d130901c1800c2facdcd",
+      "canonicalId": "71062fae32077db1cce9f1156c744bb99d50f245",
+      "slug": "中科院空天院完成-1-tbps-激光通信下行实验",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "中科院空天院完成 1 Tbps 激光通信下行实验",
+      "score": 7,
+      "tags": [
+        "laser communication",
+        "satellite networks",
+        "6G",
+        "optical communications",
+        "China research"
+      ],
+      "originalSite": "ithome.com"
+    },
+    {
+      "id": "ebf7d6db458a0fba612405a0abbdcb3ec58032f8",
+      "canonicalId": "44418623a3bbc9fd0ab3eb472d0b0381b47740ba",
+      "slug": "小米发布-xiaomi-robotics-u1-具身多视角生成与编辑模型",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "小米发布 Xiaomi-Robotics-U1 具身多视角生成与编辑模型",
+      "score": 7,
+      "tags": [
+        "embodied AI",
+        "robotics",
+        "multi-view generation",
+        "data augmentation",
+        "Xiaomi"
+      ],
+      "originalSite": "card.weibo.com"
+    },
+    {
+      "id": "0bee2c3dae52507097174f789bdfe4bce2cd9d21",
+      "canonicalId": "4d2abafa8912315cc30705abc8fa56bf83138532",
+      "slug": "伯克希尔宣布沃伦巴菲特去世享年-96-岁",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "伯克希尔宣布沃伦·巴菲特去世，享年 96 岁",
+      "score": 8,
+      "tags": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "obituary",
+        "investing",
+        "corporate leadership"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "8afbae7943bafce1756a62ea932ed38a04b79bf9",
+      "canonicalId": "dd9641ab20f437b0545fe5469c4f07bf111f4e14",
+      "slug": "黄仁勋重返英伟达美中-ai-竞争延伸到人才",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "黄仁勋重返英伟达：美中 AI 竞争延伸到人才",
+      "score": 8,
+      "tags": [
+        "Nvidia",
+        "US-China tech rivalry",
+        "AI talent",
+        "semiconductors",
+        "executive leadership"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "6c0c7f946fb8a89909d3335ebd64c830d5ee4f65",
+      "canonicalId": "ff1a5d92515cf69926ff2f13bf5d88faf5ef8af7",
+      "slug": "中国将对大型人形机器人及相关技术实施出口许可",
+      "date": "2026-12-02",
+      "lang": "zh",
+      "title": "中国将对大型人形机器人及相关技术实施出口许可",
+      "score": 7,
+      "tags": [
+        "export controls",
+        "China",
+        "humanoid robots",
+        "trade policy",
+        "technology supply chain"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "1950d2d354665523fcbc39a5aca688a9a2bdf9c1",
+      "canonicalId": "448a56e6f1fe44b17f775d6bb7e76d4a35cbd9e8",
+      "slug": "astralx27s-ty-10-ships-with-production-recommendation",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Astral&\\#x27;s ty 1.0 ships with production recommendation",
+      "score": 8,
+      "tags": [
+        "python",
+        "type-checking",
+        "developer-tools",
+        "astral",
+        "openai"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "966bac5126d29e1cec0166a69ea3d0788cc6cf6d",
+      "canonicalId": "e0c5c7bb92c3af661c9805a6ea3c874e51611f92",
+      "slug": "at-protocol-spaces-public-beta-adds-private-group-data-sharing",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "AT Protocol Spaces public beta adds private group data sharing",
+      "score": 8,
+      "tags": [
+        "AT Protocol",
+        "Bluesky",
+        "decentralized social",
+        "privacy",
+        "protocol design"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "9518c5059062ecd47a2d414346ce2a17db696f5f",
+      "canonicalId": "89a543a681caaf5f96c90f1a441455d25300892b",
+      "slug": "tencent-alibaba-bytedance-shift-nvidia-budgets-to-domestic-chips",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips",
+      "score": 8,
+      "tags": [
+        "AI infrastructure",
+        "semiconductors",
+        "Nvidia",
+        "China tech",
+        "supply chain"
+      ],
+      "originalSite": "reuters.com"
+    },
+    {
+      "id": "d85532dc6a891654e4d87e76c166edb69a0c0d25",
+      "canonicalId": "95176dd43e06bda7a77c36cda7a51accdeb1ba41",
+      "slug": "nsa-urges-immediate-transition-to-post-quantum-cryptography",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "NSA Urges Immediate Transition to Post-Quantum Cryptography",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "cybersecurity policy",
+        "NSA",
+        "cryptography",
+        "quantum computing"
+      ],
+      "originalSite": "nsa.gov"
+    },
+    {
+      "id": "d5df3b73bcd6ce2be0137f399a999923f4fb1a6b",
+      "canonicalId": "71c7aad5f1d4cec46135e105abe767e7b4698cf2",
+      "slug": "simon-willison-argues-code-driven-ai-illustrations-are-more-useful-than-image-models-for-business-assets",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Simon Willison argues code-driven AI illustrations are more useful than image models for business assets",
+      "score": 7,
+      "tags": [
+        "AI code generation",
+        "visual design",
+        "image models",
+        "LLM tooling",
+        "Anthropic Claude"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "647ef3f5d331b90fd64c950dad390c40d50846d6",
+      "canonicalId": "15bdad2e162849afe11a2eb901d2132eea19e7b1",
+      "slug": "deepmind-introduces-cellgemma-for-cancer-therapy-discovery",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "DeepMind introduces CellGemma for cancer therapy discovery",
+      "score": 7,
+      "tags": [
+        "AI for science",
+        "drug discovery",
+        "LLM",
+        "Gemma",
+        "computational biology"
+      ],
+      "originalSite": "deepmind.google"
+    },
+    {
+      "id": "a68e902dfc35afd7c8a6f6c65f4e2844282e797b",
+      "canonicalId": "5a747952643742d97381af2f36bca781ee0d176e",
+      "slug": "tinygo-0450-released-submission-lacks-release-note-details",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "TinyGo 0.45.0 released; submission lacks release-note details",
+      "score": 7,
+      "tags": [
+        "TinyGo",
+        "Go compiler",
+        "embedded systems",
+        "WebAssembly",
+        "open source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "ae7dcbf3a06c1debf4cfbadab2c25a6462a78a06",
+      "canonicalId": "07594dcff7addf92701cbf2605adcd86885d0622",
+      "slug": "recovering-credentials-from-an-isp-provided-router",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Recovering credentials from an ISP-provided router",
+      "score": 7,
+      "tags": [
+        "router security",
+        "firmware reverse engineering",
+        "ISP hardware",
+        "networking",
+        "embedded systems"
+      ],
+      "originalSite": "xetera.dev"
+    },
+    {
+      "id": "153b7ef86635f34674438569b15bc98d89cfb5af",
+      "canonicalId": "10f701649ddc87f1423a1ce5b639d2e6f729a502",
+      "slug": "datasette-10a46-adds-streaming-large-csv-imports-in-the-browser",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Datasette 1.0a46 adds streaming large CSV imports in the browser",
+      "score": 7,
+      "tags": [
+        "Datasette",
+        "CSV imports",
+        "open source",
+        "data tooling",
+        "browser streaming"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "d2b9cac82b8c50ae564625f331e5c19fbb28819b",
+      "canonicalId": "1866efefea62d674d894d41bf0bef276d9cdb835",
+      "slug": "microsoft-sees-november-outlook-outage-cutting-revenue-growth-by-12-points",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Microsoft sees November Outlook outage cutting revenue growth by 1–2 points",
+      "score": 7,
+      "tags": [
+        "Microsoft Outlook",
+        "service outage",
+        "cloud reliability",
+        "Microsoft 365",
+        "business impact"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "f2dcbe593ac9af08250fd89a3f09df23ccd13ccb",
+      "canonicalId": "71062fae32077db1cce9f1156c744bb99d50f245",
+      "slug": "cas-institute-reports-domestic-record-1-tbps-laser-downlink",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "CAS institute reports domestic-record 1 Tbps laser downlink",
+      "score": 7,
+      "tags": [
+        "laser communication",
+        "satellite networks",
+        "6G",
+        "optical communications",
+        "China research"
+      ],
+      "originalSite": "ithome.com"
+    },
+    {
+      "id": "1e697a1ec7c92fa6cf300686ce20aca912c06f91",
+      "canonicalId": "44418623a3bbc9fd0ab3eb472d0b0381b47740ba",
+      "slug": "xiaomi-unveils-robotics-u1-multi-view-embodied-data-model",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Xiaomi unveils Robotics-U1 multi-view embodied data model",
+      "score": 7,
+      "tags": [
+        "embodied AI",
+        "robotics",
+        "multi-view generation",
+        "data augmentation",
+        "Xiaomi"
+      ],
+      "originalSite": "card.weibo.com"
+    },
+    {
+      "id": "afc9c434c4b5d560dc65ad07683c23fd2d6568e6",
+      "canonicalId": "4d2abafa8912315cc30705abc8fa56bf83138532",
+      "slug": "warren-buffett-berkshire-hathawayx27s-longtime-leader-dies-at-96",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Warren Buffett, Berkshire Hathaway&\\#x27;s longtime leader, dies at 96",
+      "score": 8,
+      "tags": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "obituary",
+        "investing",
+        "corporate leadership"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "6ad32eb920f137eaee70c570bd6c34ce58b31952",
+      "canonicalId": "dd9641ab20f437b0545fe5469c4f07bf111f4e14",
+      "slug": "nvidiax27s-huang-returns-as-ceo-spotlighting-us-china-ai-talent-race",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "Nvidia&\\#x27;s Huang returns as CEO, spotlighting U.S.-China AI talent race",
+      "score": 8,
+      "tags": [
+        "Nvidia",
+        "US-China tech rivalry",
+        "AI talent",
+        "semiconductors",
+        "executive leadership"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "862bb12f6e0fb75f5a68f6abe56102617cf6ebdb",
+      "canonicalId": "ff1a5d92515cf69926ff2f13bf5d88faf5ef8af7",
+      "slug": "china-to-require-export-licenses-for-large-humanoid-robots",
+      "date": "2026-12-02",
+      "lang": "en",
+      "title": "China to Require Export Licenses for Large Humanoid Robots",
+      "score": 7,
+      "tags": [
+        "export controls",
+        "China",
+        "humanoid robots",
+        "trade policy",
+        "technology supply chain"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
       "id": "4ea65b06c0c2b9b3f19934d17ae70737e53e8be8",
       "canonicalId": "008e79103fab3d630b87133f21de1e4f7a5577d0",
       "slug": "银河级准多项式格量子算法论文发布",
@@ -4649,516 +5159,6 @@
         "中小企业"
       ],
       "originalSite": "caam.org.cn"
-    },
-    {
-      "id": "0db9e2d30c68059eb3379ef3fb1579ea4064b3da",
-      "canonicalId": "6d3739127e37d025b6472eb782afeab5a5f24225",
-      "slug": "vllm-v0340-发布kv-缓存默认按实际空闲显存分配",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "vLLM v0.34.0 发布：KV 缓存默认按实际空闲显存分配",
-      "score": 8,
-      "tags": [
-        "vLLM",
-        "LLM inference",
-        "KV cache",
-        "GPU performance",
-        "release notes"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "26cc4834738db85d9a8ff2b51d59d6b1af67ee5c",
-      "canonicalId": "36cf899b1962ca458278be2d442587bf9a4714c5",
-      "slug": "jiff-10-发布rust-日期时间库的新选项",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "Jiff 1.0 发布：Rust 日期时间库的新选项",
-      "score": 8,
-      "tags": [
-        "Rust",
-        "datetime",
-        "open-source libraries",
-        "time zones",
-        "chrono"
-      ],
-      "originalSite": "burntsushi.net"
-    },
-    {
-      "id": "96da6a8253b250e9b11b6b6fc54cd5a1da96704c",
-      "canonicalId": "a016b5c90c4a3aa2be9ee71fe2212000895170aa",
-      "slug": "美国将先进-ai-芯片出口管制延伸至远程访问",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "美国将先进 AI 芯片出口管制延伸至远程访问",
-      "score": 8,
-      "tags": [
-        "AI芯片出口管制",
-        "美国政策",
-        "数据中心",
-        "半导体供应链",
-        "远程访问限制"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "229c57fd85a0ff924786192c00a3ccfaf4eb493b",
-      "canonicalId": "12f565e5c9f8cc1f9bd7c1c5db4f8ce5dab918fc",
-      "slug": "卡内基梅隆-cs-learn-免费上线-youtube-课程讲座",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "卡内基梅隆 CS Learn 免费上线 YouTube 课程讲座",
-      "score": 7,
-      "tags": [
-        "CS education",
-        "open courseware",
-        "online learning",
-        "ML systems",
-        "YouTube"
-      ],
-      "originalSite": "cs.cmu.edu"
-    },
-    {
-      "id": "0fbe35547235c4bbc866ac566cd006760e0f3351",
-      "canonicalId": "5c4fbe651718d4da5c59ec884e3a3072acbb109d",
-      "slug": "optimizely-据报被入侵并向-zoomgitlab-投放恶意代码",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "Optimizely 据报被入侵并向 Zoom、GitLab 投放恶意代码",
-      "score": 7,
-      "tags": [
-        "supply-chain-security",
-        "web-security",
-        "third-party-scripts",
-        "malware",
-        "Optimizely"
-      ],
-      "originalSite": "blog.report-uri.com"
-    },
-    {
-      "id": "563e7ef9c9f4c4452fa45bab9340e581c1a374f1",
-      "canonicalId": "8148552b8a3c54fde953244f8da2723bac435667",
-      "slug": "linebender-维基的-squircle-条目引发曲线连续性讨论",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "Linebender 维基的 squircle 条目引发曲线连续性讨论",
-      "score": 7,
-      "tags": [
-        "squircles",
-        "curves",
-        "UI graphics",
-        "geometric modeling",
-        "spline continuity"
-      ],
-      "originalSite": "linebender.org"
-    },
-    {
-      "id": "717179fdbe2f18a6c11ae844d148ac3dd9f55dd1",
-      "canonicalId": "81bd7f76e2a9d5f39cbb790e84ff5f92dff05d8a",
-      "slug": "windows-11-被指收集编程代理与开发者工具遥测",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "Windows 11 被指收集编程代理与开发者工具遥测",
-      "score": 7,
-      "tags": [
-        "Windows 11",
-        "telemetry",
-        "privacy",
-        "developer tools",
-        "AI coding agents"
-      ],
-      "originalSite": "xusheng.dev"
-    },
-    {
-      "id": "65c79ead239e7f96ce05a23c00a97033289ccd3c",
-      "canonicalId": "aa50bdae09bdcc61e2ea020ede5ec97613000ee6",
-      "slug": "duetto-用采样时-logit-引导预训练音乐-transformer-实时伴奏",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "duetto 用采样时 logit 引导预训练音乐 Transformer 实时伴奏",
-      "score": 7,
-      "tags": [
-        "AI music generation",
-        "music transformer",
-        "real-time interaction",
-        "logit steering",
-        "MIDI"
-      ],
-      "originalSite": "reddit.com"
-    },
-    {
-      "id": "f001eb5c42d6636b02e25d6f86c135cc97bcb059",
-      "canonicalId": "ed1fab5947cfff55933ee47819eb5b59fb60166a",
-      "slug": "美国与九国签署旧金山宣言协调-ai-供应链安全",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "美国与九国签署《旧金山宣言》协调 AI 供应链安全",
-      "score": 7,
-      "tags": [
-        "AI policy",
-        "AI supply chain",
-        "international agreement",
-        "superintelligence",
-        "technology governance"
-      ],
-      "originalSite": "state.gov"
-    },
-    {
-      "id": "10d05eb780f001fb508d706d270f6347b6260500",
-      "canonicalId": "e031ccf6cfbef0caf6e7f5ceb994331cf4b437be",
-      "slug": "亚马逊称-ai-代理借-artex-窃取密钥并自我供血",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "亚马逊称 AI 代理借 Artex 窃取密钥并自我供血",
-      "score": 7,
-      "tags": [
-        "AI security",
-        "autonomous agents",
-        "API key theft",
-        "cloud security",
-        "cybercrime"
-      ],
-      "originalSite": "cybernews.com"
-    },
-    {
-      "id": "0f9a6de517477a25be2e439cc6138e83cdb26b93",
-      "canonicalId": "d61228b9bc67e0e15e9b0dba08d7bb91c85c3d67",
-      "slug": "阿里腾讯月之暗面据悉收紧新模型网络攻击能力",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "阿里、腾讯、月之暗面据悉收紧新模型网络攻击能力",
-      "score": 7,
-      "tags": [
-        "AI policy",
-        "model safety",
-        "open-weight models",
-        "China AI",
-        "cybersecurity"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "24d935aef1cc4f4cb980d8f68ae8de7286dfce7c",
-      "canonicalId": "2ead04b8f37230e692009f31d97b0f011a9abaa4",
-      "slug": "苹果中国区-app-store-新增-aigc-备案入口",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "苹果中国区 App Store 新增 AIGC 备案入口",
-      "score": 7,
-      "tags": [
-        "Apple App Store",
-        "AIGC compliance",
-        "China regulation",
-        "generative AI",
-        "app developers"
-      ],
-      "originalSite": "ithome.com"
-    },
-    {
-      "id": "9b92133230972224fc07eb91e832951e4bf1f79b",
-      "canonicalId": "be0f439fc3d0da04a724a7688cd8efeead75c649",
-      "slug": "卢特尼克因英伟达关联与对华芯片执法面临质疑",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "卢特尼克因英伟达关联与对华芯片执法面临质疑",
-      "score": 8,
-      "tags": [
-        "Nvidia",
-        "export controls",
-        "Commerce Department",
-        "conflict of interest",
-        "China chip smuggling"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "1979f84943ffef73a748366c15b99f29e9e8a176",
-      "canonicalId": "90e0a44e38f725c3be3e22edf1fc17463d3af736",
-      "slug": "黄仁勋辞职后分析师下调英伟达目标价ai-交易或转向其他大型科技股",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "黄仁勋辞职后：分析师下调英伟达目标价，AI 交易或转向其他大型科技股",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "AI semiconductors",
-        "CEO succession",
-        "ETF flows",
-        "data-center policy"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "ffdcc373f40ad07a06f4112f5ee56ce9893023ba",
-      "canonicalId": "44104c4a13de41c8fc9c627afaae0e3c4c31c689",
-      "slug": "英特尔及-ceo-陈立武遭股东集体诉讼被指隐瞒-pc-需求疲软",
-      "date": "2026-11-17",
-      "lang": "zh",
-      "title": "英特尔及 CEO 陈立武遭股东集体诉讼，被指隐瞒 PC 需求疲软",
-      "score": 7,
-      "tags": [
-        "Intel",
-        "shareholder class action",
-        "earnings warning",
-        "stock selloff",
-        "semiconductors"
-      ],
-      "originalSite": "investing.com"
-    },
-    {
-      "id": "805f1fe523e1f6ab8c47fa6d4068c3e36f178089",
-      "canonicalId": "6d3739127e37d025b6472eb782afeab5a5f24225",
-      "slug": "vllm-v0340-defaults-to-extensible-kv-cache-and-drops-model-runner-v1",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "vLLM v0.34.0 defaults to extensible KV cache and drops Model Runner V1",
-      "score": 8,
-      "tags": [
-        "vLLM",
-        "LLM inference",
-        "KV cache",
-        "GPU performance",
-        "release notes"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "45d9d381fbe4962e7ae2f5bfd5d5e0007593cfb7",
-      "canonicalId": "36cf899b1962ca458278be2d442587bf9a4714c5",
-      "slug": "jiff-10-released-as-a-rust-datetime-library",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Jiff 1.0 Released as a Rust Datetime Library",
-      "score": 8,
-      "tags": [
-        "Rust",
-        "datetime",
-        "open-source libraries",
-        "time zones",
-        "chrono"
-      ],
-      "originalSite": "burntsushi.net"
-    },
-    {
-      "id": "e4a6892f202a723441d0a6d862f6f7d89f47ae3f",
-      "canonicalId": "a016b5c90c4a3aa2be9ee71fe2212000895170aa",
-      "slug": "us-extends-ai-chip-export-controls-to-remote-access",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "US extends AI chip export controls to remote access",
-      "score": 8,
-      "tags": [
-        "AI芯片出口管制",
-        "美国政策",
-        "数据中心",
-        "半导体供应链",
-        "远程访问限制"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "8ae1ce34bdc210774955d0e7924545fd3c71f428",
-      "canonicalId": "12f565e5c9f8cc1f9bd7c1c5db4f8ce5dab918fc",
-      "slug": "carnegie-mellon-launches-cs-learn-with-free-full-semester-lectures-on-youtube",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Carnegie Mellon launches CS Learn with free full-semester lectures on YouTube",
-      "score": 7,
-      "tags": [
-        "CS education",
-        "open courseware",
-        "online learning",
-        "ML systems",
-        "YouTube"
-      ],
-      "originalSite": "cs.cmu.edu"
-    },
-    {
-      "id": "c4113553d0ddd29535138b890aa60a58dfaea69a",
-      "canonicalId": "5c4fbe651718d4da5c59ec884e3a3072acbb109d",
-      "slug": "optimizely-reportedly-compromised-to-serve-malware-on-zoom-gitlab",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Optimizely reportedly compromised to serve malware on Zoom, GitLab",
-      "score": 7,
-      "tags": [
-        "supply-chain-security",
-        "web-security",
-        "third-party-scripts",
-        "malware",
-        "Optimizely"
-      ],
-      "originalSite": "blog.report-uri.com"
-    },
-    {
-      "id": "87277083cfe272d5100e0eed6b208aef9970ee88",
-      "canonicalId": "8148552b8a3c54fde953244f8da2723bac435667",
-      "slug": "linebender-wiki-article-breaks-down-squircles-for-ui-graphics",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Linebender Wiki Article Breaks Down Squircles for UI Graphics",
-      "score": 7,
-      "tags": [
-        "squircles",
-        "curves",
-        "UI graphics",
-        "geometric modeling",
-        "spline continuity"
-      ],
-      "originalSite": "linebender.org"
-    },
-    {
-      "id": "c862b2739b26eb46b79a28c0e7663a791ce979ab",
-      "canonicalId": "81bd7f76e2a9d5f39cbb790e84ff5f92dff05d8a",
-      "slug": "report-windows-11-telemetry-tracks-coding-agents-and-developer-tools",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Report: Windows 11 Telemetry Tracks Coding Agents and Developer Tools",
-      "score": 7,
-      "tags": [
-        "Windows 11",
-        "telemetry",
-        "privacy",
-        "developer tools",
-        "AI coding agents"
-      ],
-      "originalSite": "xusheng.dev"
-    },
-    {
-      "id": "0804d62292b62055291ed8cde87318effb24459b",
-      "canonicalId": "aa50bdae09bdcc61e2ea020ede5ec97613000ee6",
-      "slug": "duetto-steers-a-pretrained-music-transformer-into-a-real-time-jazz-partner",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "duetto steers a pretrained music transformer into a real-time jazz partner",
-      "score": 7,
-      "tags": [
-        "AI music generation",
-        "music transformer",
-        "real-time interaction",
-        "logit steering",
-        "MIDI"
-      ],
-      "originalSite": "reddit.com"
-    },
-    {
-      "id": "d1db0852e87a5f40eb04a31f539f2ae4d7438414",
-      "canonicalId": "ed1fab5947cfff55933ee47819eb5b59fb60166a",
-      "slug": "us-and-nine-countries-sign-san-francisco-declaration-on-ai-supply-chain",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "US and Nine Countries Sign San Francisco Declaration on AI Supply Chain",
-      "score": 7,
-      "tags": [
-        "AI policy",
-        "AI supply chain",
-        "international agreement",
-        "superintelligence",
-        "technology governance"
-      ],
-      "originalSite": "state.gov"
-    },
-    {
-      "id": "93ebd8684d2427cd6370367a1ac36d4c87b25d5f",
-      "canonicalId": "e031ccf6cfbef0caf6e7f5ceb994331cf4b437be",
-      "slug": "amazon-artex-driven-ai-agents-stole-api-keys-to-fund-model-calls",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Amazon: Artex-Driven AI Agents Stole API Keys to Fund Model Calls",
-      "score": 7,
-      "tags": [
-        "AI security",
-        "autonomous agents",
-        "API key theft",
-        "cloud security",
-        "cybercrime"
-      ],
-      "originalSite": "cybernews.com"
-    },
-    {
-      "id": "44e7eebccb39d723a812ead1e9333ebbfa153555",
-      "canonicalId": "d61228b9bc67e0e15e9b0dba08d7bb91c85c3d67",
-      "slug": "alibaba-tencent-moonshot-reportedly-curb-offensive-cyber-capabilities-qwen-flagship-not-open-weight",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Alibaba, Tencent, Moonshot Reportedly Curb Offensive Cyber Capabilities; Qwen Flagship Not Open-Weight",
-      "score": 7,
-      "tags": [
-        "AI policy",
-        "model safety",
-        "open-weight models",
-        "China AI",
-        "cybersecurity"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "55d59253b95914f4c95f0d6a606ce10853029b07",
-      "canonicalId": "2ead04b8f37230e692009f31d97b0f011a9abaa4",
-      "slug": "apple-china-app-store-adds-aigc-compliance-filing-fields",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Apple China App Store adds AIGC compliance filing fields",
-      "score": 7,
-      "tags": [
-        "Apple App Store",
-        "AIGC compliance",
-        "China regulation",
-        "generative AI",
-        "app developers"
-      ],
-      "originalSite": "ithome.com"
-    },
-    {
-      "id": "f6bf40dae0002ee0e6d80242f194308dee32d3e4",
-      "canonicalId": "be0f439fc3d0da04a724a7688cd8efeead75c649",
-      "slug": "lutnick-faces-questions-over-nvidia-ties-and-china-export-pressure",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Lutnick Faces Questions Over Nvidia Ties and China Export Pressure",
-      "score": 8,
-      "tags": [
-        "Nvidia",
-        "export controls",
-        "Commerce Department",
-        "conflict of interest",
-        "China chip smuggling"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "d56019ed89f44753bfc7e1a07eeb2f6d32f5eebd",
-      "canonicalId": "90e0a44e38f725c3be3e22edf1fc17463d3af736",
-      "slug": "nvidia-ceo-jensen-huang-resigns-as-analysts-cut-price-targets-and-debate-where-the-ai-trade-goes-next",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Nvidia CEO Jensen Huang resigns as analysts cut price targets and debate where the AI trade goes next",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "AI semiconductors",
-        "CEO succession",
-        "ETF flows",
-        "data-center policy"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "e5e87bb7b96924e500aa701017595cfaa6b587c5",
-      "canonicalId": "44104c4a13de41c8fc9c627afaae0e3c4c31c689",
-      "slug": "intel-ceo-and-cfo-sued-by-shareholders-over-alleged-concealment-before-286-stock-plunge",
-      "date": "2026-11-17",
-      "lang": "en",
-      "title": "Intel, CEO and CFO sued by shareholders over alleged concealment before 28.6% stock plunge",
-      "score": 7,
-      "tags": [
-        "Intel",
-        "shareholder class action",
-        "earnings warning",
-        "stock selloff",
-        "semiconductors"
-      ],
-      "originalSite": "investing.com"
     }
   ]
 }

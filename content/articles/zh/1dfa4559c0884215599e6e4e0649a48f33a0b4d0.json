@@ -1,0 +1,31 @@
+{
+  "id": "1dfa4559c0884215599e6e4e0649a48f33a0b4d0",
+  "canonicalId": "e0c5c7bb92c3af661c9805a6ea3c874e51611f92",
+  "slug": "at-protocol-spaces-公开测试上线支持私有与群组共享",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-01T20:48:00Z",
+  "lang": "zh",
+  "title": "AT Protocol Spaces 公开测试上线，支持私有与群组共享",
+  "summary": "AT Protocol Spaces 进入公开测试，为 Bluesky 使用的开放协议增加了私有及按群组共享数据的能力。此前发布到该协议上的内容默认公开，并会被公共网络广泛镜像；现在用户可把私有数据放在自己的 PDS（个人数据服务器）上，并让加入某个 space 的成员获得读取权限。官方将其定位为供开发者构建应用的基础能力，而非现成的终端用户功能；现有材料未展开具体加密与权限实现细节。",
+  "score": 8,
+  "tags": [
+    "AT Protocol",
+    "Bluesky",
+    "decentralized social",
+    "privacy",
+    "protocol design"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+  "originalSite": "simonwillison.net",
+  "context": "AT Protocol 是 Bluesky 使用的开放协议，用户数据存放在个人数据服务器（PDS）上，其中最常用的是 Bluesky 托管的 bsky.social。此前发布到该协议的内容默认公开，并会在公共网络中被广泛镜像；Spaces 测试版要解决的，是在保留 PDS 存储架构的同时支持私密和按群体共享的数据。",
+  "discussion": "有评论者称自己已在 alpha 阶段与朋友用 Spaces 搭建小应用，体验良好，并认为这会释放 AT Protocol 的潜力；也有人期待 Tangled 支持私有仓库，还有人提出用本地保存密钥的加密方案替代协议内建私有空间。这些均为社区观点或使用经验，并非对公开测试能力的独立验证。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

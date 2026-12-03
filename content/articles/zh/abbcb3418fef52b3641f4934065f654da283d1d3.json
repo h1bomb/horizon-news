@@ -1,0 +1,41 @@
+{
+  "id": "abbcb3418fef52b3641f4934065f654da283d1d3",
+  "canonicalId": "95176dd43e06bda7a77c36cda7a51accdeb1ba41",
+  "slug": "nsa-建议立即启动后量子密码迁移",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T15:52:00Z",
+  "lang": "zh",
+  "title": "NSA 建议立即启动后量子密码迁移",
+  "summary": "美国国家安全局（NSA）发布新闻稿，建议机构立即启动向后量子密码（PQC）的迁移，以保护国家安全。该新闻稿是政策指引和采纳信号，并未声称现有 RSA/ECDSA 已在当下被破解；评论者引述的另一份同日新闻稿称，近期 SI 进展不构成“即时且广泛”的威胁。其紧迫性主要来自对手可能先收集加密数据、待量子能力成熟后再解密，因此迁移需要提前规划。",
+  "score": 7,
+  "tags": [
+    "post-quantum cryptography",
+    "cybersecurity policy",
+    "NSA",
+    "cryptography",
+    "quantum computing"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "intunderflow",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50730738"
+    }
+  ],
+  "originalUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+  "originalSite": "nsa.gov",
+  "context": "美国国家安全局此前已通过“商业国家安全算法套件 2.0”（CNSA 2.0）提出后量子密码要求，为国家安全系统逐步淘汰 RSA、ECC 等量子易受攻击算法并迁移到 PQC 标准提供了路线图。该套件还设定了独家使用里程碑，其适用范围涵盖国家安全系统。",
+  "discussion": "对国家安全系统，迁移还会牵动合规选型：评论提到 CNSA 2.0 只保留 AES-256、SHA-384/512 等经典算法，其他旧算法被弃用，并引入 NSA 认可的 PQC 算法。\n\n多位评论者提醒，这并不等于宣布 RSA/ECDSA 已遭即时破解：6thbit 指出 NSA 的措辞是“过渡”和“必须优先实施”，而非“必须立即停用”。bananaquant 认为主要理由是“先收集、后解密”的长期风险，RobinL 则引述同日另一份新闻稿称近期 SI 进展不构成即时且广泛的威胁。",
+  "references": [
+    {
+      "title": "Post - quantum cryptography readiness: 2026-2027 roadmap",
+      "url": "https://ecorpit.com/ecorpit-post-quantum-crypto-readiness-assessment-2026/"
+    },
+    {
+      "title": "Quantum Industry News - PostQuantum - Marin Ivezic",
+      "url": "https://postquantum.com/industry-news-post-quantum/?_page=14"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

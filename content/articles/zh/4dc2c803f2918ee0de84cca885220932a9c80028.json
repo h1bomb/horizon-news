@@ -1,0 +1,37 @@
+{
+  "id": "4dc2c803f2918ee0de84cca885220932a9c80028",
+  "canonicalId": "5a747952643742d97381af2f36bca781ee0d176e",
+  "slug": "tinygo-0450-发布面向嵌入式与-webassembly",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T03:49:00Z",
+  "lang": "zh",
+  "title": "TinyGo 0.45.0 发布，面向嵌入式与 WebAssembly",
+  "summary": "TinyGo 0.45.0 已发布，这是面向嵌入式系统与 WebAssembly 的 Go 替代编译器与运行时的一次版本更新。该版本对应的发布页面没有附带任何发布说明正文，因此本次更新具体包含哪些新平台支持、修复或性能改动，无法从现有材料确认。社区中参与贡献的评论者提到，围绕 macOS 与 JS/WASM 的工作以及 Bubble Tea 兼容支持已在近期合入；这些属于参与者自述，并非本条目可核实的发布内容。",
+  "score": 7,
+  "tags": [
+    "TinyGo",
+    "Go compiler",
+    "embedded systems",
+    "WebAssembly",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "iaaan",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50724771"
+    }
+  ],
+  "originalUrl": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+  "originalSite": "github.com",
+  "context": "TinyGo 是基于 LLVM 的 Go 替代编译器与运行时，主要面向微控制器等嵌入式目标和 WebAssembly。此次 0.45.0 之前是 0.44.0；发布说明称 0.45.0 是迄今最大版本，主仓库自 0.44.0 以来有 560 多次提交，并把最低 Go 版本要求提高到 1.26。",
+  "discussion": "对 Raspberry Pi Pico 等嵌入式用户而言，社区反馈中最具体的可用性问题是 map 操作过慢，依赖 map 的项目需要考虑替代数据结构；同时由于该版本缺乏公开的发布说明正文，升级前应先核对官方博客中的 0.45 版本文章再决定是否迁移。\n\n一位自称参与 TinyGo 贡献的评论者表示，自己今年夏天投入了 macOS 与 JS/WASM 支持的完善工作，并称 Bubble Tea 兼容支持在前一天刚刚合入。另有 Raspberry Pi Pico 用户称 TinyGo 比 C 版 Pico 项目更易用，但抱怨 map 慢到近乎不可用，还有人建议用 .tgo 扩展名或 go.mod 中的编译器指令来区分 TinyGo 与普通 Go 项目。",
+  "references": [
+    {
+      "title": "Release 0 . 45 . 0 · tinygo -org/ tinygo · GitHub",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

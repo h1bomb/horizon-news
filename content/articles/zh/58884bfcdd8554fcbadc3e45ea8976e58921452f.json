@@ -1,0 +1,31 @@
+{
+  "id": "58884bfcdd8554fcbadc3e45ea8976e58921452f",
+  "canonicalId": "448a56e6f1fe44b17f775d6bb7e76d4a35cbd9e8",
+  "slug": "astral-的-python-类型检查器-ty-发布-10",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-01T21:53:00Z",
+  "lang": "zh",
+  "title": "Astral 的 Python 类型检查器 ty 发布 1.0",
+  "summary": "Astral 宣布其 Python 类型检查器 ty 达到 1.0 版本，并表示现在推荐在生产环境中使用。Astral 称，ty 已成为 OpenAI 默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码；OpenAI 内部迁移后取得中位 24 倍速度提升和 73% 的峰值内存下降。ty 还内置 Django 支持，但需同时安装 django-types 包才能生效。上述性能与采用数据来自 Astral 的公告，未提供独立测量细节。",
+  "score": 8,
+  "tags": [
+    "python",
+    "type-checking",
+    "developer-tools",
+    "astral",
+    "openai"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/1/ty/",
+  "originalSite": "simonwillison.net",
+  "context": "Python 的类型检查器会读取代码中的类型注解，在运行前静态发现类型不匹配，常见工具包括 mypy 和 Pyright。ty 是 Astral 推出的同类工具，主打检查速度，并在此次 1.0 版本进入稳定阶段。",
+  "discussion": "对考虑在生产环境采用 ty 的团队，Django 项目必须额外安装 django-types 包才能获得内置支持，迁移时需把这一依赖纳入环境配置。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "7fbeb565450cbc00c5b733d7c9146d296c361720",
+  "canonicalId": "10f701649ddc87f1423a1ce5b639d2e6f729a502",
+  "slug": "datasette-10a46-支持浏览器流式导入大型-csv",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-01T23:59:00Z",
+  "lang": "zh",
+  "title": "Datasette 1.0a46 支持浏览器流式导入大型 CSV",
+  "summary": "Datasette 1.0a46 新增大型 CSV/TSV 导入功能：浏览器上传工具会在浏览器内流式读取和解析文件，再分批发送到 Datasette 的插入 API，因此支持任意大小的文件。作者 Simon Willison 在首个 Datasette Advent 视频中演示了导入 26,000 行 iNaturalist 观测数据，耗时仅几秒，并展示了分面分析以及选择、重排列表的新界面。该功能属于 1.0a46 这一 alpha 版本，发布时刚合并数小时。",
+  "score": 7,
+  "tags": [
+    "Datasette",
+    "CSV imports",
+    "open source",
+    "data tooling",
+    "browser streaming"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+  "originalSite": "simonwillison.net",
+  "context": "Datasette 是 Simon Willison 的开源数据发布与浏览工具，目前仍处于 1.0 的 alpha 阶段，1.0a46 是这条 alpha 版本线上的又一次增量更新。据作者说明，Datasette 今年积累了大量新功能却疏于讲解，因此他以「降临节日历」的形式在圣诞节前每天发布一支短视频逐一演示，本文是该系列第一天。",
+  "discussion": "对需要把大型开放数据快速装入 Datasette 的用户，这项功能让 CSV/TSV 的解析和分批上传都在浏览器内完成；但当前只在 1.0a46 alpha 中提供，实际使用需升级到该预发布版本，并留意后续界面或接口变动。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

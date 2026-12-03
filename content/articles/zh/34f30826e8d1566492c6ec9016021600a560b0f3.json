@@ -1,0 +1,32 @@
+{
+  "id": "34f30826e8d1566492c6ec9016021600a560b0f3",
+  "canonicalId": "71c7aad5f1d4cec46135e105abe767e7b4698cf2",
+  "slug": "西蒙威利森代码生成的-ai-插图比图像模型输出更实用",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T01:56:00Z",
+  "lang": "zh",
+  "title": "西蒙·威利森：代码生成的 AI 插图比图像模型输出更实用",
+  "summary": "Simon Willison 在一篇文章中主张，用大语言模型生成代码来制作插图，比直接用图像模型出图更适合商业设计素材，因为最终产物是可编辑的。他以 Anthropic 为例，指出该公司没有提供文生图模型，却并未因此吃亏，常规 Claude 已足以从代码生成企业客户所需的视觉设计资产。这一观点属于作者判断而非技术评测，评论者则对生成结果的质量提出质疑。",
+  "score": 7,
+  "tags": [
+    "AI code generation",
+    "visual design",
+    "image models",
+    "LLM tooling",
+    "Anthropic Claude"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "gmays",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50724017"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "originalSite": "simonwillison.net",
+  "context": "理解这场讨论需要先区分两类生成方式：图像模型直接输出由像素构成的位图，而代码生成型大模型输出的是可读、可再编辑的代码或脚本，评论中提到的用于 Blender、FreeCAD 的 Python 脚本即属后者。前者的局部修改往往难以精确控制，后者的参数与结构可以直接调整，这也正是讨论中“可编辑性”与“成品美观度”两套评价标准分歧的来源。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

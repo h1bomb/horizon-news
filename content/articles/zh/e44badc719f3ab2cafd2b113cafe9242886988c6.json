@@ -1,0 +1,41 @@
+{
+  "id": "e44badc719f3ab2cafd2b113cafe9242886988c6",
+  "canonicalId": "15bdad2e162849afe11a2eb901d2132eea19e7b1",
+  "slug": "deepmind-发布-cellgemma面向癌症疗法发现的专用模型",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T08:41:00Z",
+  "lang": "zh",
+  "title": "DeepMind 发布 CellGemma：面向癌症疗法发现的专用模型",
+  "summary": "DeepMind 发布了 CellGemma，这是一个基于 Gemma 系列、面向细胞建模的专用模型，目标在于加速癌症新疗法的发现。该消息于 12 月 2 日出现在 Hacker News 上并引发大量讨论，讨论中既有对 AI for science 方向的兴趣，也有对评估方法的质疑。所提供的材料未包含模型的参数规模、训练数据、许可协议或第三方复现结果，因此“加速发现”目前仍属于 DeepMind 的目标表述，尚缺独立验证。",
+  "score": 7,
+  "tags": [
+    "AI for science",
+    "drug discovery",
+    "LLM",
+    "Gemma",
+    "computational biology"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "estebandalelr",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50726701"
+    }
+  ],
+  "originalUrl": "https://deepmind.google/models/gemma/cellgemma/",
+  "originalSite": "deepmind.google",
+  "context": "Google DeepMind 将 CellGemma 描述为一款生物基础模型，用于预测细胞对化学、细胞因子、遗传和临床等不同输入的响应，以辅助癌症疗法发现。该模型基于 Gemma 4 E4B 架构；DeepMind 称其轻量，无需昂贵的云计算集群，并提供论文、Colab 试用和 Hugging Face 下载。",
+  "discussion": "对打算评估或采用该模型的计算生物学与药物发现团队来说，关键在于评测口径：有评论者指出，CellGemma 的上下文窗口中直接提供了不同情境下的平均表达量，而部分被比较的模型并未获得这一输入，因此在实际采用前应先核对基线（尤其是 mean-shift 基线）与输入条件是否对齐，再判断性能提升来自模型能力还是信息不对称。\n\n评论者 LarsDu88 表示，他阅读论文后认为，不少被对比的模型甚至没有超过 mean-shift 基线，而 CellGemma 本身在上下文窗口中就带有平均表达信息，因此比较条件可能对它有利。另有评论者（如 brunohaid、awongh）从更根本的层面质疑：目前对细胞内实际过程的认识仍然有限，高层抽象建模能否奏效存疑；与此同时，meowface、akie 等人则对该方向表示欢迎，认为这是正确的路径。",
+  "references": [
+    {
+      "title": "CellGemma — Google DeepMind",
+      "url": "https://deepmind.google/models/gemma/cellgemma/"
+    },
+    {
+      "title": "CellGemma : Predicting cell responses to help accelerate cancer ...",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ebf7d6db458a0fba612405a0abbdcb3ec58032f8",
+  "canonicalId": "44418623a3bbc9fd0ab3eb472d0b0381b47740ba",
+  "slug": "小米发布-xiaomi-robotics-u1-具身多视角生成与编辑模型",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T11:42:00Z",
+  "lang": "zh",
+  "title": "小米发布 Xiaomi-Robotics-U1 具身多视角生成与编辑模型",
+  "summary": "小米 12 月 2 日发布具身智能模型 Xiaomi-Robotics-U1，称其将多视角生成与编辑统一在同一模型中，支持迁移、替换、添加、移除、移动五类操作。小米表示，在自建评测集上，该模型总分、指令遵循和多视角一致性三项得分最高。小米还称，在每项仅有 1—8 小时真实示范的情况下，使用编辑数据训练 Xiaomi-Robotics-1 后，未见环境中五项任务的平均成功率从 11.1% 升至 82.2%。上述结果均为小米自报，且基于自建评测集，目前未见论文、基准细节或独立验证。",
+  "score": 7,
+  "tags": [
+    "embodied AI",
+    "robotics",
+    "multi-view generation",
+    "data augmentation",
+    "Xiaomi"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://card.weibo.com/article/m/show/id/2309405371737000247323",
+  "originalSite": "card.weibo.com",
+  "context": "具身智能策略通常以多路相机的同步视角作为输入，而真实机器人示范的采集成本高、单任务往往只有数小时数据，视角一致性和场景多样性因此成为训练数据的瓶颈。小米此次的思路是在已有示范基础上做视角级编辑来扩增训练数据，再用合成数据训练 Xiaomi-Robotics-1 以提升未见环境中的任务成功率；相关评测由小米自建评测集给出，尚无公开论文或第三方复现。",
+  "discussion": "对真实机器人示范数据有限的团队，这一方法提供了一条利用多视角编辑合成数据扩充训练集的路径；但 82.2% 的提升来自小米自建评测和自报结果，外部团队在复现前不宜将其视为可直接迁移的成功率基线。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
