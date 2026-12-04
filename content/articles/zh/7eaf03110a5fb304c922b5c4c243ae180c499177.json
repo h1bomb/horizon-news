@@ -1,0 +1,48 @@
+{
+  "id": "7eaf03110a5fb304c922b5c4c243ae180c499177",
+  "canonicalId": "276e5717eafe2f109be16feef303f4d9aaa7dd74",
+  "slug": "八家科技公司联合支持-nist-后量子密码标准并呼吁加速迁移",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T04:50:00Z",
+  "lang": "zh",
+  "title": "八家科技公司联合支持 NIST 后量子密码标准并呼吁加速迁移",
+  "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 联合发表声明，强烈支持美国政府关于采用 NIST 后量子密码（PQC）标准的指导意见，并敦促各组织尽快加快迁移，同时表示自身正在支持互联网上的这一实施工作。\n声明呼应了美国国家安全局 12 月 1 日发布的网络安全公告，该公告建议国家安全系统运营方立即加速向 PQC 迁移，第一步是清点密码资产、将 TLS 升级至 1.3 并启用合规加密配置。\n密码工程师 Filippo Valsorda 解读称，该公告实际上把 P-256、Ed25519 等 256 位椭圆曲线排除在外，RSA 3072 与 P-384 只能作为过渡，ML-DSA 和 ML-KEM 才是最终迁移目标。\nCloudflare CEO Matthew Prince 称相关公司“确实听取了简报”、此事“关系重大”，但未披露细节，只强调必须尽快将加密系统迁移到后量子（他称或许更应叫“后 AI”）标准；这一说法目前无法独立核实。",
+  "score": 8,
+  "tags": [
+    "post-quantum cryptography",
+    "cryptography",
+    "NIST",
+    "cybersecurity",
+    "industry consortium"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "originalSite": "anthropic.com",
+  "context": "这一表态的直接背景是，Anthropic 本周早些时候发布了四篇关于格密码的理论论文，其中包含针对 ML-KEM 和 ML-DSA 所依赖数学问题的量子算法研究（据 The Block 报道）；这些研究属于理论层面，并不等同于现有算法已被实际攻破。与此同时，面向国家安全系统的 NSA 公告要求运营方立即加速向后量子密码迁移，并列出首批动作，这使厂商联合支持 NIST 标准与具体迁移路径相互呼应。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Anthropic, OpenAI, Google Urge Fast Post - Quantum Move | CellCog",
+      "url": "https://cellcog.ai/blog/post-quantum-joint-statement/"
+    },
+    {
+      "title": "Elon Musk says Bitcoin is safe &#x27;for now&#x27; as cryptography ... | The Bloc...",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "title": "Anthropic, Microsoft and others urge post-quantum ... - CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

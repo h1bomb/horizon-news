@@ -1,0 +1,40 @@
+{
+  "id": "d07ab26d4c12b9381176df067f76ebdc62636abf",
+  "canonicalId": "4715764458e08bc16742445f3160566a3cb75aa5",
+  "slug": "anthropic-经-aws-ai-factories-开放-claude-本地部署",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T07:00:00Z",
+  "lang": "zh",
+  "title": "Anthropic 经 AWS AI Factories 开放 Claude 本地部署",
+  "summary": "Anthropic 于 12 月 2 日宣布，获准地区的企业已可通过 AWS AI Factories 在自有数据中心运行 Claude，模型推理全程在本地完成，输入和输出不离开数据中心。AWS 负责搭建和运营专用基础设施，企业提供机房、电力和冷却设施，并通过 Amazon Bedrock 使用 Claude。该服务面向获批企业，而非所有 AWS 客户。",
+  "score": 8,
+  "tags": [
+    "Anthropic",
+    "AWS",
+    "on-premises deployment",
+    "enterprise AI",
+    "data residency"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+  "originalSite": "claude.com",
+  "context": "此前，企业要通过 Amazon Bedrock 调用 Claude，推理只能运行在 AWS 的云端区域。AWS AI Factories 是 AWS 在客户自有数据中心内搭建并运营专属基础设施的方案，这次是该方案首次承载 Claude 模型推理。据 TechCrunch 报道，这一变化于 12 月 2 日的 AWS re:Invent 大会上宣布。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "AWS and Anthropic bring Claude on - premises via AI Factories",
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on - premises for the first...",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

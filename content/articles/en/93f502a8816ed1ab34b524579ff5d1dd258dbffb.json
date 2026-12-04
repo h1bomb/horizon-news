@@ -1,0 +1,37 @@
+{
+  "id": "93f502a8816ed1ab34b524579ff5d1dd258dbffb",
+  "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
+  "slug": "tailscale-v1106-adds-post-quantum-key-exchange-without-full-pq-authentication",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T18:29:00Z",
+  "lang": "en",
+  "title": "Tailscale v1.106 adds post-quantum key exchange without full PQ authentication",
+  "summary": "Tailscale v1.106 introduces post-quantum ephemeral key exchange for its WireGuard-based networking product, aimed at reducing exposure to harvest-now-decrypt-later attacks. The change is scoped: it does not make all of WireGuard&\\#x27;s Noise handshake security properties quantum-resistant, and authentication remains non-post-quantum, so the exchange is still theoretically vulnerable to man-in-the-middle attacks. Commenters noted that MITM is outside the harvest-now-decrypt-later threat model.",
+  "score": 8,
+  "tags": [
+    "post-quantum cryptography",
+    "Tailscale",
+    "WireGuard",
+    "key exchange",
+    "network security"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "tatersolid",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750276"
+    }
+  ],
+  "originalUrl": "https://tailscale.com/blog/pqc-key-exchange",
+  "originalSite": "tailscale.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "View changes to the Tailscale client and service.",
+      "url": "https://tailscale.com/changelog"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

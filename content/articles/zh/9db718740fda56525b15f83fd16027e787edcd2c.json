@@ -1,0 +1,37 @@
+{
+  "id": "9db718740fda56525b15f83fd16027e787edcd2c",
+  "canonicalId": "c52c004cbf08e6e96ead5df7b1d31f9e76dd82fc",
+  "slug": "nixos-2611-发布社区讨论软件包变动规模",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T19:24:00Z",
+  "lang": "zh",
+  "title": "NixOS 26.11 发布，社区讨论软件包变动规模",
+  "summary": "NixOS 项目发布了 26.11 版本，公告以版本发布为主，但提供的材料未包含发布说明、具体新特性或性能数据。Hacker News 讨论中，用户主要称赞 NixOS 的可复现构建和内置回滚机制，认为这些特性降低了系统被实验性操作破坏后无法启动的风险。也有评论者对此次改动的软件包规模提出疑问，一名用户称约有 8,000 个软件包新增、25,000 个更新、3,000 个移除，但这一数字来自社区评论，并非公告中的官方统计。",
+  "score": 7,
+  "tags": [
+    "NixOS",
+    "Linux distributions",
+    "reproducible builds",
+    "package management",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "lostmsu",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751083"
+    }
+  ],
+  "originalUrl": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+  "originalSite": "nixos.org",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Release 26.11 (&quot;Zokor&quot;, 2026.11/??) | nixos - ryantm.github.io",
+      "url": "https://ryantm.github.io/nixpkgs/nixos/release-notes/rl-2611/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "f9a7443e59c223807c58eb20f5998bda65e6d905",
+  "canonicalId": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
+  "slug": "prelude-9b-发布apache-20-全栈开放欧洲模型",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T17:32:00Z",
+  "lang": "zh",
+  "title": "Prelude 9B 发布：Apache 2.0 全栈开放欧洲模型",
+  "summary": "欧洲开放模型项目 Prelude 9B 以 Apache 2.0 许可证发布。除基础模型外，该项目还公开了退火前与退火后检查点、中间检查点、训练数据、训练配置与代码、W&amp;B 训练日志和评估结果；指令微调版本仍待发布。此次发布面向需要复现、审计或二次训练的研究者与开发者，重点在于公开完整训练栈以提高透明度，而不是取得前沿性能突破。上述模型与训练产物均按 Apache 2.0 提供。",
+  "score": 7,
+  "tags": [
+    "open-source LLM",
+    "model release",
+    "European AI",
+    "reproducibility",
+    "training transparency"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "magru",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749376"
+    }
+  ],
+  "originalUrl": "https://openeurollm.eu/blog/prelude-announcement",
+  "originalSite": "openeurollm.eu",
+  "context": "Prelude 9B 是 OpenEuroLLM 的首个开放模型，训练在 Leonardo 超算上完成。其 Hugging Face 仓库按标准模型发布方式把每个训练分支（如 iter\\_0124800）做成自包含检查点，并附带 validation.json 示例生成结果，便于逐阶段核验。",
+  "discussion": "对研究者和开发者而言，公开数据、代码、配置、日志与多阶段检查点，意味着可以复现训练过程、分析数据与配置的影响，并在同一许可下继续微调；但指令微调版本尚未发布，若需要开箱即用的对话模型，仍需等待或自行进行后训练。\n\n评论者 maxloh 与 armcat 肯定其开源的完整性，尤其提到训练与数据准备代码、训练过程可观测性以及 EuroHPC 的背景；smayokart 则质疑这类项目的实际影响有限，并担心其动机与获取欧洲资金有关。另有评论认为，欧洲追赶的信号可能比当前结果更重要。",
+  "references": [
+    {
+      "title": "Prelude 9 B : the first open model from OpenEuroLLM ... | OpenEuroLLM",
+      "url": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+      "title": "openeurollm / prelude -base · Hugging Face",
+      "url": "https://huggingface.co/openeurollm/prelude-base"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

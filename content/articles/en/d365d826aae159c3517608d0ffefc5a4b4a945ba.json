@@ -1,0 +1,37 @@
+{
+  "id": "d365d826aae159c3517608d0ffefc5a4b4a945ba",
+  "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
+  "slug": "minimax-details-m4-274t-parameter-multimodal-moe-with-1m-context",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T15:52:00Z",
+  "lang": "en",
+  "title": "MiniMax details M4: 2.74T-parameter multimodal MoE with 1M context",
+  "summary": "MiniMax published a technical report for M4, announced as an open-weight, natively multimodal Mixture-of-Experts model with 2.74 trillion total parameters, 66 billion activated per token, and a 1 million-token context window; the model weights have not yet been released. MiniMax says M4 ranks among leading open models on long-horizon coding and agent tasks and claims 1,589 tokens-per-second single-chip decoding throughput on Huawei&\\#x27;s Ascend 950DT, or 100 tokens per second per user, higher than smaller open models running on Nvidia&\\#x27;s GB300. Those performance and benchmark claims have not been independently verified, and community commenters caution that earlier MiniMax models were heavily overfit to benchmarks.",
+  "score": 7,
+  "tags": [
+    "open-weight models",
+    "multimodal AI",
+    "Mixture-of-Experts",
+    "AI hardware",
+    "model serving"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "cmrdporcupine",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747624"
+    }
+  ],
+  "originalUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Huawei Ascend 950 vs NVIDIA B300 and B200 for LLM Inference:",
+      "url": "https://www.spheron.network/blog/huawei-ascend-950-vs-nvidia-b300-b200-llm-inference-2026/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

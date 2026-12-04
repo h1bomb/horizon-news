@@ -1,0 +1,41 @@
+{
+  "id": "8e436ad37791c84a6b0dd865065084d82fbdfa85",
+  "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
+  "slug": "minimax-m4-技术报告发布274-万亿参数百万上下文",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T15:52:00Z",
+  "lang": "zh",
+  "title": "MiniMax-M4 技术报告发布：2.74 万亿参数、百万上下文",
+  "summary": "MiniMax 于 12 月 3 日发布 M4 技术报告，称这是一款原生多模态 MoE 模型，总参数 2.74 万亿、每 token 激活 660 亿，支持 100 万 token 上下文。但模型权重尚未公布，因此目前可获取的是技术文档，而非可直接部署的开源权重。官方还称 M4 在华为升腾 950DT 上单芯片解码吞吐达 1589 tps、每用户 100 tps，并称在 100 tps 输出速度下达到运行于 NVIDIA GB300 的 Kimi K3.1 的 3 倍吞吐，尽管 950DT 的 HBM 容量只有 GB300 的 50%、算力只有 13%。上述性能与基准结论均为厂商说法，尚未独立验证。",
+  "score": 7,
+  "tags": [
+    "open-weight models",
+    "multimodal AI",
+    "Mixture-of-Experts",
+    "AI hardware",
+    "model serving"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "cmrdporcupine",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747624"
+    }
+  ],
+  "originalUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "originalSite": "github.com",
+  "context": "MoE（混合专家）架构把参数分散到多个专家子网络中，每个 token 只经过其中一部分，因此推理成本主要取决于单 token 激活的参数规模，而不是总参数量——这正是 M4 以 2.74 万亿总参数、660 亿激活参数来控制服务成本的前提。此次发布的是技术报告，模型权重尚未公布，官方公布的单芯片吞吐数据来自其自建的升腾 950DT 部署环境，而非第三方复现。",
+  "discussion": "评论中最实质的分歧在基准可信度：有用户称 M2、M3 明显过拟合基准，在实际编程任务中不如 Kimi K2.7 和 K3/3.1，提醒对 M4 保持谨慎；另一些评论则聚焦官方所称的华为芯片服务成本效率，认为若属实将很有竞争力。也有评论称赞技术报告覆盖面广、对强化学习细节着墨多。",
+  "references": [
+    {
+      "title": "Huawei Ascend 950 vs NVIDIA B300 and B200 for LLM Inference:",
+      "url": "https://www.spheron.network/blog/huawei-ascend-950-vs-nvidia-b300-b200-llm-inference-2026/"
+    },
+    {
+      "title": "Huawei Ascend SuperPOD performance gap against Nvidia GB300 ...",
+      "url": "https://thebuildout.ai/intel/ee18753c-c023-45ea-8c2a-182386fc9da4"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

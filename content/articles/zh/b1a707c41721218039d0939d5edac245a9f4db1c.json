@@ -1,0 +1,41 @@
+{
+  "id": "b1a707c41721218039d0939d5edac245a9f4db1c",
+  "canonicalId": "177f26801583e7d2fb51800004a1bcbe0a79eba8",
+  "slug": "misa77-宣称解压比-zstd-快-3-倍且压缩率更好",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T08:07:00Z",
+  "lang": "zh",
+  "title": "misa77 宣称解压比 zstd 快 3 倍且压缩率更好",
+  "summary": "Show HN 上发布的 misa77 项目宣称，其解压速度最高可达 zstd 的 3 倍，同时压缩率优于 zstd，目标用户是关注存储占用和解压吞吐的开发者。上述数字来自项目方宣称，尚不能视为独立复现的测量结果。评论中的基准对比给出了关键限制：在 lzbench 的 AMD 测试中，zstd -2 的压缩速度约为 350 MB/s，而 misa77 在相近压缩率下约为 10 MB/s。",
+  "score": 7,
+  "tags": [
+    "data compression",
+    "zstd",
+    "benchmarking",
+    "algorithms",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "nonadhocproblem",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50742379"
+    }
+  ],
+  "originalUrl": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "如果这些解压优势能在真实数据上复现，misa77 更适合对读取和解压频率要求高、但压缩可以一次性完成的归档与分发场景；对写入侧吞吐要求高的用户，约 10 MB/s 的压缩速度会构成直接瓶颈，采用前应针对自身数据复测。\n\n评论者 orlp 认为 misa77 的主要短板是压缩速度，并给出 zstd -2 约 350 MB/s、misa77 约 10 MB/s 的对比，质疑“更快”只体现在解压端。另有评论者提供 TurboBench 的多平台基准链接，zX41ZdbW 则表示已在真实数据集上测试该项目。",
+  "references": [
+    {
+      "title": "GitHub - welcome-to-the-sunny-side/misa77: Much faster ...",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+    },
+    {
+      "title": "GitHub - zxgv5/lib-misa77: Ridiculously fast decompression at ...",
+      "url": "https://github.com/zxgv5/lib-misa77"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

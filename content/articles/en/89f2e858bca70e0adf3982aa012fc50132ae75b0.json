@@ -1,0 +1,36 @@
+{
+  "id": "89f2e858bca70e0adf3982aa012fc50132ae75b0",
+  "canonicalId": "f30d31d705bd7ce2eb80d275b491f915e2178a8d",
+  "slug": "deepseek-publishes-ai-risk-policy-with-three-tiers-for-open-weight-releases",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T14:18:00Z",
+  "lang": "en",
+  "title": "DeepSeek Publishes AI Risk Policy With Three Tiers for Open-Weight Releases",
+  "summary": "DeepSeek published a summary of its AI systemic risk management policy that evaluates model weights separately from its web and API services, assigning L1 to L3 tiers within four risk areas. All models proposed for open-weight release must be evaluated with service-layer protections disabled. L1 models may have weights published openly, while L2 and above require approval from an ethics committee. L3 models that meet or exceed the frontier level in a relevant domain must additionally pass a red-line analysis confirming sufficient safety margin between residual risk and the red line, with the basis documented. The document describes internal review process and thresholds rather than reporting an evaluation result or a specific model release.",
+  "score": 7,
+  "tags": [
+    "AI governance",
+    "open-weight models",
+    "risk management",
+    "DeepSeek",
+    "model release policy"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+  "originalSite": "fe-static.deepseek.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "DeepSeek AI",
+      "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

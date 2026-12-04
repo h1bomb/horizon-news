@@ -1,0 +1,36 @@
+{
+  "id": "2fd9136668c0c97e571dcd17243acc46d45cc616",
+  "canonicalId": "f30d31d705bd7ce2eb80d275b491f915e2178a8d",
+  "slug": "深度求索发布-ai-风险管理政策摘要模型开源按-l1l3-分档",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T14:18:00Z",
+  "lang": "zh",
+  "title": "深度求索发布 AI 风险管理政策摘要，模型开源按 L1–L3 分档",
+  "summary": "深度求索发布了一份 AI 系统性风险管理政策摘要，这套政策把模型权重开源与网页、API 服务分开评估，并在四个风险领域分别按 L1 至 L3 分档。摘要规定，所有拟开源模型都须在关闭服务层防护后接受评测；其中 L1 模型可公开权重，L2 及以上模型公开权重则须经伦理委员会批准。达到或超过相关领域前沿水平的 L3 模型，还须通过红线分析确认剩余风险与红线之间留有充分的安全裕度，并记录判断依据。该文件属于政策与流程说明，并非技术发布；现有摘要未列出四个风险领域的具体名称和各档判定阈值。",
+  "score": 7,
+  "tags": [
+    "AI governance",
+    "open-weight models",
+    "risk management",
+    "DeepSeek",
+    "model release policy"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+  "originalSite": "fe-static.deepseek.com",
+  "context": "开放权重发布意味着参数文件可被下载并自行部署，发布方难以只靠网页或 API 层的防护来控制后续使用，因此需要在公开权重前单独评估风险。DeepSeek 摘要中的 L1—L3 也不是按参数量划分：L1 指低于开放权重参考集中最强模型的能力档位，L3 则对应达到或超过相关领域前沿水平。",
+  "discussion": "对计划开源权重的团队来说，L2 及以上的发布需先取得伦理委员会批准，L3 还需完成红线分析并留档，因此发布节奏将取决于内部评审，而不只是技术是否就绪；L1 模型权重仍可直接公开。由于权重与服务层分开评估，关闭防护后模型本身的表现也成为能否开源的门槛之一。",
+  "references": [
+    {
+      "title": "DeepSeek AI",
+      "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

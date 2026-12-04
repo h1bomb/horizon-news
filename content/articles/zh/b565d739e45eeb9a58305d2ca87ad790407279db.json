@@ -1,0 +1,41 @@
+{
+  "id": "b565d739e45eeb9a58305d2ca87ad790407279db",
+  "canonicalId": "e320273d07e810e569a02aab79845e3c1d9a3a37",
+  "slug": "开放权重模型落后闭源多少",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T16:22:00Z",
+  "lang": "zh",
+  "title": "开放权重模型落后闭源多少？",
+  "summary": "一篇题为《开放权重模型落后多少？》的分析文章在 Hacker News 引发讨论，焦点是开放权重模型与闭源模型在基准测试上的差距及其实用意义。由于正文内容未提供，文章使用的具体基准、模型版本和测量方法无法核实。评论中的估算并不一致：有人强调基准“竞赛”会忽略旧模型在受控任务中的可用性，也有人按自己引用的模型版本推断差距约为 6–7 个月。这些时间判断均来自评论者，不是文章结论或独立测量。",
+  "score": 7,
+  "tags": [
+    "open-weight models",
+    "AI benchmarks",
+    "LLM analysis",
+    "model competition",
+    "open source AI"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ModelForge",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748168"
+    }
+  ],
+  "originalUrl": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "originalSite": "sebastianraschka.com",
+  "context": "开放权重模型指权重可公开下载、可本地部署或微调的模型，因此与只能通过 API 使用的闭源模型形成对照；所谓“落后”通常指它追上某个已发布前沿分数所需的时间。Raschka 的比较覆盖 2024 至 2026 年，用“开放权重模型达到此前前沿分数用了多少天”来量化这一差距。他还梳理了 2021 至 2026 年的架构思路时间线，强调美中开放权重模型之间存在相互借鉴的反馈循环。",
+  "discussion": "对开发团队而言，实际选型更应关注特定任务上的准确率、延迟、成本与防护措施，而不是只看开放权重模型和闭源模型的基准排名；有评论者称，使用 DeepSeek Flash 1017 并命中缓存时，每美元可处理 1 亿 token，但这是个人使用报告，未经独立验证。\n\n讨论中最有用的分歧在于：一方认为开放模型在信息与算力不对称下仍能紧贴闭源模型，并指出闭源实验室也借鉴开放模型创新（评论举 GRPO 为例）；另一方则认为基准分数比较会掩盖实际任务中的充分性。另有评论者提议共享 Claude 和 Codex 会话日志来改进开放权重模型，这只是社区建议，尚无证据显示已落地。",
+  "references": [
+    {
+      "title": "How Far Behind Are Open - Weight ... | Sebastian Raschka , PhD",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    },
+    {
+      "title": "Sebastian Raschka , LLM Research... | Sebastian Raschka , PhD",
+      "url": "https://sebastianraschka.com/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

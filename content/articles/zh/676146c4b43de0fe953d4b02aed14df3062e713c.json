@@ -1,0 +1,45 @@
+{
+  "id": "676146c4b43de0fe953d4b02aed14df3062e713c",
+  "canonicalId": "81b772761ea6f931f7372378fd08ff6690bdcd8f",
+  "slug": "cloudflare-计划-2027-年全面后量子化",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T12:26:00Z",
+  "lang": "zh",
+  "title": "Cloudflare 计划 2027 年全面后量子化",
+  "summary": "Cloudflare 公布计划，将在 2027 年实现全面后量子（post-quantum）加密。该目标是供应商给出的时间表，而非已经完成的能力；现有材料未说明将覆盖哪些具体产品、算法或客户迁移步骤。对使用 Cloudflare 网络和服务的用户而言，这给出了一个明确的密码学迁移期限，但实际兼容性和落地范围仍待细节确认。",
+  "score": 7,
+  "tags": [
+    "post-quantum cryptography",
+    "Cloudflare",
+    "internet security",
+    "TLS/PKI",
+    "standards adoption"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jupenur",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50744609"
+    }
+  ],
+  "originalUrl": "https://blog.cloudflare.com/project-quantum-leap/",
+  "originalSite": "blog.cloudflare.com",
+  "context": "Cloudflare 称其已用近十年时间推动业界采用后量子密码学，而全面后量子化的原定目标是 2029 年（tool-2-1）。此前有报道称，Anthropic 用一个未公开的 Claude 模型在理论上发现了部分后量子（格）密码方案的弱点，并建议继续推进向后量子迁移；据 WIRED 报道，受影响的是未来可能支撑后量子加密的体系，而非当前广泛使用的加密算法（tool-3-1、tool-3-2）。",
+  "discussion": "依赖 Cloudflare 服务的用户应把 2027 年视为规划期限，提前验证自身系统能否兼容其后续公布的后量子配置；目前材料没有给出算法清单、兼容性矩阵或分阶段迁移时间表，因此还不能据此做具体实现选型。\n\n评论中有人质疑公告的框架：beala 问后量子算法针对的是量子攻击而非 AI 密码分析，为何能解决 AI 带来的威胁；edstarch 也认为在尚无实用量子计算机、且有后量子算法被指出弱于预期的情况下，“后量子”作为核心限定词缺乏解释。另有 neuwirth 强调不依赖 Cloudflare 的项目需自行推进安全与去中心化，不能因该计划而自满。",
+  "references": [
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+      "title": "Anthropic says it has found theoretical weaknesses in encryption...",
+      "url": "https://www.bbc.com/news/articles/c6y80vl349zko"
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. | WIRED",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

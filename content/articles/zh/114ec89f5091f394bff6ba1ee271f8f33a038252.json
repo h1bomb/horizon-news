@@ -1,0 +1,37 @@
+{
+  "id": "114ec89f5091f394bff6ba1ee271f8f33a038252",
+  "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
+  "slug": "tailscale-v1106-引入后量子密钥交换",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T18:29:00Z",
+  "lang": "zh",
+  "title": "Tailscale v1.106 引入后量子密钥交换",
+  "summary": "Tailscale v1.106 为基于 WireGuard 的连接引入后量子临时密钥交换，目标是缓解“先收集、后解密”（HNDL）攻击。该功能只覆盖临时密钥交换，并不使 WireGuard Noise 握手的全部安全属性具备后量子安全性；社区讨论指出，认证仍依赖传统曲线，理论上仍存在中间人风险，但中间人攻击不在 HNDL 防护范围内。",
+  "score": 8,
+  "tags": [
+    "post-quantum cryptography",
+    "Tailscale",
+    "WireGuard",
+    "key exchange",
+    "network security"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "tatersolid",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750276"
+    }
+  ],
+  "originalUrl": "https://tailscale.com/blog/pqc-key-exchange",
+  "originalSite": "tailscale.com",
+  "context": "所谓“先收集、后解密”（harvest-now-decrypt-later）攻击，是指攻击者现在录下加密流量，等未来量子计算机成熟后再尝试解密。要缓解这类风险，协议需要引入抗量子的临时密钥交换，使已录制的流量不再只依赖传统椭圆曲线协商出的会话密钥。按社区讨论，这类改动并不等于让 WireGuard 握手的全部安全属性都具备抗量子能力，认证环节仍可能依赖传统曲线。",
+  "discussion": "tptacek 认为，这项改动提供的是后量子安全的临时密钥交换，而非覆盖 Noise 握手全部属性的后量子安全，理论上仍可被中间人攻击，只是这不在 HNDL 威胁模型内；thadt 则提醒，无曲线的认证方案仍在演进，连 Signal 的 PQXDH 也仍用 X25519 做认证。",
+  "references": [
+    {
+      "title": "View changes to the Tailscale client and service.",
+      "url": "https://tailscale.com/changelog"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
