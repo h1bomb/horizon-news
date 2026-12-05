@@ -1,0 +1,40 @@
+{
+  "id": "d5c555e775024d3526b0e26b3aec5960fe2732cd",
+  "canonicalId": "9804100d2542d70308c9057656ce1a6f4b4130e6",
+  "slug": "无线程操作系统actor-model-的设计取舍",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T09:34:00Z",
+  "lang": "zh",
+  "title": "无线程操作系统：Actor Model 的设计取舍",
+  "summary": "一篇技术博客文章探讨如何围绕 Actor Model 构建不依赖线程的操作系统，而不是把线程作为并发的基本单位。文章面向系统与并发开发者，讨论的是架构设计，而非已发布系统；当前材料没有给出实现状态、性能数据或可用版本，因此不应把它当作已经验证的产品能力。",
+  "score": 7,
+  "tags": [
+    "actor model",
+    "operating systems",
+    "concurrency",
+    "systems design"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ingve",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50758542"
+    }
+  ],
+  "originalUrl": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "originalSite": "timdbg.com",
+  "context": "Actor 模型并非新概念：它常与 Erlang 联系在一起，早期研究已经表明，大规模系统可以用 actor 风格的并发方式来构建（tool-1-1）。DbgOS 把这一思路下移到操作系统层，其热替换机制与 Erlang 的热代码加载、Visual Studio 的 Edit and Continue 相呼应，只是作用范围从运行时或开发工具变成了操作系统本身（tool-1-3）。",
+  "discussion": "评论者 torginus 对“非阻塞”主张持怀疑态度，认为经典 Actor 系统通常只支持单向消息，一旦在其上引入 RPC 等机制，仍要处理阻塞取舍；zoom6628 则把早期 Actor 式队列追溯到 20 世纪 70 年代的 COBOL 程序。tancop 提出可用线性类型转移对象所有权，以减少消息传递中的内存拷贝并维持单写者约束。",
+  "references": [
+    {
+      "title": "An OS with no threads - The Actor Model // TimDbg",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+    },
+    {
+      "title": "DbgOS отказывается от потоков в пользу акторов... | LavX News",
+      "url": "https://news.lavx.hu/ru/article/dbgos-otkazyvaetsya-ot-potokov-v-polzu-aktorov-i-poluchaet-moduli-s-goryachey-zamenoy"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

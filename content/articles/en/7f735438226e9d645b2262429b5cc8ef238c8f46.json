@@ -1,0 +1,32 @@
+{
+  "id": "7f735438226e9d645b2262429b5cc8ef238c8f46",
+  "canonicalId": "aee9a77e6c0c98ef22a6fa4c02d273da8972913e",
+  "slug": "researcher-nearly-recovers-emudhrax27s-d4-ecdsa-private-key",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T09:15:00Z",
+  "lang": "en",
+  "title": "Researcher nearly recovers eMudhra&\\#x27;s d=4 ECDSA private key",
+  "summary": "Security researcher hannob published a write-up recounting how he came close to recovering a private key associated with certificate authority eMudhra whose ECDSA scalar was d=4, a trivially small value that makes the corresponding public key easy to invert. The account is a near-miss rather than a demonstrated compromise: the available summary does not show the key being used to forge certificates or impersonate the CA. The post&\\#x27;s technical interest lies in how far a search over such low private-key values can realistically get, and the piece drew substantial cryptographic discussion.",
+  "score": 8,
+  "tags": [
+    "cryptography",
+    "ECDSA",
+    "security",
+    "private-keys",
+    "certificate-authorities"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "hannob",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50758376"
+    }
+  ],
+  "originalUrl": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "originalSite": "blog.hboeck.de",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

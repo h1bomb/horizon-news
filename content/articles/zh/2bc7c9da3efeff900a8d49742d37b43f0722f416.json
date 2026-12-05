@@ -1,0 +1,45 @@
+{
+  "id": "2bc7c9da3efeff900a8d49742d37b43f0722f416",
+  "canonicalId": "81b772761ea6f931f7372378fd08ff6690bdcd8f",
+  "slug": "cloudflare-计划-2027-年全面转向后量子加密",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T12:26:00Z",
+  "lang": "zh",
+  "title": "Cloudflare 计划 2027 年全面转向后量子加密",
+  "summary": "Cloudflare 宣布计划在 2027 年全面实现后量子加密，也就是让其服务改用旨在抵御量子计算攻击的密码学。对使用 Cloudflare 的客户、网站和开发者来说，这是一项需要按 2027 年节点规划的迁移承诺，但目前仍是路线图，并非已经完成或经独立验证的部署。现有信息只足以确认目标年份，具体分阶段安排或算法清单尚不明确。",
+  "score": 8,
+  "tags": [
+    "post-quantum cryptography",
+    "Cloudflare",
+    "internet security",
+    "cryptography",
+    "quantum computing"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jupenur",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50744609"
+    }
+  ],
+  "originalUrl": "https://blog.cloudflare.com/project-quantum-leap/",
+  "originalSite": "blog.cloudflare.com",
+  "context": "后量子密码学旨在应对量子计算对现行公钥密码体系的潜在威胁，Cloudflare 多年来一直参与推动行业迁移。Cloudflare 原先把全面后量子化的目标定在 2029 年，此次以 AI 加速的密码研究进展以及 NSA、CISA、ONCD 的联合声明为由，将期限提前到 2027 年，并把该计划称为 Project Quantum Leap。2026 年 9 月，Cloudflare 还宣布了面向后量子 Web 的公共证书颁发机构，为这次迁移提供了先行动作。",
+  "discussion": "依赖 Cloudflare 提供网络与安全服务的站点和开发者，将需要在此窗口内检查客户端、SDK 和内部工具链是否支持后量子密钥交换或签名，以免切换时出现兼容性故障。\n\n评论中有人对后量子迁移叙事持保留态度：frostbyte64 建议阅读一份关于 NSA/IETF 可能推动弱化标准化的质疑，beala 和 edstarch 则追问，如果威胁来自 AI 密码分析而非量子算法，后量子算法为何是答案。neuwirth 提醒，不使用 Cloudflare 的项目也应自行推进安全迁移，不能把厂商承诺当作整体互联网已经安全。",
+  "references": [
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+      "title": "Cloudflare Project Quantum Leap: Fully Post-Quantum by 2027",
+      "url": "https://explainx.ai/blog/cloudflare-project-quantum-leap-fully-post-quantum-2027-december-2026"
+    },
+    {
+      "title": "Cloudflare Announces Public Certificate Authority for the ...",
+      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-public-certificate-authority-for-the-post-quantum-web/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,53 @@
+{
+  "id": "54a125e96f228e2bb13bcd745321341ce7dd7314",
+  "canonicalId": "d7c31a933606cbdfee2e991b9224c2903ecc6df5",
+  "slug": "千问开源-qwen4-35b-a3b3b-激活百万上下文",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T02:12:00Z",
+  "lang": "zh",
+  "title": "千问开源 Qwen4-35B-A3B：3B 激活、百万上下文",
+  "summary": "12 月 4 日，千问团队在 Hugging Face 和魔搭社区开源 Qwen4-35B-A3B 的模型权重，采用 Apache 2.0 协议，允许免费下载、部署和商用。该模型为原生多模态混合专家架构，支持百万词元上下文，每次推理激活 30 亿参数；千问称量化版本可在单张显卡上运行。社区讨论中，有评论引用 Artificial Analysis 数据称其 Intelligence Index v5.0.2 得分为 25，低于 Mistral Large 4 的 26 和 Qwen3.8-Flash-Next 的 28，并提到 Unsloth 已提供 GGUF 量化权重。",
+  "score": 8,
+  "tags": [
+    "LLM",
+    "Qwen",
+    "local inference",
+    "model release",
+    "benchmarks"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "Philpax",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50755448"
+    }
+  ],
+  "originalUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "originalSite": "huggingface.co",
+  "context": "",
+  "discussion": "有评论报告在 RTX-6000 MaxQ 96GB 上以 NVFP4 和 DFlash2 运行，1M 上下文下达到 438 t/s，并称 NVFP4 精度损失在测量误差内；也有评论认为其复杂任务提示遵循仍明显不如 Qwen3.8-Flash-Next。另有 Image-to-HTML 对比测试称，这是其见过的首个在该任务上表现较好的本地模型，但相关结果来自个人测试。",
+  "references": [
+    {
+      "title": "Qwen/ Qwen 4 - 35 B - A 3 B · Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "title": "Qwen 4 - 35 B - A 3 B Open-Weight Breakdown: 3 B Active, 1M Context ...",
+      "url": "https://www.youtube.com/watch?v=iDBfQ2ifKRg"
+    },
+    {
+      "title": "Alibaba Models - Intelligence, Performance &amp; Price Comparison ...",
+      "url": "https://artificialanalysis.ai/models/creators/alibaba"
+    },
+    {
+      "title": "Artificial Analysis on X: &quot;Qwen4 35B A3B is the most ...",
+      "url": "https://x.com/ArtificialAnlys/status/2128682939198374000"
+    },
+    {
+      "title": "Mistral Large 4 vs Qwen4 35B A3B: benchmarks and pricing ...",
+      "url": "https://www.siliconreport.com/benchmarks/compare/mistral-large-4-vs-qwen4-35b-a3b"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

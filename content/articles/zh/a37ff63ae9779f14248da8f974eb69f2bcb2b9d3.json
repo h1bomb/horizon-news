@@ -1,0 +1,37 @@
+{
+  "id": "a37ff63ae9779f14248da8f974eb69f2bcb2b9d3",
+  "canonicalId": "e320273d07e810e569a02aab79845e3c1d9a3a37",
+  "slug": "开放权重模型与闭源模型差距分析引发基准争论",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T16:22:00Z",
+  "lang": "zh",
+  "title": "开放权重模型与闭源模型差距分析引发基准争论",
+  "summary": "一篇技术分析讨论开放权重模型与闭源模型之间的性能差距，重点放在基准测试比较和“落后多少个月”的估计上。Hacker News 上的讨论进一步质疑单靠基准分数判断模型能力，评论者给出了从数月滞后到“旧模型已足够用”的不同经验。现有材料没有提供文章的具体评测方法、模型版本或可复现的数值结论，因此这些滞后估计应视为讨论中的观点，而非已核实的测量。",
+  "score": 8,
+  "tags": [
+    "open-weight models",
+    "LLM benchmarks",
+    "AI model gap",
+    "model evaluation",
+    "open source AI"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ModelForge",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748168"
+    }
+  ],
+  "originalUrl": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "originalSite": "sebastianraschka.com",
+  "context": "",
+  "discussion": "评论区的核心分歧在于能否用基准分数衡量差距：DCKing 和 shermantanktop 认为基准会诱发“刷分”，两年前的模型在合适护栏下已能满足不少任务；gpt5 则以图中最强中国模型接近 Fable 5 为由，估计差距约 6 至 7 个月，并称西方实验室自 9 月以来性能呈超指数提升。agnosticmantis 强调开放模型在信息与算力不对称下仍能紧跟，而 syntaxing 报告 DeepSeek Flash 1017 在缓存命中时每美元可处理约 1 亿 tokens，已六个月未为前沿模型付费。",
+  "references": [
+    {
+      "title": "Blog and Notes - Sebastian Raschka, PhD How Far Behind Are Open-Weight Models? - daily.dev Chinese open-weight models now about six months behind the ... How Far Behind Are Open-Weight Models? A 2024-2026 Analysis Open-Weight AI Models Trail Proprietary Frontier by Two to ... Open-Weight Models Are 93 Days Behind. What Can They Do?",
+      "url": "https://sebastianraschka.com/blog/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

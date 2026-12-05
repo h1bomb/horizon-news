@@ -1,0 +1,41 @@
+{
+  "id": "a0d288ce92eed076a04f39e8be591e62b8e4198c",
+  "canonicalId": "ed911eca189b09555d4095ee27f120a85ee6b117",
+  "slug": "anthropic-提出衡量前沿模型能力与开发节奏的方案",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T19:32:00Z",
+  "lang": "zh",
+  "title": "Anthropic 提出衡量前沿模型能力与开发节奏的方案",
+  "summary": "Anthropic 发布了一篇关于如何衡量前沿模型能力、并为前沿开发“定速”的研究与政策文章，但本次未获取到原文，具体指标体系、适用条件和执行方式仍不清楚。评论区指出，该文是对 OpenAI 早前提议用预训练损失（困惑度）衡量通用智能、并以此限制模型能力的完整回应；有评论者称，目前已有两家领先实验室和 Microsoft AI 公布了各自的困惑度数值，并表示愿意将其用作共享标准或“限速器”。评论中引述的原文还提到，Anthropic 认为外界普遍高估其模型的训练算力：今年发布的大多数 Claude 模型（包括推动能力前沿的模型）训练算力低于 1e26 FLOPs，不少还明显更低。",
+  "score": 7,
+  "tags": [
+    "AI governance",
+    "model evaluation",
+    "frontier AI",
+    "AI policy",
+    "scaling laws"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "georgehill",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50765700"
+    }
+  ],
+  "originalUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "originalSite": "anthropic.com",
+  "context": "",
+  "discussion": "如果预训练损失真被采纳为跨实验室的共享指标，模型能力评估的重心就会从公开基准分数部分转向训练期数值，而这些数值目前由实验室自行披露，外部难以独立核验；Anthropic 关于其模型训练算力低于 1e26 FLOPs 的说法，也会影响外界用算力规模推断模型能力或风险的做法。\n\n有评论者欢迎 Anthropic 公开内部数据，并主张监管应强制实验室披露这类信息以维持竞争，同时对“定速”本身持保留态度，认为放缓前沿进展有利也有弊。另一位评论者则质疑该指标的有效性：随着 AI 生成内容大量进入训练集，模型对自身产出的文本本就更“可预测”，困惑度会自然下降，未必对应真实能力提升。",
+  "references": [
+    {
+      "title": "Measuring model capabilities for pacing the frontier \\ Anthropic",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "title": "OpenAI Shares Perplexity As Measure of Intelligence — LessWrong",
+      "url": "https://www.lesswrong.com/posts/63Jz9KEikesjYXqjS/openai-shares-perplexity-as-measure-of-intelligence"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

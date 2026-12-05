@@ -1,0 +1,37 @@
+{
+  "id": "f412bb479492a7baa38626598148f0752a85be2a",
+  "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
+  "slug": "minimax-m4-274t-parameter-multimodal-moe-with-1m-context",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T15:52:00Z",
+  "lang": "en",
+  "title": "MiniMax-M4: 2.74T-parameter multimodal MoE with 1M context",
+  "summary": "MiniMax published a technical report for MiniMax-M4, a natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion activated per token, and a 1 million-token context window. The model weights have not yet been released. MiniMax claims M4 leads open models on long-horizon coding and agent tasks and that, on Huawei&\\#x27;s Ascend 950DT, it reaches 1,589 tokens per second in single-chip decoding and 100 tokens per second per user, higher than a smaller open model running on GB300. Those benchmark rankings and serving figures are vendor claims; the supplied source provides no independent measurements.",
+  "score": 7,
+  "tags": [
+    "open-weight models",
+    "multimodal AI",
+    "mixture-of-experts",
+    "AI hardware efficiency",
+    "Huawei chips"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "cmrdporcupine",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747624"
+    }
+  ],
+  "originalUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints...",
+      "url": "https://www.minimax.io/blog/m4"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

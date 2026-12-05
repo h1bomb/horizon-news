@@ -1,0 +1,31 @@
+{
+  "id": "44e4dac68023adfb13640e26178cccd2685c615b",
+  "canonicalId": "d0f526d5d39a0be9a810ae76e96ed497ccc9adcd",
+  "slug": "vllm-上的-qwen4-35b-a3bday-0-支持与取舍",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "lang": "zh",
+  "title": "vLLM 上的 Qwen4-35B-A3B：Day-0 支持与取舍",
+  "summary": "rss · vLLM Blog · 12月4日 00:00\n\n**「背景」** Qwen4 系列首个开源模型 Qwen4-35B-A3B 是多模态 MoE：总参数 35B、激活 3B，另带 20B N-gram 嵌入表与 2B MTP 模块，原生支持 1M token 上下文。它由 10 个「3 层 Gated DeltaNet + 1 层 Qwen Sparse Attention（QSA）」块堆叠而成，前者把上下文压成固定大小状态，因此只有 QSA 层需要 KV cache；但激活参数仅 3B，解码步极短，CPU 工作、kernel 启动间隙与采样反而主导延迟。\n\n**「方案」** vLLM 从显存与开销两侧入手。20B 的 N-gram 表被放入 pinned 主机内存，每步只读少量行，并借 side stream 在前一层计算时预取，使 39.7 GB 的 FP8 权重加完整 1M 上下文能装进单卡；只有 10 层 QSA 保留 KV cache，且按模型训练适配的 NVFP4 存储（比 BF16 小 3.6 倍），1M 上下文仅需 8 GiB，而 40 层全用 BF16 全注意力要 80 GiB，kernel 取自 FlashInfer。针对开销，vLLM 把 MTP 第 2、3 步的 indexer 元数据改为在 GPU 上原地更新，使两步合并为一个 CUDA graph 回放；把 top-k/top-p 掩码按词表切分到多个 SM，避免 4 位置验证只用到 B300 的 4 个 SM；并用 PDL 让门控残差与 Gated DeltaNet 链上相邻 kernel 提前加载权重、部分重叠。作者报告单张 B300（FP8）单请求 514 tokens/s、P50 TPOT 1.91 ms、TTFT 46 ms，4 并发时每请求 336 tokens/s。RL 方面，开启 VLLM\\_BATCH\\_INVARIANT=1 后，10 步 DAPO 中 682,536 个 logprob bit 与 Megatron-LM 训练完全一致（关闭时 97.8% 的 token 会分叉），代价是吞吐降为标准 rollout 的 92.7%（单 GB200 6,322 tokens/s），c=64 时 89.2%，未命中缓存的 8K/1K 场景为 79.4%–88.5%。\n\n**「启示」** 作者的核心结论是：对激活参数很小的模型，服务端的胜负往往不在模型数学本身，而在把巨型参数表放到对的内存、把每步的调度与采样开销压到最低；而 bitwise 一致的 RL 也能在保留 NVFP4 KV、MTP-3、CUDA graph 等全部推荐特性下实现，只是要明确接受可量化的吞吐折扣。\n\n**标签**: `#vLLM`, `#Qwen4`, `#LLM inference`, `#MoE`, `#batch invariance`",
+  "score": 8,
+  "tags": [
+    "vLLM",
+    "Qwen4",
+    "LLM inference",
+    "MoE",
+    "batch invariance"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+  "originalSite": "vllm.ai",
+  "context": "Qwen4 系列首个开源模型 Qwen4-35B-A3B 是多模态 MoE：总参数 35B、激活 3B，另带 20B N-gram 嵌入表与 2B MTP 模块，原生支持 1M token 上下文。它由 10 个「3 层 Gated DeltaNet + 1 层 Qwen Sparse Attention（QSA）」块堆叠而成，前者把上下文压成固定大小状态，因此只有 QSA 层需要 KV cache；但激活参数仅 3B，解码步极短，CPU 工作、kernel 启动间隙与采样反而主导延迟。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "22f48d4032bd652c763d56c75c116abad1b6eb79",
+  "canonicalId": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
+  "slug": "prelude-9bapache-20-全开放的欧洲模型",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T17:32:00Z",
+  "lang": "zh",
+  "title": "Prelude 9B：Apache 2.0 全开放的欧洲模型",
+  "summary": "Prelude 9B 已作为完全开放的欧洲大语言模型发布，采用 Apache 2.0 许可。发布内容包含基础模型、退火前和退火后检查点（指令版仍在准备中）、中间检查点、训练数据、训练配置与代码、W&amp;B 训练日志以及评测结果。团队计划下一步推出 32B 版本，并已提供公开页面供跟踪训练进度。",
+  "score": 7,
+  "tags": [
+    "open-source LLM",
+    "model release",
+    "reproducibility",
+    "European AI",
+    "Apache 2.0"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "magru",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749376"
+    }
+  ],
+  "originalUrl": "https://openeurollm.eu/blog/prelude-announcement",
+  "originalSite": "openeurollm.eu",
+  "context": "OpenEuroLLM 的 Prelude 是实验性 9B 多语言稠密基座模型；其模型卡称基座在 10T token 上训练，约 80% 为英语、代码和数学，20% 为多语言数据，并公开中间检查点。通常“开放权重”只公开参数，而完整开放发布还需训练数据、配置、代码、日志和评测，才能让外部复现并审计训练过程。",
+  "discussion": "对希望复现训练或审计数据的研究者而言，Apache 2.0 许可下的代码、数据和日志提供了可操作的复现材料；但指令微调版尚未发布，若要直接用于对话部署，仍需自行进行后训练。\n\n多位评论者肯定其训练代码、数据和日志全部公开带来的可复现性与可观测性，并提到 Leonardo 和 LUMI 由 EuroHPC JU 支持。也有评论者质疑这类项目的实际影响有限、动机可能偏向获取欧洲资金；另有人则认为，欧洲开始追赶的信号比当前模型表现更重要。",
+  "references": [
+    {
+      "title": "openeurollm / prelude · Hugging Face",
+      "url": "https://huggingface.co/openeurollm/prelude"
+    },
+    {
+      "title": "Prelude 9 B | OpenEuroLLM",
+      "url": "https://openeurollm.eu/prelude"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

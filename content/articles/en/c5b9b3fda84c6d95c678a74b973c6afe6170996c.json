@@ -1,0 +1,44 @@
+{
+  "id": "c5b9b3fda84c6d95c678a74b973c6afe6170996c",
+  "canonicalId": "9804100d2542d70308c9057656ce1a6f4b4130e6",
+  "slug": "an-os-without-threads-exploring-the-actor-model",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T09:34:00Z",
+  "lang": "en",
+  "title": "An OS Without Threads: Exploring the Actor Model",
+  "summary": "A technical blog post explores an operating-system design that uses the Actor Model instead of threads, aimed at systems and concurrency developers. It is a design discussion rather than a shipped OS or an independently measured result. The post drew substantive Hacker News discussion about concurrency tradeoffs and historical precedents.",
+  "score": 7,
+  "tags": [
+    "actor model",
+    "operating systems",
+    "concurrency",
+    "systems design"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ingve",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50758542"
+    }
+  ],
+  "originalUrl": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "originalSite": "timdbg.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "An OS with no threads - The Actor Model // TimDbg",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+    },
+    {
+      "title": "An OS with no threads : The Actor Model | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50758542"
+    },
+    {
+      "title": "DbgOS отказывается от потоков в пользу акторов... | LavX News",
+      "url": "https://news.lavx.hu/ru/article/dbgos-otkazyvaetsya-ot-potokov-v-polzu-aktorov-i-poluchaet-moduli-s-goryachey-zamenoy"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

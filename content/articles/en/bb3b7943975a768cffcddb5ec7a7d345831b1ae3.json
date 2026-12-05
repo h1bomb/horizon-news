@@ -1,0 +1,31 @@
+{
+  "id": "bb3b7943975a768cffcddb5ec7a7d345831b1ae3",
+  "canonicalId": "eb5b5609c67c371d38b6c045027d449599c0b8b5",
+  "slug": "ai-mathematics-is-reasoning-not-brute-force-search",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "lang": "en",
+  "title": "AI Mathematics Is Reasoning, Not Brute-Force Search",
+  "summary": "rss · Sean Goedecke · Dec 4, 00:00\n\n**「Background」** A common explanation for recent AI mathematics results is that models generate millions of candidate proofs and rely on Lean, a proof assistant that mechanically checks formal proofs, to filter out lucky guesses. Sean Goedecke argues that this picture is wrong.\n\n**「Solution」** The author&\\#x27;s central claim is that headline AI proofs are found through natural-language reasoning and only later formalized in Lean, so Lean verifies rather than drives discovery. He concedes that evidence is limited because lab work is closed, but cites OpenAI&\\#x27;s August proofs drop, where proofs were found, written into manuscripts, and then formalized; OpenAI&\\#x27;s October drop, which dates the ETH disproof in natural language to October 16 and its formalization to October 17; Kevin Buzzard&\\#x27;s reports that OpenAI&\\#x27;s May Unit Distance disproof was formalized separately a week later and that Akhil Mathew used Sol for a counterexample before Fable produced the Lean proof; and Anthropic&\\#x27;s Riemann Hypothesis lower-bound work and subagent transcript, which show natural-language reasoning but no Lean. Brute-force formal search does exist—DeepMind&\\#x27;s AlphaProof and Harmonic&\\#x27;s Aristotle—but the author says it is not dominant or behind the headline results. He allows that LLMs may try many human-like lines of reasoning and have not yet produced brand-new mathematical ideas, but argues they combine existing ideas as mathematicians do, not as exhaustive proof enumerators. He suggests the brute-force story appeals because it protects the belief that AI cannot have creative insight.\n\n**「Takeaway」** The author concludes that dismissing AI mathematics as brute-force luck misreads the available evidence: headline results show models reasoning in natural language and using Lean to verify, a process closer to human mathematical work than to exhaustive proof enumeration. That challenges the view that AI cannot have creative insight, even if the public evidence remains indirect and the systems have not yet generated fundamentally new mathematics.\n\n**Tags**: `#AI mathematics`, `#Lean formalization`, `#LLM reasoning`, `#proof search`, `#AI research evidence`",
+  "score": 7,
+  "tags": [
+    "AI mathematics",
+    "Lean formalization",
+    "LLM reasoning",
+    "proof search",
+    "AI research evidence"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+  "originalSite": "seangoedecke.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

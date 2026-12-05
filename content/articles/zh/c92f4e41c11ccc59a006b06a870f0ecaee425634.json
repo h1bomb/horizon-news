@@ -1,0 +1,31 @@
+{
+  "id": "c92f4e41c11ccc59a006b06a870f0ecaee425634",
+  "canonicalId": "1f3f724c115617b88b672fa573272a318597ecd1",
+  "slug": "sglang-v100-发布升级规则收紧并引入-rust-服务栈",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T22:25:00Z",
+  "lang": "zh",
+  "title": "SGLang v1.0.0 发布：升级规则收紧并引入 Rust 服务栈",
+  "summary": "SGLang 发布 v1.0.0，面向从 0.5 系列升级的 LLM 服务部署者，开启 1.x 版本线并收紧兼容规则：0.5 中被调整或忽略的无效配置现在会在启动或请求时直接报错，已弃用选项被移除，管理路由必须配置 --admin-api-key。新版本用 sgl-router 0.1.0 取代 sgl-model-gateway，并提供默认关闭、需设置 SGLANG\\_RUST\\_SERVER=1 的实验性 Rust 前端服务器，覆盖大部分 HTTP API。发布说明称，在 GB300 上 DeepSeek-V4.1-Flash PD 的每 GPU 吞吐最高提升 59%，4x B300 长共享前缀场景首 token 快 36% 至 49%；这些是项目方公布的测试结果。",
+  "score": 8,
+  "tags": [
+    "sglang",
+    "llm-serving",
+    "major-release",
+    "rust",
+    "performance"
+  ],
+  "sources": [
+    {
+      "platform": "github",
+      "author": "Fridge003"
+    }
+  ],
+  "originalUrl": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+  "originalSite": "github.com",
+  "context": "SGLang 是开源的 LLM 推理与服务框架，1.0 之前的版本线为 0.5 系列，本次 1.0 正是对 0.5 期间积累能力的整合。在 0.5 中，当 SGLang 无法按用户设置运行时，往往只给出警告后自行调整或直接忽略，同时把一批启动参数、环境变量标记为弃用；1.0 据此收紧了兼容与升级规则。",
+  "discussion": "升级到 1.0.0 的团队需要先检查启动参数和环境变量：使用 0.5 中已弃用或被静默调整的配置会导致服务无法启动或请求返回 4xx；依赖 sgl-model-gateway 的部署需迁移到 sgl-router 0.1.0，管理接口调用方则需单独配置管理员密钥。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

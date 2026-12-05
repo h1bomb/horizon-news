@@ -1,0 +1,31 @@
+{
+  "id": "223d180a4feefc9b4ccfe05e0c80d68348c6d8c7",
+  "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
+  "slug": "chrome-to-stop-trusting-ecdsa-p-256-ca-certificates-in-march-2027",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T06:27:00Z",
+  "lang": "en",
+  "title": "Chrome to stop trusting ECDSA P-256 CA certificates in March 2027",
+  "summary": "Chrome&\\#x27;s security team said on December 3 that from March 15, 2027, Chrome will stop trusting certificate authorities whose CA certificates use ECDSA P-256 keys. Sites whose certificate chains are rooted in those CAs must obtain replacement certificates, or Chrome will show a full-screen warning. On the same day, Mozilla said Firefox will change its key-share configuration to prefer P-384 over P-256 when a hybrid post-quantum option is unavailable, citing U.S. NSA advice to migrate to post-quantum cryptography immediately.",
+  "score": 8,
+  "tags": [
+    "TLS",
+    "PKI",
+    "Chrome",
+    "post-quantum cryptography",
+    "certificate authorities"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "originalSite": "blog.google",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

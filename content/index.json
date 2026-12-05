@@ -1,6 +1,956 @@
 {
   "articles": [
     {
+      "id": "c92f4e41c11ccc59a006b06a870f0ecaee425634",
+      "canonicalId": "1f3f724c115617b88b672fa573272a318597ecd1",
+      "slug": "sglang-v100-发布升级规则收紧并引入-rust-服务栈",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "SGLang v1.0.0 发布：升级规则收紧并引入 Rust 服务栈",
+      "score": 8,
+      "tags": [
+        "sglang",
+        "llm-serving",
+        "major-release",
+        "rust",
+        "performance"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "4f3ff92b0cf25a87b3feea2c59fb7de3441bfc31",
+      "canonicalId": "aee9a77e6c0c98ef22a6fa4c02d273da8972913e",
+      "slug": "安全研究者复盘-emudhra-d4-ecdsa-私钥的近乎发现",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "安全研究者复盘 eMudhra d=4 ECDSA 私钥的近乎发现",
+      "score": 8,
+      "tags": [
+        "cryptography",
+        "ECDSA",
+        "security",
+        "private-keys",
+        "certificate-authorities"
+      ],
+      "originalSite": "blog.hboeck.de"
+    },
+    {
+      "id": "3fee2fcec6ae233fdf158430a2bf81629e81fb0d",
+      "canonicalId": "13935a87102cd7639baa08e02b6608e84caf298c",
+      "slug": "weavon93-mb-rust-版-pandoc宣称-9993-兼容并内置-pdf",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "Weavon：9.3 MB Rust 版 Pandoc，宣称 99.93% 兼容并内置 PDF",
+      "score": 8,
+      "tags": [
+        "pandoc",
+        "rust",
+        "document-conversion",
+        "pdf-generation",
+        "open-source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "033c1ceca27a9b095e69e36cff9eaf5c35e2b0ab",
+      "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
+      "slug": "chrome-计划-2027-年停止信任-ecdsa-p-256-ca-证书",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "Chrome 计划 2027 年停止信任 ECDSA P-256 CA 证书",
+      "score": 8,
+      "tags": [
+        "TLS",
+        "PKI",
+        "Chrome",
+        "post-quantum cryptography",
+        "certificate authorities"
+      ],
+      "originalSite": "blog.google"
+    },
+    {
+      "id": "1f5e52da190abba3539471309d26588e3fe2c33b",
+      "canonicalId": "3a0cc7ceb15514af1472d5db7201e5edc4a4a1d4",
+      "slug": "欧盟据报拟对-openaianthropic-启动-ai-法案调查",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "欧盟据报拟对 OpenAI、Anthropic 启动 AI 法案调查",
+      "score": 8,
+      "tags": [
+        "EU AI Act",
+        "AI agents",
+        "AI safety",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "originalSite": "bloomberg.com"
+    },
+    {
+      "id": "2559642004ace46518671b63d08122be2090cc4e",
+      "canonicalId": "c6c65620594d93efd2966f60469ef0d25b73bb40",
+      "slug": "got-pqc-网站-pqc-就绪检查工具引发迁移讨论",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "Got PQC? 网站 PQC 就绪检查工具引发迁移讨论",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "TLS",
+        "web security",
+        "cryptography",
+        "developer tools"
+      ],
+      "originalSite": "gotpqc.com"
+    },
+    {
+      "id": "d5c555e775024d3526b0e26b3aec5960fe2732cd",
+      "canonicalId": "9804100d2542d70308c9057656ce1a6f4b4130e6",
+      "slug": "无线程操作系统actor-model-的设计取舍",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "无线程操作系统：Actor Model 的设计取舍",
+      "score": 7,
+      "tags": [
+        "actor model",
+        "operating systems",
+        "concurrency",
+        "systems design"
+      ],
+      "originalSite": "timdbg.com"
+    },
+    {
+      "id": "a0d288ce92eed076a04f39e8be591e62b8e4198c",
+      "canonicalId": "ed911eca189b09555d4095ee27f120a85ee6b117",
+      "slug": "anthropic-提出衡量前沿模型能力与开发节奏的方案",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "Anthropic 提出衡量前沿模型能力与开发节奏的方案",
+      "score": 7,
+      "tags": [
+        "AI governance",
+        "model evaluation",
+        "frontier AI",
+        "AI policy",
+        "scaling laws"
+      ],
+      "originalSite": "anthropic.com"
+    },
+    {
+      "id": "11cae116024a4fc6afbcf89001a86358b9bbdfec",
+      "canonicalId": "28b623dd60bf5fbcbdf3eaf8b45f29674c18b7a2",
+      "slug": "ai-是否重现了-nsa-早知的椭圆曲线攻击",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "AI 是否重现了 NSA 早知的椭圆曲线攻击？",
+      "score": 7,
+      "tags": [
+        "cryptography",
+        "elliptic curve cryptography",
+        "NSA",
+        "AI security",
+        "cryptanalysis"
+      ],
+      "originalSite": "an.dywa.ng"
+    },
+    {
+      "id": "2d1ab3a43a02c0d2d4b6b5f82e052bc65ad259a6",
+      "canonicalId": "6ad38c6e98eb3d64684a1c97030da548031fab6d",
+      "slug": "英伟达据报因内控缺陷推迟季报",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "英伟达据报因内控缺陷推迟季报",
+      "score": 7,
+      "tags": [
+        "Nvidia",
+        "corporate governance",
+        "SEC filings",
+        "AI hardware",
+        "financial reporting"
+      ],
+      "originalSite": "wsj.com"
+    },
+    {
+      "id": "fd2d429d7c452d51e1b1607adb4ab0be594acd70",
+      "canonicalId": "f5bb61af02060095f19a032660baf717d6bd1318",
+      "slug": "wax面向-webassembly-的更易读语法提案",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "Wax：面向 WebAssembly 的更易读语法提案",
+      "score": 7,
+      "tags": [
+        "WebAssembly",
+        "language design",
+        "compilers",
+        "developer tools",
+        "WAT"
+      ],
+      "originalSite": "tarides.com"
+    },
+    {
+      "id": "0314ce0ddd4dfbd6e33bba321faf10fcfa404278",
+      "canonicalId": "31294d3d1345b2a1f49b2be3988933bb5346dbac",
+      "slug": "noema-谈生成式-ai-的智识债务",
+      "date": "2026-12-05",
+      "lang": "zh",
+      "title": "Noema 谈生成式 AI 的“智识债务”",
+      "score": 7,
+      "tags": [
+        "generative AI",
+        "intellectual debt",
+        "AI criticism",
+        "software engineering",
+        "philosophy of technology"
+      ],
+      "originalSite": "noemamag.com"
+    },
+    {
+      "id": "e9fccb20902d77cfe0fbe829cb0ae05eefa096a4",
+      "canonicalId": "1f3f724c115617b88b672fa573272a318597ecd1",
+      "slug": "sglang-100-enforces-upgrade-compatibility-replaces-gateway-with-rust-router",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "SGLang 1.0.0 enforces upgrade compatibility, replaces gateway with Rust router",
+      "score": 8,
+      "tags": [
+        "sglang",
+        "llm-serving",
+        "major-release",
+        "rust",
+        "performance"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "7f735438226e9d645b2262429b5cc8ef238c8f46",
+      "canonicalId": "aee9a77e6c0c98ef22a6fa4c02d273da8972913e",
+      "slug": "researcher-nearly-recovers-emudhrax27s-d4-ecdsa-private-key",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Researcher nearly recovers eMudhra&\\#x27;s d=4 ECDSA private key",
+      "score": 8,
+      "tags": [
+        "cryptography",
+        "ECDSA",
+        "security",
+        "private-keys",
+        "certificate-authorities"
+      ],
+      "originalSite": "blog.hboeck.de"
+    },
+    {
+      "id": "57c798b8d76179e80138519363fe291cfb8b0b87",
+      "canonicalId": "13935a87102cd7639baa08e02b6608e84caf298c",
+      "slug": "weavon-rust-pandoc-replacement-claims-9993-compatibility-faster-pdfs",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Weavon: Rust Pandoc replacement claims 99.93% compatibility, faster PDFs",
+      "score": 8,
+      "tags": [
+        "pandoc",
+        "rust",
+        "document-conversion",
+        "pdf-generation",
+        "open-source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "223d180a4feefc9b4ccfe05e0c80d68348c6d8c7",
+      "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
+      "slug": "chrome-to-stop-trusting-ecdsa-p-256-ca-certificates-in-march-2027",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Chrome to stop trusting ECDSA P-256 CA certificates in March 2027",
+      "score": 8,
+      "tags": [
+        "TLS",
+        "PKI",
+        "Chrome",
+        "post-quantum cryptography",
+        "certificate authorities"
+      ],
+      "originalSite": "blog.google"
+    },
+    {
+      "id": "006c9aac7bd0bc5eff9a233b0447852e8fc8e650",
+      "canonicalId": "3a0cc7ceb15514af1472d5db7201e5edc4a4a1d4",
+      "slug": "eu-reportedly-prepares-formal-ai-act-probes-of-anthropic-and-openai-over-ai-agents",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "EU reportedly prepares formal AI Act probes of Anthropic and OpenAI over AI agents",
+      "score": 8,
+      "tags": [
+        "EU AI Act",
+        "AI agents",
+        "AI safety",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "originalSite": "bloomberg.com"
+    },
+    {
+      "id": "54dacf672aaf36925f0039f18d7db7407497e244",
+      "canonicalId": "c6c65620594d93efd2966f60469ef0d25b73bb40",
+      "slug": "got-pqc-offers-a-web-check-for-post-quantum-readiness",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Got PQC? Offers a Web Check for Post-Quantum Readiness",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "TLS",
+        "web security",
+        "cryptography",
+        "developer tools"
+      ],
+      "originalSite": "gotpqc.com"
+    },
+    {
+      "id": "c5b9b3fda84c6d95c678a74b973c6afe6170996c",
+      "canonicalId": "9804100d2542d70308c9057656ce1a6f4b4130e6",
+      "slug": "an-os-without-threads-exploring-the-actor-model",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "An OS Without Threads: Exploring the Actor Model",
+      "score": 7,
+      "tags": [
+        "actor model",
+        "operating systems",
+        "concurrency",
+        "systems design"
+      ],
+      "originalSite": "timdbg.com"
+    },
+    {
+      "id": "12aef103fcce91e8d95afc947203cacc5ba53675",
+      "canonicalId": "ed911eca189b09555d4095ee27f120a85ee6b117",
+      "slug": "anthropic-proposes-measuring-frontier-model-capabilities-to-pace-development",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Anthropic Proposes Measuring Frontier Model Capabilities to Pace Development",
+      "score": 7,
+      "tags": [
+        "AI governance",
+        "model evaluation",
+        "frontier AI",
+        "AI policy",
+        "scaling laws"
+      ],
+      "originalSite": "anthropic.com"
+    },
+    {
+      "id": "12a4ed9db67c8e13c5105e91b93dced95d6d237b",
+      "canonicalId": "28b623dd60bf5fbcbdf3eaf8b45f29674c18b7a2",
+      "slug": "debate-over-whether-ai-rediscovered-an-nsa-known-elliptic-curve-attack",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Debate over whether AI rediscovered an NSA-known elliptic-curve attack",
+      "score": 7,
+      "tags": [
+        "cryptography",
+        "elliptic curve cryptography",
+        "NSA",
+        "AI security",
+        "cryptanalysis"
+      ],
+      "originalSite": "an.dywa.ng"
+    },
+    {
+      "id": "32adbcb70816fdbd1c86304f9e21b3af3a09f77d",
+      "canonicalId": "6ad38c6e98eb3d64684a1c97030da548031fab6d",
+      "slug": "nvidia-reportedly-delays-quarterly-report-over-internal-control-weaknesses",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Nvidia reportedly delays quarterly report over internal-control weaknesses",
+      "score": 7,
+      "tags": [
+        "Nvidia",
+        "corporate governance",
+        "SEC filings",
+        "AI hardware",
+        "financial reporting"
+      ],
+      "originalSite": "wsj.com"
+    },
+    {
+      "id": "4e5d0ba3e48d5d438719a42a857e043571783015",
+      "canonicalId": "f5bb61af02060095f19a032660baf717d6bd1318",
+      "slug": "wax-proposes-a-human-friendly-syntax-for-webassembly",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Wax proposes a human-friendly syntax for WebAssembly",
+      "score": 7,
+      "tags": [
+        "WebAssembly",
+        "language design",
+        "compilers",
+        "developer tools",
+        "WAT"
+      ],
+      "originalSite": "tarides.com"
+    },
+    {
+      "id": "911b8074284bdce13a09f417c90a3bd474eeedba",
+      "canonicalId": "31294d3d1345b2a1f49b2be3988933bb5346dbac",
+      "slug": "noema-essay-argues-generative-ai-accumulates-x27intellectual-debtx27",
+      "date": "2026-12-05",
+      "lang": "en",
+      "title": "Noema Essay Argues Generative AI Accumulates &\\#x27;Intellectual Debt&\\#x27;",
+      "score": 7,
+      "tags": [
+        "generative AI",
+        "intellectual debt",
+        "AI criticism",
+        "software engineering",
+        "philosophy of technology"
+      ],
+      "originalSite": "noemamag.com"
+    },
+    {
+      "id": "a37ff63ae9779f14248da8f974eb69f2bcb2b9d3",
+      "canonicalId": "e320273d07e810e569a02aab79845e3c1d9a3a37",
+      "slug": "开放权重模型与闭源模型差距分析引发基准争论",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "开放权重模型与闭源模型差距分析引发基准争论",
+      "score": 8,
+      "tags": [
+        "open-weight models",
+        "LLM benchmarks",
+        "AI model gap",
+        "model evaluation",
+        "open source AI"
+      ],
+      "originalSite": "sebastianraschka.com"
+    },
+    {
+      "id": "54a125e96f228e2bb13bcd745321341ce7dd7314",
+      "canonicalId": "d7c31a933606cbdfee2e991b9224c2903ecc6df5",
+      "slug": "千问开源-qwen4-35b-a3b3b-激活百万上下文",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "千问开源 Qwen4-35B-A3B：3B 激活、百万上下文",
+      "score": 8,
+      "tags": [
+        "LLM",
+        "Qwen",
+        "local inference",
+        "model release",
+        "benchmarks"
+      ],
+      "originalSite": "huggingface.co"
+    },
+    {
+      "id": "fd2b992c7bc4015c280135b5c7f4c3258343dfd5",
+      "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
+      "slug": "chrome-计划-2027-年停止信任-ecdsa-p-256-ca-密钥",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "Chrome 计划 2027 年停止信任 ECDSA P-256 CA 密钥",
+      "score": 8,
+      "tags": [
+        "Chrome",
+        "HTTPS/TLS",
+        "post-quantum cryptography",
+        "certificate authorities",
+        "web security"
+      ],
+      "originalSite": "blog.google"
+    },
+    {
+      "id": "7c8c1bd41ea544329684dfe43ce3a80a98092c6b",
+      "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
+      "slug": "tailscale-v1106-加入抗量子密钥交换",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "Tailscale v1.106 加入抗量子密钥交换",
+      "score": 8,
+      "tags": [
+        "post-quantum cryptography",
+        "Tailscale",
+        "WireGuard",
+        "VPN",
+        "key exchange"
+      ],
+      "originalSite": "tailscale.com"
+    },
+    {
+      "id": "2bc7c9da3efeff900a8d49742d37b43f0722f416",
+      "canonicalId": "81b772761ea6f931f7372378fd08ff6690bdcd8f",
+      "slug": "cloudflare-计划-2027-年全面转向后量子加密",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "Cloudflare 计划 2027 年全面转向后量子加密",
+      "score": 8,
+      "tags": [
+        "post-quantum cryptography",
+        "Cloudflare",
+        "internet security",
+        "cryptography",
+        "quantum computing"
+      ],
+      "originalSite": "blog.cloudflare.com"
+    },
+    {
+      "id": "85183c9f9d6b6752ea9a87b5ded5f8b8731b53c8",
+      "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
+      "slug": "minimax-m4-技术报告274-万亿参数百万-token-上下文",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "MiniMax-M4 技术报告：2.74 万亿参数、百万 token 上下文",
+      "score": 7,
+      "tags": [
+        "open-weight models",
+        "multimodal AI",
+        "mixture-of-experts",
+        "AI hardware efficiency",
+        "Huawei chips"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "8cc4270dc28fc29c969d29f1c19b194a353ff176",
+      "canonicalId": "68bf163bbab6a3dcc29fafb492c885a609c90879",
+      "slug": "748b-deepseek-v41-flash-通过内存卸载跑在单张-rtx-4090-上",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "748B DeepSeek-v4.1-Flash 通过内存卸载跑在单张 RTX 4090 上",
+      "score": 7,
+      "tags": [
+        "LLM inference",
+        "memory offloading",
+        "consumer GPU",
+        "DeepSeek",
+        "systems optimization"
+      ],
+      "originalSite": "axel-labs.com"
+    },
+    {
+      "id": "31e5ff2969d331725a7d756b1e090899029c5aa3",
+      "canonicalId": "6adc200fb4c45f2aa8acd48e61b0d14b3ddd37dc",
+      "slug": "硬件工程师用-llm-代理独建物理引擎管线缩至-15-步",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "硬件工程师用 LLM 代理独建物理引擎，管线缩至 15 步",
+      "score": 7,
+      "tags": [
+        "agentic coding",
+        "LLM pipelines",
+        "software architecture",
+        "AI-assisted development",
+        "engineering physics engine"
+      ],
+      "originalSite": "drawsolve.com"
+    },
+    {
+      "id": "334812d89cf1d017a5088349f95c7b0462c15777",
+      "canonicalId": "236ba297209e57f4cbd951c749809701f006f046",
+      "slug": "以太坊量子紧急硬分叉方案讨论",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "以太坊量子紧急硬分叉方案讨论",
+      "score": 7,
+      "tags": [
+        "ethereum",
+        "quantum-computing",
+        "blockchain-security",
+        "hard-fork",
+        "cryptography"
+      ],
+      "originalSite": "ethresear.ch"
+    },
+    {
+      "id": "22f48d4032bd652c763d56c75c116abad1b6eb79",
+      "canonicalId": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
+      "slug": "prelude-9bapache-20-全开放的欧洲模型",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "Prelude 9B：Apache 2.0 全开放的欧洲模型",
+      "score": 7,
+      "tags": [
+        "open-source LLM",
+        "model release",
+        "reproducibility",
+        "European AI",
+        "Apache 2.0"
+      ],
+      "originalSite": "openeurollm.eu"
+    },
+    {
+      "id": "50e5f5f9d6890c71d219f53ee38ca8ae93f683c2",
+      "canonicalId": "df2854059fc7b8314afd319c94817225f54a4098",
+      "slug": "semianalysis-称-trainium3-性价比优于-nvidia-gb300",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "SemiAnalysis 称 Trainium3 性价比优于 Nvidia GB300",
+      "score": 7,
+      "tags": [
+        "custom silicon",
+        "AI accelerators",
+        "AWS Trainium",
+        "semiconductors",
+        "hardware benchmarking"
+      ],
+      "originalSite": "newsletter.semianalysis.com"
+    },
+    {
+      "id": "44e4dac68023adfb13640e26178cccd2685c615b",
+      "canonicalId": "d0f526d5d39a0be9a810ae76e96ed497ccc9adcd",
+      "slug": "vllm-上的-qwen4-35b-a3bday-0-支持与取舍",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "vLLM 上的 Qwen4-35B-A3B：Day-0 支持与取舍",
+      "score": 8,
+      "tags": [
+        "vLLM",
+        "Qwen4",
+        "LLM inference",
+        "MoE",
+        "batch invariance"
+      ],
+      "originalSite": "vllm.ai"
+    },
+    {
+      "id": "516edc24ddf087cfe6738a3cdd7e777e46629782",
+      "canonicalId": "eb5b5609c67c371d38b6c045027d449599c0b8b5",
+      "slug": "ai-数学并非靠暴力枚举证明",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "AI 数学并非靠暴力枚举证明",
+      "score": 7,
+      "tags": [
+        "AI mathematics",
+        "Lean formalization",
+        "LLM reasoning",
+        "proof search",
+        "AI research evidence"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "b57b49f9e764e065b81455f2f7e2ba16ffb29f55",
+      "canonicalId": "23a16f175a5283e068e158cb35ab1716e31d8da5",
+      "slug": "两家加密公司向特朗普媒体提供-45-亿美元贷款助其偿还债务",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "两家加密公司向特朗普媒体提供 4.5 亿美元贷款，助其偿还债务",
+      "score": 8,
+      "tags": [
+        "Trump Media",
+        "Coinbase",
+        "Blockchain.com",
+        "crypto regulation",
+        "political donations"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "3c8a983fe4cf8b7c0e0db6f51b2668c289d7f21e",
+      "canonicalId": "9ba80fca0b9d8902e633ee9c6f2f73865ef7b9b5",
+      "slug": "cftc-提议收紧预测市场激励与营销规则",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "CFTC 提议收紧预测市场激励与营销规则",
+      "score": 7,
+      "tags": [
+        "prediction markets",
+        "CFTC",
+        "financial regulation",
+        "retail traders",
+        "marketing incentives"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "dfe4b6456f4dcc175f76c81f809377068b32cfec",
+      "canonicalId": "ca410e3cd55675a28d281b6b1324b7f16687300e",
+      "slug": "特朗普签署法案放宽美国电力设施审批",
+      "date": "2026-12-04",
+      "lang": "zh",
+      "title": "特朗普签署法案放宽美国电力设施审批",
+      "score": 7,
+      "tags": [
+        "US energy policy",
+        "permitting reform",
+        "power infrastructure",
+        "data centers",
+        "environmental regulation"
+      ],
+      "originalSite": "whitehouse.gov"
+    },
+    {
+      "id": "bf9c48df50d5a2b18d434d807dfc6f6911a035b8",
+      "canonicalId": "e320273d07e810e569a02aab79845e3c1d9a3a37",
+      "slug": "analysis-weighs-how-far-open-weight-models-lag-closed-models",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Analysis Weighs How Far Open-Weight Models Lag Closed Models",
+      "score": 8,
+      "tags": [
+        "open-weight models",
+        "LLM benchmarks",
+        "AI model gap",
+        "model evaluation",
+        "open source AI"
+      ],
+      "originalSite": "sebastianraschka.com"
+    },
+    {
+      "id": "76ae9f51dad199ff4fde25a33bc5d3f84db3e33d",
+      "canonicalId": "d7c31a933606cbdfee2e991b9224c2903ecc6df5",
+      "slug": "qwen4-35b-a3b-releases-open-multimodal-weights-under-apache-20",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Qwen4-35B-A3B releases open multimodal weights under Apache 2.0",
+      "score": 8,
+      "tags": [
+        "LLM",
+        "Qwen",
+        "local inference",
+        "model release",
+        "benchmarks"
+      ],
+      "originalSite": "huggingface.co"
+    },
+    {
+      "id": "0106e55fc73f1d6ca5444d8584e3c4d96452431f",
+      "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
+      "slug": "chrome-to-stop-trusting-ecdsa-p-256-ca-keys-in-2027",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Chrome to stop trusting ECDSA P-256 CA keys in 2027",
+      "score": 8,
+      "tags": [
+        "Chrome",
+        "HTTPS/TLS",
+        "post-quantum cryptography",
+        "certificate authorities",
+        "web security"
+      ],
+      "originalSite": "blog.google"
+    },
+    {
+      "id": "ff932f69e01842453455fdf740f38859ec70c0fa",
+      "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
+      "slug": "tailscale-v1106-adds-post-quantum-key-exchange",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Tailscale v1.106 adds post-quantum key exchange",
+      "score": 8,
+      "tags": [
+        "post-quantum cryptography",
+        "Tailscale",
+        "WireGuard",
+        "VPN",
+        "key exchange"
+      ],
+      "originalSite": "tailscale.com"
+    },
+    {
+      "id": "edfa81cb8865dfa27f1eeca466cbd85d62e1b106",
+      "canonicalId": "81b772761ea6f931f7372378fd08ff6690bdcd8f",
+      "slug": "cloudflare-plans-full-post-quantum-migration-by-2027",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Cloudflare plans full post-quantum migration by 2027",
+      "score": 8,
+      "tags": [
+        "post-quantum cryptography",
+        "Cloudflare",
+        "internet security",
+        "cryptography",
+        "quantum computing"
+      ],
+      "originalSite": "blog.cloudflare.com"
+    },
+    {
+      "id": "f412bb479492a7baa38626598148f0752a85be2a",
+      "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
+      "slug": "minimax-m4-274t-parameter-multimodal-moe-with-1m-context",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "MiniMax-M4: 2.74T-parameter multimodal MoE with 1M context",
+      "score": 7,
+      "tags": [
+        "open-weight models",
+        "multimodal AI",
+        "mixture-of-experts",
+        "AI hardware efficiency",
+        "Huawei chips"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "424d4e8f52fb793a83750da6e3fa949f906af7e2",
+      "canonicalId": "68bf163bbab6a3dcc29fafb492c885a609c90879",
+      "slug": "748b-deepseek-v41-flash-served-on-a-single-rtx-4090-via-ram-offloading",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "748B DeepSeek-v4.1-Flash served on a single RTX 4090 via RAM offloading",
+      "score": 7,
+      "tags": [
+        "LLM inference",
+        "memory offloading",
+        "consumer GPU",
+        "DeepSeek",
+        "systems optimization"
+      ],
+      "originalSite": "axel-labs.com"
+    },
+    {
+      "id": "6ecb199b7a8ee8b08198a2fb6dee7fda5afbb1a1",
+      "canonicalId": "6adc200fb4c45f2aa8acd48e61b0d14b3ddd37dc",
+      "slug": "engineer-rebuilt-physics-engine-solo-with-llm-agents-cutting-pipeline-from-89-to-15-steps",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Engineer rebuilt physics engine solo with LLM agents, cutting pipeline from 89 to 15 steps",
+      "score": 7,
+      "tags": [
+        "agentic coding",
+        "LLM pipelines",
+        "software architecture",
+        "AI-assisted development",
+        "engineering physics engine"
+      ],
+      "originalSite": "drawsolve.com"
+    },
+    {
+      "id": "00ac82c655d418c3317eee445c64e7c4e16eb668",
+      "canonicalId": "236ba297209e57f4cbd951c749809701f006f046",
+      "slug": "proposal-examines-ethereum-hard-fork-to-save-funds-in-quantum-emergency",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Proposal examines Ethereum hard fork to save funds in quantum emergency",
+      "score": 7,
+      "tags": [
+        "ethereum",
+        "quantum-computing",
+        "blockchain-security",
+        "hard-fork",
+        "cryptography"
+      ],
+      "originalSite": "ethresear.ch"
+    },
+    {
+      "id": "52a70b730554af92ad85b769ed62d37cf5089034",
+      "canonicalId": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
+      "slug": "prelude-9b-fully-open-european-llm-under-apache-20",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Prelude 9B: fully open European LLM under Apache 2.0",
+      "score": 7,
+      "tags": [
+        "open-source LLM",
+        "model release",
+        "reproducibility",
+        "European AI",
+        "Apache 2.0"
+      ],
+      "originalSite": "openeurollm.eu"
+    },
+    {
+      "id": "bf2322fc89e87fa2f986819d5d30deeb141f8cc4",
+      "canonicalId": "df2854059fc7b8314afd319c94817225f54a4098",
+      "slug": "semianalysis-claims-trainium3-beats-gb300-on-performance-per-dollar",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "SemiAnalysis Claims Trainium3 Beats GB300 on Performance per Dollar",
+      "score": 7,
+      "tags": [
+        "custom silicon",
+        "AI accelerators",
+        "AWS Trainium",
+        "semiconductors",
+        "hardware benchmarking"
+      ],
+      "originalSite": "newsletter.semianalysis.com"
+    },
+    {
+      "id": "34fb06fa72057052dbdeb665d7fb472ea248cfd3",
+      "canonicalId": "d0f526d5d39a0be9a810ae76e96ed497ccc9adcd",
+      "slug": "qwen4-35b-a3b-on-vllm-day-0-memory-and-overhead-engineering",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Qwen4-35B-A3B on vLLM: Day-0 Memory and Overhead Engineering",
+      "score": 8,
+      "tags": [
+        "vLLM",
+        "Qwen4",
+        "LLM inference",
+        "MoE",
+        "batch invariance"
+      ],
+      "originalSite": "vllm.ai"
+    },
+    {
+      "id": "bb3b7943975a768cffcddb5ec7a7d345831b1ae3",
+      "canonicalId": "eb5b5609c67c371d38b6c045027d449599c0b8b5",
+      "slug": "ai-mathematics-is-reasoning-not-brute-force-search",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "AI Mathematics Is Reasoning, Not Brute-Force Search",
+      "score": 7,
+      "tags": [
+        "AI mathematics",
+        "Lean formalization",
+        "LLM reasoning",
+        "proof search",
+        "AI research evidence"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "d35be12eea5d9e50854a540a7fa333ac8810133a",
+      "canonicalId": "23a16f175a5283e068e158cb35ab1716e31d8da5",
+      "slug": "coinbase-and-blockchaincom-lend-trump-media-450-million-for-debt-repayment",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Coinbase and Blockchain.com lend Trump Media $450 million for debt repayment",
+      "score": 8,
+      "tags": [
+        "Trump Media",
+        "Coinbase",
+        "Blockchain.com",
+        "crypto regulation",
+        "political donations"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "c8ec5ffd5d38402b0b5215c4e065ca98384da9f8",
+      "canonicalId": "9ba80fca0b9d8902e633ee9c6f2f73865ef7b9b5",
+      "slug": "cftc-proposes-rules-on-prediction-market-incentives-and-marketing",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "CFTC Proposes Rules on Prediction-Market Incentives and Marketing",
+      "score": 7,
+      "tags": [
+        "prediction markets",
+        "CFTC",
+        "financial regulation",
+        "retail traders",
+        "marketing incentives"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "5fa0e0f31d7dfb8e73b73c2b8e01cf48eeb13f2d",
+      "canonicalId": "ca410e3cd55675a28d281b6b1324b7f16687300e",
+      "slug": "trump-signs-law-easing-permits-for-power-infrastructure",
+      "date": "2026-12-04",
+      "lang": "en",
+      "title": "Trump signs law easing permits for power infrastructure",
+      "score": 7,
+      "tags": [
+        "US energy policy",
+        "permitting reform",
+        "power infrastructure",
+        "data centers",
+        "environmental regulation"
+      ],
+      "originalSite": "whitehouse.gov"
+    },
+    {
       "id": "114ec89f5091f394bff6ba1ee271f8f33a038252",
       "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
       "slug": "tailscale-v1106-引入后量子密钥交换",
@@ -479,7 +1429,7 @@
     {
       "id": "6f06bce2eb9a5070ec2900621ead723978ed6139",
       "canonicalId": "9ba80fca0b9d8902e633ee9c6f2f73865ef7b9b5",
-      "slug": "cftc-proposes-rules-on-prediction-market-incentives-and-marketing",
+      "slug": "cftc-proposes-rules-on-prediction-market-incentives-and-marketing-6f06bce2",
       "date": "2026-12-03",
       "lang": "en",
       "title": "CFTC proposes rules on prediction-market incentives and marketing",
@@ -4479,788 +5429,6 @@
         "rental market"
       ],
       "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "9936214f3a4085358e3d23b01b61ee581c5a7790",
-      "canonicalId": "4ba1303d2ee21d77bd190f7afe21aa7ea2259664",
-      "slug": "postgresql-19-发布新增-wait-for-lsn-实现从库读己之写",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "PostgreSQL 19 发布，新增 WAIT FOR LSN 实现从库读己之写",
-      "score": 9,
-      "tags": [
-        "PostgreSQL",
-        "databases",
-        "open source",
-        "release",
-        "WAIT FOR LSN"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "37ce5e8ce4ffba5b4be98d526271890c10631bd9",
-      "canonicalId": "f0d0f469e0bfee91cfaeea08eb03e00e33b59b48",
-      "slug": "anthropic-登陆纳斯达克首日收盘较开盘价跌约-13",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "Anthropic 登陆纳斯达克，首日收盘较开盘价跌约 13%",
-      "score": 8,
-      "tags": [
-        "Anthropic",
-        "Nasdaq listing",
-        "AI industry",
-        "public markets",
-        "technology valuations"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "1d1e03300ea9e3d1b2f7ca3952bf3c690f1b1ddc",
-      "canonicalId": "3580245413f2f58af5cb88ad65c15dd738915714",
-      "slug": "英国政府被迫承认曾向苹果发出秘密加密令",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "英国政府被迫承认曾向苹果发出秘密加密令",
-      "score": 8,
-      "tags": [
-        "encryption",
-        "privacy",
-        "Apple",
-        "UK government",
-        "surveillance"
-      ],
-      "originalSite": "macanorak.com"
-    },
-    {
-      "id": "dc647326d3198f55a2eccdc4131263747b15a324",
-      "canonicalId": "d4f4cd770ab01bf6e8a7461da90ce492db83e9f4",
-      "slug": "php-混合大小写-https-静默关闭-tls修复已发布",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "PHP 混合大小写 HTTPS 静默关闭 TLS，修复已发布",
-      "score": 8,
-      "tags": [
-        "PHP",
-        "TLS",
-        "security vulnerability",
-        "CVE",
-        "web security"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "65e631b331aea043ab99b625e21925ad46fd40fd",
-      "canonicalId": "122be7cf5dd943624859eb922e7e62a45c813402",
-      "slug": "anthropic-称-claude-参与解决两个黑洞物理开放问题",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "Anthropic 称 Claude 参与解决两个黑洞物理开放问题",
-      "score": 7,
-      "tags": [
-        "AI for science",
-        "black hole physics",
-        "large language models",
-        "Anthropic",
-        "research validation"
-      ],
-      "originalSite": "anthropic.com"
-    },
-    {
-      "id": "b4fdc521408a19b38f3d2f29c9b9f073f9eb783a",
-      "canonicalId": "21575d48062cf7968a0874dbba33dede06d118fb",
-      "slug": "openjdk-pr-32781-关联-java-rce-报告披露过程引争议",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "OpenJDK PR 32781 关联 Java RCE 报告，披露过程引争议",
-      "score": 7,
-      "tags": [
-        "Java security",
-        "OpenJDK",
-        "RCE vulnerability",
-        "vulnerability disclosure",
-        "LLM-assisted security research"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "c7000088166917d72367ed36cbb31589120bf045",
-      "canonicalId": "c7d3ecb006439a135768f56529a5adc2ad0eb57f",
-      "slug": "openai-称其模型参与-jalapeño-芯片设计amd-gpu-ip-的-ppa-最高提升-14",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "OpenAI 称其模型参与 Jalapeño 芯片设计，AMD GPU IP 的 PPA 最高提升 14%",
-      "score": 7,
-      "tags": [
-        "AI for chip design",
-        "EDA",
-        "OpenAI",
-        "AMD",
-        "hardware"
-      ],
-      "originalSite": "openai.com"
-    },
-    {
-      "id": "187f0fd3c4bac6a1e2427119d7fff5e54476c1d2",
-      "canonicalId": "906e14507c7f8c8cf2f134915e06c3bf432c19ae",
-      "slug": "gemini-在-mac-上新增电脑操作可后台运行并暂停",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "Gemini 在 Mac 上新增电脑操作，可后台运行并暂停",
-      "score": 7,
-      "tags": [
-        "AI agents",
-        "Google Gemini",
-        "macOS",
-        "desktop automation",
-        "human-in-the-loop"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "4c2aeef6b32b7014b4f491018fae610016040a51",
-      "canonicalId": "e35788a009b53e8052ba3122f3b0c882ddb2b88e",
-      "slug": "anthropic-纳斯达克上市首日开盘涨-34市值约-15-万亿美元",
-      "date": "2026-11-20",
-      "lang": "zh",
-      "title": "Anthropic 纳斯达克上市首日开盘涨 34%，市值约 1.5 万亿美元",
-      "score": 8,
-      "tags": [
-        "IPO",
-        "Anthropic",
-        "AI",
-        "Nasdaq",
-        "private placement"
-      ],
-      "originalSite": "cls.cn"
-    },
-    {
-      "id": "b02357ac482e8f48f79acb091294a9a7377403db",
-      "canonicalId": "4ba1303d2ee21d77bd190f7afe21aa7ea2259664",
-      "slug": "postgresql-19-released-with-wait-for-lsn-for-standby-reads",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "PostgreSQL 19 released with WAIT FOR LSN for standby reads",
-      "score": 9,
-      "tags": [
-        "PostgreSQL",
-        "databases",
-        "open source",
-        "release",
-        "WAIT FOR LSN"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "6a7d94976459b0421081913d747ba9f3de45f106",
-      "canonicalId": "f0d0f469e0bfee91cfaeea08eb03e00e33b59b48",
-      "slug": "anthropic-debuts-on-nasdaq-in-a-test-of-ai-valuations",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "Anthropic debuts on Nasdaq in a test of AI valuations",
-      "score": 8,
-      "tags": [
-        "Anthropic",
-        "Nasdaq listing",
-        "AI industry",
-        "public markets",
-        "technology valuations"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "cd180e4901a8f1918d2b8695c7d8da6407f1fc44",
-      "canonicalId": "3580245413f2f58af5cb88ad65c15dd738915714",
-      "slug": "uk-government-forced-to-admit-secret-apple-encryption-order",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "UK government forced to admit secret Apple encryption order",
-      "score": 8,
-      "tags": [
-        "encryption",
-        "privacy",
-        "Apple",
-        "UK government",
-        "surveillance"
-      ],
-      "originalSite": "macanorak.com"
-    },
-    {
-      "id": "727a86ef18d70817a0738e6c812f96f7910f2088",
-      "canonicalId": "d4f4cd770ab01bf6e8a7461da90ce492db83e9f4",
-      "slug": "reported-php-flaw-disables-tls-for-mixed-case-https-schemes",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "Reported PHP Flaw Disables TLS for Mixed-Case HTTPS Schemes",
-      "score": 8,
-      "tags": [
-        "PHP",
-        "TLS",
-        "security vulnerability",
-        "CVE",
-        "web security"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "a0eecf6bdfe2f7ce28062648a793ea783ec40e68",
-      "canonicalId": "122be7cf5dd943624859eb922e7e62a45c813402",
-      "slug": "anthropic-reports-claude-contributions-to-two-black-hole-physics-problems",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "Anthropic reports Claude contributions to two black-hole physics problems",
-      "score": 7,
-      "tags": [
-        "AI for science",
-        "black hole physics",
-        "large language models",
-        "Anthropic",
-        "research validation"
-      ],
-      "originalSite": "anthropic.com"
-    },
-    {
-      "id": "58d20faaf24cfc76befcc1b99f6f79954c6ee60d",
-      "canonicalId": "21575d48062cf7968a0874dbba33dede06d118fb",
-      "slug": "openjdk-pull-request-tied-to-reported-java-rce-stirs-disclosure-debate",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "OpenJDK pull request tied to reported Java RCE stirs disclosure debate",
-      "score": 7,
-      "tags": [
-        "Java security",
-        "OpenJDK",
-        "RCE vulnerability",
-        "vulnerability disclosure",
-        "LLM-assisted security research"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "6a90cb3786f1a3a90fc7be604828abea392b07f8",
-      "canonicalId": "c7d3ecb006439a135768f56529a5adc2ad0eb57f",
-      "slug": "openai-reports-ai-chip-design-gains-up-to-14-amd-gpu-ppa",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "OpenAI reports AI chip-design gains, up to 14% AMD GPU PPA",
-      "score": 7,
-      "tags": [
-        "AI for chip design",
-        "EDA",
-        "OpenAI",
-        "AMD",
-        "hardware"
-      ],
-      "originalSite": "openai.com"
-    },
-    {
-      "id": "f83aea8804317747c485fc09799c5c773811c2d9",
-      "canonicalId": "906e14507c7f8c8cf2f134915e06c3bf432c19ae",
-      "slug": "gemini-adds-mac-desktop-control-for-us-paid-subscribers",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "Gemini adds Mac desktop control for US paid subscribers",
-      "score": 7,
-      "tags": [
-        "AI agents",
-        "Google Gemini",
-        "macOS",
-        "desktop automation",
-        "human-in-the-loop"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "078a3c7ab717e1785a39b052a03a86228239643d",
-      "canonicalId": "e35788a009b53e8052ba3122f3b0c882ddb2b88e",
-      "slug": "anthropic-reportedly-opens-34-above-ipo-price-in-nasdaq-debut",
-      "date": "2026-11-20",
-      "lang": "en",
-      "title": "Anthropic reportedly opens 34% above IPO price in Nasdaq debut",
-      "score": 8,
-      "tags": [
-        "IPO",
-        "Anthropic",
-        "AI",
-        "Nasdaq",
-        "private placement"
-      ],
-      "originalSite": "cls.cn"
-    },
-    {
-      "id": "f5236af069f4ac379e28dd05d53d0d1b95e328ab",
-      "canonicalId": "b2c084a41275137173e812609f66e708e4fc8ea8",
-      "slug": "谷歌发布-gemini-4-neon主打软件工程与科研工作流",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "谷歌发布 Gemini 4 Neon，主打软件工程与科研工作流",
-      "score": 8,
-      "tags": [
-        "Gemini 4",
-        "LLM releases",
-        "Google AI",
-        "model benchmarking",
-        "AI industry"
-      ],
-      "originalSite": "blog.google"
-    },
-    {
-      "id": "3a9af40c154cb94f988bf5b528dcc1c5cb2406c9",
-      "canonicalId": "ff0c2dfa0648642ca1968842bb7f10fba7afac77",
-      "slug": "nginx-http2-被报未认证远程代码执行漏洞",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "Nginx HTTP/2 被报未认证远程代码执行漏洞",
-      "score": 8,
-      "tags": [
-        "nginx",
-        "http2",
-        "remote code execution",
-        "security vulnerability",
-        "CVE"
-      ],
-      "originalSite": "wiz.io"
-    },
-    {
-      "id": "c4e9bfb8e4d94d847c3dbd5b2ee51c253d35bad7",
-      "canonicalId": "8961a54690dd3bb713ce4f791ff3d9f5f6fcef93",
-      "slug": "xint-公开-nginx-漏洞链称可取得主机-root",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "Xint 公开 nginx 漏洞链，称可取得主机 root",
-      "score": 8,
-      "tags": [
-        "nginx",
-        "vulnerability disclosure",
-        "remote code execution",
-        "HTTP/2",
-        "patching"
-      ],
-      "originalSite": "nginx2root.com"
-    },
-    {
-      "id": "dd8f0eace15a9b41e95a63ea583d2d24300b21a2",
-      "canonicalId": "5dbbce44001a69bf9259130b9dd3a13c5b5899f4",
-      "slug": "微软发布七款新-ai-模型强调可扩展性价比",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "微软发布七款新 AI 模型，强调可扩展性价比",
-      "score": 7,
-      "tags": [
-        "Microsoft",
-        "AI models",
-        "MAI Code 2",
-        "LLM pricing",
-        "model competition"
-      ],
-      "originalSite": "microsoft.ai"
-    },
-    {
-      "id": "9c66867da0cc1c7592d03367d45574e9cd685721",
-      "canonicalId": "4b9feb41ff3655d4b0d86f5fba0bc6fed54b2e37",
-      "slug": "show-hn拆解旅行者-1-号细至单颗内存芯片",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "Show HN：拆解旅行者 1 号，细至单颗内存芯片",
-      "score": 7,
-      "tags": [
-        "Voyager",
-        "interactive-visualization",
-        "computer-hardware",
-        "space-technology",
-        "technical-education"
-      ],
-      "originalSite": "rshekhar.com"
-    },
-    {
-      "id": "9de13df90144908028742140494c1c1f77f03004",
-      "canonicalId": "04ea7dca74f4d708b5505bcb9d3e174dd931a5b2",
-      "slug": "quad9-退出法国dns-解析器不是反盗版执法点",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "Quad9 退出法国：DNS 解析器不是反盗版执法点",
-      "score": 7,
-      "tags": [
-        "DNS",
-        "internet governance",
-        "privacy",
-        "copyright enforcement",
-        "Quad9"
-      ],
-      "originalSite": "techstackups.com"
-    },
-    {
-      "id": "cc7019a85ea8bf10c6a8b71f2383a6ac481ab718",
-      "canonicalId": "abe03c170f0b92ca170ea0d248104d2e6bc83bbe",
-      "slug": "google-deepmind-宣布-genie-4-可用适用范围仍不明确",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "Google DeepMind 宣布 Genie 4 可用，适用范围仍不明确",
-      "score": 7,
-      "tags": [
-        "Google DeepMind",
-        "world models",
-        "generative AI",
-        "product release",
-        "AI pricing"
-      ],
-      "originalSite": "blog.google"
-    },
-    {
-      "id": "72b0d39da762ceec2ba4cabc44ecc1541da5f871",
-      "canonicalId": "99a5066253ce99fbe5b9cc4cc8bdb7e2714f6594",
-      "slug": "微信小微测试日活达-3000-万接入聊天等场景",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "微信小微测试日活达 3000 万，接入聊天等场景",
-      "score": 7,
-      "tags": [
-        "WeChat",
-        "AI assistant",
-        "Tencent",
-        "WeLM",
-        "on-device inference"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "507304c164a620fa1d257506b958b4e5122636bd",
-      "canonicalId": "a6fe09f047b944f8bda52aaaa14aa18e05aa53c1",
-      "slug": "美政府据报考虑要求企业披露中国-ai-使用",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "美政府据报考虑要求企业披露中国 AI 使用",
-      "score": 7,
-      "tags": [
-        "AI policy",
-        "China AI",
-        "open-weight models",
-        "AI regulation",
-        "corporate disclosure"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "b63b8909370d24c4aeada45198c295197e787e6d",
-      "canonicalId": "3a261481b7465902a7fb18d4bfe5654533d512a3",
-      "slug": "美联储会议纪要几乎所有官员认为需进一步加息并警示-ai-相关风险",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "美联储会议纪要：几乎所有官员认为需进一步加息，并警示 AI 相关风险",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "monetary policy",
-        "inflation",
-        "interest rates",
-        "AI financial risk"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "db7b21d1f075d950e98231731bc6a51c16ed91cd",
-      "canonicalId": "b6b70931238e808df55917c5c4bad1ecf54447ca",
-      "slug": "美联储理事沃勒12-月或需加息-05-个百分点以震动市场",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "美联储理事沃勒：12 月或需加息 0.5 个百分点以“震动”市场",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "monetary policy",
-        "interest rates",
-        "inflation",
-        "Christopher Waller"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "d10b9d5b9ee1dbc239c65d5b3dd76185ea3bf3d8",
-      "canonicalId": "77154ded1f31ea0a209b58e41b82e6a208f4ef7a",
-      "slug": "特朗普习近平与普京本周齐聚深圳-apec-峰会",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "特朗普、习近平与普京本周齐聚深圳 APEC 峰会",
-      "score": 7,
-      "tags": [
-        "US-China relations",
-        "APEC summit",
-        "trade policy",
-        "geopolitics",
-        "AI technology restrictions"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "63b78032001826de8ae4f282fbd69b01724f9fe9",
-      "canonicalId": "e7cd49be8bcf050b3a08307b577790fe14ba6202",
-      "slug": "腾讯三季度营收增-8ai-资本开支飙升自由现金流转负",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "腾讯三季度营收增 8%，AI 资本开支飙升、自由现金流转负",
-      "score": 7,
-      "tags": [
-        "腾讯",
-        "财报",
-        "AI资本开支",
-        "自由现金流",
-        "大模型Token用量"
-      ],
-      "originalSite": "api3.cls.cn"
-    },
-    {
-      "id": "c647e743f5df4d19e6732180b9d19243e0e31ba6",
-      "canonicalId": "07b881537f4afef07ae1d91532505bba10cf2cf9",
-      "slug": "中韩宣布自贸协定服务与投资后续谈判实质性结束",
-      "date": "2026-11-19",
-      "lang": "zh",
-      "title": "中韩宣布自贸协定服务与投资后续谈判实质性结束",
-      "score": 7,
-      "tags": [
-        "China-South Korea FTA",
-        "services trade",
-        "investment liberalization",
-        "audiovisual and gaming",
-        "trade policy"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "552504e3aa3eea26ac05c04efe785a476f28ad0b",
-      "canonicalId": "b2c084a41275137173e812609f66e708e4fc8ea8",
-      "slug": "google-releases-gemini-4-neon-for-coding-and-research",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Google Releases Gemini 4 Neon for Coding and Research",
-      "score": 8,
-      "tags": [
-        "Gemini 4",
-        "LLM releases",
-        "Google AI",
-        "model benchmarking",
-        "AI industry"
-      ],
-      "originalSite": "blog.google"
-    },
-    {
-      "id": "636567c9bd29f45ca0e193735e2de07ef1b4005e",
-      "canonicalId": "ff0c2dfa0648642ca1968842bb7f10fba7afac77",
-      "slug": "wiz-reports-unauthenticated-rce-in-nginx-http2",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Wiz reports unauthenticated RCE in Nginx HTTP/2",
-      "score": 8,
-      "tags": [
-        "nginx",
-        "http2",
-        "remote code execution",
-        "security vulnerability",
-        "CVE"
-      ],
-      "originalSite": "wiz.io"
-    },
-    {
-      "id": "e45566f8e547b3babe9125525862dfbc087cb9bd",
-      "canonicalId": "8961a54690dd3bb713ce4f791ff3d9f5f6fcef93",
-      "slug": "xint-discloses-nginx2root-chain-from-nginx-to-host-root",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Xint discloses NGINX2Root chain from nginx to host root",
-      "score": 8,
-      "tags": [
-        "nginx",
-        "vulnerability disclosure",
-        "remote code execution",
-        "HTTP/2",
-        "patching"
-      ],
-      "originalSite": "nginx2root.com"
-    },
-    {
-      "id": "680e636e4971f38c35e8f8160bff88135c2d5736",
-      "canonicalId": "5dbbce44001a69bf9259130b9dd3a13c5b5899f4",
-      "slug": "microsoft-announces-seven-ai-models-at-ignite-2026",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Microsoft announces seven AI models at Ignite 2026",
-      "score": 7,
-      "tags": [
-        "Microsoft",
-        "AI models",
-        "MAI Code 2",
-        "LLM pricing",
-        "model competition"
-      ],
-      "originalSite": "microsoft.ai"
-    },
-    {
-      "id": "728e456761a9a1cc78e29370d6aa26f2c6bb803a",
-      "canonicalId": "4b9feb41ff3655d4b0d86f5fba0bc6fed54b2e37",
-      "slug": "show-hn-voyager-1-tour-goes-down-to-individual-memory-chips",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Show HN: Voyager 1 tour goes down to individual memory chips",
-      "score": 7,
-      "tags": [
-        "Voyager",
-        "interactive-visualization",
-        "computer-hardware",
-        "space-technology",
-        "technical-education"
-      ],
-      "originalSite": "rshekhar.com"
-    },
-    {
-      "id": "fa0766e99071aa3a39350bb6a63f29d71206fe3e",
-      "canonicalId": "04ea7dca74f4d708b5505bcb9d3e174dd931a5b2",
-      "slug": "quad9x27s-france-exit-and-the-argument-against-dns-piracy-blocking",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Quad9&\\#x27;s France exit and the argument against DNS piracy blocking",
-      "score": 7,
-      "tags": [
-        "DNS",
-        "internet governance",
-        "privacy",
-        "copyright enforcement",
-        "Quad9"
-      ],
-      "originalSite": "techstackups.com"
-    },
-    {
-      "id": "965d833fa1c7b317a3a47dac6aabbe9cc2ae4a15",
-      "canonicalId": "abe03c170f0b92ca170ea0d248104d2e6bc83bbe",
-      "slug": "google-deepmind-says-genie-4-is-available-to-eligible-ai-ultra-subscribers",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Google DeepMind says Genie 4 is available to eligible AI Ultra subscribers",
-      "score": 7,
-      "tags": [
-        "Google DeepMind",
-        "world models",
-        "generative AI",
-        "product release",
-        "AI pricing"
-      ],
-      "originalSite": "blog.google"
-    },
-    {
-      "id": "0d254573b6d0edf21a6ed42e667df25c9c2a8232",
-      "canonicalId": "99a5066253ce99fbe5b9cc4cc8bdb7e2714f6594",
-      "slug": "tencent-says-wechat-xiaowei-reaches-30m-daily-users-in-expanded-test",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Tencent says WeChat Xiaowei reaches 30M daily users in expanded test",
-      "score": 7,
-      "tags": [
-        "WeChat",
-        "AI assistant",
-        "Tencent",
-        "WeLM",
-        "on-device inference"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "5cffae39c10a4ca6d50566405a73bc1b6c22604f",
-      "canonicalId": "a6fe09f047b944f8bda52aaaa14aa18e05aa53c1",
-      "slug": "us-weighs-public-disclosure-of-chinese-ai-use-by-firms",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "US Weighs Public Disclosure of Chinese AI Use by Firms",
-      "score": 7,
-      "tags": [
-        "AI policy",
-        "China AI",
-        "open-weight models",
-        "AI regulation",
-        "corporate disclosure"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "10c0d5df9a1e61d23efb3e8ea0e9ff7cd745727b",
-      "canonicalId": "3a261481b7465902a7fb18d4bfe5654533d512a3",
-      "slug": "fed-minutes-show-officials-expect-more-rate-hikes-flag-ai-inflation-risk",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Fed minutes show officials expect more rate hikes, flag AI inflation risk",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "monetary policy",
-        "inflation",
-        "interest rates",
-        "AI financial risk"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "0f68935a09e9d4a1ca7720aa3a3f292a9edc66ca",
-      "canonicalId": "b6b70931238e808df55917c5c4bad1ecf54447ca",
-      "slug": "fed-governor-waller-says-a-half-point-rate-hike-may-be-needed-in-december",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Fed Governor Waller says a half-point rate hike may be needed in December",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "monetary policy",
-        "interest rates",
-        "inflation",
-        "Christopher Waller"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "b05ea6a934f1b1918de6af3e3d39429227546fc4",
-      "canonicalId": "77154ded1f31ea0a209b58e41b82e6a208f4ef7a",
-      "slug": "trump-xi-and-putin-to-gather-at-apec-summit-in-shenzhen-as-trade-truce-talks-resume",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "Trump, Xi and Putin to gather at APEC summit in Shenzhen as trade truce talks resume",
-      "score": 7,
-      "tags": [
-        "US-China relations",
-        "APEC summit",
-        "trade policy",
-        "geopolitics",
-        "AI technology restrictions"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "c4486cdf9f9c10f9eadb52ce5eae941c660a2a53",
-      "canonicalId": "e7cd49be8bcf050b3a08307b577790fe14ba6202",
-      "slug": "腾讯三季度资本开支升至814亿元自由现金流为负691亿元",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "腾讯三季度资本开支升至814亿元，自由现金流为负691亿元",
-      "score": 7,
-      "tags": [
-        "腾讯",
-        "财报",
-        "AI资本开支",
-        "自由现金流",
-        "大模型Token用量"
-      ],
-      "originalSite": "api3.cls.cn"
-    },
-    {
-      "id": "a38cc03a86c37932dde612f9a733c1ade7f65b10",
-      "canonicalId": "07b881537f4afef07ae1d91532505bba10cf2cf9",
-      "slug": "中国与韩国宣布自贸协定服务与投资后续谈判实质性结束",
-      "date": "2026-11-19",
-      "lang": "en",
-      "title": "中国与韩国宣布自贸协定服务与投资后续谈判实质性结束",
-      "score": 7,
-      "tags": [
-        "China-South Korea FTA",
-        "services trade",
-        "investment liberalization",
-        "audiovisual and gaming",
-        "trade policy"
-      ],
-      "originalSite": "x.com"
     }
   ]
 }

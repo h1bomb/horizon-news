@@ -1,0 +1,31 @@
+{
+  "id": "516edc24ddf087cfe6738a3cdd7e777e46629782",
+  "canonicalId": "eb5b5609c67c371d38b6c045027d449599c0b8b5",
+  "slug": "ai-数学并非靠暴力枚举证明",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "lang": "zh",
+  "title": "AI 数学并非靠暴力枚举证明",
+  "summary": "rss · Sean Goedecke · 12月4日 00:00\n\n**「背景」** 有一种流行解释认为，AI 在数学上的突破靠的是暴力搜索：生成海量候选证明，再用 Lean 等工具逐个验证，最后碰巧撞对一个。作者想检验的正是这个说法，因为若它成立，AI 证明数学定理就谈不上创造性。\n\n**「方案」** 作者指出，公开证据虽受限于实验室的闭门流程，但总体支持另一种路径：模型先用自然语言推理出证明，之后才用 Lean 形式化验证。OpenAI 的八月成果是先写成手稿再形式化，十月成果则称 ETH 反证于 10 月 16 日以自然语言发现、17 日形式化；Kevin Buzzard 转述 OpenAI 称五月 Unit Distance 反证并非由 Lean 形式化，其同事 Akhil Mathew 也是先用 Sol 得到反例、再用 Fable 做形式化；Anthropic 关于黎曼假设下界的工作同样先以非形式化方式完成，公布的子代理记录里只有大量自然语言推理，没有 Lean 代码。作者承认 DeepMind 的 AlphaProof 和 Harmonic 的 Aristotle 确实尝试形式搜索或混合路线，但这并非主流，也不是头条成果的来源。他还补充，LLM 目前尚未提出全新数学思想，可能是在组合已有思想，但方式更像人类数学家而非暴力求解器；把这也叫“暴力”无助于解释 AI 为何突然能做数学，而人们偏爱暴力论，部分是为了维持“AI 不可能有创造性洞察”的既有信念。\n\n**「启示」** 作者的核心结论是，头条 AI 数学成果主要来自类人的自然语言推理，Lean 更多承担事后验证而非发现引擎。即便证据多为间接且实验室过程不透明，把它简单归为暴力枚举仍会误判 AI 数学能力的性质。\n\n**标签**: `#AI mathematics`, `#Lean formalization`, `#LLM reasoning`, `#proof search`, `#AI research evidence`",
+  "score": 7,
+  "tags": [
+    "AI mathematics",
+    "Lean formalization",
+    "LLM reasoning",
+    "proof search",
+    "AI research evidence"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+  "originalSite": "seangoedecke.com",
+  "context": "有一种流行解释认为，AI 在数学上的突破靠的是暴力搜索：生成海量候选证明，再用 Lean 等工具逐个验证，最后碰巧撞对一个。作者想检验的正是这个说法，因为若它成立，AI 证明数学定理就谈不上创造性。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

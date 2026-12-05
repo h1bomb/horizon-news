@@ -1,0 +1,41 @@
+{
+  "id": "424d4e8f52fb793a83750da6e3fa949f906af7e2",
+  "canonicalId": "68bf163bbab6a3dcc29fafb492c885a609c90879",
+  "slug": "748b-deepseek-v41-flash-served-on-a-single-rtx-4090-via-ram-offloading",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T20:30:00Z",
+  "lang": "en",
+  "title": "748B DeepSeek-v4.1-Flash served on a single RTX 4090 via RAM offloading",
+  "summary": "Axel Labs published a research post describing an unmodified 748B-parameter DeepSeek-v4.1-Flash model running on a single consumer RTX 4090 by offloading the bulk of the weights to system RAM, a result discussed on Hacker News. The claim comes from the authors&\\#x27; own write-up; the supplied material contains no independent benchmark, tokens-per-second figure, latency measurement, or stated RAM capacity, so the throughput actually achieved by the offload is unestablished. The approach is aimed at practitioners who already have large-memory CPU servers, since the GPU holds only a small fraction of a 748B model.",
+  "score": 7,
+  "tags": [
+    "LLM inference",
+    "memory offloading",
+    "consumer GPU",
+    "DeepSeek",
+    "systems optimization"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "bobbitybobob",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751970"
+    }
+  ],
+  "originalUrl": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+  "originalSite": "axel-labs.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "title": "Running 748B DeepSeek-v4.1-Flash on a Single RTX 4090",
+      "url": "https://explore.n1n.ai/blog/running-deepseek-v4-flash-on-rtx-4090-2026-12-04"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

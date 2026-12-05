@@ -1,0 +1,32 @@
+{
+  "id": "57c798b8d76179e80138519363fe291cfb8b0b87",
+  "canonicalId": "13935a87102cd7639baa08e02b6608e84caf298c",
+  "slug": "weavon-rust-pandoc-replacement-claims-9993-compatibility-faster-pdfs",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T16:03:00Z",
+  "lang": "en",
+  "title": "Weavon: Rust Pandoc replacement claims 99.93% compatibility, faster PDFs",
+  "summary": "Weavon v0.2.0 is a Rust-based drop-in replacement for Pandoc 3.13 that its author says matches 99.93% of Pandoc&\\#x27;s baseline tests—65,891 of 65,937, with the remaining 46 intentionally different. The author reports a 9.3 MB stripped macOS ARM64 binary, support for all 52 Pandoc input formats and 77 output formats \\(including Lua 5.4.8, LPeg, citeproc, and 194 syntax-highlighting languages\\), and 15.3x–49.7x faster runs with 5.6x–19.2x lower peak memory on 1 MB Apple Silicon benchmarks. V0.2.0 adds a pure-Rust PDF engine with Unicode font subsetting, TeX math, SVG, and PDF/A and PDF/UA tagging, so PDF output does not require TeX Live, plus lossless DOCX/PPTX round-trips, sandboxed WebAssembly filters, LSP and MCP servers, live preview, a git diff driver, and Python and Node bindings. These results and feature claims are author-reported and have not been independently verified.",
+  "score": 8,
+  "tags": [
+    "pandoc",
+    "rust",
+    "document-conversion",
+    "pdf-generation",
+    "open-source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "deyvium",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50762625"
+    }
+  ],
+  "originalUrl": "https://github.com/weavon/weavon",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

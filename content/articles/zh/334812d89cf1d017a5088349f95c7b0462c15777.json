@@ -1,0 +1,45 @@
+{
+  "id": "334812d89cf1d017a5088349f95c7b0462c15777",
+  "canonicalId": "236ba297209e57f4cbd951c749809701f006f046",
+  "slug": "以太坊量子紧急硬分叉方案讨论",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T20:15:00Z",
+  "lang": "zh",
+  "title": "以太坊量子紧急硬分叉方案讨论",
+  "summary": "ethresear.ch 上的一份提案讨论以太坊在遭遇量子计算紧急情况时，如何通过硬分叉保住多数用户资金；该场景目前仍是假设，并非已经上线的能力。提案中的思路之一是在明确发生大规模盗取后回滚区块，而 Hacker News 讨论质疑追溯回滚在现实中是否可行，并指出依赖以太坊的其他加密资产也会被一并回滚、可能引发法律争议。评论还追问：交易后公钥会公开，一旦量子攻击能从公钥推导私钥，用户资金是否实际上已经暴露。上述内容均为讨论意见，不是已确认的实施结果。",
+  "score": 7,
+  "tags": [
+    "ethereum",
+    "quantum-computing",
+    "blockchain-security",
+    "hard-fork",
+    "cryptography"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "olaird25",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751763"
+    }
+  ],
+  "originalUrl": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+  "originalSite": "ethresear.ch",
+  "context": "该提案由以太坊联合创始人 Vitalik Buterin 于 2024 年 3 月 10 日发布在以太坊研究论坛 ethresear.ch 上。其前提是以太坊账户依赖 ECDSA 签名：当用户发起交易时，公钥会以明文形式暴露在链上，因此一旦出现足够强的量子计算机，就可能由公钥推导出私钥并盗取资金。提案讨论的正是这种假设性紧急情况下，如何通过硬分叉尽量保住多数用户资产。",
+  "discussion": "即便实施硬分叉，提案目标也只是保住“大部分”用户资金；评论者指出，回滚会波及依赖以太坊的代币和链，且资金可能已转出链外，追回和法律争议风险很高。对用户和项目方来说，不能把紧急分叉视为全额赔付或跨链资产安全的保证，而以太坊官方抗量子工作目前仍处于准备阶段。\n\n评论者 Animats 认为，类似 DAO 事件式的追溯取消如今难以奏效，因为相关资金可能已转移到该区块链触及不到的地方，而且依赖以太坊的其他代币也会被回滚并可能引发诉讼；AnotherGoodName 则追问，交易公开公钥后，量子攻击者是否能直接推导私钥。这些是评论者的质疑，不是提案已经解决的结论。",
+  "references": [
+    {
+      "title": "The quantum crisis of lattice cryptography? An article explains the...",
+      "url": "https://www.coinlive.com/news/the-quantum-crisis-of-lattice-cryptography-an-article-explains-the"
+    },
+    {
+      "title": "Vitalik’s new article: If a quantum attack comes tomorrow, how will...",
+      "url": "https://www.binance.com/en/square/post/5203754807362"
+    },
+    {
+      "title": "Post-quantum cryptography on Ethereum | ethereum.org",
+      "url": "https://ethereum.org/roadmap/security/quantum-resistance/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

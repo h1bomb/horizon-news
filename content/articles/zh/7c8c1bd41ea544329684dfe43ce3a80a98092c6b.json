@@ -1,0 +1,37 @@
+{
+  "id": "7c8c1bd41ea544329684dfe43ce3a80a98092c6b",
+  "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
+  "slug": "tailscale-v1106-加入抗量子密钥交换",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T18:29:00Z",
+  "lang": "zh",
+  "title": "Tailscale v1.106 加入抗量子密钥交换",
+  "summary": "Tailscale 发布 v1.106，加入后量子密钥交换，用于在 VPN 连接建立阶段抵御“先收集、后解密”的威胁。该版本面向使用 Tailscale 组网和隧道流量的用户，重点是把抗量子的临时密钥交换引入基于 WireGuard 的连接。社区讨论指出，这并不代表 WireGuard Noise 握手的全部安全属性都已抗量子：覆盖范围是临时密钥交换，理论上仍存在中间人攻击面，而中间人攻击不属于 HNDL 威胁。",
+  "score": 8,
+  "tags": [
+    "post-quantum cryptography",
+    "Tailscale",
+    "WireGuard",
+    "VPN",
+    "key exchange"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "tatersolid",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750276"
+    }
+  ],
+  "originalUrl": "https://tailscale.com/blog/pqc-key-exchange",
+  "originalSite": "tailscale.com",
+  "context": "Tailscale 建立在 WireGuard 之上，而 WireGuard 的 Noise 握手以经典密钥交换建立会话，本身并不提供抗量子安全。所谓“先收集、后解密”（HNDL）攻击，是先把当前加密流量保存下来，等量子计算机成熟后再尝试解密；这正是抗量子密钥交换需要提前部署的原因。",
+  "discussion": "对于通过 Tailscale 隧道承载尚未支持后量子算法的应用和基础设施，升级后可在这段隧道内获得针对 HNDL 的额外保护；但隧道两端之外的链路和静态数据仍需单独防护。\n\n评论者 tptacek 认为，这一实现提供的是抗量子的临时密钥交换，而非让 WireGuard Noise 握手的全部安全属性都抗量子，并称中间人风险不在 HNDL 攻击范围内。gz5 则补充了实际用途：用 Tailscale 把未支持 PQC 的应用穿过未支持 PQC 的基础设施时，可在隧道内获得针对“先收集、后解密”的缓解，但隧道外和静态数据仍要另行处理。",
+  "references": [
+    {
+      "title": "Post - quantum key exchange in Tailscale v 1 . 106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "4f3ff92b0cf25a87b3feea2c59fb7de3441bfc31",
+  "canonicalId": "aee9a77e6c0c98ef22a6fa4c02d273da8972913e",
+  "slug": "安全研究者复盘-emudhra-d4-ecdsa-私钥的近乎发现",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T09:15:00Z",
+  "lang": "zh",
+  "title": "安全研究者复盘 eMudhra d=4 ECDSA 私钥的近乎发现",
+  "summary": "安全研究者 hannob 在博文中复盘了自己如何近乎找到与证书颁发机构 eMudhra 关联的一个 ECDSA 私钥，其私钥值仅为 d=4，属于极易被穷举的弱密钥。文章记录的是接近发现的过程，而非已确认的私钥泄露或实际利用，因此不能把这次“差点找到”等同于已经发生的密钥失陷。",
+  "score": 8,
+  "tags": [
+    "cryptography",
+    "ECDSA",
+    "security",
+    "private-keys",
+    "certificate-authorities"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "hannob",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50758376"
+    }
+  ],
+  "originalUrl": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "originalSite": "blog.hboeck.de",
+  "context": "ECDSA 的公钥可由私钥通过标量乘法直接、确定性地推导出来，因此私钥取值一旦小到可枚举，公钥本身就会暴露密钥空间。2026 年 10 月，研究人员发现 eMudhra（emSign）的八个中间证书颁发机构密钥生成得异常薄弱，相关分析确认它们是弱 ECDSA P-384 私钥，任何人都可能恢复。这篇博客所述的 d=4 私钥，正是这类弱密钥问题中的一个具体、近乎被找到的案例。",
+  "discussion": "评论者追问为何会出现 d=4 这样小的私钥——是配置失误还是为了速度——并讨论能否通过扫描全网 HTTPS 服务、在浏览器端分摊暴力尝试或维护已尝试密钥登记表来发现类似弱密钥；还有人询问 Baby Step Giant Step 是否是此类密钥恢复的最佳算法。这些属于读者推测和提问，并非对 eMudhra 事件的独立证实。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

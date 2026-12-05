@@ -1,0 +1,45 @@
+{
+  "id": "2559642004ace46518671b63d08122be2090cc4e",
+  "canonicalId": "c6c65620594d93efd2966f60469ef0d25b73bb40",
+  "slug": "got-pqc-网站-pqc-就绪检查工具引发迁移讨论",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T11:50:00Z",
+  "lang": "zh",
+  "title": "Got PQC? 网站 PQC 就绪检查工具引发迁移讨论",
+  "summary": "名为“Got PQC?”的网站被发布到 Hacker News，供开发者检查网站的后量子密码学（PQC）就绪情况。由于没有工具页面正文，无法核实它具体检查哪些 TLS 配置、算法或证书参数，也无法确认其检测结果是否经过独立验证。",
+  "score": 7,
+  "tags": [
+    "post-quantum cryptography",
+    "TLS",
+    "web security",
+    "cryptography",
+    "developer tools"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "owenthejumper",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50759568"
+    }
+  ],
+  "originalUrl": "https://www.gotpqc.com/",
+  "originalSite": "gotpqc.com",
+  "context": "所谓后量子密码（PQC）准备度检查，针对的是把现行 TLS 的密钥交换与签名算法迁移到抗量子算法的过程。2026 年 12 月 2 日，美国国家安全局发布公告，建议国家安全系统的所有者、运营方和供应商“立即加快”向后量子密码迁移；次日，Let&\\#x27;s Encrypt 也说明了自身计划，称工程师正在实现使用 ML-DSA 算法的 TLS 证书支持，并更早提出以 Merkle Tree Certificates 构建后量子安全的 Web PKI。",
+  "discussion": "有评论者认为 Web 端可以等 Let’s Encrypt 等平台支持，真正棘手的是硬件加速器和 CPU 资源有限的物联网设备，并推测更频繁轮换 ECC 密钥可能是现实方案；也有人补充 SSL Labs 和 Firefox 开发者工具同样能查看 PQC 相关信息。另一条评论则质疑在并无明确量子计算突破时把问题统一框定为“需要迁移到 PQC”，认为这可能只是 ECC 特有的风险，过度表述会混淆讨论。",
+  "references": [
+    {
+      "title": "Cryptographic Algorithm Plans and Recommendations - Let&#x27;s Encrypt",
+      "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms"
+    },
+    {
+      "title": "A Post-Quantum Future for Let&#x27;s Encrypt - Let&#x27;s Encrypt",
+      "url": "https://letsencrypt.org/2026/06/03/pq-certs"
+    },
+    {
+      "title": "NSA Post-Quantum Advisory: Accelerate, Don&#x27;t Panic",
+      "url": "https://postquantum.com/security-pqc/nsa-post-quantum-advisory/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ff932f69e01842453455fdf740f38859ec70c0fa",
+  "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
+  "slug": "tailscale-v1106-adds-post-quantum-key-exchange",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T18:29:00Z",
+  "lang": "en",
+  "title": "Tailscale v1.106 adds post-quantum key exchange",
+  "summary": "Tailscale v1.106 adds post-quantum key exchange to its WireGuard-based VPN, according to the company&\\#x27;s announcement. The feature is intended to protect key exchange against harvest-now-decrypt-later attacks, in which encrypted traffic is recorded now for later decryption.",
+  "score": 8,
+  "tags": [
+    "post-quantum cryptography",
+    "Tailscale",
+    "WireGuard",
+    "VPN",
+    "key exchange"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "tatersolid",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750276"
+    }
+  ],
+  "originalUrl": "https://tailscale.com/blog/pqc-key-exchange",
+  "originalSite": "tailscale.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Post - quantum key exchange in Tailscale v 1 . 106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

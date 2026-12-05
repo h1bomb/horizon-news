@@ -1,0 +1,31 @@
+{
+  "id": "34fb06fa72057052dbdeb665d7fb472ea248cfd3",
+  "canonicalId": "d0f526d5d39a0be9a810ae76e96ed497ccc9adcd",
+  "slug": "qwen4-35b-a3b-on-vllm-day-0-memory-and-overhead-engineering",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T00:00:00Z",
+  "lang": "en",
+  "title": "Qwen4-35B-A3B on vLLM: Day-0 Memory and Overhead Engineering",
+  "summary": "rss · vLLM Blog · Dec 4, 00:00\n\n**「Background」** Qwen4-35B-A3B is a multimodal MoE with 35B total and 3B active parameters, a 20B N-gram embedding table, a 2B MTP module, and a native 1M-token context. According to the vLLM team, serving it on day 0 across NVIDIA, AMD, and T-Head hardware required tackling two constraints: fitting a very long context into GPU memory, and preventing per-step overhead from dominating a model with only 3B active parameters.\n\n**「Solution」** The memory strategy follows the architecture: 40 layers form 10 blocks of three Gated DeltaNet layers and one Qwen Sparse Attention layer. Only the 10 QSA layers keep a KV cache, which vLLM stores in NVFP4, while the 30 DeltaNet layers retain a fixed-size state. That brings a 1M-token context to 8 GiB, versus 80 GiB if all 40 layers used BF16 full attention. vLLM also keeps the FP8 checkpoint’s 20.5 GB N-gram table in pinned host memory and gathers the few rows each token needs over a side stream, overlapping the transfer with the preceding layer.\n\nBecause a decode step is short—about 4 ms to verify four positions and draft three tokens on one B300—the team attacked overhead directly. Later MTP draft steps now update indexer metadata in place on the GPU and replay as one CUDA graph; the top-k/top-p sampling kernel splits each token’s vocabulary across programs so a four-position verify step can use more than four of the B300’s 148 SMs; and programmatic dependent launch overlaps dependent kernels in the gated-residual and Gated DeltaNet chains. On one B300 with the FP8 checkpoint, vLLM reports 514 output tokens/s for a single request, with 1.91 ms P50 TPOT and 46 ms P50 TTFT; at four concurrent requests, throughput is 336 tokens/s per request, with 2.81 ms TPOT and 62 ms TTFT.\n\nFor RL, the team reports zero-mismatch rollout on GB200: with batch invariance enabled, vLLM and Megatron-LM/mLite produced bitwise-identical logprobs—0 mismatches out of 682,536 across 10 DAPO steps—while retaining NVFP4 KV cache, FP8 indexer, MTP-3, prefix caching, and CUDA graphs. The cost is throughput: 92.7% of standard rollout throughput at concurrency 32 and 89.2% at concurrency 64.\n\n**「Takeaway」** The vLLM team’s account argues that day-0 support for a small-active-parameter, long-context MoE depends as much on architecture-aware memory placement and shaving launch, sampling, and CPU gaps as on the model math itself. It also shows that bitwise-identical RL is achievable with production serving features enabled, though batch invariance carries a measurable throughput tax.\n\n**Tags**: `#vLLM`, `#Qwen4`, `#LLM inference`, `#MoE`, `#batch invariance`",
+  "score": 8,
+  "tags": [
+    "vLLM",
+    "Qwen4",
+    "LLM inference",
+    "MoE",
+    "batch invariance"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+  "originalSite": "vllm.ai",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "6ecb199b7a8ee8b08198a2fb6dee7fda5afbb1a1",
+  "canonicalId": "6adc200fb4c45f2aa8acd48e61b0d14b3ddd37dc",
+  "slug": "engineer-rebuilt-physics-engine-solo-with-llm-agents-cutting-pipeline-from-89-to-15-steps",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T00:55:00Z",
+  "lang": "en",
+  "title": "Engineer rebuilt physics engine solo with LLM agents, cutting pipeline from 89 to 15 steps",
+  "summary": "A mechanical/product-design engineer with 23 years in hardware — and, by his account, no prior real software build — describes leaving Big Tech in April to build a first-principles engineering physics engine solo. In his architecture, LLM coding agents formulate symbolic residual equations R\\(x\\) = 0 while an independent deterministic solver handles the math and goal-seeking. Across 1,000+ agent sessions he reports a ~300k-line codebase with a test suite roughly 75% the size of the product, and he says newer frontier models released during the project made most of his five-month, 89-step stateless pipeline obsolete by week two, allowing a rebuild down to 15 steps with about 100k lines deleted and better coverage of new domains. The figures are the author&\\#x27;s own account of a single project and are not independently verified.",
+  "score": 7,
+  "tags": [
+    "agentic coding",
+    "LLM pipelines",
+    "software architecture",
+    "AI-assisted development",
+    "engineering physics engine"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "James\\_Stryker\\_D",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50754860"
+    }
+  ],
+  "originalUrl": "https://drawsolve.com/blog/building-with-ai",
+  "originalSite": "drawsolve.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

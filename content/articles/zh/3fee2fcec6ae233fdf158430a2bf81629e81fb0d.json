@@ -1,0 +1,32 @@
+{
+  "id": "3fee2fcec6ae233fdf158430a2bf81629e81fb0d",
+  "canonicalId": "13935a87102cd7639baa08e02b6608e84caf298c",
+  "slug": "weavon93-mb-rust-版-pandoc宣称-9993-兼容并内置-pdf",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T16:03:00Z",
+  "lang": "zh",
+  "title": "Weavon：9.3 MB Rust 版 Pandoc，宣称 99.93% 兼容并内置 PDF",
+  "summary": "作者发布了 Weavon v0.2.0，一个用 Rust 编写的 Pandoc 3.13 直接替代品。作者称，在 macOS ARM64 上它是一个 9.3 MB 的单文件二进制，支持 Pandoc 3.13 的全部 52 种输入和 77 种输出格式；在 65,937 个基线测试中匹配 65,891 个（99.93%），其余 46 个为有意差异。作者还称，在 Apple Silicon 的 1 MB 基准测试中，它的速度是 Pandoc 3.13 的 15.3 至 49.7 倍，峰值内存低 5.6 至 19.2 倍，并内置纯 Rust PDF 引擎（含 Unicode 字体子集化、TeX 数学、SVG、PDF/A 与 PDF/UA 标签），无需 TeX Live。上述兼容性、性能和体积数字均为作者自报，尚未见独立验证，v0.2.0 的实际成熟度也需使用者自行检验。",
+  "score": 8,
+  "tags": [
+    "pandoc",
+    "rust",
+    "document-conversion",
+    "pdf-generation",
+    "open-source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "deyvium",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50762625"
+    }
+  ],
+  "originalUrl": "https://github.com/weavon/weavon",
+  "originalSite": "github.com",
+  "context": "Pandoc 是广泛使用的 Haskell 文档转换工具，支持大量输入输出格式，常被当作格式转换的参照实现；但它的发行版二进制体积很大，而且生成 PDF 通常要依赖体积达数 GB 的 TeX Live 排版环境。Weavon 针对的正是这两个痛点：用 Rust 重写以缩小体积、提高速度，并内置不依赖 TeX 的 PDF 引擎。作者称其对照的是 Pandoc 3.13，本次发布的是 v0.2.0，兼容性、性能与 PDF 质量等数据均为作者自报，尚未经独立验证。",
+  "discussion": "对需要批量转换文档的团队来说，最直接的变化是可以评估用一个小得多的二进制替代 Pandoc，并在不安装数 GB TeX Live 的情况下生成 PDF；迁移前，应先用自身文档验证那 46 处有意差异，并确认目标平台是否可用。\n\n评论者对“净室”重写 GPL 软件的看法不一：有人认为这在 LLM 时代凸显了许可证难以执行，也有人更愿意继续支持 Pandoc 原作者和维护者。另有评论者肯定 Rust 版本的性能价值，但仍表达了对原项目生态的支持。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

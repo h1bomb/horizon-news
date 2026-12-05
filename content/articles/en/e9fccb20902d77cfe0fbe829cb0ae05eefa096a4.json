@@ -1,0 +1,31 @@
+{
+  "id": "e9fccb20902d77cfe0fbe829cb0ae05eefa096a4",
+  "canonicalId": "1f3f724c115617b88b672fa573272a318597ecd1",
+  "slug": "sglang-100-enforces-upgrade-compatibility-replaces-gateway-with-rust-router",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T22:25:00Z",
+  "lang": "en",
+  "title": "SGLang 1.0.0 enforces upgrade compatibility, replaces gateway with Rust router",
+  "summary": "SGLang released v1.0.0, closing out the 0.5 series \\(1,835 PRs from 418 contributors\\) and starting the 1.x line with stricter upgrade rules: settings that 0.5 silently adjusted or ignored now stop the server at startup or fail the request with an error naming the setting, deprecated flags and environment variables are removed, and invalid requests are rejected with a 4xx at the entry point. Administrative routes now require \\`--admin-api-key\\`; \\`--api-key\\` alone no longer unlocks them. The Rust router sgl-router 0.1.0 replaces the legacy sgl-model-gateway, which is removed from the repository, and ships on PyPI as \\`sgl-router\\`, on Docker Hub as \\`lmsysorg/sgl-router:v0.1.0\\`, and in the SGLang Docker images; a Rust frontend server \\(\\`sglang-server\\`\\) covering nearly all of the Python HTTP API is included but experimental and off by default \\(\\`SGLANG\\_RUST\\_SERVER=1\\`\\). The release notes report up to 59% more throughput per GPU for DeepSeek-V4.1-Flash PD serving on GB300 and 36% to 49% faster first tokens on 4x B300 with long shared prefixes, alongside 12 new models and initial Cambricon MLU support.",
+  "score": 8,
+  "tags": [
+    "sglang",
+    "llm-serving",
+    "major-release",
+    "rust",
+    "performance"
+  ],
+  "sources": [
+    {
+      "platform": "github",
+      "author": "Fridge003"
+    }
+  ],
+  "originalUrl": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

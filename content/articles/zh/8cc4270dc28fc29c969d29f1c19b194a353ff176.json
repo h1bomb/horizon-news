@@ -1,0 +1,41 @@
+{
+  "id": "8cc4270dc28fc29c969d29f1c19b194a353ff176",
+  "canonicalId": "68bf163bbab6a3dcc29fafb492c885a609c90879",
+  "slug": "748b-deepseek-v41-flash-通过内存卸载跑在单张-rtx-4090-上",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-03T20:30:00Z",
+  "lang": "zh",
+  "title": "748B DeepSeek-v4.1-Flash 通过内存卸载跑在单张 RTX 4090 上",
+  "summary": "Hacker News 上的一项演示称，未经修改的 748B DeepSeek-v4.1-Flash 可以通过大规模内存卸载，在单张 RTX 4090 上运行。该说法来自 Axel Labs 的研究帖；现有材料没有提供独立复现或完整性能数据，因此应把它视为展示性结果，不能当成已经验证的通用能力。讨论焦点不在 GPU 算力本身，而在于容纳模型所需的超大容量内存及其成本；有评论者估算相关内存成本约为 2 万美元。",
+  "score": 7,
+  "tags": [
+    "LLM inference",
+    "memory offloading",
+    "consumer GPU",
+    "DeepSeek",
+    "systems optimization"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "bobbitybobob",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751970"
+    }
+  ],
+  "originalUrl": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+  "originalSite": "axel-labs.com",
+  "context": "",
+  "discussion": "对推理和硬件实践者来说，这个演示说明评估这类方案时必须把主机内存容量和成本计入，不能只看单张消费级 GPU；如果内存预算不足，NVMe 卸载或更传统的多 GPU 配置仍是评论者提出的替代路径。\n\n评论者一方面认可可行性，一方面强调“单卡”背后的代价：bz\\_bz\\_bz 称这是一张 RTX 4090 加约 2 万美元内存，proxysna 则希望看到更认真的 NVMe 卸载优化。edg5000 和 PcChip 分别报告了在旧 6GB 显卡加 64GB DDR4、以及两对 3090/4090 加 512GB 内存上的实际吞吐，显示社区更关注总拥有成本和可复现的每秒 token 数。",
+  "references": [
+    {
+      "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "title": "Running 748B DeepSeek-v4.1-Flash on a Single RTX 4090",
+      "url": "https://explore.n1n.ai/blog/running-deepseek-v4-flash-on-rtx-4090-2026-12-04"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

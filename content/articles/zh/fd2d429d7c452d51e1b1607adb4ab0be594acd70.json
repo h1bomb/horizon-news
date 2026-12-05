@@ -1,0 +1,41 @@
+{
+  "id": "fd2d429d7c452d51e1b1607adb4ab0be594acd70",
+  "canonicalId": "f5bb61af02060095f19a032660baf717d6bd1318",
+  "slug": "wax面向-webassembly-的更易读语法提案",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T15:12:00Z",
+  "lang": "zh",
+  "title": "Wax：面向 WebAssembly 的更易读语法提案",
+  "summary": "Wax 是一种面向 WebAssembly 的更易读文本语法，目标是让 Wasm 更适合人工阅读和编写。相关讨论的重点不只是替代现有的 WAT，还包括反向编译，即从 WAT 回到高级语言。现有材料未提供可核验的实现细节，因此其成熟度、兼容范围以及 SIMD 等具体语法仍无法确认。",
+  "score": 7,
+  "tags": [
+    "WebAssembly",
+    "language design",
+    "compilers",
+    "developer tools",
+    "WAT"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "theanonymousone",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50761885"
+    }
+  ],
+  "originalUrl": "https://tarides.com/blog/2026-11-26-wax/",
+  "originalSite": "tarides.com",
+  "context": "",
+  "discussion": "对编译器和 Wasm 工具开发者而言，如果反向编译路径可用，就会影响从现有 Wasm 文本恢复可维护高级语言代码的工作流；现阶段更应评估它与现有 WAT 工具链的兼容性，而不是直接替换。\n\n评论者的分歧集中在 WAT 是否应面向人类手写：davexunit 认为 s-expression 对 Hoot 的 Scheme 到 Wasm 工作流很有用，gavinray 则认为 WAT 更像 LLVM IR，Wax 的真正价值在反向编译，pcwalton 将这一思路类比为 GCC 的 GIMPLE。koolala 还追问 SIMD 语法，并质疑文章是否由 LLM 撰写。",
+  "references": [
+    {
+      "title": "Understanding WebAssembly text format - WebAssembly | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/WebAssembly/Guides/Understanding_the_text_format"
+    },
+    {
+      "title": "WebAssembly",
+      "url": "https://webassembly.org/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

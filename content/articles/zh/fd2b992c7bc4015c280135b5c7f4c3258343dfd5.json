@@ -1,0 +1,41 @@
+{
+  "id": "fd2b992c7bc4015c280135b5c7f4c3258343dfd5",
+  "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
+  "slug": "chrome-计划-2027-年停止信任-ecdsa-p-256-ca-密钥",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T05:16:00Z",
+  "lang": "zh",
+  "title": "Chrome 计划 2027 年停止信任 ECDSA P-256 CA 密钥",
+  "summary": "Chrome 安全团队在 12 月 3 日宣布，计划自 2027 年 3 月 15 日起停止信任使用 ECDSA P-256 密钥的 CA；证书链依赖这类 CA 的网站必须更换证书或改用其他 CA，否则 Chrome 会显示全屏警告。这是一项未来生效的信任策略，目前尚未执行；公告措辞指向 CA 密钥，并未说明要禁用所有使用 P-256 的终端证书。同日 Mozilla 表示，因美国国安局建议尽快迁移后量子密码，Firefox 将在无法使用混合后量子方案时优先选择 P-384 而非 P-256。",
+  "score": 8,
+  "tags": [
+    "Chrome",
+    "HTTPS/TLS",
+    "post-quantum cryptography",
+    "certificate authorities",
+    "web security"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "arwt",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50756729"
+    }
+  ],
+  "originalUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "originalSite": "blog.google",
+  "context": "ECDSA P-256（secp256r1）是当前网络上最常见的椭圆曲线密钥类型之一。此次变更的触发条件是证书链中 CA 的密钥使用 P-256，而非网站自身的叶子证书。Google 表示，Chrome 已推动后量子密码学在 Web 上的应用超过十年，现在正加快迁移节奏以应对更高的紧迫性。",
+  "discussion": "受影响的是证书链以 ECDSA P-256 CA 为根的站点及其运营组织：它们需在 2027 年 3 月 15 日前改用其他 CA，或由 CA 轮换到非 P-256 密钥，并验证 Chrome 的证书链信任结果，否则用户访问会被全屏警告拦截。\n\n评论者把这项计划与 Bruce Schneier 关于“ECC P-256 已被攻破”的未证实说法联系起来，并推测 ECC 安全性正在下降；这些说法没有得到来源确认。另有读者追问该限制是否也适用于 secp256k1，以及浏览器为何选择 X25519MLKEM768，而不是 P-384/ML-KEM-1024 的混合方案。",
+  "references": [
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome - The Keyword",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid ...",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

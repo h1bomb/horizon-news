@@ -1,0 +1,31 @@
+{
+  "id": "033c1ceca27a9b095e69e36cff9eaf5c35e2b0ab",
+  "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
+  "slug": "chrome-计划-2027-年停止信任-ecdsa-p-256-ca-证书",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-04T06:27:00Z",
+  "lang": "zh",
+  "title": "Chrome 计划 2027 年停止信任 ECDSA P-256 CA 证书",
+  "summary": "Chrome 安全团队 12 月 3 日表示，计划自 2027 年 3 月 15 日起停止信任使用 ECDSA P-256 密钥的 CA 证书；证书链挂在这类 CA 下的网站必须更换证书，否则用户会看到全屏警告页。该措施针对 CA 证书，并非笼统地针对所有 P-256 证书。同日 Mozilla 表示，Firefox 将调整 TLS 密钥共享配置：在无法使用混合后量子方案时优先 P-384 而非 P-256，理由是美国国安局建议立即迁移后量子密码。",
+  "score": 8,
+  "tags": [
+    "TLS",
+    "PKI",
+    "Chrome",
+    "post-quantum cryptography",
+    "certificate authorities"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "originalSite": "blog.google",
+  "context": "ECDSA P-256 和 P-384 是 NIST 定义的椭圆曲线，TLS 证书链常用 ECDSA P-256 为中间证书和根证书签名。浏览器只信任内置根证书库中的 CA，因此 Chrome 停止信任使用 P-256 密钥的 CA 时，受影响的是这些 CA 签发的证书链，而非所有使用 P-256 的终端证书。",
+  "discussion": "受影响的网站运营方需要在 2027 年 3 月 15 日前检查证书链所用的 CA，并更换为不依赖 ECDSA P-256 CA 的证书；否则 Chrome 用户会被全屏警告页拦截。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
