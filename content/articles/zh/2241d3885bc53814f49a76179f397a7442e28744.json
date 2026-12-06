@@ -1,0 +1,41 @@
+{
+  "id": "2241d3885bc53814f49a76179f397a7442e28744",
+  "canonicalId": "e60e38ec0b08d98a90275fdf778b9b022f1d6d52",
+  "slug": "anthropic-与-openai-称发现加密弱点并提前后量子迁移",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T17:22:00Z",
+  "lang": "zh",
+  "title": "Anthropic 与 OpenAI 称发现加密弱点并提前后量子迁移",
+  "summary": "Anthropic 与 OpenAI 在 12 月 5 日的联合声明中称，两家研究人员在测试未发布模型时各自发现，部分保护互联网的加密算法存在一直存在的数学弱点。两家公司表示，这些发现不影响 NIST 的后量子标准，也不构成对公众的紧迫威胁，并支持加快向后量子密码迁移。它们称已把自身系统的后量子迁移目标提前至 2027 年上半年，关键系统会更早完成，但不公布发现方法和具体时间表。声明还称，这些弱点与 Anthropic 近期关于格密码的论文无关。",
+  "score": 7,
+  "tags": [
+    "cryptography",
+    "AI security",
+    "responsible disclosure",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "aghuang",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50775641"
+    }
+  ],
+  "originalUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "originalSite": "anthropic.com",
+  "context": "后量子密码指的是 NIST 发布的新加密标准，其安全性建立在与受此次弱点影响的部分互联网加密不同的数学原理上。两家公司在声明中强调，这些 NIST 标准不受影响，并支持政府加快向后量子密码迁移的呼吁。",
+  "discussion": "评论者主要质疑不公开发现细节的必要性：有人认为防御方需要具体信息来做风险管理，且两家公司独立发现说明其他具备同等资源者也可能复现。也有人转述关于椭圆曲线密钥安全强度从 N/2 位降至 N/3 位的猜测，但强调这仍是推测；另有评论指出，声明一边引用密码学家 Shafi Goldwasser 称限制研究无助于阻止对手，一边又限制访问，二者存在张力。",
+  "references": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances ...",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+      "title": "Joint Statement on Recent Advances in Cryptographic and ...",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

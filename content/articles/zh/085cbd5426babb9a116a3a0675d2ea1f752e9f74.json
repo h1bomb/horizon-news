@@ -1,0 +1,37 @@
+{
+  "id": "085cbd5426babb9a116a3a0675d2ea1f752e9f74",
+  "canonicalId": "0ff6fe705a29c0ef675ed4ee9c478cb4e7a82e7f",
+  "slug": "eslint-为何不用-rust-重写引发讨论",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T13:19:00Z",
+  "lang": "zh",
+  "title": "ESLint 为何不用 Rust 重写引发讨论",
+  "summary": "ESLint 仓库中的一则讨论帖（\\#21626）在 Hacker News 上引发关注，主题是该项目为何尚未用 Rust 重写。讨论集中在性能收益、维护负担和开源可持续性，并把 Rust 编写的 Oxlint 作为对照方案。帖子本身是社区讨论，并未宣布 ESLint 的重写计划或路线图变更。",
+  "score": 7,
+  "tags": [
+    "ESLint",
+    "Rust",
+    "JavaScript tooling",
+    "open source maintenance",
+    "performance"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ksec",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773224"
+    }
+  ],
+  "originalUrl": "https://github.com/eslint/eslint/discussions/21626",
+  "originalSite": "github.com",
+  "context": "相关背景是，JavaScript/TypeScript 生态已经出现用 Rust 构建的 Oxc 工具链，其中 Oxlint 被定位为兼容 ESLint 的 linter。Oxc 官网称 Oxlint 支持 800 多条规则，并宣称比 ESLint 快 50～100 倍，这使“ESLint 为何不重写”成为一个可比较的工程选择，而不只是语言偏好问题。",
+  "discussion": "有评论者以 Rust 项目成员身份请求用户不要反复催促自己使用的项目改用 Rust 重写；也有人认为“够快”不是拒绝提速的充分理由，并指出 JavaScript 在 CI 和多用户场景下的效率问题。另有评论直接推荐基于 Oxc 的 Oxlint 作为高性能替代。",
+  "references": [
+    {
+      "title": "A collection of high-performance JavaScript tools written in Rust",
+      "url": "https://oxc.rs/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

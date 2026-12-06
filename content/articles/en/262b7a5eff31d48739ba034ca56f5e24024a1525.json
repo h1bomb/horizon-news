@@ -1,0 +1,36 @@
+{
+  "id": "262b7a5eff31d48739ba034ca56f5e24024a1525",
+  "canonicalId": "c3da78f3f0db83f36e180b895e5d9ff95bc4a726",
+  "slug": "intel-confirms-hyper-threading-erratum-across-multiple-core-generations-with-no-fix",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T11:23:00Z",
+  "lang": "en",
+  "title": "Intel confirms Hyper-Threading erratum across multiple Core generations, with no fix",
+  "summary": "Intel has confirmed a Hyper-Threading hardware erratum affecting several generations of its Core processors in its latest specification update errata document. The entries are numbered ADL095, RPL081 and MTL085, and cover 12th-generation Core, 13th- and 14th-generation Core, first-generation Core Ultra, and some Core Ultra 200U-series parts. According to the report, when Hyper-Threading is enabled, one logical thread on a physical core can delay instruction execution of the other logical thread under certain microarchitectural conditions. Intel has not disclosed which instructions trigger the issue or the actual size of any performance loss; the erratum is currently marked &quot;no fix,&quot; with only a note that motherboard firmware may provide some mitigation.",
+  "score": 7,
+  "tags": [
+    "Intel",
+    "CPU hardware",
+    "Hyper-Threading",
+    "hardware errata",
+    "Core Ultra"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+  "originalSite": "notebookcheck.net",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Intel Lists A Hyper-Threading Bug Hitting 12th, 13th, 14th ...",
+      "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

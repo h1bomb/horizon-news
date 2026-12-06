@@ -1,0 +1,32 @@
+{
+  "id": "b99151a0f0b1747033dadd8edac0aec575540387",
+  "canonicalId": "063580fd709b7ba4c3945dd87bba1d69476e78c5",
+  "slug": "dkim-与-debian-openssl-漏洞弱密钥二十年后仍在",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T19:12:00Z",
+  "lang": "zh",
+  "title": "DKIM 与 Debian OpenSSL 漏洞：弱密钥二十年后仍在",
+  "summary": "一篇历史分析梳理了 DKIM 与 Debian OpenSSL 漏洞的时间重叠：DKIM 规范 RFC 4871 于 2007 年发布，而 Debian 的 OpenSSL 伪随机数生成器缺陷在 2006 年引入、2008 年才被发现并修复，即 CVE-2008-0166，导致部分 DKIM 密钥在生成时即存在可被利用的弱点。分析称，这些弱密钥在二十年后仍有使用；badkeys 作者也在评论中确认，2024 年披露之后仍存在相当数量的受影响主机。文章没有发布新的漏洞公告或修复版本，重点是指出历史成因与持续风险。",
+  "score": 8,
+  "tags": [
+    "DKIM",
+    "CVE-2008-0166",
+    "email security",
+    "vulnerability persistence",
+    "Debian OpenSSL"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "robinpie",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50776787"
+    }
+  ],
+  "originalUrl": "https://dreamstation.systems/personal/dkimdebian.html",
+  "originalSite": "dreamstation.systems",
+  "context": "DKIM（域名密钥识别邮件）在 2007 年以 RFC 4871 发布，它依赖域名 DNS 中公布的 RSA 公钥来验证邮件签名。Debian 的 OpenSSL 伪随机数生成器缺陷（CVE-2008-0166）于 2006 年被引入、2008 年才被发现并修复，在该窗口期内生成的密钥只来自极小的可预测集合，因此当时创建的 DKIM 密钥可被穷举或伪造。badkeys 项目作者 Hanno Böck 指出，DKIM 规范发布时间恰好落在这个缺陷窗口内，这是他推测受影响密钥至今仍在使用的原因之一。",
+  "discussion": "对仍在运行旧邮件系统的托管方，具体动作是检查并轮换在受影响时间窗口生成的 DKIM 密钥；评论中提到的 badkeys 工具可用于筛查，避免继续用弱密钥签名外发邮件。\n\n评论区中，badkeys 作者 hannob 表示 2024 年披露后仍有大量受影响主机；从业者 pavinjoseph 回忆，因部分旧 DNS 服务商无法处理超过 255 字符的 TXT 记录，曾长期沿用 1024 位 DKIM 密钥，直到今年才切换到 2048 位。另有评论者主张，规范应直接忽略弱 DKIM 密钥。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

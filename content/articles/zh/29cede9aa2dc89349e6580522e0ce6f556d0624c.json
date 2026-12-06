@@ -1,0 +1,45 @@
+{
+  "id": "29cede9aa2dc89349e6580522e0ce6f556d0624c",
+  "canonicalId": "6fb3a0fe553ac66d91f78863d01f7648eadce724",
+  "slug": "openssh-默认生成密钥改为-ecdsa-nistp384",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T12:51:00Z",
+  "lang": "zh",
+  "title": "OpenSSH 默认生成密钥改为 ECDSA NISTP384",
+  "summary": "OpenSSH 的一个提交将新生成密钥的默认类型改为 ECDSA NISTP384，影响未显式指定密钥类型的 ssh-keygen 用户。该改动目前体现为代码提交，并非已发布版本的公告；现有密钥不会因此自动更换。",
+  "score": 7,
+  "tags": [
+    "OpenSSH",
+    "cryptography",
+    "ECDSA",
+    "security defaults",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "throw0101d",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50772977"
+    }
+  ],
+  "originalUrl": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "originalSite": "github.com",
+  "context": "此前，ssh-keygen 在用户未指定 -t 时默认生成 Ed25519 密钥；据提交记录，12 月 3 日的这次改动把默认类型切换为 ECDSA，并把 ECDSA 的默认长度从 256 位提高到 384 位。显式指定 -t ed25519 仍然可用，改动只涉及未指定类型时的新密钥生成。",
+  "discussion": "使用新默认密钥连接旧版或配置受限的 SSH 服务器前，应先确认目标端支持 ECDSA P-384。评论中的操作建议是备份现有密钥，把新公钥追加到 authorized\\_keys，逐台验证所有系统接受后再移除旧公钥条目。\n\n有评论者质疑为何不转向 Curve448，认为其参数可验证、实现更不容易出错且安全余量更大（224 位对 P-384 的 192 位），但承认其支持不广。另一条评论指出紧随其后的提交加入 composite ML-DSA 87 / ECDSA P-384 支持，并建议在切换默认密钥时先备份、逐台验证再移除旧密钥。",
+  "references": [
+    {
+      "title": "OpenSSH: ssh-keygen swaps Ed25519 for 384-bit ECDSA as its ...",
+      "url": "https://www.inyourgeek.com/en/articles/2026-12-05-openssh-ssh-keygen-troque-ed25519-contre-ecdsa-384-bits"
+    },
+    {
+      "title": "OpenSSH ssh-keygen default key: Ed25519 to ECDSA P-384",
+      "url": "https://techaiwire.com/articles/openssh-ssh-keygen-default-ecdsa-p384-ed25519/"
+    },
+    {
+      "title": "OpenSSH commit switches the default ssh-keygen key to ECDSA P ...",
+      "url": "https://www.pk-sharma.com/briefing/openssh-switches-default-ssh-keygen-key-type-to-ecdsa-p384"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

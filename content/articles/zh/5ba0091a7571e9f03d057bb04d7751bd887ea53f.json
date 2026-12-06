@@ -1,0 +1,32 @@
+{
+  "id": "5ba0091a7571e9f03d057bb04d7751bd887ea53f",
+  "canonicalId": "25ccf90f4c6eb2a61b857016f3bc5a9e1519f26d",
+  "slug": "苦涩的教训照进智能体记忆一篇引发实践讨论的博文",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-06T00:06:00Z",
+  "lang": "zh",
+  "title": "「苦涩的教训」照进智能体记忆：一篇引发实践讨论的博文",
+  "summary": "一篇题为《The bitter lesson for agent memory》的博文以「苦涩的教训」为框架审视 AI 智能体的记忆设计，讨论应当依赖简单、可随规模扩展的方案，还是投入人工设计的结构化记忆架构，并在 Hacker News 上引发了围绕两类方案失效模式的讨论。素材中未提供博文正文，因此文章的具体论证与结论无法核实，只能确认其切入角度与讨论主题。评论者多为实际搭建过智能体记忆系统的开发者，他们给出的落地经验比文章本身更为具体。",
+  "score": 7,
+  "tags": [
+    "agent memory",
+    "LLM agents",
+    "AI architecture",
+    "context management",
+    "Hacker News"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "tosh",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50779419"
+    }
+  ],
+  "originalUrl": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "originalSite": "hatchery.build",
+  "context": "“苦涩的教训”是 AI 研究中一种常被引用的观点：随着算力和数据规模增长，通用方法往往胜过依赖人工设计结构的专用方法。围绕智能体记忆的相应争论是，应主要靠扩展上下文、检索和简单存储，还是引入分类、本体与冲突消解等结构化管线。",
+  "discussion": "评论者 glub 表示，自己在 Claude Code 首次支持记忆后约一周就对「智能体记忆」失去热情，此后手搓方案，最终形成一套只依赖「日期 + slug」目录、不绑定结构、且不位于智能体热路径上的存储方式。peterbell\\_nyc 认为朴素记忆系统的核心问题在于人们陈述时几乎从不说明时间性与作用域，导致智能体错误泛化并在后续任务中「抬杠」；hellohello2 则提到自己为加速 grep 刚把 Claude 会话记录放进 SQL 数据库，但认为累积过往样例并不等于人类那样把情景记忆蒸馏为直觉式的自我改进。以上均为个人经验与观点，不构成共识或实证结论。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

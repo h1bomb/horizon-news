@@ -1,0 +1,32 @@
+{
+  "id": "33ad55aa8d90de69cd7606ef3665a3e75b6431d7",
+  "canonicalId": "063580fd709b7ba4c3945dd87bba1d69476e78c5",
+  "slug": "dkimx27s-2007-standardization-coincided-with-debian-weak-key-bug",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T19:12:00Z",
+  "lang": "en",
+  "title": "DKIM&\\#x27;s 2007 Standardization Coincided With Debian Weak-Key Bug",
+  "summary": "A historical analysis argues that DKIM&\\#x27;s timing was unusually bad: RFC 4871 was published in 2007, while the Debian OpenSSL flaw tracked as CVE-2008-0166 was present from 2006 until it was fixed in 2008. The flaw degraded the randomness used to generate keys on affected Debian systems, so keys created during the vulnerable period were far easier to guess. The analysis says some of those weak DKIM keys remain in use two decades later, framing this as a long-lived email-authentication problem rather than a newly discovered vulnerability.",
+  "score": 8,
+  "tags": [
+    "DKIM",
+    "CVE-2008-0166",
+    "email security",
+    "vulnerability persistence",
+    "Debian OpenSSL"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "robinpie",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50776787"
+    }
+  ],
+  "originalUrl": "https://dreamstation.systems/personal/dkimdebian.html",
+  "originalSite": "dreamstation.systems",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

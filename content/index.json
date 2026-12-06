@@ -1,6 +1,346 @@
 {
   "articles": [
     {
+      "id": "b99151a0f0b1747033dadd8edac0aec575540387",
+      "canonicalId": "063580fd709b7ba4c3945dd87bba1d69476e78c5",
+      "slug": "dkim-与-debian-openssl-漏洞弱密钥二十年后仍在",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "DKIM 与 Debian OpenSSL 漏洞：弱密钥二十年后仍在",
+      "score": 8,
+      "tags": [
+        "DKIM",
+        "CVE-2008-0166",
+        "email security",
+        "vulnerability persistence",
+        "Debian OpenSSL"
+      ],
+      "originalSite": "dreamstation.systems"
+    },
+    {
+      "id": "085cbd5426babb9a116a3a0675d2ea1f752e9f74",
+      "canonicalId": "0ff6fe705a29c0ef675ed4ee9c478cb4e7a82e7f",
+      "slug": "eslint-为何不用-rust-重写引发讨论",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "ESLint 为何不用 Rust 重写引发讨论",
+      "score": 7,
+      "tags": [
+        "ESLint",
+        "Rust",
+        "JavaScript tooling",
+        "open source maintenance",
+        "performance"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "5ba0091a7571e9f03d057bb04d7751bd887ea53f",
+      "canonicalId": "25ccf90f4c6eb2a61b857016f3bc5a9e1519f26d",
+      "slug": "苦涩的教训照进智能体记忆一篇引发实践讨论的博文",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "「苦涩的教训」照进智能体记忆：一篇引发实践讨论的博文",
+      "score": 7,
+      "tags": [
+        "agent memory",
+        "LLM agents",
+        "AI architecture",
+        "context management",
+        "Hacker News"
+      ],
+      "originalSite": "hatchery.build"
+    },
+    {
+      "id": "29cede9aa2dc89349e6580522e0ce6f556d0624c",
+      "canonicalId": "6fb3a0fe553ac66d91f78863d01f7648eadce724",
+      "slug": "openssh-默认生成密钥改为-ecdsa-nistp384",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "OpenSSH 默认生成密钥改为 ECDSA NISTP384",
+      "score": 7,
+      "tags": [
+        "OpenSSH",
+        "cryptography",
+        "ECDSA",
+        "security defaults",
+        "open source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "2241d3885bc53814f49a76179f397a7442e28744",
+      "canonicalId": "e60e38ec0b08d98a90275fdf778b9b022f1d6d52",
+      "slug": "anthropic-与-openai-称发现加密弱点并提前后量子迁移",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "Anthropic 与 OpenAI 称发现加密弱点并提前后量子迁移",
+      "score": 7,
+      "tags": [
+        "cryptography",
+        "AI security",
+        "responsible disclosure",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "originalSite": "anthropic.com"
+    },
+    {
+      "id": "4def6fa73880cdb825e0ea0bf4606f80c2319536",
+      "canonicalId": "983acf62ebd0600b90eb56e448f791c69d758b58",
+      "slug": "google-发布-android-18-首个测试版公布-2027-年路线图",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "Google 发布 Android 18 首个测试版，公布 2027 年路线图",
+      "score": 7,
+      "tags": [
+        "Android 18",
+        "mobile development",
+        "platform beta",
+        "memory management",
+        "release roadmap"
+      ],
+      "originalSite": "developer.android.com"
+    },
+    {
+      "id": "75fff42e0ae0625bf05e254571c308bb833b2c52",
+      "canonicalId": "62fc9a731afb23b88beafbe3278a498d9ea689c3",
+      "slug": "马斯克承认特斯拉-hw3-芯片缺陷约-400-万辆车受影响",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "马斯克承认特斯拉 HW3 芯片缺陷，约 400 万辆车受影响",
+      "score": 7,
+      "tags": [
+        "Tesla",
+        "autonomous driving",
+        "automotive chips",
+        "hardware defect",
+        "FSD"
+      ],
+      "originalSite": "electrek.co"
+    },
+    {
+      "id": "47e8466533919707034ec4f132dcec7d2dd26e67",
+      "canonicalId": "c3da78f3f0db83f36e180b895e5d9ff95bc4a726",
+      "slug": "英特尔多代酷睿超线程勘误确认暂无修复方案",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "英特尔多代酷睿超线程勘误确认，暂无修复方案",
+      "score": 7,
+      "tags": [
+        "Intel",
+        "CPU hardware",
+        "Hyper-Threading",
+        "hardware errata",
+        "Core Ultra"
+      ],
+      "originalSite": "notebookcheck.net"
+    },
+    {
+      "id": "32b0b3416557bf846e50ae1efc64ca309a74aa04",
+      "canonicalId": "4ddbfadb707033fa79ea2eba488862b904e12e01",
+      "slug": "特朗普签署-baaja-法案改革联邦能源项目审批",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "特朗普签署 BAAJA 法案，改革联邦能源项目审批",
+      "score": 9,
+      "tags": [
+        "energy permitting reform",
+        "US energy policy",
+        "electric grid",
+        "critical minerals",
+        "data centers"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "2c0556603650ff7769966531cb400bf5b6131709",
+      "canonicalId": "e0cba4f0f0c6d28bfb876e3f9f341e43e455feb3",
+      "slug": "黄仁勋称特朗普最初要求英伟达在华芯片销售分成-50最终定为-25",
+      "date": "2026-12-06",
+      "lang": "zh",
+      "title": "黄仁勋称特朗普最初要求英伟达在华芯片销售分成 50%，最终定为 25%",
+      "score": 8,
+      "tags": [
+        "Nvidia",
+        "China chip sales",
+        "Trump administration",
+        "semiconductor policy",
+        "US-China tech"
+      ],
+      "originalSite": "theinformation.com"
+    },
+    {
+      "id": "33ad55aa8d90de69cd7606ef3665a3e75b6431d7",
+      "canonicalId": "063580fd709b7ba4c3945dd87bba1d69476e78c5",
+      "slug": "dkimx27s-2007-standardization-coincided-with-debian-weak-key-bug",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "DKIM&\\#x27;s 2007 Standardization Coincided With Debian Weak-Key Bug",
+      "score": 8,
+      "tags": [
+        "DKIM",
+        "CVE-2008-0166",
+        "email security",
+        "vulnerability persistence",
+        "Debian OpenSSL"
+      ],
+      "originalSite": "dreamstation.systems"
+    },
+    {
+      "id": "4704775f07c29e4ebd1f1c5f2e93f4ab3e90e3b8",
+      "canonicalId": "0ff6fe705a29c0ef675ed4ee9c478cb4e7a82e7f",
+      "slug": "eslint-rust-rewrite-question-draws-performance-and-maintenance-debate",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "ESLint Rust Rewrite Question Draws Performance and Maintenance Debate",
+      "score": 7,
+      "tags": [
+        "ESLint",
+        "Rust",
+        "JavaScript tooling",
+        "open source maintenance",
+        "performance"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "d2c7fd8743092c11aeae1a23407c1038557b8048",
+      "canonicalId": "25ccf90f4c6eb2a61b857016f3bc5a9e1519f26d",
+      "slug": "the-x27bitter-lessonx27-meets-agent-memory-design",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "The &\\#x27;Bitter Lesson&\\#x27; Meets Agent Memory Design",
+      "score": 7,
+      "tags": [
+        "agent memory",
+        "LLM agents",
+        "AI architecture",
+        "context management",
+        "Hacker News"
+      ],
+      "originalSite": "hatchery.build"
+    },
+    {
+      "id": "e3245296a514a1554265b932f384fd44e5a290f4",
+      "canonicalId": "6fb3a0fe553ac66d91f78863d01f7648eadce724",
+      "slug": "openssh-switches-default-generated-key-type-to-ecdsa-nistp384",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "OpenSSH switches default generated key type to ECDSA NISTP384",
+      "score": 7,
+      "tags": [
+        "OpenSSH",
+        "cryptography",
+        "ECDSA",
+        "security defaults",
+        "open source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "4447ed3e6e94c3c1dc274746af0bfc8ede4b885d",
+      "canonicalId": "e60e38ec0b08d98a90275fdf778b9b022f1d6d52",
+      "slug": "anthropic-and-openai-report-cryptographic-weaknesses-accelerate-post-quantum-migration",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "Anthropic and OpenAI report cryptographic weaknesses, accelerate post-quantum migration",
+      "score": 7,
+      "tags": [
+        "cryptography",
+        "AI security",
+        "responsible disclosure",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "originalSite": "anthropic.com"
+    },
+    {
+      "id": "852864d1069a67005093048eed5512a789c06e55",
+      "canonicalId": "983acf62ebd0600b90eb56e448f791c69d758b58",
+      "slug": "google-releases-first-android-18-beta-plans-biweekly-updates",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "Google releases first Android 18 beta, plans biweekly updates",
+      "score": 7,
+      "tags": [
+        "Android 18",
+        "mobile development",
+        "platform beta",
+        "memory management",
+        "release roadmap"
+      ],
+      "originalSite": "developer.android.com"
+    },
+    {
+      "id": "a702b18dfae5ec7bc09fc1c68574e6d0f2330b02",
+      "canonicalId": "62fc9a731afb23b88beafbe3278a498d9ea689c3",
+      "slug": "musk-admits-tesla-hw3-defect-affecting-about-4-million-vehicles",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "Musk admits Tesla HW3 defect affecting about 4 million vehicles",
+      "score": 7,
+      "tags": [
+        "Tesla",
+        "autonomous driving",
+        "automotive chips",
+        "hardware defect",
+        "FSD"
+      ],
+      "originalSite": "electrek.co"
+    },
+    {
+      "id": "262b7a5eff31d48739ba034ca56f5e24024a1525",
+      "canonicalId": "c3da78f3f0db83f36e180b895e5d9ff95bc4a726",
+      "slug": "intel-confirms-hyper-threading-erratum-across-multiple-core-generations-with-no-fix",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "Intel confirms Hyper-Threading erratum across multiple Core generations, with no fix",
+      "score": 7,
+      "tags": [
+        "Intel",
+        "CPU hardware",
+        "Hyper-Threading",
+        "hardware errata",
+        "Core Ultra"
+      ],
+      "originalSite": "notebookcheck.net"
+    },
+    {
+      "id": "bc60a3331ea39f064550b2e5c1d058c47873ca5b",
+      "canonicalId": "4ddbfadb707033fa79ea2eba488862b904e12e01",
+      "slug": "trump-signs-federal-permitting-overhaul-into-law",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "Trump signs federal permitting overhaul into law",
+      "score": 9,
+      "tags": [
+        "energy permitting reform",
+        "US energy policy",
+        "electric grid",
+        "critical minerals",
+        "data centers"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "dc91a61173eb48fc0fbd87d165fcae6e01780b25",
+      "canonicalId": "e0cba4f0f0c6d28bfb876e3f9f341e43e455feb3",
+      "slug": "黄仁勋特朗普最初寻求英伟达对华芯片销售-50-分成最终定为-25",
+      "date": "2026-12-06",
+      "lang": "en",
+      "title": "黄仁勋：特朗普最初寻求英伟达对华芯片销售 50% 分成，最终定为 25%",
+      "score": 8,
+      "tags": [
+        "Nvidia",
+        "China chip sales",
+        "Trump administration",
+        "semiconductor policy",
+        "US-China tech"
+      ],
+      "originalSite": "theinformation.com"
+    },
+    {
       "id": "c92f4e41c11ccc59a006b06a870f0ecaee425634",
       "canonicalId": "1f3f724c115617b88b672fa573272a318597ecd1",
       "slug": "sglang-v100-发布升级规则收紧并引入-rust-服务栈",
@@ -4923,512 +5263,6 @@
         "requirements management"
       ],
       "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "2d54b58976f6fa54c6df82c6fcf7f96898cb287a",
-      "canonicalId": "a0ebc9ee452b9f3e92b0eb66c701bb0a417ea009",
-      "slug": "inkling-2-mini-开放权重循环-transformer-模型发布",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "Inkling 2 Mini 开放权重循环 Transformer 模型发布",
-      "score": 8,
-      "tags": [
-        "open-weight models",
-        "looped transformers",
-        "local LLM inference",
-        "llama.cpp",
-        "model release"
-      ],
-      "originalSite": "thinkingmachines.ai"
-    },
-    {
-      "id": "7541be1e61f4411ba88ec74b88e661549787ad7b",
-      "canonicalId": "81ce5b24dd897b42933aed8c0d721345e07d5674",
-      "slug": "ravi-vakil-公布-masullo-的广义黎曼猜想证明草案",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "Ravi Vakil 公布 Masullo 的广义黎曼猜想证明草案",
-      "score": 8,
-      "tags": [
-        "mathematics",
-        "Generalized Riemann Hypothesis",
-        "proof verification",
-        "research announcement"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "58131b4c82e72a3c9e66f578c31c611c98c92895",
-      "canonicalId": "f80afcc4785757413a9eeca571e8e134ec15b66a",
-      "slug": "cve-2026-99312kvm-漏洞致虚拟机可读-amd-宿主内存",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "CVE-2026-99312：KVM 漏洞致虚拟机可读 AMD 宿主内存",
-      "score": 8,
-      "tags": [
-        "KVM",
-        "Linux内核",
-        "CVE-2026-99312",
-        "AMD",
-        "虚拟化安全"
-      ],
-      "originalSite": "thehackernews.com"
-    },
-    {
-      "id": "36e346ca401d3d3ffeee05a932e18ca783bac5a0",
-      "canonicalId": "28dd413ffa1cffbb916d83da361a689772a4d6ad",
-      "slug": "台积电据报暂停对中国企业-16nm-及以下订单",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "台积电据报暂停对中国企业 16nm 及以下订单",
-      "score": 8,
-      "tags": [
-        "semiconductors",
-        "TSMC",
-        "export controls",
-        "AI hardware",
-        "China tech"
-      ],
-      "originalSite": "appleinsider.com"
-    },
-    {
-      "id": "660b75d29f20d6718d9b5f0c60eddc2ddbb55eff",
-      "canonicalId": "bbe099f2944c559d2da8bc280acbad043261b64e",
-      "slug": "alpöge-声称用-claude-证明广义黎曼猜想",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "Alpöge 声称用 Claude 证明广义黎曼猜想",
-      "score": 7,
-      "tags": [
-        "Riemann Hypothesis",
-        "formal verification",
-        "Lean",
-        "mathematics",
-        "AI theorem proving"
-      ],
-      "originalSite": "alpo.ge"
-    },
-    {
-      "id": "1d60cdb567d4cae3cdddf455a29e937706a8872d",
-      "canonicalId": "dc0a65e6fd6d3dfd180592733130d38d895a1de1",
-      "slug": "陶哲轩博客无外力纳维-斯托克斯奇点与广义黎曼猜想",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "陶哲轩博客：无外力纳维-斯托克斯奇点与广义黎曼猜想",
-      "score": 7,
-      "tags": [
-        "mathematics",
-        "Navier-Stokes",
-        "Generalized Riemann Hypothesis",
-        "formal verification",
-        "theorem proving"
-      ],
-      "originalSite": "terrytao.wordpress.com"
-    },
-    {
-      "id": "961dead3a134db5ddf14ec1891f56f9c22462225",
-      "canonicalId": "9fe3e937f57a693052b0cfb8dd8b9c04c11f348c",
-      "slug": "语言模型改写自身权重论文与争议",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "语言模型改写自身权重：论文与争议",
-      "score": 7,
-      "tags": [
-        "self-modifying models",
-        "weight editing",
-        "LLM research",
-        "AI safety",
-        "arXiv preprint"
-      ],
-      "originalSite": "arxiv.org"
-    },
-    {
-      "id": "ee303e520ab693dc611b848720ed0b673eeccec2",
-      "canonicalId": "40329a5dd9821475899697b76efe3af908cf27e8",
-      "slug": "scott-aaronson-博客讨论随机鹦鹉与黎曼猜想",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "Scott Aaronson 博客讨论“随机鹦鹉”与黎曼猜想",
-      "score": 7,
-      "tags": [
-        "AI mathematics",
-        "LLM reasoning",
-        "AI epistemology",
-        "mathematical proof",
-        "Hacker News discussion"
-      ],
-      "originalSite": "scottaaronson.blog"
-    },
-    {
-      "id": "92f3b4af09438d735401df0bd96a9944e4436806",
-      "canonicalId": "c4ca83ba5741a42c01bfa6a41a4d6418a4be5d49",
-      "slug": "signal-发文讨论限制移动端-ai-代理抓取数据",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "Signal 发文讨论限制移动端 AI 代理抓取数据",
-      "score": 7,
-      "tags": [
-        "privacy",
-        "AI agents",
-        "mobile security",
-        "Signal",
-        "platform policy"
-      ],
-      "originalSite": "signal.org"
-    },
-    {
-      "id": "13ef9c93579ac962303bd20eb6a241b4b5bd715d",
-      "canonicalId": "91e53fb014ed27fb18de439f6d3eba28ba1c2006",
-      "slug": "美国收紧芯片出口印度-yotta-拟增-10-万-gpu",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "美国收紧芯片出口，印度 Yotta 拟增 10 万 GPU",
-      "score": 7,
-      "tags": [
-        "AI infrastructure",
-        "chip export controls",
-        "India AI",
-        "GPU capacity",
-        "data centers"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "406e4b52b597c90c7da5ddefdbcb29f398f429ba",
-      "canonicalId": "3a13f1cfba684641b70e6168e68c0d9abe08e5f2",
-      "slug": "openai-后台模式支持-8-小时长任务token-费率最高降-40",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "OpenAI 后台模式支持 8 小时长任务，Token 费率最高降 40%",
-      "score": 7,
-      "tags": [
-        "OpenAI API",
-        "background processing",
-        "async inference",
-        "API pricing",
-        "data retention"
-      ],
-      "originalSite": "developers.openai.com"
-    },
-    {
-      "id": "292639b88138528f701543fed0aaebdcbb2359e4",
-      "canonicalId": "4e8c756f8214738670c33f2f4c90a333a3f69f1d",
-      "slug": "为什么缓存-llm-输出收效甚微",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "为什么缓存 LLM 输出收效甚微",
-      "score": 6,
-      "tags": [
-        "LLM inference costs",
-        "output token caching",
-        "agent workflows",
-        "Amdahl&\\#x27;s law"
-      ],
-      "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "86247312d1be5ce764f4a524a9471458e5564d45",
-      "canonicalId": "fb329336ea33690cda33e58213c92092e939a598",
-      "slug": "美国企业由回购转向净发股牛市面临新增供给",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "美国企业由回购转向净发股，牛市面临新增供给",
-      "score": 8,
-      "tags": [
-        "equity issuance",
-        "buybacks",
-        "IPO market",
-        "AI infrastructure",
-        "market liquidity"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "f88e01c970135da51450fc8cd93e6cc3cd454551",
-      "canonicalId": "997da43c4e8d0ce861fa4852b455451fb3b8c1a9",
-      "slug": "沃什回避利率指引美联储官员公开表态增多并现加息分歧",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "沃什回避利率指引，美联储官员公开表态增多并现加息分歧",
-      "score": 7,
-      "tags": [
-        "Federal Reserve",
-        "interest rates",
-        "monetary policy",
-        "FOMC",
-        "forward guidance"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "5ac78a5fec07a70041dd00c61bec52f1eddebb47",
-      "canonicalId": "6650e903406cc70ebd9e8bd2085af754e59f2fa6",
-      "slug": "北京拟明确租房正常损耗不得扣减押金",
-      "date": "2026-11-21",
-      "lang": "zh",
-      "title": "北京拟明确租房正常损耗不得扣减押金",
-      "score": 7,
-      "tags": [
-        "housing rental regulation",
-        "tenant rights",
-        "deposit protection",
-        "Beijing policy",
-        "rental market"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "790492b667cb8aed0d49a6862c22977c8782b7af",
-      "canonicalId": "a0ebc9ee452b9f3e92b0eb66c701bb0a417ea009",
-      "slug": "inkling-2-mini-open-weight-small-model-uses-looped-transformer",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Inkling 2 Mini: open-weight small model uses looped transformer",
-      "score": 8,
-      "tags": [
-        "open-weight models",
-        "looped transformers",
-        "local LLM inference",
-        "llama.cpp",
-        "model release"
-      ],
-      "originalSite": "thinkingmachines.ai"
-    },
-    {
-      "id": "1cf378c73a8bac06af6d06fc945e76f7fe0ef073",
-      "canonicalId": "81ce5b24dd897b42933aed8c0d721345e07d5674",
-      "slug": "alessandro-masullox27s-proposed-grh-proof-announced-for-expert-review",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Alessandro Masullo&\\#x27;s proposed GRH proof announced for expert review",
-      "score": 8,
-      "tags": [
-        "mathematics",
-        "Generalized Riemann Hypothesis",
-        "proof verification",
-        "research announcement"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "10fb4fdbe6fe0a78fb0ed20da393bbaf7cf3f2e7",
-      "canonicalId": "f80afcc4785757413a9eeca571e8e134ec15b66a",
-      "slug": "kvm-cve-2026-99312-lets-vms-read-amd-host-memory",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "KVM CVE-2026-99312 lets VMs read AMD host memory",
-      "score": 8,
-      "tags": [
-        "KVM",
-        "Linux内核",
-        "CVE-2026-99312",
-        "AMD",
-        "虚拟化安全"
-      ],
-      "originalSite": "thehackernews.com"
-    },
-    {
-      "id": "68e8dec8076241d4eb62ae03b2e1bae3a34f137e",
-      "canonicalId": "28dd413ffa1cffbb916d83da361a689772a4d6ad",
-      "slug": "tsmc-reportedly-halts-16nm-and-below-orders-from-chinese-firms",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "TSMC reportedly halts 16nm-and-below orders from Chinese firms",
-      "score": 8,
-      "tags": [
-        "semiconductors",
-        "TSMC",
-        "export controls",
-        "AI hardware",
-        "China tech"
-      ],
-      "originalSite": "appleinsider.com"
-    },
-    {
-      "id": "5103796c30f2c29b6a69b36a5b23fb44fc9c0a31",
-      "canonicalId": "bbe099f2944c559d2da8bc280acbad043261b64e",
-      "slug": "levent-alpöge-claims-proof-of-generalized-riemann-hypothesis",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Levent Alpöge claims proof of Generalized Riemann Hypothesis",
-      "score": 7,
-      "tags": [
-        "Riemann Hypothesis",
-        "formal verification",
-        "Lean",
-        "mathematics",
-        "AI theorem proving"
-      ],
-      "originalSite": "alpo.ge"
-    },
-    {
-      "id": "be5b0a4882449328f5a39b420be8757e75d59e80",
-      "canonicalId": "dc0a65e6fd6d3dfd180592733130d38d895a1de1",
-      "slug": "terry-tao-links-unforced-navierstokes-singularities-to-the-generalized-riemann-hypothesis",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Terry Tao Links Unforced Navier–Stokes Singularities to the Generalized Riemann Hypothesis",
-      "score": 7,
-      "tags": [
-        "mathematics",
-        "Navier-Stokes",
-        "Generalized Riemann Hypothesis",
-        "formal verification",
-        "theorem proving"
-      ],
-      "originalSite": "terrytao.wordpress.com"
-    },
-    {
-      "id": "d78317b140ae84a8461546c7dba74114fbff95f4",
-      "canonicalId": "9fe3e937f57a693052b0cfb8dd8b9c04c11f348c",
-      "slug": "arxiv-paper-claims-llms-can-rewrite-their-own-weights",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "arXiv Paper Claims LLMs Can Rewrite Their Own Weights",
-      "score": 7,
-      "tags": [
-        "self-modifying models",
-        "weight editing",
-        "LLM research",
-        "AI safety",
-        "arXiv preprint"
-      ],
-      "originalSite": "arxiv.org"
-    },
-    {
-      "id": "e8f1adaad2040079d06ab8f00816eee3452285e5",
-      "canonicalId": "40329a5dd9821475899697b76efe3af908cf27e8",
-      "slug": "aaronson-blog-examines-claims-of-ai-mathematical-breakthroughs",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Aaronson Blog Examines Claims of AI Mathematical Breakthroughs",
-      "score": 7,
-      "tags": [
-        "AI mathematics",
-        "LLM reasoning",
-        "AI epistemology",
-        "mathematical proof",
-        "Hacker News discussion"
-      ],
-      "originalSite": "scottaaronson.blog"
-    },
-    {
-      "id": "ef02a74ae2fbc95bf05b02db9b632704dd90bfe9",
-      "canonicalId": "c4ca83ba5741a42c01bfa6a41a4d6418a4be5d49",
-      "slug": "signal-outlines-limits-on-ai-agents-capturing-mobile-data",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Signal outlines limits on AI agents capturing mobile data",
-      "score": 7,
-      "tags": [
-        "privacy",
-        "AI agents",
-        "mobile security",
-        "Signal",
-        "platform policy"
-      ],
-      "originalSite": "signal.org"
-    },
-    {
-      "id": "a5fb0a5f202bef6c2c85d5fccb14f0f0971f601f",
-      "canonicalId": "91e53fb014ed27fb18de439f6d3eba28ba1c2006",
-      "slug": "us-tightens-chip-exports-india-sees-ai-compute-opening",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "US Tightens Chip Exports; India Sees AI Compute Opening",
-      "score": 7,
-      "tags": [
-        "AI infrastructure",
-        "chip export controls",
-        "India AI",
-        "GPU capacity",
-        "data centers"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "560ce94e02f5275fa615fa30f57f1411805d7234",
-      "canonicalId": "3a13f1cfba684641b70e6168e68c0d9abe08e5f2",
-      "slug": "openai-api-adds-background-mode-with-2h8h-windows-and-token-discounts",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "OpenAI API adds background mode with 2h/8h windows and token discounts",
-      "score": 7,
-      "tags": [
-        "OpenAI API",
-        "background processing",
-        "async inference",
-        "API pricing",
-        "data retention"
-      ],
-      "originalSite": "developers.openai.com"
-    },
-    {
-      "id": "f4028336516bfc4b626bf80aced3ccdfaf38e8b3",
-      "canonicalId": "4e8c756f8214738670c33f2f4c90a333a3f69f1d",
-      "slug": "why-caching-visible-llm-outputs-saves-little",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Why Caching Visible LLM Outputs Saves Little",
-      "score": 6,
-      "tags": [
-        "LLM inference costs",
-        "output token caching",
-        "agent workflows",
-        "Amdahl&\\#x27;s law"
-      ],
-      "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "44d5ccbc6e6bfc4a475a3dfb1ecf5ca2cd4fa692",
-      "canonicalId": "fb329336ea33690cda33e58213c92092e939a598",
-      "slug": "us-companies-switch-from-buybacks-to-net-share-issuance",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "U.S. companies switch from buybacks to net share issuance",
-      "score": 8,
-      "tags": [
-        "equity issuance",
-        "buybacks",
-        "IPO market",
-        "AI infrastructure",
-        "market liquidity"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "9da2e37ede41bb101b3b84dc16b156e40a5948ce",
-      "canonicalId": "997da43c4e8d0ce861fa4852b455451fb3b8c1a9",
-      "slug": "fed-officials-speak-more-as-warsh-avoids-rate-guidance",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Fed officials speak more as Warsh avoids rate guidance",
-      "score": 7,
-      "tags": [
-        "Federal Reserve",
-        "interest rates",
-        "monetary policy",
-        "FOMC",
-        "forward guidance"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "78f160d78211c320bbaf9b9b4533051c09b08656",
-      "canonicalId": "6650e903406cc70ebd9e8bd2085af754e59f2fa6",
-      "slug": "beijing-draft-lease-rules-would-bar-deposit-deductions-for-normal-wear-and-tear",
-      "date": "2026-11-21",
-      "lang": "en",
-      "title": "Beijing Draft Lease Rules Would Bar Deposit Deductions for Normal Wear and Tear",
-      "score": 7,
-      "tags": [
-        "housing rental regulation",
-        "tenant rights",
-        "deposit protection",
-        "Beijing policy",
-        "rental market"
-      ],
-      "originalSite": "mp.weixin.qq.com"
     }
   ]
 }

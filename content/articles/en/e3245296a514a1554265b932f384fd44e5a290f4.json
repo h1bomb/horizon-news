@@ -1,0 +1,45 @@
+{
+  "id": "e3245296a514a1554265b932f384fd44e5a290f4",
+  "canonicalId": "6fb3a0fe553ac66d91f78863d01f7648eadce724",
+  "slug": "openssh-switches-default-generated-key-type-to-ecdsa-nistp384",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T12:51:00Z",
+  "lang": "en",
+  "title": "OpenSSH switches default generated key type to ECDSA NISTP384",
+  "summary": "A commit in the OpenSSH portable repository changes the default key type produced when a user generates a key without naming an algorithm, moving that default to ECDSA over NIST P-384. The change affects key generation defaults, not existing keys: previously created keys keep working, while newly generated keys will be ECDSA P-384 unless the user specifies another type. The commit itself is a focused code change; how widely it has shipped in released OpenSSH versions is not established by the linked material.",
+  "score": 7,
+  "tags": [
+    "OpenSSH",
+    "cryptography",
+    "ECDSA",
+    "security defaults",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "throw0101d",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50772977"
+    }
+  ],
+  "originalUrl": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "OpenSSH: ssh-keygen swaps Ed25519 for 384-bit ECDSA as its ...",
+      "url": "https://www.inyourgeek.com/en/articles/2026-12-05-openssh-ssh-keygen-troque-ed25519-contre-ecdsa-384-bits"
+    },
+    {
+      "title": "OpenSSH ssh-keygen default key: Ed25519 to ECDSA P-384",
+      "url": "https://techaiwire.com/articles/openssh-ssh-keygen-default-ecdsa-p384-ed25519/"
+    },
+    {
+      "title": "OpenSSH commit switches the default ssh-keygen key to ECDSA P ...",
+      "url": "https://www.pk-sharma.com/briefing/openssh-switches-default-ssh-keygen-key-type-to-ecdsa-p384"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "47e8466533919707034ec4f132dcec7d2dd26e67",
+  "canonicalId": "c3da78f3f0db83f36e180b895e5d9ff95bc4a726",
+  "slug": "英特尔多代酷睿超线程勘误确认暂无修复方案",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T11:23:00Z",
+  "lang": "zh",
+  "title": "英特尔多代酷睿超线程勘误确认，暂无修复方案",
+  "summary": "英特尔在处理器规格更新勘误文档中确认，多代酷睿产品存在超线程硬件缺陷，勘误编号为 ADL095、RPL081 和 MTL085。受影响产品包括第 12 代酷睿、第 13/14 代酷睿、初代酷睿 Ultra 以及部分酷睿 Ultra 200U 系列处理器。报道指出，开启超线程后，在特定微架构条件下，同一物理核心上的一个逻辑线程可能延迟另一逻辑线程的指令执行；英特尔尚未披露具体触发指令和实际性能损耗幅度，目前将该勘误标记为“无修复方案”，仅表示主板固件或可提供一定缓解。",
+  "score": 7,
+  "tags": [
+    "Intel",
+    "CPU hardware",
+    "Hyper-Threading",
+    "hardware errata",
+    "Core Ultra"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+  "originalSite": "notebookcheck.net",
+  "context": "超线程（Hyper-Threading）让一个物理核心向操作系统暴露两个逻辑线程，二者共享执行资源，因此一个线程的指令流可能影响同一核心上另一个线程的执行。英特尔通过处理器规格更新勘误文档记录已确认的硅片级缺陷；此次按微架构分别编号为 ADL095（Alder Lake）、RPL081（Raptor Lake 及 Raptor Lake Refresh）和 MTL085（Meteor Lake）。",
+  "discussion": "对已部署这些处理器的系统而言，现有信息意味着无法依靠英特尔提供的修复来消除该勘误，运维人员只能关注主板厂商的固件缓解措施，并在出现相关稳定性或性能问题时评估是否关闭超线程；但由于触发条件尚未公布，实际受影响范围仍难以判断。",
+  "references": [
+    {
+      "title": "Intel Lists A Hyper-Threading Bug Hitting 12th, 13th, 14th ...",
+      "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/"
+    },
+    {
+      "title": "Intel Hyper-Threading Bug Affects Multiple Core Generations ...",
+      "url": "https://www.technobezz.com/news/intel-hyper-threading-bug-core-generations"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "4def6fa73880cdb825e0ea0bf4606f80c2319536",
+  "canonicalId": "983acf62ebd0600b90eb56e448f791c69d758b58",
+  "slug": "google-发布-android-18-首个测试版公布-2027-年路线图",
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-05T04:32:00Z",
+  "lang": "zh",
+  "title": "Google 发布 Android 18 首个测试版，公布 2027 年路线图",
+  "summary": "Google 已发布 Android 18 首个测试版，为后台服务引入按进程设置的内存软上限，将无锁消息队列扩展到所有应用，并在照片选择器中加入相机入口。Google 计划大约每两周推送一次测试版更新，目标是在 2027 年 2 月达到平台稳定阶段，届时敲定 SDK 和 NDK 接口。路线图显示，正式版计划于 2027 年第二季度发布。",
+  "score": 7,
+  "tags": [
+    "Android 18",
+    "mobile development",
+    "platform beta",
+    "memory management",
+    "release roadmap"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+  "originalSite": "developer.android.com",
+  "context": "Google 在开发者博客中说明，Android 18 的首个 Beta 同时启动每两周一次的 Beta 更新周期，并与 Android 17 QPR3 Beta 计划的收尾并行。对开发者而言，这意味着 Android 18 的测试版会按固定节奏迭代，后续再进入锁定 SDK 和 NDK 接口的平台稳定阶段。",
+  "discussion": "移动开发者需要在这个测试版中检查后台服务在按进程内存软上限下的行为，并验证照片选择器新增相机入口的兼容性。",
+  "references": [
+    {
+      "title": "The first beta of Android 18 - Android Developers&#x27; Blog",
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
