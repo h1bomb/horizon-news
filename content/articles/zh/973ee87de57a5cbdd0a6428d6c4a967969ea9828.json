@@ -1,0 +1,31 @@
+{
+  "id": "973ee87de57a5cbdd0a6428d6c4a967969ea9828",
+  "canonicalId": "59391ecc1c0948a90dfce9d10425ea4c92b55820",
+  "slug": "本地模型够用之争评测与成本",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-06T12:32:00Z",
+  "lang": "zh",
+  "title": "本地模型够用之争：评测与成本",
+  "summary": "一篇题为《Local models are good enough now》的博客文章主张，本地开源权重模型已经足以承担实际工作，并在 Hacker News 引发广泛讨论；但从现有讨论看，核心论据主要是个人使用体验，而非系统性基准或独立复现。评论者提到的代表性模型包括 Qwen3.8-27B，以及半年前被另一篇文章称为转折点的 Gemma 4 26B A4B，同时有人反驳称 27B 级模型平均只与 Haiku 相当。可核实的信息目前主要是这场观点交锋，没有新版本发布、厂商声明或独立测量结果。",
+  "score": 7,
+  "tags": [
+    "local LLMs",
+    "open-weight models",
+    "model evaluation",
+    "AI infrastructure"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "potluri",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50783316"
+    }
+  ],
+  "originalUrl": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "originalSite": "potluria.com",
+  "context": "本地模型指在用户自有硬件上运行的开源权重模型，是否“够用”取决于硬件、推理引擎和任务特定评测，而不是单一基准分数。评论区提到，半年前 Hacker News 上已有题为“Running local models is good now”的类似文章，当时把 Gemma 4 26B A4B 视为转折点；本次讨论则围绕约四个月后发布的 Qwen 3.8 27B 展开。",
+  "discussion": "对考虑本地部署的开发者，直接后果是选型不能依赖“本地模型已够用”的总体判断，而应围绕自己的任务建立基准或集成测试，确认工具调用等关键能力；评论者 PaulKeeble 还提醒，在硬件价格过热而云端价格下降时，只有持续多年的高强度使用才可能摊薄 GPU 成本。\n\n支持本地路线的评论者认为，关键不是通用榜单，而是先定义“够用”在隐私、成本、韧性等具体约束下意味着什么，并用自建评测验证；质疑者则认为 Qwen3.8-27B 的亮眼体验属于非典型案例，不能外推到普遍工作负载。还有评论者指出，半年前已有类似标题的文章把 Gemma 4 26B A4B 称为转折点，显示这类“够用了”的判断会随模型更替反复出现。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

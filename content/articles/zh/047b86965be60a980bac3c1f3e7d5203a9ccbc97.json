@@ -1,0 +1,36 @@
+{
+  "id": "047b86965be60a980bac3c1f3e7d5203a9ccbc97",
+  "canonicalId": "8f1c82b2bf352333cc1d7390ddd4b3ce977eb107",
+  "slug": "datasette-apps-插件在沙箱中构建自定义-htmljs-数据应用",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-06T21:40:00Z",
+  "lang": "zh",
+  "title": "Datasette Apps 插件：在沙箱中构建自定义 HTML+JS 数据应用",
+  "summary": "Simon Willison 在 Datasette Advent 系列第 6 天发布 Datasette Apps 插件，允许把 HTML+JavaScript 应用直接放进 Datasette 内运行。这些应用处于沙箱中，只能以受控方式对已附加的数据库执行查询。配套视频演示用该插件针对 iNaturalist 的鹈鹕目击数据搭建了一个自定义仪表板，详细说明见 datasette-apps 的 GitHub README。目前公开信息是公告、演示视频和 README，未给出具体版本号、正式发布状态或独立测试结果。",
+  "score": 7,
+  "tags": [
+    "datasette",
+    "open-source",
+    "sandboxing",
+    "data-tooling",
+    "web-apps"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "originalSite": "simonwillison.net",
+  "context": "Datasette Apps 以 Datasette 插件的形式发布，接入后即可在 Datasette 界面内承载 HTML 与 JavaScript 应用。根据该插件 README，这类应用运行在沙箱中，只能进行获准的 Datasette 数据访问，并且在未显式允许的情况下无法与外部站点通信。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - datasette/datasette-apps: Apps that live inside ...",
+      "url": "https://github.com/datasette/datasette-apps"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

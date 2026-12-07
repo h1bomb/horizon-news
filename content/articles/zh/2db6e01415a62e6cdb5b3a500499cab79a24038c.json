@@ -1,0 +1,40 @@
+{
+  "id": "2db6e01415a62e6cdb5b3a500499cab79a24038c",
+  "canonicalId": "492dfff77440ce868d354a1e9885b179116039ca",
+  "slug": "deepmind-开源-formal-papers收录近-28-万篇-lean-4-形式化论文",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-07T00:19:00Z",
+  "lang": "zh",
+  "title": "DeepMind 开源 Formal Papers，收录近 2.8 万篇 Lean 4 形式化论文",
+  "summary": "Google DeepMind 已在 GitHub 开源 Formal Papers，这是一个由 AI 自动生成、经 Lean 4 内核检查的数学与计算机科学论文形式化语料库，分布在 43 个仓库中，初始版本收录近 2.8 万篇论文。其中 1,109 篇被标注为“关键结论被证伪”；DeepMind 预计这些条目存在错误，定理表述也可能偏离原论文。目前公开信息来自简短的项目通报，尚未给出逐篇复核结果或完整的使用条件说明。",
+  "score": 8,
+  "tags": [
+    "Lean 4",
+    "formal verification",
+    "AI-generated proofs",
+    "DeepMind",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://github.com/google-deepmind/formal-papers",
+  "originalSite": "github.com",
+  "context": "Lean 4 是交互式定理证明器：它用内核逐步检查证明是否与写下的定理一致，但无法判断定理表述本身是否忠实于原论文。Google DeepMind 的 Formal Papers 建立在 PaperLib 之上，后者提供可复用的定义、结构和定理库。此前 Anthropic 也在 GitHub 发布过经机器检查的 Lean 4 形式化项目 formal-math。",
+  "discussion": "对使用该语料训练模型或检索证明的研究者而言，不能把“通过 Lean 4 内核检查”等同于“与原论文结论一致”；使用前应按仓库标注过滤被证伪或可能不忠实的条目，并对照原文核查定理陈述。",
+  "references": [
+    {
+      "title": "GitHub - google - deepmind / formal - papers : Open collection of...",
+      "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "title": "GitHub - anthropics/ formal -math · GitHub",
+      "url": "https://github.com/anthropics/formal-math"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

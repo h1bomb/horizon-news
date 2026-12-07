@@ -1,0 +1,40 @@
+{
+  "id": "3517b2262ac5db29f3ca4892a83cb0255764ab37",
+  "canonicalId": "59391ecc1c0948a90dfce9d10425ea4c92b55820",
+  "slug": "commenters-dispute-blogx27s-claim-that-local-models-are-good-enough-now",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-06T12:32:00Z",
+  "lang": "en",
+  "title": "Commenters dispute blog&\\#x27;s claim that local models are good enough now",
+  "summary": "A Hacker News-linked blog post argues that locally run open-weight language models have become good enough for real work, but the item supplies no source text, benchmarks, or release details, so the claim is presented as opinion rather than a demonstrated capability. Commenters push back on generalizing from one user&\\#x27;s experience: Aurornis calls the author&\\#x27;s success with Qwen3.8-27B &quot;not normal&quot; and says the model only trades results with Haiku on average, while andai notes a similar &quot;running local models is good now&quot; post six months earlier that centered on Gemma 4 26B A4B. Others frame &quot;good enough&quot; as context-dependent, requiring a task-specific eval and tradeoffs around privacy, cost, and resilience.",
+  "score": 7,
+  "tags": [
+    "local LLMs",
+    "open-weight models",
+    "model evaluation",
+    "AI infrastructure"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "potluri",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50783316"
+    }
+  ],
+  "originalUrl": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "originalSite": "potluria.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Qwen 3 . 8 27 B vs Gemma 4 31B: VRAM &amp; Benchmarks",
+      "url": "https://canitrun.dev/models/compare/qwen3.8-27b-vs-gemma-4-31b/"
+    },
+    {
+      "title": "How I Ran Qwen 3 . 8 - 27 B GSQ-RCO on a 24GB Mac Mini ! - YouTube",
+      "url": "https://www.youtube.com/watch?v=rfcf3HDB5f8"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

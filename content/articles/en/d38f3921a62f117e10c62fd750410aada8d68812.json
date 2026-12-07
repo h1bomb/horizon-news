@@ -1,0 +1,40 @@
+{
+  "id": "d38f3921a62f117e10c62fd750410aada8d68812",
+  "canonicalId": "8f1c82b2bf352333cc1d7390ddd4b3ce977eb107",
+  "slug": "datasette-apps-plugin-adds-sandboxed-htmljs-apps-with-query-access",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-06T21:40:00Z",
+  "lang": "en",
+  "title": "Datasette Apps plugin adds sandboxed HTML+JS apps with query access",
+  "summary": "Simon Willison introduced Datasette Apps, a plugin \\(datasette-apps\\) that lets HTML+JavaScript applications live inside Datasette, running in a sandbox that gives them controlled access to run queries against attached databases. He announced it as Day 6 of the Datasette Advent series, with a video demo in which he builds a custom dashboard app against iNaturalist pelican sighting data. The post itself is a short announcement: it links to the plugin&\\#x27;s GitHub README for details and provides no version number, installation instructions, or specifics of how the sandbox constrains what an app can query.",
+  "score": 7,
+  "tags": [
+    "datasette",
+    "open-source",
+    "sandboxing",
+    "data-tooling",
+    "web-apps"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "originalSite": "simonwillison.net",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - datasette/datasette-apps: Apps that live inside ...",
+      "url": "https://github.com/datasette/datasette-apps"
+    },
+    {
+      "title": "Datasette Plugins",
+      "url": "https://datasette.io/plugins"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

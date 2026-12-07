@@ -1,0 +1,41 @@
+{
+  "id": "f55608cc270d18509e13ce2e1b65b02a29a35dfa",
+  "canonicalId": "6eb8e07389651902588cbfe97f8dc6910fbe0f7e",
+  "slug": "匿名-lean-证明声称解决奇点消解问题",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-07T01:58:00Z",
+  "lang": "zh",
+  "title": "匿名 Lean 证明声称解决奇点消解问题",
+  "summary": "一份匿名发布的 Lean 证明声称解决了代数几何中的奇点消解问题，并引起讨论关注。但现有条目和讨论未提供验证结果、关键技术细节或所用模型的信息，因此目前不能将其视为已确认的数学突破。",
+  "score": 8,
+  "tags": [
+    "Lean",
+    "formal verification",
+    "automated theorem proving",
+    "algebraic geometry",
+    "AI research"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "fireflysentinel",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50790089"
+    }
+  ],
+  "originalUrl": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+  "originalSite": "math.ias.edu",
+  "context": "奇点消解（resolution of singularities）是代数几何中用光滑簇替代带奇点簇的核心问题；此次匿名材料声称覆盖正特征与混合特征，并同时给出半稳定性约化（semistable reduction）的 Lean 代码。讨论中的评论者提到，广中平祐曾因证明该问题的一个限制情形获菲尔兹奖，而相关核心问题此后约 60 年仍未解决；这是评论者提供的背景，并非对匿名代码的验证。随附 GitHub 页面称这批代码约 450 万行、在提供者的计算机上编译了数天，但现有材料没有说明其是否经过独立核验。",
+  "discussion": "有评论者指出，Hironaka 曾因证明该问题的受限版本获得菲尔兹奖，而完整问题据称已悬置约 60 年；也有人追问使用了哪些模型，并认为若成果来自非大型实验室，其可能高达数百万美元的推理成本本身值得关注。另有评论者提供了 Lean Prover Zulip 上的相关讨论链接。",
+  "references": [
+    {
+      "title": "Resolutions - math.ias.edu",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/"
+    },
+    {
+      "title": "GitHub - CBirkbeck/resolutionOfSingularities",
+      "url": "https://github.com/CBirkbeck/resolutionOfSingularities"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
