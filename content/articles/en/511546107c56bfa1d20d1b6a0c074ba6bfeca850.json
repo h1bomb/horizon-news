@@ -1,0 +1,41 @@
+{
+  "id": "511546107c56bfa1d20d1b6a0c074ba6bfeca850",
+  "canonicalId": "80c9984d9231569322e3f69c5d8d13789cfc9672",
+  "slug": "unprivileged-linux-users-can-hijack-tcp-ports-on-kernels-since-411",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T21:06:00Z",
+  "lang": "en",
+  "title": "Unprivileged Linux users can hijack TCP ports on kernels since 4.11",
+  "summary": "A writeup linked from an oss-security post describes a Linux TCP port-hijacking flaw, present since kernel 4.11, that lets an unprivileged local user take over a port a legitimate service believes it owns. The issue requires local access rather than being remotely reachable, and the item names no CVE or fixed kernel version. Exposure is conditional: commenters reading the writeup say systems are not vulnerable where the legitimate service also listens on IPv6 or where the port is below 1024, since binding privileged ports requires extra capability. One commenter reports having already updated to a fixed kernel whose changelog entry for the bug is very terse.",
+  "score": 8,
+  "tags": [
+    "Linux kernel",
+    "TCP/IP",
+    "security vulnerability",
+    "port hijacking",
+    "local privilege escalation"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "acossta",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50800677"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "originalSite": "openwall.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "oss-security - Re: CVE-2026-143532: Linux TCP port hijack by ...",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/08/1"
+    },
+    {
+      "title": "Linux TCP Port Hijack: Kernel Fixes - Brandefense",
+      "url": "https://brandefense.io/security-news/linux-tcp-port-hijack-cve-2026-143532/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

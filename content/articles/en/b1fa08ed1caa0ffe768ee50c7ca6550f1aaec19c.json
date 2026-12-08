@@ -1,0 +1,32 @@
+{
+  "id": "b1fa08ed1caa0ffe768ee50c7ca6550f1aaec19c",
+  "canonicalId": "f8744f43e4916c216ec9d962d853af325ae9e702",
+  "slug": "teamviewer-patches-cvss-100-client-rce-vulnerability-chain",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T11:35:00Z",
+  "lang": "en",
+  "title": "TeamViewer Patches CVSS 10.0 Client RCE Vulnerability Chain",
+  "summary": "TeamViewer released fixes for a CVSS 3.1 10.0 vulnerability chain that could allow remote code execution over the network in its clients, with desktop version 15.84.7 among the patched releases. TeamViewer said there is no indication the flaw has been exploited and is withholding technical details for now. As a precaution, it added server-side protection so devices running an affected version accept connections only from partners that have successfully connected before; users who cannot update immediately are advised to stop the relevant applications and services.",
+  "score": 8,
+  "tags": [
+    "security",
+    "vulnerability",
+    "TeamViewer",
+    "remote-access",
+    "patching"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "gaybees",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50793983"
+    }
+  ],
+  "originalUrl": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+  "originalSite": "teamviewer.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

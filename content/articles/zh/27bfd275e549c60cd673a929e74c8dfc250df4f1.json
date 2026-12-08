@@ -1,0 +1,32 @@
+{
+  "id": "27bfd275e549c60cd673a929e74c8dfc250df4f1",
+  "canonicalId": "5dac6f6675118c17c9bf07e712d1d735433b3a98",
+  "slug": "一线人员用-ai氛围编程自建工具",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T17:00:00Z",
+  "lang": "zh",
+  "title": "一线人员用 AI“氛围编程”自建工具",
+  "summary": "这篇个人文章记录了一个正在出现的现象：一线工作人员和非工程师正用 AI 辅助的“氛围编程”绕过内部软件的粗糙边缘，自行搭建够用的小工具。文章用社区案例说明这种用法已出现在内部工具和公共部门场景，但现有证据主要是轶事，并非系统性的技术发布或独立测量。它更像是对“影子 IT”扩散的观察，而不是某个具体产品能力的宣布。",
+  "score": 7,
+  "tags": [
+    "vibe coding",
+    "AI-assisted development",
+    "internal tooling",
+    "shadow IT",
+    "public sector"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "nathanfig",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50797510"
+    }
+  ],
+  "originalUrl": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+  "originalSite": "fig.blue",
+  "context": "Vibe coding 指用户用自然语言向 AI 描述需求，由模型生成并反复修改代码，使没有完整编程训练的人也能做出可用工具。文章考察的正是这种开发方式从专业工程师扩散到现场工作人员和非技术员工，并被用来搭建内部工具与现场工具。",
+  "discussion": "对内部平台团队而言，如果 API 和权限不够易用，非工程师就可能自行拼出未受治理的工具，带来维护和安全责任；已有评论提到，一些组织用管理禁令保护现有工具的地位，另一些团队则选择让 API 更易消费来吸纳这类需求。\n\n评论者对此看法不一：giobox 说内部工具的摩擦会催生工程师和非工程师的“氛围编程”绕行，并见过禁令与主动扩展 API 两种反应；dlisboa 则把 AI 视为释放大量既有创造力的方式。TrackerFF 和 dvdhsu 分享了海事监控以及 Retool 收到美国海军付款、最终发现使用者是陆军工程兵团等一线案例，但这些都属于个人轶事，不能当作采用规模的证据。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

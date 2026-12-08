@@ -1,0 +1,40 @@
+{
+  "id": "de658c3f458570350db738b86674f7b488aca902",
+  "canonicalId": "2f9ccdae5d651ab7954d8ea1db6981d05d78a4a6",
+  "slug": "github-copilot-fusion-向所有套餐开放宣称-max-档排名第一且成本更低",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T00:23:00Z",
+  "lang": "zh",
+  "title": "GitHub Copilot Fusion 向所有套餐开放，宣称 Max 档排名第一且成本更低",
+  "summary": "GitHub 宣布，Copilot Fusion 已向所有 Copilot 套餐开放，并会按每轮任务自动选择模型，提供三档强度。GitHub 称，Fusion Max 在 Artificial Analysis 编程智能体指数中排名第一，单任务成本约为 Claude Code 搭配 Opus 5.5 的三分之一。费用按所用模型的标准费率计算，付费套餐在 2026 年底前打七折。上述排名与成本对比均为 GitHub 单方说法，现有材料未提供独立验证或具体基准细节。",
+  "score": 7,
+  "tags": [
+    "GitHub Copilot",
+    "模型路由",
+    "AI 编程智能体",
+    "成本优化",
+    "Artificial Analysis"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+  "originalSite": "blog.github.com",
+  "context": "Copilot Fusion 的核心是模型路由：由系统按每轮任务自动在 Anthropic、OpenAI 等模型间选型，用户不再固定绑定单一模型。此前 GitHub 已有 Auto 模型选择和 HydraFusion 的多模型编排，Fusion 将两者合并，并提供 Standard、High、Max 三档强度。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub Copilot Fusion GA: Near-Opus Coding at Half Cost",
+      "url": "https://timesof.ai/2026/10/github-copilot-fusion-ga-model-router-half-cost"
+    },
+    {
+      "title": "From Project HydraFusion to GitHub Copilot Fusion : Model ...",
+      "url": "https://hello.doclang.workers.dev/pwd9000/project-hydrafusion-github-copilot-stops-picking-a-model-and-starts-building-a-workflow-4lh5"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

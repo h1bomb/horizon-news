@@ -1,0 +1,32 @@
+{
+  "id": "b8f09466bfce2ef8800f2c0489db50b206848f6a",
+  "canonicalId": "8727ab5949e28687638dfea53c0c197dbc35678f",
+  "slug": "zoom-自定义视频编解码器零日-rce-漏洞分析",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T01:32:00Z",
+  "lang": "zh",
+  "title": "Zoom 自定义视频编解码器零日 RCE 漏洞分析",
+  "summary": "一篇技术文章记录了对 Zoom 自定义视频编解码器中零日远程代码执行（RCE）漏洞的发现，并面向安全研究与逆向工程读者展示了研究过程。现有材料未披露受影响的 Zoom 版本、触发条件、利用前提或修复状态，因此漏洞的实际影响范围仍不明确。当前可确认的是该发现已被公开讨论，尚不能据此认定 Zoom 已发布补丁或确认修复。",
+  "score": 8,
+  "tags": [
+    "security",
+    "vulnerability-research",
+    "reverse-engineering",
+    "video-codec",
+    "zoom"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mtlynch",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50803168"
+    }
+  ],
+  "originalUrl": "https://mrbruh.com/zoom/",
+  "originalSite": "mrbruh.com",
+  "context": "视频编解码器需要在通话过程中解析来自远端参与者的媒体数据，这类解析代码因此通常处于可被外部触及的攻击面上。作者在文中提到，他是在读到另一篇研究后开始动手的——那篇研究借助 AI 在不到 24 小时内找到过一个 Zoom 零日 RCE；本次分析针对的是 Zoom 自研的编解码模块 zlt.dll，文章称该漏洞在发布时仍未修复。",
+  "discussion": "有评论者报告，另一名非管理员用户在其电脑上参加 Zoom 会议后，Zoom 安装了每小时检查更新的计划任务，即使用户未登录该账户也会运行；随后另一名用户在使用在线监考软件考试时，因检测到未授权程序运行而被中断。该说法是单个用户的经历描述，并未验证本次 RCE 漏洞本身。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

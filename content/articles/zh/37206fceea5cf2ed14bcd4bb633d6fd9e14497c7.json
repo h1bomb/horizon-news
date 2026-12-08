@@ -1,0 +1,41 @@
+{
+  "id": "37206fceea5cf2ed14bcd4bb633d6fd9e14497c7",
+  "canonicalId": "a145a27b7a1d36ad80da2e0ea93bfdb2cc827ae7",
+  "slug": "github-需要集体审核原语来治理垃圾贡献",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T16:54:00Z",
+  "lang": "zh",
+  "title": "GitHub 需要集体审核原语来治理垃圾贡献",
+  "summary": "一篇博客文章主张，GitHub 应提供“集体审核”（collective moderation）原语，让维护者能共同应对垃圾提交和低质量贡献；这是作者对平台机制的建议，并非 GitHub 已发布的功能。现有材料只有文章摘要，没有具体设计、实施时间或 GitHub 回应，因此这些原语会如何运作仍不确定。Hacker News 的讨论集中在机器人或 AI 代理大量提交拉取请求、随后失联，以及维护者因此承担的审核负担。",
+  "score": 7,
+  "tags": [
+    "open-source",
+    "github",
+    "moderation",
+    "ai-agents",
+    "pull-requests"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "woodruffw",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50797440"
+    }
+  ],
+  "originalUrl": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+  "originalSite": "blog.yossarian.net",
+  "context": "这篇博文讨论的前提是，GitHub 现有的封禁和屏蔽等审核手段主要按单个账户或组织生效，维护者难以把同一套处置集体应用到多个仓库。文章认为，面对低质量、LLM 生成贡献增加的情况，维护者目前只能手动协调黑名单或重复处理，因此呼吁平台提供可集体使用的审核原语。",
+  "discussion": "在平台级机制缺位时，维护者只能依赖项目级门槛：有评论者提到 Lean 项目用机器人自动关闭未经批准的新 PR，要求贡献者先开 issue 并与维护者讨论方案，这会提高外部贡献者的前置沟通成本。\n\n多条评论把矛头指向自动化提交：deckar01 称其基于 gharchive 的当日分析发现，向 5 个以上非自有仓库提 PR 的账号极少，人工核查后全是机器人或脚本；marcyb5st 建议对放任 PR 过期的贡献者累计记过，并限制其向他人仓库投稿。themaxdavitt 提醒部分垃圾 PR 可能来自接受 AI 助手提议的善意开发者，nixpulvis 则认为集体审核必须先有成文社区标准，否则会在不同社区间造成误伤。",
+  "references": [
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"
+    },
+    {
+      "title": "GitHub lacks collective moderation primitives to counter… | TLDR",
+      "url": "https://tldr.tech/story/e1850729-c2dc-4ce2-93f4-fecbf52a8708"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

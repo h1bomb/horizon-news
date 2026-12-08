@@ -1,0 +1,36 @@
+{
+  "id": "a3fb89c88121729e3bd06be3828d86a84cd6d5a5",
+  "canonicalId": "8c324f5f6cf677692fbe7729531643ce2c2822ad",
+  "slug": "微软发布-sico-gui基于千问-35-的安卓操作模型",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T06:05:00Z",
+  "lang": "zh",
+  "title": "微软发布 Sico-GUI：基于千问 3.5 的安卓操作模型",
+  "summary": "微软当地时间 12 月 5 日发布本地 AI 模型 Sico-GUI，可通过截屏识别界面，并按指令点击、滑动或输入，替用户操作安卓应用。该系列有 8 亿至 90 亿参数四种规格，基于阿里千问 3.5 开发，而非微软自家 Phi 系列。在 AndroidWorld 的 116 项任务测试中，最大模型完成 61.5%，最小模型仅完成 29%。四款模型以 MIT 协议在 Hugging Face 免费开放下载，但需额外配置才能在真机运行。",
+  "score": 7,
+  "tags": [
+    "GUI agents",
+    "Android automation",
+    "Qwen",
+    "open-source models",
+    "Microsoft"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.ithome.com/1/038/385.htm",
+  "originalSite": "ithome.com",
+  "context": "Sico-GUI 属于 GUI 代理模型：每次读取一张安卓屏幕截图，并输出点击、滑动或输入等单步操作，而非直接调用应用接口。它是在阿里千问 3.5（Qwen3.5）基础上微调而来；据外部报道，9B 版本经过七轮“数据—模型协同演化”，在 AndroidWorld 上的任务完成率由基座模型的 45.4% 提升至 61.5%。",
+  "discussion": "开发者可直接从 Hugging Face 获取并在 MIT 条款下修改这些模型，但报道明确指出需额外配置才能在真机运行，因此下载模型并不等于获得开箱即用的安卓自动化方案。",
+  "references": [
+    {
+      "title": "Microsoft Trained Its Sico-GUI Phone Agents on Their Own ...",
+      "url": "https://www.writeble.com/2026/12/05/microsoft-sico-gui-android-agents-seven-rounds-co-evolution-61-5-androidworld-mit/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

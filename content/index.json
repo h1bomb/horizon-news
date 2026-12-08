@@ -1,6 +1,448 @@
 {
   "articles": [
     {
+      "id": "ea47005b989c42535ed2703e0953c899526b17ff",
+      "canonicalId": "80c9984d9231569322e3f69c5d8d13789cfc9672",
+      "slug": "linux-内核-411-起存在-tcp-端口劫持漏洞",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "Linux 内核 4.11 起存在 TCP 端口劫持漏洞",
+      "score": 8,
+      "tags": [
+        "Linux kernel",
+        "TCP/IP",
+        "security vulnerability",
+        "port hijacking",
+        "local privilege escalation"
+      ],
+      "originalSite": "openwall.com"
+    },
+    {
+      "id": "b8f09466bfce2ef8800f2c0489db50b206848f6a",
+      "canonicalId": "8727ab5949e28687638dfea53c0c197dbc35678f",
+      "slug": "zoom-自定义视频编解码器零日-rce-漏洞分析",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "Zoom 自定义视频编解码器零日 RCE 漏洞分析",
+      "score": 8,
+      "tags": [
+        "security",
+        "vulnerability-research",
+        "reverse-engineering",
+        "video-codec",
+        "zoom"
+      ],
+      "originalSite": "mrbruh.com"
+    },
+    {
+      "id": "8c1e0f047a886f9faae15b556f61f0fa5f82bad8",
+      "canonicalId": "f8744f43e4916c216ec9d962d853af325ae9e702",
+      "slug": "teamviewer-修复-cvss-100-客户端远程代码执行漏洞链",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "TeamViewer 修复 CVSS 10.0 客户端远程代码执行漏洞链",
+      "score": 8,
+      "tags": [
+        "security",
+        "vulnerability",
+        "TeamViewer",
+        "remote-access",
+        "patching"
+      ],
+      "originalSite": "teamviewer.com"
+    },
+    {
+      "id": "2d327a4ad10132e498d47fe05038a3062ff1374a",
+      "canonicalId": "70f523d22d62c7b1a3d8e51886385d5f29456bd6",
+      "slug": "linux-内核-21-年-ipv6-缺陷被指可绕过防火墙",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "Linux 内核 21 年 IPv6 缺陷被指可绕过防火墙",
+      "score": 7,
+      "tags": [
+        "linux-kernel",
+        "ipv6",
+        "firewall-bypass",
+        "security-vulnerability",
+        "netfilter"
+      ],
+      "originalSite": "orca.security"
+    },
+    {
+      "id": "27bfd275e549c60cd673a929e74c8dfc250df4f1",
+      "canonicalId": "5dac6f6675118c17c9bf07e712d1d735433b3a98",
+      "slug": "一线人员用-ai氛围编程自建工具",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "一线人员用 AI“氛围编程”自建工具",
+      "score": 7,
+      "tags": [
+        "vibe coding",
+        "AI-assisted development",
+        "internal tooling",
+        "shadow IT",
+        "public sector"
+      ],
+      "originalSite": "fig.blue"
+    },
+    {
+      "id": "37206fceea5cf2ed14bcd4bb633d6fd9e14497c7",
+      "canonicalId": "a145a27b7a1d36ad80da2e0ea93bfdb2cc827ae7",
+      "slug": "github-需要集体审核原语来治理垃圾贡献",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "GitHub 需要集体审核原语来治理垃圾贡献",
+      "score": 7,
+      "tags": [
+        "open-source",
+        "github",
+        "moderation",
+        "ai-agents",
+        "pull-requests"
+      ],
+      "originalSite": "blog.yossarian.net"
+    },
+    {
+      "id": "de658c3f458570350db738b86674f7b488aca902",
+      "canonicalId": "2f9ccdae5d651ab7954d8ea1db6981d05d78a4a6",
+      "slug": "github-copilot-fusion-向所有套餐开放宣称-max-档排名第一且成本更低",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "GitHub Copilot Fusion 向所有套餐开放，宣称 Max 档排名第一且成本更低",
+      "score": 7,
+      "tags": [
+        "GitHub Copilot",
+        "模型路由",
+        "AI 编程智能体",
+        "成本优化",
+        "Artificial Analysis"
+      ],
+      "originalSite": "blog.github.com"
+    },
+    {
+      "id": "66f2fcdd9554fd1755215466f226cd89e79d5b77",
+      "canonicalId": "81ebd6d6bb04a6c3ae2b8572f196a8c006df70ac",
+      "slug": "英伟达微软openai-与-notion-发起智能体互操作联盟",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "英伟达、微软、OpenAI 与 Notion 发起智能体互操作联盟",
+      "score": 7,
+      "tags": [
+        "AI agents",
+        "interoperability standards",
+        "MCP",
+        "industry alliance",
+        "enterprise AI"
+      ],
+      "originalSite": "bloomberg.com"
+    },
+    {
+      "id": "df46a815512dc76604976710e581c5270f624ced",
+      "canonicalId": "27d5b9900f1a62a588f1552fff664d94982b3bfd",
+      "slug": "anthropic-试验claude-code-让社科新项目增-14论文未显著增加",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "Anthropic 试验：Claude Code 让社科新项目增 14%，论文未显著增加",
+      "score": 7,
+      "tags": [
+        "AI coding agents",
+        "Claude Code",
+        "randomized controlled trial",
+        "AI productivity",
+        "social science research"
+      ],
+      "originalSite": "anthropic.com"
+    },
+    {
+      "id": "f9306d4c5a944d52988847ccf41a663c5ca55c8d",
+      "canonicalId": "1f375a702f47ccd6cb334f8b43b62d1c0979298b",
+      "slug": "英国将于-2027-年-5-月-26-日起禁止-16-岁以下用户使用主要社媒",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "英国将于 2027 年 5 月 26 日起禁止 16 岁以下用户使用主要社媒",
+      "score": 7,
+      "tags": [
+        "social media regulation",
+        "UK policy",
+        "age verification",
+        "platform compliance",
+        "child safety"
+      ],
+      "originalSite": "gov.uk"
+    },
+    {
+      "id": "a3fb89c88121729e3bd06be3828d86a84cd6d5a5",
+      "canonicalId": "8c324f5f6cf677692fbe7729531643ce2c2822ad",
+      "slug": "微软发布-sico-gui基于千问-35-的安卓操作模型",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "微软发布 Sico-GUI：基于千问 3.5 的安卓操作模型",
+      "score": 7,
+      "tags": [
+        "GUI agents",
+        "Android automation",
+        "Qwen",
+        "open-source models",
+        "Microsoft"
+      ],
+      "originalSite": "ithome.com"
+    },
+    {
+      "id": "548c507bcdb2297f107faca580879991db2feae6",
+      "canonicalId": "280c6fb59196ae67557466559ed5b705834be18b",
+      "slug": "市场预计美联储本周加息-25-个基点至-4-425",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "市场预计美联储本周加息 25 个基点至 4%-4.25%",
+      "score": 7,
+      "tags": [
+        "Federal Reserve",
+        "interest rates",
+        "monetary policy",
+        "inflation",
+        "labor market"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "c7e0b1629e58795166fd6b73205e2710c8b3fb13",
+      "canonicalId": "bd376e68a87dfe2799bc33c309b02bfe82391c49",
+      "slug": "特斯拉终止与-spacex-潜在业务合并谈判",
+      "date": "2026-12-08",
+      "lang": "zh",
+      "title": "特斯拉终止与 SpaceX 潜在业务合并谈判",
+      "score": 7,
+      "tags": [
+        "Tesla",
+        "SpaceX",
+        "M&amp;A",
+        "SEC filing",
+        "corporate governance"
+      ],
+      "originalSite": "api3.cls.cn"
+    },
+    {
+      "id": "511546107c56bfa1d20d1b6a0c074ba6bfeca850",
+      "canonicalId": "80c9984d9231569322e3f69c5d8d13789cfc9672",
+      "slug": "unprivileged-linux-users-can-hijack-tcp-ports-on-kernels-since-411",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Unprivileged Linux users can hijack TCP ports on kernels since 4.11",
+      "score": 8,
+      "tags": [
+        "Linux kernel",
+        "TCP/IP",
+        "security vulnerability",
+        "port hijacking",
+        "local privilege escalation"
+      ],
+      "originalSite": "openwall.com"
+    },
+    {
+      "id": "c5b89606e1b7140f6f2d4f3b397db62aa138a4c3",
+      "canonicalId": "8727ab5949e28687638dfea53c0c197dbc35678f",
+      "slug": "zero-day-rce-found-in-zoomx27s-custom-video-codec",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Zero-day RCE found in Zoom&\\#x27;s custom video codec",
+      "score": 8,
+      "tags": [
+        "security",
+        "vulnerability-research",
+        "reverse-engineering",
+        "video-codec",
+        "zoom"
+      ],
+      "originalSite": "mrbruh.com"
+    },
+    {
+      "id": "b1fa08ed1caa0ffe768ee50c7ca6550f1aaec19c",
+      "canonicalId": "f8744f43e4916c216ec9d962d853af325ae9e702",
+      "slug": "teamviewer-patches-cvss-100-client-rce-vulnerability-chain",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "TeamViewer Patches CVSS 10.0 Client RCE Vulnerability Chain",
+      "score": 8,
+      "tags": [
+        "security",
+        "vulnerability",
+        "TeamViewer",
+        "remote-access",
+        "patching"
+      ],
+      "originalSite": "teamviewer.com"
+    },
+    {
+      "id": "5c6b3b0647503c8f77090d7378a55a38fd3f90a9",
+      "canonicalId": "70f523d22d62c7b1a3d8e51886385d5f29456bd6",
+      "slug": "report-describes-21-year-old-linux-kernel-ipv6-firewall-bypass-flaw",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Report describes 21-year-old Linux kernel IPv6 firewall bypass flaw",
+      "score": 7,
+      "tags": [
+        "linux-kernel",
+        "ipv6",
+        "firewall-bypass",
+        "security-vulnerability",
+        "netfilter"
+      ],
+      "originalSite": "orca.security"
+    },
+    {
+      "id": "3c7d94ba20203b9dc5987bb86114ee7d39716296",
+      "canonicalId": "5dac6f6675118c17c9bf07e712d1d735433b3a98",
+      "slug": "field-workers-are-vibe-coding-their-own-internal-tools",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Field Workers Are Vibe-Coding Their Own Internal Tools",
+      "score": 7,
+      "tags": [
+        "vibe coding",
+        "AI-assisted development",
+        "internal tooling",
+        "shadow IT",
+        "public sector"
+      ],
+      "originalSite": "fig.blue"
+    },
+    {
+      "id": "8c96911b60ffd82bb3b9150b1558936657e339ba",
+      "canonicalId": "a145a27b7a1d36ad80da2e0ea93bfdb2cc827ae7",
+      "slug": "blog-post-argues-github-needs-collective-moderation-primitives",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Blog Post Argues GitHub Needs Collective Moderation Primitives",
+      "score": 7,
+      "tags": [
+        "open-source",
+        "github",
+        "moderation",
+        "ai-agents",
+        "pull-requests"
+      ],
+      "originalSite": "blog.yossarian.net"
+    },
+    {
+      "id": "ea3bbd8c59a28b06c87e75380e73bf78e75c3266",
+      "canonicalId": "2f9ccdae5d651ab7954d8ea1db6981d05d78a4a6",
+      "slug": "github-opens-copilot-fusion-model-routing-to-all-plans",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "GitHub opens Copilot Fusion model routing to all plans",
+      "score": 7,
+      "tags": [
+        "GitHub Copilot",
+        "模型路由",
+        "AI 编程智能体",
+        "成本优化",
+        "Artificial Analysis"
+      ],
+      "originalSite": "blog.github.com"
+    },
+    {
+      "id": "6e73accea826991373f1b154a6fe0d7e9fcd1000",
+      "canonicalId": "81ebd6d6bb04a6c3ae2b8572f196a8c006df70ac",
+      "slug": "nvidia-microsoft-openai-and-notion-form-ai-agent-interoperability-alliance",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "NVIDIA, Microsoft, OpenAI and Notion Form AI Agent Interoperability Alliance",
+      "score": 7,
+      "tags": [
+        "AI agents",
+        "interoperability standards",
+        "MCP",
+        "industry alliance",
+        "enterprise AI"
+      ],
+      "originalSite": "bloomberg.com"
+    },
+    {
+      "id": "4c0177d7e481e0ffb0e765e721944f38b546677c",
+      "canonicalId": "27d5b9900f1a62a588f1552fff664d94982b3bfd",
+      "slug": "anthropic-trial-claude-code-adds-14-more-social-science-projects-no-paper-increase",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Anthropic trial: Claude Code adds 14% more social-science projects, no paper increase",
+      "score": 7,
+      "tags": [
+        "AI coding agents",
+        "Claude Code",
+        "randomized controlled trial",
+        "AI productivity",
+        "social science research"
+      ],
+      "originalSite": "anthropic.com"
+    },
+    {
+      "id": "93797515885d075e7aaf4c554d26fa9eb366a054",
+      "canonicalId": "1f375a702f47ccd6cb334f8b43b62d1c0979298b",
+      "slug": "uk-to-ban-under-16s-from-major-social-media-from-may-2027",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "UK to ban under-16s from major social media from May 2027",
+      "score": 7,
+      "tags": [
+        "social media regulation",
+        "UK policy",
+        "age verification",
+        "platform compliance",
+        "child safety"
+      ],
+      "originalSite": "gov.uk"
+    },
+    {
+      "id": "cd0b0128b5646269b5e6578a2d5a134280a566a1",
+      "canonicalId": "8c324f5f6cf677692fbe7729531643ce2c2822ad",
+      "slug": "microsoft-releases-sico-gui-android-agent-models-built-on-qwen-35",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Microsoft releases Sico-GUI Android agent models built on Qwen 3.5",
+      "score": 7,
+      "tags": [
+        "GUI agents",
+        "Android automation",
+        "Qwen",
+        "open-source models",
+        "Microsoft"
+      ],
+      "originalSite": "ithome.com"
+    },
+    {
+      "id": "36d66a33fa559235dbe530e44dc3b3a7b39c5d91",
+      "canonicalId": "280c6fb59196ae67557466559ed5b705834be18b",
+      "slug": "fed-expected-to-raise-rates-to-4425-as-inflation-stays-above-target",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Fed Expected to Raise Rates to 4%–4.25% as Inflation Stays Above Target",
+      "score": 7,
+      "tags": [
+        "Federal Reserve",
+        "interest rates",
+        "monetary policy",
+        "inflation",
+        "labor market"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "dd8e7b64737909fd81d737cceccfc82bef03a2d5",
+      "canonicalId": "bd376e68a87dfe2799bc33c309b02bfe82391c49",
+      "slug": "tesla-ends-talks-over-potential-spacex-business-combination",
+      "date": "2026-12-08",
+      "lang": "en",
+      "title": "Tesla Ends Talks Over Potential SpaceX Business Combination",
+      "score": 7,
+      "tags": [
+        "Tesla",
+        "SpaceX",
+        "M&amp;A",
+        "SEC filing",
+        "corporate governance"
+      ],
+      "originalSite": "api3.cls.cn"
+    },
+    {
       "id": "f55608cc270d18509e13ce2e1b65b02a29a35dfa",
       "canonicalId": "6eb8e07389651902588cbfe97f8dc6910fbe0f7e",
       "slug": "匿名-lean-证明声称解决奇点消解问题",
@@ -5023,208 +5465,6 @@
         "Google"
       ],
       "originalSite": "nytimes.com"
-    },
-    {
-      "id": "3d50dd4d165a14d819f0534448ea5a66eb64f3b7",
-      "canonicalId": "de5cd1a6d51dc917ab910942b7b9fe70d73cd78c",
-      "slug": "openai-发文主张低困惑度对应更强模型智能",
-      "date": "2026-11-23",
-      "lang": "zh",
-      "title": "OpenAI 发文主张低困惑度对应更强模型智能",
-      "score": 7,
-      "tags": [
-        "llm-evaluation",
-        "perplexity",
-        "scaling-laws",
-        "benchmarking",
-        "openai"
-      ],
-      "originalSite": "openai.com"
-    },
-    {
-      "id": "76aaa40889b5d5ba8c19f3052a51904d1b797c65",
-      "canonicalId": "0fed198089e6566a7b1851b8081e98b2e8b63042",
-      "slug": "英媒指太子集团相关网络涉走私英伟达芯片入华",
-      "date": "2026-11-23",
-      "lang": "zh",
-      "title": "英媒指太子集团相关网络涉走私英伟达芯片入华",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "chip smuggling",
-        "export controls",
-        "AI hardware supply chain"
-      ],
-      "originalSite": "ft.com"
-    },
-    {
-      "id": "415d2bcdca810418ec4e71d9eac6f3463514377a",
-      "canonicalId": "8711b167141dcb274c9438cef56e114e2c1ee53d",
-      "slug": "windows-server-2028-将默认移除-wow6432-位应用需手动装回",
-      "date": "2026-11-23",
-      "lang": "zh",
-      "title": "Windows Server 2028 将默认移除 WoW64，32 位应用需手动装回",
-      "score": 7,
-      "tags": [
-        "Windows Server",
-        "WoW64",
-        "32-bit compatibility",
-        "Microsoft",
-        "enterprise IT"
-      ],
-      "originalSite": "windowslatest.com"
-    },
-    {
-      "id": "7da5a2a6bde7e9fc849a7db85938783ca2f1bedb",
-      "canonicalId": "c9db62b254d2b30946f2f2620be5e1e683f96b77",
-      "slug": "在不确定中主动试探",
-      "date": "2026-11-23",
-      "lang": "zh",
-      "title": "在不确定中主动试探",
-      "score": 6,
-      "tags": [
-        "engineering-judgment",
-        "experimentation",
-        "feedback-loops",
-        "product-discovery",
-        "organizational-engineering"
-      ],
-      "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "b1d4bcc9410b7dfdf70a056a39a87e6b3730073c",
-      "canonicalId": "bdbb6790d49d22d1cfda199eed036ac30ba2b2a2",
-      "slug": "美股科技股大幅下挫亚洲多地推出稳市措施",
-      "date": "2026-11-23",
-      "lang": "zh",
-      "title": "美股科技股大幅下挫，亚洲多地推出稳市措施",
-      "score": 9,
-      "tags": [
-        "US tech stocks",
-        "market selloff",
-        "Asia market policy",
-        "margin requirements",
-        "short-selling restrictions"
-      ],
-      "originalSite": "news.bjd.com.cn"
-    },
-    {
-      "id": "e7e7e705b5b75c723e930cff883e04d1b5f00f38",
-      "canonicalId": "4235871e0ac7c7d67a8cc5d352fe435ecc59c0ab",
-      "slug": "蚂蚁集团领投-simplexity-robotics-1-亿美元-pre-a-轮投后估值-16-亿美元",
-      "date": "2026-11-23",
-      "lang": "zh",
-      "title": "蚂蚁集团领投 Simplexity Robotics 1 亿美元 pre-A 轮，投后估值 16 亿美元",
-      "score": 7,
-      "tags": [
-        "embodied AI",
-        "humanoid robotics",
-        "venture financing",
-        "Ant Group",
-        "China tech"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "fa90d5c2345659459e1e14e47b9b7d4fa7cecf0f",
-      "canonicalId": "de5cd1a6d51dc917ab910942b7b9fe70d73cd78c",
-      "slug": "openai-argues-lower-perplexity-tracks-greater-model-intelligence",
-      "date": "2026-11-23",
-      "lang": "en",
-      "title": "OpenAI Argues Lower Perplexity Tracks Greater Model Intelligence",
-      "score": 7,
-      "tags": [
-        "llm-evaluation",
-        "perplexity",
-        "scaling-laws",
-        "benchmarking",
-        "openai"
-      ],
-      "originalSite": "openai.com"
-    },
-    {
-      "id": "335044e2e007381063427e036e68dbdb27e9a4f3",
-      "canonicalId": "0fed198089e6566a7b1851b8081e98b2e8b63042",
-      "slug": "ft-report-alleges-prince-group-figure-helped-smuggle-nvidia-chips-to-china",
-      "date": "2026-11-23",
-      "lang": "en",
-      "title": "FT report alleges Prince Group figure helped smuggle Nvidia chips to China",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "chip smuggling",
-        "export controls",
-        "AI hardware supply chain"
-      ],
-      "originalSite": "ft.com"
-    },
-    {
-      "id": "8ade2059aa5cd49749ec6eef61c4de403bf90276",
-      "canonicalId": "8711b167141dcb274c9438cef56e114e2c1ee53d",
-      "slug": "windows-server-2028-to-drop-wow64-by-default-32-bit-apps-need-manual-add",
-      "date": "2026-11-23",
-      "lang": "en",
-      "title": "Windows Server 2028 to drop WoW64 by default, 32-bit apps need manual add",
-      "score": 7,
-      "tags": [
-        "Windows Server",
-        "WoW64",
-        "32-bit compatibility",
-        "Microsoft",
-        "enterprise IT"
-      ],
-      "originalSite": "windowslatest.com"
-    },
-    {
-      "id": "7968107c5bcad446c65514cc4ae5d4afc705aa51",
-      "canonicalId": "c9db62b254d2b30946f2f2620be5e1e683f96b77",
-      "slug": "deliberate-flailing-as-a-strategy-under-uncertainty",
-      "date": "2026-11-23",
-      "lang": "en",
-      "title": "Deliberate Flailing as a Strategy Under Uncertainty",
-      "score": 6,
-      "tags": [
-        "engineering-judgment",
-        "experimentation",
-        "feedback-loops",
-        "product-discovery",
-        "organizational-engineering"
-      ],
-      "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "65624b28fdbdb0978f675a7ca15a8fea100c3860",
-      "canonicalId": "bdbb6790d49d22d1cfda199eed036ac30ba2b2a2",
-      "slug": "us-tech-selloff-met-with-asian-market-stability-measures",
-      "date": "2026-11-23",
-      "lang": "en",
-      "title": "U.S. Tech Selloff Met With Asian Market-Stability Measures",
-      "score": 9,
-      "tags": [
-        "US tech stocks",
-        "market selloff",
-        "Asia market policy",
-        "margin requirements",
-        "short-selling restrictions"
-      ],
-      "originalSite": "news.bjd.com.cn"
-    },
-    {
-      "id": "83dbe1d8fa0ea9a8b21c607a2c34e4e1035cf4dc",
-      "canonicalId": "4235871e0ac7c7d67a8cc5d352fe435ecc59c0ab",
-      "slug": "ant-group-leads-100-million-round-in-chinese-embodied-ai-startup-simplexity-at-16-billion-valuation",
-      "date": "2026-11-23",
-      "lang": "en",
-      "title": "Ant Group leads $100 million round in Chinese embodied-AI startup Simplexity at $1.6 billion valuation",
-      "score": 7,
-      "tags": [
-        "embodied AI",
-        "humanoid robotics",
-        "venture financing",
-        "Ant Group",
-        "China tech"
-      ],
-      "originalSite": "bloomberg.com"
     }
   ]
 }

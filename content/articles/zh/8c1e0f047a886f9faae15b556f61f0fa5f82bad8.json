@@ -1,0 +1,32 @@
+{
+  "id": "8c1e0f047a886f9faae15b556f61f0fa5f82bad8",
+  "canonicalId": "f8744f43e4916c216ec9d962d853af325ae9e702",
+  "slug": "teamviewer-修复-cvss-100-客户端远程代码执行漏洞链",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T11:35:00Z",
+  "lang": "zh",
+  "title": "TeamViewer 修复 CVSS 10.0 客户端远程代码执行漏洞链",
+  "summary": "TeamViewer 于 12 月 7 日发布安全公告，修复其客户端中一条可经网络触发远程代码执行的漏洞链，CVSS 3.1 评分为 10.0，桌面版修复版本为 15.84.7。公司称目前没有迹象显示该漏洞已被利用，技术细节暂不公布。TeamViewer 还实施了服务器端防护：运行受影响版本的设备只接受此前成功连接过的伙伴，新连接需在更新后才能建立。公告强调这一措施不能替代安全更新，并建议无法立即更新的用户停止相关应用和服务。",
+  "score": 8,
+  "tags": [
+    "security",
+    "vulnerability",
+    "TeamViewer",
+    "remote-access",
+    "patching"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "gaybees",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50793983"
+    }
+  ],
+  "originalUrl": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+  "originalSite": "teamviewer.com",
+  "context": "CVSS 3.1 的基础评分上限为 10.0，是最高严重级别；公告把这次问题描述为由多个缺陷串联而成的“漏洞链”，可实现通过网络远程执行代码，而非单一漏洞。受影响的是 TeamViewer 客户端，桌面版修复版本为 15.84.7；服务器端防护只能限制未更新设备仅接受此前成功连接过的伙伴，公告明确表示该措施不能替代安全更新。",
+  "discussion": "仍运行旧版客户端的用户会立即受到服务器端限制：未更新设备只能接受曾成功连接过的伙伴，新的远程支持连接要等升级后才能建立。无法马上更新的组织应暂停相关服务，而不应依赖该缓解措施继续接受新连接。\n\n有评论者建议优先使用浏览器版而非安装客户端，并承认这并非百分之百安全；另一名评论者则希望远程访问软件能像 SSH 区分客户端与服务端那样，提供只能主动提供支持、不能接受远程接入的“仅客户端”版本。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

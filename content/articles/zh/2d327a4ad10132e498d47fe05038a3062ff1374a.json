@@ -1,0 +1,49 @@
+{
+  "id": "2d327a4ad10132e498d47fe05038a3062ff1374a",
+  "canonicalId": "70f523d22d62c7b1a3d8e51886385d5f29456bd6",
+  "slug": "linux-内核-21-年-ipv6-缺陷被指可绕过防火墙",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T21:20:00Z",
+  "lang": "zh",
+  "title": "Linux 内核 21 年 IPv6 缺陷被指可绕过防火墙",
+  "summary": "安全厂商 Orca Security 的博客文章称，Linux 内核的 IPv6 数据包处理存在一个据称已持续 21 年的缺陷，可被用来绕过防火墙，问题涉及 Netfilter 连接跟踪中的分片重组代码。现有材料将该问题描述为厂商报告，但未提供 CVE 编号、受影响内核版本范围、修复提交或独立复现结果，因此不能据此认定所有 Linux 系统都受影响。该问题主要关系到启用 IPv6 防火墙或依赖 Netfilter 的 Linux 服务器与路由器管理员。",
+  "score": 7,
+  "tags": [
+    "linux-kernel",
+    "ipv6",
+    "firewall-bypass",
+    "security-vulnerability",
+    "netfilter"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "talboren",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50800830"
+    }
+  ],
+  "originalUrl": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+  "originalSite": "orca.security",
+  "context": "",
+  "discussion": "评论中，多位开发者把这类防火墙绕过归因于 IP 分片长期难以安全处理，甚至主张取消分片；也有人担忧运行旧内核的路由器会把 IPv6 管理接口暴露出来。另有评论指出该话题三天前已在 Hacker News 出现，这些均为评论者观点，并非对受影响设备范围的核实。",
+  "references": [
+    {
+      "title": "Linux Kernel CVE-2026-139281: IPv6 Firewall Bypass | Orca",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+    },
+    {
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass ...",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    },
+    {
+      "title": "Linux Kernel CVE-2026-139281: IPv 6 Firewall Bypass | Orca",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+    },
+    {
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass ...",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

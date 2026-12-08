@@ -1,0 +1,41 @@
+{
+  "id": "c5b89606e1b7140f6f2d4f3b397db62aa138a4c3",
+  "canonicalId": "8727ab5949e28687638dfea53c0c197dbc35678f",
+  "slug": "zero-day-rce-found-in-zoomx27s-custom-video-codec",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T01:32:00Z",
+  "lang": "en",
+  "title": "Zero-day RCE found in Zoom&\\#x27;s custom video codec",
+  "summary": "A technical writeup at mrbruh.com documents the discovery of a zero-day remote code execution vulnerability in Zoom&\\#x27;s custom video codec. The supplied material identifies the affected component as Zoom&\\#x27;s custom codec but does not specify affected versions, exploit conditions, disclosure timeline, or whether Zoom has fixed or acknowledged the issue.",
+  "score": 8,
+  "tags": [
+    "security",
+    "vulnerability-research",
+    "reverse-engineering",
+    "video-codec",
+    "zoom"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mtlynch",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50803168"
+    }
+  ],
+  "originalUrl": "https://mrbruh.com/zoom/",
+  "originalSite": "mrbruh.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Zoom Security Bulletins",
+      "url": "https://www.zoom.com/en/trust/security-bulletin/"
+    },
+    {
+      "title": "Zoom Patches Zero-Click Code Execution Vulnerability",
+      "url": "https://www.securityweek.com/zoom-patches-zero-click-code-execution-vulnerability/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

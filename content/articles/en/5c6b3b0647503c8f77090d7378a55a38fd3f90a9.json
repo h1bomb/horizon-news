@@ -1,0 +1,49 @@
+{
+  "id": "5c6b3b0647503c8f77090d7378a55a38fd3f90a9",
+  "canonicalId": "70f523d22d62c7b1a3d8e51886385d5f29456bd6",
+  "slug": "report-describes-21-year-old-linux-kernel-ipv6-firewall-bypass-flaw",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T21:20:00Z",
+  "lang": "en",
+  "title": "Report describes 21-year-old Linux kernel IPv6 firewall bypass flaw",
+  "summary": "A new report describes a 21-year-old flaw in the Linux kernel&\\#x27;s IPv6 packet handling that can bypass firewalls using crafted packets, a concern for administrators and systems engineers who rely on IPv6 filtering. The supplied item does not provide a CVE identifier, affected kernel versions, patch status, or exploitation evidence, so practical exposure remains unclear.",
+  "score": 7,
+  "tags": [
+    "linux-kernel",
+    "ipv6",
+    "firewall-bypass",
+    "security-vulnerability",
+    "netfilter"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "talboren",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50800830"
+    }
+  ],
+  "originalUrl": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+  "originalSite": "orca.security",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Linux Kernel CVE-2026-139281: IPv6 Firewall Bypass | Orca",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+    },
+    {
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass ...",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    },
+    {
+      "title": "Linux Kernel CVE-2026-139281: IPv 6 Firewall Bypass | Orca",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+    },
+    {
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass ...",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

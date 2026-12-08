@@ -1,0 +1,41 @@
+{
+  "id": "ea47005b989c42535ed2703e0953c899526b17ff",
+  "canonicalId": "80c9984d9231569322e3f69c5d8d13789cfc9672",
+  "slug": "linux-内核-411-起存在-tcp-端口劫持漏洞",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T21:06:00Z",
+  "lang": "zh",
+  "title": "Linux 内核 4.11 起存在 TCP 端口劫持漏洞",
+  "summary": "据 oss-security 帖子，Linux 内核自 4.11 起存在一个 TCP 端口劫持问题：未特权的本地用户可在特定配置下抢占本应属于其他服务的端口。该问题不构成远程攻击面，实际影响取决于 IPv4/IPv6 绑定方式与端口权限配置。讨论指出，合法服务支持 IPv6 或使用低于 1024 的特权端口时并不一定可利用，而仅监听 IPv6 的配置也可能存在反向利用路径。",
+  "score": 8,
+  "tags": [
+    "Linux kernel",
+    "TCP/IP",
+    "security vulnerability",
+    "port hijacking",
+    "local privilege escalation"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "acossta",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50800677"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "originalSite": "openwall.com",
+  "context": "TCP 端口由内核按地址和端口分配；当同一端口已有服务监听时，其他普通用户进程通常不应再绑定并劫持该端口的流量。此次披露称，问题存在于 4.11 以来的 Linux 内核，但利用前提是攻击者已在本机取得普通用户权限，且部分使用 IPv6 或低于 1024 的特权端口配置不受影响。",
+  "discussion": "评论者 Bender 认为该问题更适合作为已获得本地 shell 后的后续攻击，风险集中在堡垒机、跳板机等共享系统；他称自己已更新到含修复的内核，但更新日志很简短，建议用 auditd 规则检测。josephcsible 则强调影响面有限：合法服务支持 IPv6，或攻击者因端口低于 1024 等权限原因无法绑定时并不受影响；另有评论提到 SELinux 端口标签策略可能缓解。",
+  "references": [
+    {
+      "title": "oss-security - Re: CVE-2026-143532: Linux TCP port hijack by ...",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/08/1"
+    },
+    {
+      "title": "Linux TCP Port Hijack: Kernel Fixes - Brandefense",
+      "url": "https://brandefense.io/security-news/linux-tcp-port-hijack-cve-2026-143532/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
