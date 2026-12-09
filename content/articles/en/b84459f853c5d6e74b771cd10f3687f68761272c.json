@@ -1,0 +1,41 @@
+{
+  "id": "b84459f853c5d6e74b771cd10f3687f68761272c",
+  "canonicalId": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
+  "slug": "googlex27s-anneal-verifies-rust-programs-in-lean-4-alpha",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T03:30:00Z",
+  "lang": "en",
+  "title": "Google&\\#x27;s Anneal verifies Rust programs in Lean 4 \\(alpha\\)",
+  "summary": "Google has published Anneal, an open-source project that lets Rust programs be formally verified in Lean 4. According to project documentation quoted by a commenter, the current alpha keeps specifications out-of-line in Lean modules and ships an untrusted Rust-syntax lowering tool under tools/anneal-spec/, with first-class inline Rust specification syntax listed only as roadmap work. The available material does not make clear whether the tool targets memory safety in unsafe Rust, general functional correctness, or both, and no adoption or independent evaluation is reported.",
+  "score": 7,
+  "tags": [
+    "Rust",
+    "Lean 4",
+    "formal verification",
+    "program correctness",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "droidjj",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50818064"
+    }
+  ],
+  "originalUrl": "https://github.com/google/anneal",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - AeneasVerif/ aeneas : A verification toolchain for ...",
+      "url": "https://github.com/AeneasVerif/aeneas"
+    },
+    {
+      "title": "GitHub - google/ anneal : Formal verification for Rust programs ...",
+      "url": "https://github.com/google/anneal"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

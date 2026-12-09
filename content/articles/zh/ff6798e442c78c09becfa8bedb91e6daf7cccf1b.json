@@ -1,0 +1,37 @@
+{
+  "id": "ff6798e442c78c09becfa8bedb91e6daf7cccf1b",
+  "canonicalId": "bb3d53942d34235ae331299d34ed3d58ad0b18b4",
+  "slug": "openrouterstate-of-ai-2026企业-token-用量上升而支出下降",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-08T17:00:00Z",
+  "lang": "zh",
+  "title": "OpenRouter《State of AI, 2026》：企业 token 用量上升而支出下降",
+  "summary": "OpenRouter 发布《State of AI, 2026》报告，用其平台自身的调用数据梳理模型 token 用量、企业支出与模型切换等趋势。评论者引述报告称，57% 的企业 11 月使用的 token 量高于 6 月，但近三分之一的企业同期支出反而下降，同时模型切换的速度在加快。需要注意的是，这是 OpenRouter 单一渠道的观测，评论者引用 tokensperday.com 的数据指出，OpenRouter 峰值约为每周 250 万亿 token，而整体市场约为每天 490 万亿 token，Anthropic 与 OpenAI 仍承载大部分流量，因此报告结论不宜直接外推到整个 AI 市场。",
+  "score": 7,
+  "tags": [
+    "AI industry",
+    "LLM usage",
+    "enterprise AI spending",
+    "OpenRouter",
+    "model switching"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "vinhnx",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50810899"
+    }
+  ],
+  "originalUrl": "https://openrouter.ai/state-of-ai/2026",
+  "originalSite": "openrouter.ai",
+  "context": "OpenRouter 是聚合多家模型 API 的第三方调用平台，其年度《State of AI》基于平台自身的 token 用量和支出数据，因此反映的是经由该平台发生的调用，而非整个 AI 市场。该系列 2025 年版曾统计，中国开源权重模型平均约占 OpenRouter 每周 token 量的 13%，部分周接近 30%（tool-1-3），为观察 2026 年版的份额变化提供了基线。",
+  "discussion": "对通过 OpenRouter 选用模型的企业和开发者而言，报告所描述的“token 用量上升、支出持平或下降、切换变快”意味着选型不再是一次性决定：成本可能随用量增长而非同比上升，但需要更频繁地重新比对模型价格与效果。由于数据仅来自 OpenRouter 这一渠道，据此做预算或采购决策时应与自有账单及其他统计源交叉验证。\n\n评论的主要分歧在于这份报告的代表性：keeda 提醒 OpenRouter 只是整体市场的一个小窗口，多数流量仍走 Anthropic 和 OpenAI，外推结论需谨慎。ddxv 则表示“用量涨、支出平或略降”与其观察到的其他闭源模型统计（如 Ramp AI index）一致；armcat 提出另一解释，认为部分开源模型（尤其是中文模型）输出冗长、反复往返工具调用，会抬高其 token 计数。以上均为评论者观点。",
+  "references": [
+    {
+      "title": "LLM Market Share 2026 : ChatGPT, Gemini, Claude and More",
+      "url": "https://www.usecarly.com/blog/llm-market-share/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

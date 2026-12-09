@@ -1,0 +1,32 @@
+{
+  "id": "12451a4ac6583a711784ef7abd8c7adfec3a79d2",
+  "canonicalId": "babec62046a1ec5f591da217de991acff076d684",
+  "slug": "谷歌发布-nano-banana-3支持单对象编辑与透明背景",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-08T17:03:00Z",
+  "lang": "zh",
+  "title": "谷歌发布 Nano Banana 3：支持单对象编辑与透明背景",
+  "summary": "谷歌发布图像模型 Nano Banana 3，并于 12 月 9 日起在 Gemini 应用和谷歌搜索中向全球用户推送。该模型支持编辑图中的单个对象、用十六进制色值改色、指定字体，以及生成透明背景和自定义风格；谷歌称其在多轮一致性、主体一致性和文字渲染上有所改进。Google AI Pro 和 Ultra 订阅用户还可在 Google Pics、Docs、Slides 和 Drive 中使用，上述改进目前来自谷歌的说法。",
+  "score": 8,
+  "tags": [
+    "generative AI",
+    "image generation",
+    "Google Gemini",
+    "model release",
+    "AI benchmarking"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ollin",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50810966"
+    }
+  ],
+  "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "originalSite": "blog.google",
+  "context": "Nano Banana 是谷歌的图像生成模型系列，此次发布的是第 3 代；社区评论中出现了 Nano Banana 2.1 和 2.x 版本，并有人拿新旧模型做同题对比。此前有用户用 2.x 生成拉链式并道示意图时得到混乱结果，这为理解第 3 代在结构化图像生成上的对比讨论提供了参照。",
+  "discussion": "对设计或文档团队而言，Google Pics、Docs、Slides 和 Drive 中的使用权限限于 AI Pro 和 Ultra 订阅用户；若要在这些工作流中生成带透明背景或指定色值、字体的素材，需先确认订阅覆盖。\n\nHN 讨论中，有用户称 Nano Banana 3 生成的拉链式合流示意图终于合理，而此前模型常画出车辆相撞等错误场景；另有用户搭建了它与 2.1 的并排对比应用，认为普通图像生成上的提升幅度仍待观察。也有谷歌员工展示用透明图像和视差滚动搭建网页的案例，同时有评论报告帆船绳结图仍失败，并有人更偏好用代码、SVG 或 Blender 生成可复现素材。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

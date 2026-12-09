@@ -1,0 +1,31 @@
+{
+  "id": "bf3865050eaeab97dbbb16b3534137a2831efb4e",
+  "canonicalId": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
+  "slug": "vllm-v0350-ships-python-314-cuda-132-and-new-model-support",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-08T11:07:00Z",
+  "lang": "en",
+  "title": "vLLM v0.35.0 ships Python 3.14, CUDA 13.2, and new model support",
+  "summary": "vLLM v0.35.0 is released with 1,709 commits, moving all release Docker images to Python 3.14 by default, the default CUDA build to CUDA 13.2.1 with FlashInfer 0.7.6.post1, and ROCm images and wheels to ROCm 10.1 with AITER v0.1.30.post2 and MORI v1.2.4. The release adds serving support for Kimi K3.1 Pro on NVIDIA Blackwell and AMD MI355X, Tencent HY4 and HY4 Flash with multimodal support, Thinking Machines Inkling 2 Small and Mini, and several other models across NVIDIA and AMD hardware. It also removes Mamba1 models and kernels, the lm-format-enforcer structured-output backend, DBRX, TeleChat2/3, TeleFLM, OpenPangu-VL, and JinaEmbeddingsV5Model, while deprecating legacy grpc\\_server, api\\_server, run\\_batch, and the TorchAO quantization backend for removal in v0.37.0.",
+  "score": 8,
+  "tags": [
+    "vllm",
+    "llm-inference",
+    "model-serving",
+    "open-source",
+    "gpu-support"
+  ],
+  "sources": [
+    {
+      "platform": "github",
+      "author": "khluu"
+    }
+  ],
+  "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

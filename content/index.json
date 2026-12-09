@@ -1,6 +1,380 @@
 {
   "articles": [
     {
+      "id": "927b8d4bd84585c5ad0e442e723a947fc59be03d",
+      "canonicalId": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
+      "slug": "vllm-v0350-发布python-314cuda-132-与旧模型移除",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "vLLM v0.35.0 发布：Python 3.14、CUDA 13.2 与旧模型移除",
+      "score": 8,
+      "tags": [
+        "vllm",
+        "llm-inference",
+        "model-serving",
+        "open-source",
+        "gpu-support"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "55acbc4f917672e861e56ea0dfd7a965c93b808a",
+      "canonicalId": "984b97d61b2cc56b6da8411862900d7023bf9659",
+      "slug": "hashicorp-发布-ci-系统安全公告社区称发布密钥失窃",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "HashiCorp 发布 CI 系统安全公告，社区称发布密钥失窃",
+      "score": 8,
+      "tags": [
+        "supply chain security",
+        "CI/CD security",
+        "HashiCorp",
+        "release key compromise",
+        "incident response"
+      ],
+      "originalSite": "discuss.hashicorp.com"
+    },
+    {
+      "id": "12451a4ac6583a711784ef7abd8c7adfec3a79d2",
+      "canonicalId": "babec62046a1ec5f591da217de991acff076d684",
+      "slug": "谷歌发布-nano-banana-3支持单对象编辑与透明背景",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "谷歌发布 Nano Banana 3：支持单对象编辑与透明背景",
+      "score": 8,
+      "tags": [
+        "generative AI",
+        "image generation",
+        "Google Gemini",
+        "model release",
+        "AI benchmarking"
+      ],
+      "originalSite": "blog.google"
+    },
+    {
+      "id": "c8b84c2edea9ed0c8edd02fd86db1d157f2de8c2",
+      "canonicalId": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
+      "slug": "anneal在-lean-4-中形式化验证-rust-程序",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "Anneal：在 Lean 4 中形式化验证 Rust 程序",
+      "score": 7,
+      "tags": [
+        "Rust",
+        "Lean 4",
+        "formal verification",
+        "program correctness",
+        "open source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "b448ab53c20d2584ffe5cb95e1289e7838b0554e",
+      "canonicalId": "c35d5278e12b8ead7d7673956876e276e32982a3",
+      "slug": "欧盟被指以后门推进-chat-control-聊天监控",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "欧盟被指以“后门”推进 Chat Control 聊天监控",
+      "score": 7,
+      "tags": [
+        "EU policy",
+        "surveillance",
+        "encryption",
+        "privacy",
+        "chat control"
+      ],
+      "originalSite": "thomasfazi.com"
+    },
+    {
+      "id": "ff6798e442c78c09becfa8bedb91e6daf7cccf1b",
+      "canonicalId": "bb3d53942d34235ae331299d34ed3d58ad0b18b4",
+      "slug": "openrouterstate-of-ai-2026企业-token-用量上升而支出下降",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "OpenRouter《State of AI, 2026》：企业 token 用量上升而支出下降",
+      "score": 7,
+      "tags": [
+        "AI industry",
+        "LLM usage",
+        "enterprise AI spending",
+        "OpenRouter",
+        "model switching"
+      ],
+      "originalSite": "openrouter.ai"
+    },
+    {
+      "id": "ac3a5f1e2806dba97be1a339bc11874fadd2edbe",
+      "canonicalId": "ea42761fd10143af0091bd1341a85b35abf3eb05",
+      "slug": "earshot4-位量化语音模型可在浏览器实时转写",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "Earshot：4 位量化语音模型可在浏览器实时转写",
+      "score": 7,
+      "tags": [
+        "on-device speech recognition",
+        "WebAssembly",
+        "model quantization",
+        "ONNX",
+        "browser AI"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "45e539afffceb2a516c3ba361bdea14614df7934",
+      "canonicalId": "39985c2f2e573f7ab9d55b90140ea69c5c7ab0d6",
+      "slug": "微软呼吁美国-2027-年上半年立法限制危险-ai-能力",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "微软呼吁美国 2027 年上半年立法限制危险 AI 能力",
+      "score": 7,
+      "tags": [
+        "AI regulation",
+        "Microsoft",
+        "AI safety",
+        "encryption",
+        "frontier models"
+      ],
+      "originalSite": "cnn.com"
+    },
+    {
+      "id": "2afb1269f484783b7326b7d29e99efd6580308f2",
+      "canonicalId": "a3d92f228e986517154a75581e48b545389bab6a",
+      "slug": "chatgpt-推出-dotmaildot-获得独立邮箱地址",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "ChatGPT 推出 dotmail，dot 获得独立邮箱地址",
+      "score": 7,
+      "tags": [
+        "AI agents",
+        "ChatGPT",
+        "email integration",
+        "workflow automation",
+        "product launch"
+      ],
+      "originalSite": "x.com"
+    },
+    {
+      "id": "134c26b115d01f4306357518c456af20a50b8e56",
+      "canonicalId": "bac1338e5c86b4e074d46858ad5fd0ef0c69cd54",
+      "slug": "欧盟将-aws-与-azure-列为-dma守门人限六个月合规",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "欧盟将 AWS 与 Azure 列为 DMA“守门人”，限六个月合规",
+      "score": 7,
+      "tags": [
+        "EU DMA",
+        "cloud computing",
+        "AWS",
+        "Microsoft Azure",
+        "tech regulation"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "e6b45a7b18a795171f72da46649fa01c2cfac982",
+      "canonicalId": "f0483e83e4e5a00a87a46d22e4079dfcb9add7bb",
+      "slug": "黄仁勋风波之外美中产业政策投入差距",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "title": "黄仁勋风波之外：美中产业政策投入差距",
+      "score": 7,
+      "tags": [
+        "industrial policy",
+        "US-China tech competition",
+        "semiconductors",
+        "government subsidies",
+        "research commercialization"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "bf3865050eaeab97dbbb16b3534137a2831efb4e",
+      "canonicalId": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
+      "slug": "vllm-v0350-ships-python-314-cuda-132-and-new-model-support",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "vLLM v0.35.0 ships Python 3.14, CUDA 13.2, and new model support",
+      "score": 8,
+      "tags": [
+        "vllm",
+        "llm-inference",
+        "model-serving",
+        "open-source",
+        "gpu-support"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "6d869a543a65d85baeb0870cc0d6e3f806f8026a",
+      "canonicalId": "984b97d61b2cc56b6da8411862900d7023bf9659",
+      "slug": "hashicorp-publishes-security-update-on-ci-systems",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "HashiCorp Publishes Security Update on CI Systems",
+      "score": 8,
+      "tags": [
+        "supply chain security",
+        "CI/CD security",
+        "HashiCorp",
+        "release key compromise",
+        "incident response"
+      ],
+      "originalSite": "discuss.hashicorp.com"
+    },
+    {
+      "id": "588971a007c5beb74d6d1658eafddb22a917f282",
+      "canonicalId": "babec62046a1ec5f591da217de991acff076d684",
+      "slug": "google-releases-nano-banana-3-image-model-with-object-editing",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "Google releases Nano Banana 3 image model with object editing",
+      "score": 8,
+      "tags": [
+        "generative AI",
+        "image generation",
+        "Google Gemini",
+        "model release",
+        "AI benchmarking"
+      ],
+      "originalSite": "blog.google"
+    },
+    {
+      "id": "b84459f853c5d6e74b771cd10f3687f68761272c",
+      "canonicalId": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
+      "slug": "googlex27s-anneal-verifies-rust-programs-in-lean-4-alpha",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "Google&\\#x27;s Anneal verifies Rust programs in Lean 4 \\(alpha\\)",
+      "score": 7,
+      "tags": [
+        "Rust",
+        "Lean 4",
+        "formal verification",
+        "program correctness",
+        "open source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "05d14b9dd518bcc167f39f9c1550390818b1feb7",
+      "canonicalId": "c35d5278e12b8ead7d7673956876e276e32982a3",
+      "slug": "eus-revived-chat-control-proposal-draws-mass-surveillance-warnings",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "EU’s revived Chat Control proposal draws mass-surveillance warnings",
+      "score": 7,
+      "tags": [
+        "EU policy",
+        "surveillance",
+        "encryption",
+        "privacy",
+        "chat control"
+      ],
+      "originalSite": "thomasfazi.com"
+    },
+    {
+      "id": "af55cedf7c781d504ec5bea40a519b6cf1fa47a6",
+      "canonicalId": "bb3d53942d34235ae331299d34ed3d58ad0b18b4",
+      "slug": "openrouterx27s-state-of-ai-2026-token-growth-falling-enterprise-spend",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "OpenRouter&\\#x27;s State of AI 2026: token growth, falling enterprise spend",
+      "score": 7,
+      "tags": [
+        "AI industry",
+        "LLM usage",
+        "enterprise AI spending",
+        "OpenRouter",
+        "model switching"
+      ],
+      "originalSite": "openrouter.ai"
+    },
+    {
+      "id": "ea9f672c718d9c5fcf8613000ad4768d44f06cae",
+      "canonicalId": "ea42761fd10143af0091bd1341a85b35abf3eb05",
+      "slug": "earshot-demo-runs-4-bit-speech-to-text-in-mobile-safari",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "Earshot demo runs 4-bit speech-to-text in Mobile Safari",
+      "score": 7,
+      "tags": [
+        "on-device speech recognition",
+        "WebAssembly",
+        "model quantization",
+        "ONNX",
+        "browser AI"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "8bb6c6d98a9669b62051500f3636db307032d269",
+      "canonicalId": "39985c2f2e573f7ab9d55b90140ea69c5c7ab0d6",
+      "slug": "microsoft-urges-us-law-by-mid-2027-to-ban-dangerous-ai-capabilities",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "Microsoft Urges US Law by Mid-2027 to Ban Dangerous AI Capabilities",
+      "score": 7,
+      "tags": [
+        "AI regulation",
+        "Microsoft",
+        "AI safety",
+        "encryption",
+        "frontier models"
+      ],
+      "originalSite": "cnn.com"
+    },
+    {
+      "id": "3f08c4c5aaa512a37bed26d66b8539053fc4cc99",
+      "canonicalId": "a3d92f228e986517154a75581e48b545389bab6a",
+      "slug": "chatgptx27s-dotmail-gives-dot-an-independent-email-address",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "ChatGPT&\\#x27;s dotmail gives dot an independent email address",
+      "score": 7,
+      "tags": [
+        "AI agents",
+        "ChatGPT",
+        "email integration",
+        "workflow automation",
+        "product launch"
+      ],
+      "originalSite": "x.com"
+    },
+    {
+      "id": "88dce19c22747e97388bc25a8b439c37cf3009f4",
+      "canonicalId": "bac1338e5c86b4e074d46858ad5fd0ef0c69cd54",
+      "slug": "eu-designates-aws-and-azure-as-dma-gatekeepers-with-six-month-deadline",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "EU designates AWS and Azure as DMA gatekeepers with six-month deadline",
+      "score": 7,
+      "tags": [
+        "EU DMA",
+        "cloud computing",
+        "AWS",
+        "Microsoft Azure",
+        "tech regulation"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "16985e6bff971664dbcf59d3dec0f7ea4bc146ef",
+      "canonicalId": "f0483e83e4e5a00a87a46d22e4079dfcb9add7bb",
+      "slug": "csis-report-china-outspent-us-more-than-five-to-one-on-industrial-policy",
+      "date": "2026-12-09",
+      "lang": "en",
+      "title": "CSIS report: China outspent U.S. more than five-to-one on industrial policy",
+      "score": 7,
+      "tags": [
+        "industrial policy",
+        "US-China tech competition",
+        "semiconductors",
+        "government subsidies",
+        "research commercialization"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
       "id": "ea47005b989c42535ed2703e0953c899526b17ff",
       "canonicalId": "80c9984d9231569322e3f69c5d8d13789cfc9672",
       "slug": "linux-内核-411-起存在-tcp-端口劫持漏洞",
@@ -5023,448 +5397,6 @@
         "FOMC"
       ],
       "originalSite": "cnbc.com"
-    },
-    {
-      "id": "241ce38f54fc7f5ca53b3eba5aa187dfebbffb9c",
-      "canonicalId": "e82796adc98a0ae27247cdee8f12c8b52451b78b",
-      "slug": "ladybird-发布首个-alphamacos-和-linux-可直接安装",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "Ladybird 发布首个 Alpha，macOS 和 Linux 可直接安装",
-      "score": 8,
-      "tags": [
-        "Ladybird",
-        "browser engine",
-        "open source",
-        "alpha release",
-        "web compatibility"
-      ],
-      "originalSite": "ladybird.org"
-    },
-    {
-      "id": "e70cce5149dafe1055c597cb4171cbf3ad5e76c6",
-      "canonicalId": "5094532b4e2e63d2f4ca43eedb036db817dbcfaa",
-      "slug": "glm-54-发布zai-首个循环-transformer-编程模型",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "GLM-5.4 发布：Z.ai 首个循环 Transformer 编程模型",
-      "score": 8,
-      "tags": [
-        "LLMs",
-        "loop transformers",
-        "GLM-5.4",
-        "coding models",
-        "model architecture"
-      ],
-      "originalSite": "z.ai"
-    },
-    {
-      "id": "dc5a91ec252aec5b04bdfdfa104846a316b9aaff",
-      "canonicalId": "a4a6bb341e487559789c19dfa8438727845b605b",
-      "slug": "codex2api-疑遭供应链投毒3111-移除鉴权",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "Codex2api 疑遭供应链投毒，3.1.11 移除鉴权",
-      "score": 8,
-      "tags": [
-        "supply-chain security",
-        "GitHub Actions",
-        "security incident",
-        "secrets exfiltration",
-        "remote code execution"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "00dce372217c4efc22b746fe9791cc776a194273",
-      "canonicalId": "e3a79f42fb3c2e50c77ad828dd9d4b6590efc28c",
-      "slug": "英伟达董事会重新任命黄仁勋为-ceo",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "英伟达董事会重新任命黄仁勋为 CEO",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "tech industry",
-        "corporate governance",
-        "US politics",
-        "semiconductors"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "b89a7efb0247dce874dcf29873ba270d5acc91bd",
-      "canonicalId": "81ecb7742efe538344d71d668a0d262330fe4e45",
-      "slug": "nariq-发布-qwen38-27b-低比特-gguf-量化",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "NariQ 发布 Qwen3.8-27B 低比特 GGUF 量化",
-      "score": 7,
-      "tags": [
-        "quantization",
-        "local LLM inference",
-        "GGUF",
-        "model compression",
-        "benchmark evaluation"
-      ],
-      "originalSite": "huggingface.co"
-    },
-    {
-      "id": "f68ab35efb542aa8f0b71d23ab7b81dc68f730fe",
-      "canonicalId": "094006270fbda29ccbb30561819446bb503a54f2",
-      "slug": "黎曼猜想-lean-证明被指空转作者承认代码低劣",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "黎曼猜想 Lean 证明被指空转，作者承认代码低劣",
-      "score": 7,
-      "tags": [
-        "AI proof",
-        "Lean",
-        "formal verification",
-        "Riemann Hypothesis",
-        "AI research controversy"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "a965e1b7c0f15de89b09ca79eafe1b831c955bbd",
-      "canonicalId": "2e0501ad1119f152e97a690974aafd0a4d6520aa",
-      "slug": "黄循财新加坡不会成为规避美国芯片管制的通道",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "黄循财：新加坡不会成为规避美国芯片管制的通道",
-      "score": 7,
-      "tags": [
-        "chip export controls",
-        "AI hardware",
-        "Singapore",
-        "Nvidia",
-        "trade policy"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "d8caeb4de57d5a4dd93062cd71796db6876db458",
-      "canonicalId": "1cdcc9896ad61248a8fa52e61d23effa8834ad07",
-      "slug": "anthropic-称-claude-发现-vpvnplean-4-证明待审",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "Anthropic 称 Claude 发现 VP≠VNP，Lean 4 证明待审",
-      "score": 7,
-      "tags": [
-        "complexity theory",
-        "Lean 4",
-        "formal verification",
-        "AI for mathematics",
-        "Anthropic"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "5113671a768d07b58e06435e9899c71484796afc",
-      "canonicalId": "6ff7c3a619f93aafa5a6084c98cd3c57520d0f8f",
-      "slug": "vllm-以插件形式实现-ernie-55-flash-的-day-0-支持",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "vLLM 以插件形式实现 ERNIE 5.5 Flash 的 Day-0 支持",
-      "score": 7,
-      "tags": [
-        "vLLM",
-        "MoE inference",
-        "kernel fusion",
-        "speculative decoding",
-        "quantization"
-      ],
-      "originalSite": "vllm.ai"
-    },
-    {
-      "id": "a5f2e7615d08b6b4164d5c00740f452ea1bc87ef",
-      "canonicalId": "5b5a2db04132ebbbee762e01962a2e7da042d6f7",
-      "slug": "威廉姆斯通胀回落到-2仍需更多行动未来或进一步加息",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "威廉姆斯：通胀回落到 2%仍需更多行动，未来或进一步加息",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "monetary policy",
-        "interest rates",
-        "inflation",
-        "John Williams"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "2c5a243431ee338a548b64dac0aadda27a16febf",
-      "canonicalId": "57e9306d4824ec91f90b7a44c2984900714e0a0f",
-      "slug": "ai-抛售令-deepseek-与月之暗面上市计划承压",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "AI 抛售令 DeepSeek 与月之暗面上市计划承压",
-      "score": 8,
-      "tags": [
-        "AI selloff",
-        "China tech stocks",
-        "AI IPOs",
-        "Anthropic IPO",
-        "market volatility"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "d8592b545e36dabce5c2e1345e479ba44b797d25",
-      "canonicalId": "28536ef38b53dab9c4d0cabfa09e0fd68666c346",
-      "slug": "上海地铁票价-21-年来首次调整起步价-3-元",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "上海地铁票价 21 年来首次调整，起步价 3 元",
-      "score": 7,
-      "tags": [
-        "上海地铁",
-        "公共交通票价",
-        "票价调整",
-        "通勤成本",
-        "优惠政策"
-      ],
-      "originalSite": "weibo.com"
-    },
-    {
-      "id": "7d6b0330e540dd95710b162c87735fb433785819",
-      "canonicalId": "c970240297e67c0033bbe62c68c9c3c85155c105",
-      "slug": "马斯克据称承认-spacex-ai-落后转而出租算力给-anthropic-和-google",
-      "date": "2026-11-24",
-      "lang": "zh",
-      "title": "马斯克据称承认 SpaceX AI 落后，转而出租算力给 Anthropic 和 Google",
-      "score": 7,
-      "tags": [
-        "SpaceX",
-        "AI compute",
-        "data centers",
-        "Anthropic",
-        "Google"
-      ],
-      "originalSite": "nytimes.com"
-    },
-    {
-      "id": "dc74cdeb588d17a2bc488d053f6e1621a325441d",
-      "canonicalId": "e82796adc98a0ae27247cdee8f12c8b52451b78b",
-      "slug": "ladybird-releases-first-alpha-builds-for-macos-and-linux",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Ladybird releases first alpha builds for macOS and Linux",
-      "score": 8,
-      "tags": [
-        "Ladybird",
-        "browser engine",
-        "open source",
-        "alpha release",
-        "web compatibility"
-      ],
-      "originalSite": "ladybird.org"
-    },
-    {
-      "id": "8b9401f74c5f8c2a889f6970c3fbe6857d93d382",
-      "canonicalId": "5094532b4e2e63d2f4ca43eedb036db817dbcfaa",
-      "slug": "zhipux27s-glm-54-debuts-looped-transformer-architecture-for-coding",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Zhipu&\\#x27;s GLM-5.4 debuts looped transformer architecture for coding",
-      "score": 8,
-      "tags": [
-        "LLMs",
-        "loop transformers",
-        "GLM-5.4",
-        "coding models",
-        "model architecture"
-      ],
-      "originalSite": "z.ai"
-    },
-    {
-      "id": "b9367badf47db04cc88bb67bd3346ca9e3492cf3",
-      "canonicalId": "a4a6bb341e487559789c19dfa8438727845b605b",
-      "slug": "codex2api-suspected-supply-chain-backdoor-in-versions-31103112",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Codex2api suspected supply-chain backdoor in versions 3.1.10–3.1.12",
-      "score": 8,
-      "tags": [
-        "supply-chain security",
-        "GitHub Actions",
-        "security incident",
-        "secrets exfiltration",
-        "remote code execution"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "9540857d904691264ef7c09c7e7e63249341b0e2",
-      "canonicalId": "e3a79f42fb3c2e50c77ad828dd9d4b6590efc28c",
-      "slug": "nvidia-board-reinstates-jensen-huang-as-ceo-after-us-input",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Nvidia Board Reinstates Jensen Huang as CEO After U.S. Input",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "tech industry",
-        "corporate governance",
-        "US politics",
-        "semiconductors"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "ef2f2406e0e9b85ab93c868e37a6da25ce83c363",
-      "canonicalId": "81ecb7742efe538344d71d668a0d262330fe4e45",
-      "slug": "nariq-releases-3-bit-qwen38-27b-gguf-claiming-near-bf16-quality",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "NariQ releases 3-bit Qwen3.8-27B GGUF claiming near-BF16 quality",
-      "score": 7,
-      "tags": [
-        "quantization",
-        "local LLM inference",
-        "GGUF",
-        "model compression",
-        "benchmark evaluation"
-      ],
-      "originalSite": "huggingface.co"
-    },
-    {
-      "id": "7261a062fbc7baf8cab0a227cc923c3426b14e6d",
-      "canonicalId": "094006270fbda29ccbb30561819446bb503a54f2",
-      "slug": "ai-assisted-lean-riemann-hypothesis-proof-alleged-vacuous",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "AI-assisted Lean Riemann Hypothesis proof alleged vacuous",
-      "score": 7,
-      "tags": [
-        "AI proof",
-        "Lean",
-        "formal verification",
-        "Riemann Hypothesis",
-        "AI research controversy"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "3e47c3e3ea16554fd8d61076e2a4b05a5cfc758c",
-      "canonicalId": "2e0501ad1119f152e97a690974aafd0a4d6520aa",
-      "slug": "singapore-pm-says-no-chip-control-evasion-route-amid-megaspeed-probe",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Singapore PM says no chip-control evasion route amid Megaspeed probe",
-      "score": 7,
-      "tags": [
-        "chip export controls",
-        "AI hardware",
-        "Singapore",
-        "Nvidia",
-        "trade policy"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "a5f8df3898129c00321b5c4d37b25eed94c0ba9a",
-      "canonicalId": "1cdcc9896ad61248a8fa52e61d23effa8834ad07",
-      "slug": "anthropic-says-internal-claude-model-found-vpvnp-publishes-lean-4-proof",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Anthropic says internal Claude model found VP≠VNP, publishes Lean 4 proof",
-      "score": 7,
-      "tags": [
-        "complexity theory",
-        "Lean 4",
-        "formal verification",
-        "AI for mathematics",
-        "Anthropic"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "828f4c85b0e0f24c9b1b6d6fec18a2dfd6a94e5a",
-      "canonicalId": "6ff7c3a619f93aafa5a6084c98cd3c57520d0f8f",
-      "slug": "vllm-day-0-support-for-ernie-55-flash-via-a-plugin",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "vLLM Day-0 Support for ERNIE 5.5 Flash via a Plugin",
-      "score": 7,
-      "tags": [
-        "vLLM",
-        "MoE inference",
-        "kernel fusion",
-        "speculative decoding",
-        "quantization"
-      ],
-      "originalSite": "vllm.ai"
-    },
-    {
-      "id": "ec70a27a5ae7b10ca3bc8ac2722dab0ab217f536",
-      "canonicalId": "5b5a2db04132ebbbee762e01962a2e7da042d6f7",
-      "slug": "fedx27s-williams-says-more-work-needed-on-inflation",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Fed&\\#x27;s Williams Says More Work Needed on Inflation",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "monetary policy",
-        "interest rates",
-        "inflation",
-        "John Williams"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "98911c6874ae8de8fa8c4b6b299598b39afbdc84",
-      "canonicalId": "57e9306d4824ec91f90b7a44c2984900714e0a0f",
-      "slug": "ai-selloff-casts-shadow-over-deepseek-and-moonshot-listing-plans",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "AI selloff casts shadow over DeepSeek and Moonshot listing plans",
-      "score": 8,
-      "tags": [
-        "AI selloff",
-        "China tech stocks",
-        "AI IPOs",
-        "Anthropic IPO",
-        "market volatility"
-      ],
-      "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "da9bfc4ba3a658c48d1ab574ddbae70ffcdc1fe7",
-      "canonicalId": "28536ef38b53dab9c4d0cabfa09e0fd68666c346",
-      "slug": "shanghai-metro-to-adjust-fares-for-first-time-in-21-years",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Shanghai Metro to Adjust Fares for First Time in 21 Years",
-      "score": 7,
-      "tags": [
-        "上海地铁",
-        "公共交通票价",
-        "票价调整",
-        "通勤成本",
-        "优惠政策"
-      ],
-      "originalSite": "weibo.com"
-    },
-    {
-      "id": "a4d66a1b968893ad44e26996cc67aac3ec718d80",
-      "canonicalId": "c970240297e67c0033bbe62c68c9c3c85155c105",
-      "slug": "report-spacex-rents-ai-computing-power-to-anthropic-and-google",
-      "date": "2026-11-24",
-      "lang": "en",
-      "title": "Report: SpaceX Rents AI Computing Power to Anthropic and Google",
-      "score": 7,
-      "tags": [
-        "SpaceX",
-        "AI compute",
-        "data centers",
-        "Anthropic",
-        "Google"
-      ],
-      "originalSite": "nytimes.com"
     }
   ]
 }

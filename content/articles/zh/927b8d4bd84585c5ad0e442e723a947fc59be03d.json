@@ -1,0 +1,31 @@
+{
+  "id": "927b8d4bd84585c5ad0e442e723a947fc59be03d",
+  "canonicalId": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
+  "slug": "vllm-v0350-发布python-314cuda-132-与旧模型移除",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-08T11:07:00Z",
+  "lang": "zh",
+  "title": "vLLM v0.35.0 发布：Python 3.14、CUDA 13.2 与旧模型移除",
+  "summary": "vLLM 发布 v0.35.0，包含 1709 个提交、571 名贡献者，新增 Kimi K3.1 Pro 在 NVIDIA Blackwell 与 AMD MI355X 上的端到端服务支持，并加入腾讯 HY4/HY4 Flash 多模态服务和 Thinking Machines Inkling 2 等模型支持。所有官方 Docker 镜像默认从 Python 3.12 升至 Python 3.14，默认 CUDA 构建升至 13.2.1（FlashInfer 0.7.6.post1），ROCm 镜像与 wheel 升至 ROCm 10.1。该版本同时移除 Mamba1 模型与内核、DBRX、TeleChat2/3、OpenPangu-VL、JinaEmbeddingsV5Model 以及 lm-format-enforcer 结构化输出后端，并将 embedding/lm\\_head LoRA 改为显式启用。",
+  "score": 8,
+  "tags": [
+    "vllm",
+    "llm-inference",
+    "model-serving",
+    "open-source",
+    "gpu-support"
+  ],
+  "sources": [
+    {
+      "platform": "github",
+      "author": "khluu"
+    }
+  ],
+  "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+  "originalSite": "github.com",
+  "context": "vLLM 是开源的大模型推理与服务引擎；其官方发布物把特定版本与固定的 CUDA、ROCm、Python 工具链打包在一起，用户通常通过匹配的 wheel 或 Docker 镜像部署。这意味着升级到新版本时，运行时、驱动和镜像标签需要同步核对，而不是只替换引擎代码。",
+  "discussion": "升级到 v0.35.0 前，仍使用 Mamba1、DBRX、TeleChat2/3、OpenPangu-VL 或 lm-format-enforcer 后端的服务需要迁移到受支持的替代方案；embedding/lm\\_head LoRA 用户还必须显式开启该功能，否则现有配置在升级后不再生效。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

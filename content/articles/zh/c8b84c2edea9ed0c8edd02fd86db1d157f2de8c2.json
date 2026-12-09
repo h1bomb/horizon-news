@@ -1,0 +1,32 @@
+{
+  "id": "c8b84c2edea9ed0c8edd02fd86db1d157f2de8c2",
+  "canonicalId": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
+  "slug": "anneal在-lean-4-中形式化验证-rust-程序",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T03:30:00Z",
+  "lang": "zh",
+  "title": "Anneal：在 Lean 4 中形式化验证 Rust 程序",
+  "summary": "托管在 google 组织下的 GitHub 仓库 Anneal 提供了一套用 Lean 4 对 Rust 程序进行形式化验证的工具，目前处于 alpha 阶段。据社区评论引用的项目说明，该阶段的规格（specification）以行外（out-of-line）方式写在 Lean 模块里，配套的 Rust 语法降级工具位于 tools/anneal-spec/，且属于不受信任（untrusted）组件；把规格直接内联进 Rust 代码的一等语法仍列在路线图上。这意味着当前使用者需要自行编写并维护 Lean 侧的规格与证明，而不是在普通 Rust 源码中就地添加断言。",
+  "score": 7,
+  "tags": [
+    "Rust",
+    "Lean 4",
+    "formal verification",
+    "program correctness",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "droidjj",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50818064"
+    }
+  ],
+  "originalUrl": "https://github.com/google/anneal",
+  "originalSite": "github.com",
+  "context": "Anneal 走的是把 Rust 程序转换到证明助手中、再对生成的目标做机器检查这条路线；社区评论指出，Aeneas 是另一套同类框架，同样面向 Lean 及其他证明助手，并可用于 Rust 程序的验证。按评论中引述的项目说明，当前 alpha 版本的规格以 out-of-line 形式写在 Lean 模块中，配套的 Rust 语法 lowering 工具放在 tools/anneal-spec/ 下且不被信任；inline 的 Rust 规格语法仍属路线图工作。因此，程序员究竟需要书写哪些规格（入口/出口条件、循环不变式、结构体不变式等）仍是尚未定案的关键设计问题。",
+  "discussion": "评论者 nylonstrung 指出，这类 Lean 与 Rust 之间的形式化项目没有讲清楚目标究竟是保证使用 unsafe Rust 时的内存安全，还是 Rust 程序的一般正确性，并认为这是两个正交领域、单一库未必能同时胜任；gr\\_norm 则希望有人把它与另一套面向 Lean 等证明助手的 Rust 验证框架 Aeneas 作比较。Animats 注意到项目尚未给出内联规格语言的定义，并追问程序员究竟要写什么——入口/出口条件、循环不变式还是结构体不变式。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

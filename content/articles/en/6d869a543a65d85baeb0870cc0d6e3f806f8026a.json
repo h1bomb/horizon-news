@@ -1,0 +1,57 @@
+{
+  "id": "6d869a543a65d85baeb0870cc0d6e3f806f8026a",
+  "canonicalId": "984b97d61b2cc56b6da8411862900d7023bf9659",
+  "slug": "hashicorp-publishes-security-update-on-ci-systems",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-08T12:57:00Z",
+  "lang": "en",
+  "title": "HashiCorp Publishes Security Update on CI Systems",
+  "summary": "HashiCorp published a security update concerning its CI systems, an advisory relevant to release integrity and supply-chain risk. The supplied item does not include the advisory text, so the affected products, versions, and remediation steps are not established here. Community discussion points to stolen HashiCorp release keys and related attacker activity, but those claims are not confirmed by the source excerpt.",
+  "score": 8,
+  "tags": [
+    "supply chain security",
+    "CI/CD security",
+    "HashiCorp",
+    "release key compromise",
+    "incident response"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "Arqu",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50807594"
+    }
+  ],
+  "originalUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+  "originalSite": "discuss.hashicorp.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "HCSEC - 2026 - 64 - Security Update Regarding HashiCorp CI ...",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844"
+    },
+    {
+      "title": "HashiCorp CI Breach Exposes Release Signing Keys for Terraform...",
+      "url": "https://shiftdelete.net/en/hashicorp-ci-breach-release-signing-keys-terraform-vault"
+    },
+    {
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+    },
+    {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault...",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+    },
+    {
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+    },
+    {
+      "title": "HCSEC- 2026 -64 - Security Update Regarding HashiCorp CI Systems ...",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

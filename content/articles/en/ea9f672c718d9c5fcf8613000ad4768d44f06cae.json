@@ -1,0 +1,31 @@
+{
+  "id": "ea9f672c718d9c5fcf8613000ad4768d44f06cae",
+  "canonicalId": "ea42761fd10143af0091bd1341a85b35abf3eb05",
+  "slug": "earshot-demo-runs-4-bit-speech-to-text-in-mobile-safari",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-08T22:38:00Z",
+  "lang": "en",
+  "title": "Earshot demo runs 4-bit speech-to-text in Mobile Safari",
+  "summary": "Robert Wittams ported the Cohere Transcript 2 Nano speech-to-text model to ONNX and quantized it to 4 bits, reducing it from 933 MB to roughly 290 MB. The resulting Earshot demo runs the model in a browser via WebAssembly and successfully performed real-time transcription in Mobile Safari on an iPhone, according to Simon Willison. Wittams used Opus 5.5 to help with the port.",
+  "score": 7,
+  "tags": [
+    "on-device speech recognition",
+    "WebAssembly",
+    "model quantization",
+    "ONNX",
+    "browser AI"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "originalSite": "simonwillison.net",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ac3a5f1e2806dba97be1a339bc11874fadd2edbe",
+  "canonicalId": "ea42761fd10143af0091bd1341a85b35abf3eb05",
+  "slug": "earshot4-位量化语音模型可在浏览器实时转写",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-08T22:38:00Z",
+  "lang": "zh",
+  "title": "Earshot：4 位量化语音模型可在浏览器实时转写",
+  "summary": "Robert Wittams 将 Cohere Transcript 2 Nano 移植到 ONNX 并量化为 4 位，把模型从 933 MB 缩小到约 290 MB，并发布了可在浏览器中实时转写的 Earshot 演示。该演示托管在 Hugging Face Spaces；Simon Willison 表示，它在自己的 iPhone 上通过 Mobile Safari 加载并成功完成了实时语音转写。这让浏览器端的 WebAssembly 推理能够使用约 290 MB 的模型，而不必加载接近 1 GB 的原始版本。",
+  "score": 7,
+  "tags": [
+    "on-device speech recognition",
+    "WebAssembly",
+    "model quantization",
+    "ONNX",
+    "browser AI"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "originalSite": "simonwillison.net",
+  "context": "Simon Willison 此前已让 Cohere Transcript 2 Nano 在 Mac 上实现实时转写，但原模型体积为 933MB，直接在浏览器 WebAssembly 中运行并不轻松。Earshot 先将该模型转换为 ONNX 格式并量化为 4 位，把体积降到约 290MB，再在浏览器中执行。",
+  "discussion": "对想在网页中提供本地转写的开发者，Earshot 提供了可试用的 ONNX/WebAssembly 路径，但部署时仍需让用户加载约 290 MB 的模型文件，启动成本和移动端资源占用不可忽略。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
