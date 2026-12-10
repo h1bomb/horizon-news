@@ -1,0 +1,36 @@
+{
+  "id": "ccaea394cc48935d7fe583d9109a83d48930740a",
+  "canonicalId": "15ac3e9224c7c88fbb9f97d7e0fad506a2c662bc",
+  "slug": "openai-论文介绍-textgrain-水印未编辑文本检测率约-90",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T06:30:00Z",
+  "lang": "zh",
+  "title": "OpenAI 论文介绍 textGrain 水印：未编辑文本检测率约 90%",
+  "summary": "OpenAI 与宾夕法尼亚大学、耶鲁大学研究人员发布论文，介绍文本水印技术 textGrain。按其披露的测试结果，未经编辑的 GPT-5.4 水印文本检测率约为 90%，但随机删除 20% 单词后降至 47.26%，仍高于 SynthID-Text 和 TextSeal。该技术已在欧盟用于符合条件的 ChatGPT 与 Codex 文本输出，API 客户也可在受支持模型上自愿开启；上述数据来自二手摘要，尚未在给定材料中独立验证。",
+  "score": 7,
+  "tags": [
+    "AI watermarking",
+    "OpenAI",
+    "LLM provenance",
+    "content detection",
+    "EU AI policy"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf",
+  "originalSite": "cdn.openai.com",
+  "context": "文本水印通常是在模型生成时轻微调整词元选择，让输出留下可被统计检测器识别的模式；一旦文本被改写或删减，这种模式就容易变弱。该方向此前已有 SynthID-Text、TextSeal 等方案，textGrain 的论文将自身与这些基线放在同一类检测率指标下比较。",
+  "discussion": "对欧盟用户，符合条件的 ChatGPT 和 Codex 输出会被加上水印，而 API 客户需在受支持模型上主动开启；在欧盟《人工智能法案》第 50 条透明度要求下，依赖文本溯源的机构应把水印视为辅助信号。论文数据同时显示，随机删除 20% 单词后检出率从约 90% 降至 47.26%，因此编辑过的文本不能仅靠该水印判定来源。",
+  "references": [
+    {
+      "title": "Guidelines on transparency obligations for providers and ...",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

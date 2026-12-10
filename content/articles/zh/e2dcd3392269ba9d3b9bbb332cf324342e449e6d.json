@@ -1,0 +1,49 @@
+{
+  "id": "e2dcd3392269ba9d3b9bbb332cf324342e449e6d",
+  "canonicalId": "b853306c1109685723ff2c4cdd09535a486af068",
+  "slug": "cloudflare-因法律压力从比利时撤出-1111-dns-服务",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T10:10:00Z",
+  "lang": "zh",
+  "title": "Cloudflare 因法律压力从比利时撤出 1.1.1.1 DNS 服务",
+  "summary": "Cloudflare 在一篇官方博客中说明，将把其 1.1.1.1 公共 DNS 解析器从比利时撤出，原因是当地法律压力。撤出后，比利时用户将无法再使用这一全球公共解析器；Cloudflare 将这一选择与为满足国别网站封禁而改造未过滤解析器的做法相对照。博客称，撤出虽需技术调整，但远不如把未过滤解析器改造成可按国家封禁特定网站清单那样复杂和成问题。",
+  "score": 7,
+  "tags": [
+    "DNS",
+    "Cloudflare",
+    "internet infrastructure",
+    "content filtering",
+    "internet policy"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "janee",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50836021"
+    }
+  ],
+  "originalUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+  "originalSite": "blog.cloudflare.com",
+  "context": "",
+  "discussion": "评论区对 Cloudflare 的取舍存在分歧：有读者认为这是欧洲在数字政策上“搬起石头砸自己的脚”，也有评论者质疑国别过滤改造并不比撤出解析器更难，认为 Cloudflare 是不愿开先例。另有评论把事件与欧洲法院打击非法体育直播、流媒体公司游说联系起来，并有人担心比利时访客使用 Argo 等依赖该解析器的功能会受影响。",
+  "references": [
+    {
+      "title": "Эта сеть блокирует защищенный трафик DNS : что... | DNS Robot",
+      "url": "https://dnsrobot.net/ru/blog/network-blocking-encrypted-dns"
+    },
+    {
+      "title": "Cloudflare запустила скрытый сервис Tor для 1 . 1 . 1 . 1",
+      "url": "https://tproger.ru/news/cloudflare-tor-hidden-service"
+    },
+    {
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium | TLDR",
+      "url": "https://tldr.tech/story/94b4f90b-60e1-493c-90a3-07d4c3bcaaad"
+    },
+    {
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium ...",
+      "url": "https://imtr.net/article/cloudflares-forced-withdrawal-of-1111-from-belgium-6de2"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,49 @@
+{
+  "id": "8d32c8a4d264d78b0c64eb124b5344eff3cd120d",
+  "canonicalId": "c90ae25b73dd280963fac0371bc86f377ca7a417",
+  "slug": "实验项目-idroid-试图在-android-上以应用运行-ios-27",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T04:39:00Z",
+  "lang": "zh",
+  "title": "实验项目 iDroid 试图在 Android 上以应用运行 iOS 27",
+  "summary": "GitHub 上的实验项目 iDroid 的目标是让用户在 Android 上以应用形式运行 iOS 27，面向需要跨平台测试 iOS 应用或体验 iOS 界面的用户。本条目没有提供可供核验的技术细节或独立测试结果，因此现阶段只能把它视为早期实验，而非成熟的运行时。一位实际试用的评论者报告，滑动返回手势会被 Android 截获，相机无法工作、Wi-Fi 也无法连接，并称其适合演示但尚不可日常使用。",
+  "score": 7,
+  "tags": [
+    "iOS",
+    "Android",
+    "emulation",
+    "mobile development",
+    "cross-platform testing"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jeswin",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50833569"
+    }
+  ],
+  "originalUrl": "https://github.com/tiann/iDroid",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "有评论者指出，此前已出现基于 XNU 源码把 Apple TV、watchOS 和 macOS 放到其他硬件或 Linux 用户空间的项目，并认为二进制与源码的界限因此变得模糊；另有开发者关心，iDroid 能否在没有 Mac 和 iPhone 的情况下验证多平台应用的 iOS 兼容性。还有开发者结合自己开发 Android 版 Things 3 客户端的经历表示，这类方案可能省去在 Mac 上用 PlayCover 运行解密 IPA 的麻烦。",
+  "references": [
+    {
+      "title": "Releases · tiann/iDroid · GitHub",
+      "url": "https://github.com/tiann/iDroid/releases"
+    },
+    {
+      "title": "iDroid: iOS Userspace on Android - Open Source Project ...",
+      "url": "https://reporank.net/en/repo/tiann-idroid.html"
+    },
+    {
+      "title": "Android Emulator Ios Comparison Performance And Legal Risks",
+      "url": "https://us.paladone.com/android-emulator-ios"
+    },
+    {
+      "title": "iOS on Android: experiments, limitations, and real risks",
+      "url": "https://en.movilforum.com/iOS-on-Android-experiments:-limits-and-real-risks/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

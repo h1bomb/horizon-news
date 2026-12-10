@@ -1,0 +1,31 @@
+{
+  "id": "931abbd15fc163450cd7814c38affc2a82654a70",
+  "canonicalId": "88bb3f2e1967070567fb3fad8c050b7a0a56cc78",
+  "slug": "datasette-llama-server在-datasette-中本地运行-qwen-模型",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-09T23:56:00Z",
+  "lang": "zh",
+  "title": "datasette-llama-server：在 Datasette 中本地运行 Qwen 模型",
+  "summary": "Simon Willison 发布全新开源 Datasette 插件 datasette-llama-server，它通过启动 llama.cpp 的 llama-server 子进程来提供本地模型服务，再经由 Datasette Agent 对模型提问。在他本人的演示视频中，插件分别加载了 Qwen 3.5 4B（2.7 GB）和 Qwen 4 35B-A3B（58.8 GB），用于浏览 Datasette 中的数据、回答问题，并用 Datasette Apps 搭建了一个自定义仪表盘。作者强调，只要模型文件已安装，整个流程可以完全离线运行；演示所用命令通过 uvx 同时装载 datasette-apps、macOS 专用的 datasette-llama-server-mac 包和 datasette-agent 来启动 Datasette。以上均为作者自述的演示结果，尚缺第三方复现或性能数据。",
+  "score": 7,
+  "tags": [
+    "local LLMs",
+    "Datasette",
+    "llama.cpp",
+    "Qwen",
+    "open-source tools"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+  "originalSite": "simonwillison.net",
+  "context": "Datasette 是用于浏览和发布 SQLite 数据库的开源工具，Datasette Agent 则让它能接受大模型的自然语言查询；llama.cpp 的 llama-server 提供本地推理的 HTTP 服务。此前要把这两端接起来需要自行配置，新插件把 llama-server 子进程和打包好的二进制一并纳入 Datasette 的启动流程。",
+  "discussion": "对希望数据不出本机的使用者来说，这意味着可以在同一条 uvx 命令里跑起 Datasette、Agent 与本地 Qwen 模型；代价是需预先下载数 GB 的模型权重（演示中分别为 2.7 GB 和 58.8 GB），且 35B 级模型对内存和显存有实际要求。演示只在 macOS 上通过 datasette-llama-server-mac 包验证，其他平台的可用性未在原文中说明。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

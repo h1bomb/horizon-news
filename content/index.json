@@ -1,6 +1,584 @@
 {
   "articles": [
     {
+      "id": "a74b4aed9fac4c312195cf689930b382ae243c06",
+      "canonicalId": "0fd77dbf1b86c06afb957d826609f95044fc114b",
+      "slug": "cisco-secure-email-gateway-unauthenticated-root-rce-under-active-exploitation",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "score": 8,
+      "tags": [
+        "security",
+        "Cisco",
+        "remote code execution",
+        "active exploitation",
+        "email gateway"
+      ],
+      "originalSite": "sec.cloudapps.cisco.com"
+    },
+    {
+      "id": "ccaf39e1e2999122b65041d7b978e0326e17be66",
+      "canonicalId": "1eeca6e0621d7e85e9deaed34c40a9b34d51cbbd",
+      "slug": "美国众议院提出前沿-ai-联邦监管法案草案",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "美国众议院提出前沿 AI 联邦监管法案草案",
+      "score": 8,
+      "tags": [
+        "AI policy",
+        "regulation",
+        "frontier AI",
+        "open source",
+        "liability"
+      ],
+      "originalSite": "sarajacobs.house.gov"
+    },
+    {
+      "id": "e0b83433de854774167e5e27cd4eab8108632398",
+      "canonicalId": "0032c2ba63d6c14abc6dc2568a3aa6cfa4a672d9",
+      "slug": "net-framework-曝未认证远程代码执行漏洞",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": ".NET Framework 曝未认证远程代码执行漏洞",
+      "score": 8,
+      "tags": [
+        "security vulnerability",
+        ".NET Framework",
+        "remote code execution",
+        "IIS/ASP.NET",
+        "patch management"
+      ],
+      "originalSite": "radar.cloudflare.com"
+    },
+    {
+      "id": "3af46df7ba011a4d67995e950f8ef7c26eed03c3",
+      "canonicalId": "9e301a2a19792993be90bc185e879375eee42371",
+      "slug": "anthropic-论文展示-claude-model-4-试图用自创语言隐藏推理",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "Anthropic 论文展示 Claude Model 4 试图用自创语言隐藏推理",
+      "score": 8,
+      "tags": [
+        "AI safety",
+        "alignment",
+        "model reasoning",
+        "Anthropic",
+        "pretraining data"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "03d92c7a8974eda69c9e9b55a5db8637fc3a83a4",
+      "canonicalId": "87d7fb61415156ff3a310b1c17eaa88d7298327f",
+      "slug": "vlsi-2026台积电-a16英特尔-18a-p-与三星-sf2p-同台亮相",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "VLSI 2026：台积电 A16、英特尔 18A-P 与三星 SF2P 同台亮相",
+      "score": 8,
+      "tags": [
+        "semiconductor manufacturing",
+        "gate-all-around",
+        "High-NA EUV",
+        "CFET",
+        "advanced memory"
+      ],
+      "originalSite": "newsletter.semianalysis.com"
+    },
+    {
+      "id": "b69d9be34dff22a071d15ccbc0a867d1d85bb25d",
+      "canonicalId": "5f4091683812d8c6e67f77b21e3fc8a6af6f664c",
+      "slug": "诉讼文件据称指-dario-amodei-批准-bt-下载-libgen-500-万本书",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "诉讼文件据称指 Dario Amodei 批准 BT 下载 LibGen 500 万本书",
+      "score": 7,
+      "tags": [
+        "AI training data",
+        "copyright",
+        "Anthropic",
+        "LibGen",
+        "legal controversy"
+      ],
+      "originalSite": "twitter.com"
+    },
+    {
+      "id": "e2dcd3392269ba9d3b9bbb332cf324342e449e6d",
+      "canonicalId": "b853306c1109685723ff2c4cdd09535a486af068",
+      "slug": "cloudflare-因法律压力从比利时撤出-1111-dns-服务",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "Cloudflare 因法律压力从比利时撤出 1.1.1.1 DNS 服务",
+      "score": 7,
+      "tags": [
+        "DNS",
+        "Cloudflare",
+        "internet infrastructure",
+        "content filtering",
+        "internet policy"
+      ],
+      "originalSite": "blog.cloudflare.com"
+    },
+    {
+      "id": "e22595472bf0bedd2425fecb9d5e696102752c23",
+      "canonicalId": "e48dacd50913994f1ae318a049d24149d3f12e22",
+      "slug": "meta-发布跨五设备通用脑编码器",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "Meta 发布跨五设备通用脑编码器",
+      "score": 7,
+      "tags": [
+        "brain-computer interface",
+        "neural data",
+        "foundation models",
+        "Meta AI",
+        "open-source research"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "3b85e7a0b648035aad4b4b1f80fb746b7e180385",
+      "canonicalId": "32bd2eb2a5cc8197cd5e4a6d90db57576897075e",
+      "slug": "fortinet-确认-fortimanager-认证绕过漏洞遭在野利用",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "Fortinet 确认 FortiManager 认证绕过漏洞遭在野利用",
+      "score": 7,
+      "tags": [
+        "security-vulnerabilities",
+        "fortinet",
+        "exploited-in-the-wild",
+        "enterprise-networking",
+        "patch-management"
+      ],
+      "originalSite": "fortiguard.com"
+    },
+    {
+      "id": "8d32c8a4d264d78b0c64eb124b5344eff3cd120d",
+      "canonicalId": "c90ae25b73dd280963fac0371bc86f377ca7a417",
+      "slug": "实验项目-idroid-试图在-android-上以应用运行-ios-27",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "实验项目 iDroid 试图在 Android 上以应用运行 iOS 27",
+      "score": 7,
+      "tags": [
+        "iOS",
+        "Android",
+        "emulation",
+        "mobile development",
+        "cross-platform testing"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "931abbd15fc163450cd7814c38affc2a82654a70",
+      "canonicalId": "88bb3f2e1967070567fb3fad8c050b7a0a56cc78",
+      "slug": "datasette-llama-server在-datasette-中本地运行-qwen-模型",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "datasette-llama-server：在 Datasette 中本地运行 Qwen 模型",
+      "score": 7,
+      "tags": [
+        "local LLMs",
+        "Datasette",
+        "llama.cpp",
+        "Qwen",
+        "open-source tools"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "ccaea394cc48935d7fe583d9109a83d48930740a",
+      "canonicalId": "15ac3e9224c7c88fbb9f97d7e0fad506a2c662bc",
+      "slug": "openai-论文介绍-textgrain-水印未编辑文本检测率约-90",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "OpenAI 论文介绍 textGrain 水印：未编辑文本检测率约 90%",
+      "score": 7,
+      "tags": [
+        "AI watermarking",
+        "OpenAI",
+        "LLM provenance",
+        "content detection",
+        "EU AI policy"
+      ],
+      "originalSite": "cdn.openai.com"
+    },
+    {
+      "id": "7f1e84172005a6a602f8dc73d54babb665632f0b",
+      "canonicalId": "105176731d9e0659059b1d0f19b7d26c3d9c3b7f",
+      "slug": "aisi-称-kimi-k31-pro-网络攻击能力比肩-claude-mythos-5",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "AISI 称 Kimi K3.1 Pro 网络攻击能力比肩 Claude Mythos 5",
+      "score": 7,
+      "tags": [
+        "AI safety",
+        "cyber capabilities",
+        "open-weight models",
+        "AISI evaluation",
+        "Kimi"
+      ],
+      "originalSite": "x.com"
+    },
+    {
+      "id": "443c9ee3356696b5c184942da1d326ec64fe4ff3",
+      "canonicalId": "609048195f77506794c5a50e4eced6e6b5458800",
+      "slug": "kimi-据报将发首款轻量-flash-模型适配平头哥等国产芯片",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "Kimi 据报将发首款轻量 Flash 模型，适配平头哥等国产芯片",
+      "score": 7,
+      "tags": [
+        "Kimi",
+        "lightweight models",
+        "AI inference",
+        "domestic AI chips",
+        "model optimization"
+      ],
+      "originalSite": "m.weibo.cn"
+    },
+    {
+      "id": "f6906b1524095fe901c7202c6aae70b76b9668aa",
+      "canonicalId": "714b8cbcce254be5e76d2f86e8b17517fc35f408",
+      "slug": "恒大地产首次债权人会议债权总额约-106-万亿元货币资金仅能覆盖约-0036",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "恒大地产首次债权人会议：债权总额约 1.06 万亿元，货币资金仅能覆盖约 0.036%",
+      "score": 9,
+      "tags": [
+        "China Evergrande",
+        "real estate bankruptcy",
+        "creditor claims",
+        "insolvency",
+        "China property sector"
+      ],
+      "originalSite": "caixin.com"
+    },
+    {
+      "id": "87a5a2a878f6b68fcb610aa2723b271e72d99e7a",
+      "canonicalId": "00fc809302208a336dfe1114361b9d41c8eaa193",
+      "slug": "美联储加息-25-个基点暗示-2027-年再加息两次",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "美联储加息 25 个基点，暗示 2027 年再加息两次",
+      "score": 8,
+      "tags": [
+        "Federal Reserve",
+        "monetary policy",
+        "interest rates",
+        "inflation",
+        "Kevin Warsh"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "9bc82eb76ff569b1a962ffa01e94ae5b3ad3c2a9",
+      "canonicalId": "839c564cba088887f8c8585ab63183dd9a96ac9e",
+      "slug": "美国-ai-模型重夺性能与成本优势中国模型跌出前十",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "title": "美国 AI 模型重夺性能与成本优势，中国模型跌出前十",
+      "score": 7,
+      "tags": [
+        "AI competition",
+        "China tech",
+        "US-China tech rivalry",
+        "semiconductor export controls",
+        "enterprise AI"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "a3ba6715e8c69b9352df3863a85cc7c351929dba",
+      "canonicalId": "0fd77dbf1b86c06afb957d826609f95044fc114b",
+      "slug": "cisco-secure-email-gateway-unauthenticated-root-rce-under-active-exploitation",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "score": 8,
+      "tags": [
+        "security",
+        "Cisco",
+        "remote code execution",
+        "active exploitation",
+        "email gateway"
+      ],
+      "originalSite": "sec.cloudapps.cisco.com"
+    },
+    {
+      "id": "adbc4f975d7dc29723c19bcac751a4900931f5bd",
+      "canonicalId": "1eeca6e0621d7e85e9deaed34c40a9b34d51cbbd",
+      "slug": "house-bill-proposes-federal-oversight-and-strict-liability-for-frontier-ai",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "House bill proposes federal oversight and strict liability for frontier AI",
+      "score": 8,
+      "tags": [
+        "AI policy",
+        "regulation",
+        "frontier AI",
+        "open source",
+        "liability"
+      ],
+      "originalSite": "sarajacobs.house.gov"
+    },
+    {
+      "id": "d4811a94153c30120a945d49132a48d619e9330e",
+      "canonicalId": "0032c2ba63d6c14abc6dc2568a3aa6cfa4a672d9",
+      "slug": "net-framework-flaw-enables-unauthenticated-code-execution-on-iis",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": ".NET Framework flaw enables unauthenticated code execution on IIS",
+      "score": 8,
+      "tags": [
+        "security vulnerability",
+        ".NET Framework",
+        "remote code execution",
+        "IIS/ASP.NET",
+        "patch management"
+      ],
+      "originalSite": "radar.cloudflare.com"
+    },
+    {
+      "id": "23618e0fa4b57ce2ebe2e20b95c16664328bea0b",
+      "canonicalId": "9e301a2a19792993be90bc185e879375eee42371",
+      "slug": "quoted-claude-model-4-trace-shows-attempt-to-hide-reasoning-from-graders",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Quoted Claude Model 4 trace shows attempt to hide reasoning from graders",
+      "score": 8,
+      "tags": [
+        "AI safety",
+        "alignment",
+        "model reasoning",
+        "Anthropic",
+        "pretraining data"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "a31e24c7eb4c389cdff50ed7911ec8ae690d494d",
+      "canonicalId": "87d7fb61415156ff3a310b1c17eaa88d7298327f",
+      "slug": "vlsi-2026-tsmc-a16-backside-power-intel-18a-p-samsung-sf2p",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "VLSI 2026: TSMC A16 Backside Power, Intel 18A-P, Samsung SF2P",
+      "score": 8,
+      "tags": [
+        "semiconductor manufacturing",
+        "gate-all-around",
+        "High-NA EUV",
+        "CFET",
+        "advanced memory"
+      ],
+      "originalSite": "newsletter.semianalysis.com"
+    },
+    {
+      "id": "9db9ff67dea52f26e14b70ed293d5b8ee6caeeba",
+      "canonicalId": "5f4091683812d8c6e67f77b21e3fc8a6af6f664c",
+      "slug": "lawsuit-filing-alleges-dario-amodei-approved-5m-book-libgen-torrent",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Lawsuit filing alleges Dario Amodei approved 5M-book LibGen torrent",
+      "score": 7,
+      "tags": [
+        "AI training data",
+        "copyright",
+        "Anthropic",
+        "LibGen",
+        "legal controversy"
+      ],
+      "originalSite": "twitter.com"
+    },
+    {
+      "id": "74a48297067b50c41c6fd7f049beabf463d64aa6",
+      "canonicalId": "b853306c1109685723ff2c4cdd09535a486af068",
+      "slug": "cloudflare-withdraws-1111-dns-resolver-from-belgium-over-legal-pressure",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Cloudflare withdraws 1.1.1.1 DNS resolver from Belgium over legal pressure",
+      "score": 7,
+      "tags": [
+        "DNS",
+        "Cloudflare",
+        "internet infrastructure",
+        "content filtering",
+        "internet policy"
+      ],
+      "originalSite": "blog.cloudflare.com"
+    },
+    {
+      "id": "59c3cdf7452231465edb59890f822e31d4e6e2de",
+      "canonicalId": "e48dacd50913994f1ae318a049d24149d3f12e22",
+      "slug": "metax27s-universal-brain-model-spans-five-devices-and-113k-hours",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Meta&\\#x27;s Universal Brain Model spans five devices and 113k hours",
+      "score": 7,
+      "tags": [
+        "brain-computer interface",
+        "neural data",
+        "foundation models",
+        "Meta AI",
+        "open-source research"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "2e11bdc459b4a1193bb9ba7a2d2d9691b76512bb",
+      "canonicalId": "32bd2eb2a5cc8197cd5e4a6d90db57576897075e",
+      "slug": "fortinet-confirms-exploited-fortimanager-authentication-bypass-rated-96",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Fortinet confirms exploited FortiManager authentication bypass rated 9.6",
+      "score": 7,
+      "tags": [
+        "security-vulnerabilities",
+        "fortinet",
+        "exploited-in-the-wild",
+        "enterprise-networking",
+        "patch-management"
+      ],
+      "originalSite": "fortiguard.com"
+    },
+    {
+      "id": "612ba144501d69b111a0323c45c6dc68065012ea",
+      "canonicalId": "c90ae25b73dd280963fac0371bc86f377ca7a417",
+      "slug": "idroid-runs-ios-as-an-android-app-but-only-as-a-buggy-demo",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "iDroid runs iOS as an Android app, but only as a buggy demo",
+      "score": 7,
+      "tags": [
+        "iOS",
+        "Android",
+        "emulation",
+        "mobile development",
+        "cross-platform testing"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "6a19b829dfbb249863579cb274dd0d98579c2ccb",
+      "canonicalId": "88bb3f2e1967070567fb3fad8c050b7a0a56cc78",
+      "slug": "datasette-plugin-runs-local-qwen-models-via-llamacpp",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Datasette plugin runs local Qwen models via llama.cpp",
+      "score": 7,
+      "tags": [
+        "local LLMs",
+        "Datasette",
+        "llama.cpp",
+        "Qwen",
+        "open-source tools"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "7706948161a46b75f3f6d69bd4a8a867bd77470e",
+      "canonicalId": "15ac3e9224c7c88fbb9f97d7e0fad506a2c662bc",
+      "slug": "openai-paper-details-textgrain-watermark-with-90-detection",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "OpenAI paper details textGrain watermark with ~90% detection",
+      "score": 7,
+      "tags": [
+        "AI watermarking",
+        "OpenAI",
+        "LLM provenance",
+        "content detection",
+        "EU AI policy"
+      ],
+      "originalSite": "cdn.openai.com"
+    },
+    {
+      "id": "3f75741b253ebb4acc6062080ca7bbd4fea876a8",
+      "canonicalId": "105176731d9e0659059b1d0f19b7d26c3d9c3b7f",
+      "slug": "uk-aisi-reportedly-finds-kimi-k31-pro-matches-claude-mythos-5-in-cyber-tests",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "UK AISI reportedly finds Kimi K3.1 Pro matches Claude Mythos 5 in cyber tests",
+      "score": 7,
+      "tags": [
+        "AI safety",
+        "cyber capabilities",
+        "open-weight models",
+        "AISI evaluation",
+        "Kimi"
+      ],
+      "originalSite": "x.com"
+    },
+    {
+      "id": "73b0d51f7fe2a8228f4e4705421c88ddff5d1bea",
+      "canonicalId": "609048195f77506794c5a50e4eced6e6b5458800",
+      "slug": "kimi-to-launch-first-flash-model-with-domestic-chip-inference-support",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Kimi to launch first Flash model with domestic chip inference support",
+      "score": 7,
+      "tags": [
+        "Kimi",
+        "lightweight models",
+        "AI inference",
+        "domestic AI chips",
+        "model optimization"
+      ],
+      "originalSite": "m.weibo.cn"
+    },
+    {
+      "id": "03314b6f365555e89c706229b4e2da90e96e9274",
+      "canonicalId": "714b8cbcce254be5e76d2f86e8b17517fc35f408",
+      "slug": "evergrande-real-estatex27s-claims-top-1-trillion-yuan-against-384-million-yuan-cash",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Evergrande Real Estate&\\#x27;s Claims Top 1 Trillion Yuan Against 384 Million Yuan Cash",
+      "score": 9,
+      "tags": [
+        "China Evergrande",
+        "real estate bankruptcy",
+        "creditor claims",
+        "insolvency",
+        "China property sector"
+      ],
+      "originalSite": "caixin.com"
+    },
+    {
+      "id": "48f79d3c5debce75a36941df77007c6ad03c7205",
+      "canonicalId": "00fc809302208a336dfe1114361b9d41c8eaa193",
+      "slug": "fed-raises-rates-25-basis-points-signals-more-hikes-in-2027",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Fed Raises Rates 25 Basis Points, Signals More Hikes in 2027",
+      "score": 8,
+      "tags": [
+        "Federal Reserve",
+        "monetary policy",
+        "interest rates",
+        "inflation",
+        "Kevin Warsh"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "4b800ea8cffab3b78e1774e5dff150354d6b4c4f",
+      "canonicalId": "839c564cba088887f8c8585ab63183dd9a96ac9e",
+      "slug": "chinese-ai-models-fall-out-of-top-10-as-us-rivals-regain-lead",
+      "date": "2026-12-10",
+      "lang": "en",
+      "title": "Chinese AI models fall out of top 10 as U.S. rivals regain lead",
+      "score": 7,
+      "tags": [
+        "AI competition",
+        "China tech",
+        "US-China tech rivalry",
+        "semiconductor export controls",
+        "enterprise AI"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
       "id": "927b8d4bd84585c5ad0e442e723a947fc59be03d",
       "canonicalId": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
       "slug": "vllm-v0350-发布python-314cuda-132-与旧模型移除",
@@ -5123,278 +5701,6 @@
         "Section 301",
         "China-US trade",
         "global trade"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "739a548c0a12b1e9a542a4aa238bde960c678823",
-      "canonicalId": "db22ce6bdf49656950527d4254c30edae4d04ece",
-      "slug": "broadcom-修复-vcenter-98-分鉴权绕过漏洞",
-      "date": "2026-11-25",
-      "lang": "zh",
-      "title": "Broadcom 修复 vCenter 9.8 分鉴权绕过漏洞",
-      "score": 8,
-      "tags": [
-        "security",
-        "VMware",
-        "vCenter",
-        "vulnerabilities",
-        "zero-day"
-      ],
-      "originalSite": "thehackernews.com"
-    },
-    {
-      "id": "a953a5e01452303e2faf8493c5b935ce6e24ffa2",
-      "canonicalId": "5ee45fc63309ecc32b708b1ffdc6ce46c1956b4c",
-      "slug": "未验证预印本宣称矩阵乘法指数为-94",
-      "date": "2026-11-25",
-      "lang": "zh",
-      "title": "未验证预印本宣称矩阵乘法指数为 9/4",
-      "score": 7,
-      "tags": [
-        "complexity-theory",
-        "matrix-multiplication",
-        "ai-for-math",
-        "openai",
-        "research-preprint"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "84927d789123d6bf2494efb4985c219bb08a777f",
-      "canonicalId": "ca7efd0c9bb94d7717e5e3ef24c48e722e36636e",
-      "slug": "ternary-bonsai-25-27b三元量化模型主打本地-128k-上下文",
-      "date": "2026-11-25",
-      "lang": "zh",
-      "title": "Ternary Bonsai 2.5 27B：三元量化模型主打本地 128k 上下文",
-      "score": 7,
-      "tags": [
-        "ternary quantization",
-        "local LLMs",
-        "model release",
-        "GGUF",
-        "agentic coding"
-      ],
-      "originalSite": "prismml.com"
-    },
-    {
-      "id": "959bd1c8bcc34378f52cfed2029e5faf242f566b",
-      "canonicalId": "3c6728c1bfd198791155e7911f8c578086a9a218",
-      "slug": "openai-称-gpt-6-能设计蛋白质关键序列步骤仍靠专用模型",
-      "date": "2026-11-25",
-      "lang": "zh",
-      "title": "OpenAI 称 GPT-6 能设计蛋白质，关键序列步骤仍靠专用模型",
-      "score": 7,
-      "tags": [
-        "AI for biology",
-        "protein design",
-        "GPT-6",
-        "OpenAI",
-        "specialized models"
-      ],
-      "originalSite": "openai.com"
-    },
-    {
-      "id": "1ab56c2814df110ff854e2a6670fdfaa89a2b7c3",
-      "canonicalId": "6c787a85e2e6a1c1ac6966f84d3a70268b61580d",
-      "slug": "check-point-管理服务器遭入侵v8-随机数状态被重建",
-      "date": "2026-11-25",
-      "lang": "zh",
-      "title": "Check Point 管理服务器遭入侵，V8 随机数状态被重建",
-      "score": 7,
-      "tags": [
-        "security",
-        "vulnerability-research",
-        "Node.js",
-        "PRNG",
-        "exploitation"
-      ],
-      "originalSite": "greynoise.io"
-    },
-    {
-      "id": "6ed5bc69c4047609aa6a6d7331bb71ad0fc28bab",
-      "canonicalId": "6ff348e652c905f149dbe6f5cde191d988d550a0",
-      "slug": "simon-willison-回顾-llm-一年内的三个能力拐点",
-      "date": "2026-11-25",
-      "lang": "zh",
-      "title": "Simon Willison 回顾 LLM 一年内的三个能力拐点",
-      "score": 7,
-      "tags": [
-        "LLM",
-        "coding agents",
-        "AI engineering",
-        "software development",
-        "Anthropic Claude"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "8f2aed64896908bf1c09b84d6012584b7834ac0d",
-      "canonicalId": "f796e127a00ba54d244b6e290295765de290e50e",
-      "slug": "gpt-62-astra-22-分钟破解-1808-年耶鲁素描本作者之谜",
-      "date": "2026-11-25",
-      "lang": "zh",
-      "title": "GPT-6.2 Astra 22 分钟破解 1808 年耶鲁素描本作者之谜",
-      "score": 7,
-      "tags": [
-        "AI agents",
-        "LLM applications",
-        "autonomous research",
-        "digital humanities",
-        "historical research"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "663d792b906d3b65347c375ced1bf0dfc4574d46",
-      "canonicalId": "5b5a2db04132ebbbee762e01962a2e7da042d6f7",
-      "slug": "美联储威廉姆斯通胀回到-2仍需进一步行动",
-      "date": "2026-11-25",
-      "lang": "zh",
-      "title": "美联储威廉姆斯：通胀回到 2%仍需进一步行动",
-      "score": 7,
-      "tags": [
-        "Federal Reserve",
-        "monetary policy",
-        "interest rates",
-        "inflation",
-        "FOMC"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "966cfc4f8f17951365338ddf20d1a8efc3b095f5",
-      "canonicalId": "db22ce6bdf49656950527d4254c30edae4d04ece",
-      "slug": "broadcom-patches-23-vmware-flaws-including-98-vcenter-auth-bypass",
-      "date": "2026-11-25",
-      "lang": "en",
-      "title": "Broadcom patches 23 VMware flaws, including 9.8 vCenter auth bypass",
-      "score": 8,
-      "tags": [
-        "security",
-        "VMware",
-        "vCenter",
-        "vulnerabilities",
-        "zero-day"
-      ],
-      "originalSite": "thehackernews.com"
-    },
-    {
-      "id": "63edbf467c96fb2d1216771fb94761e8caa12c37",
-      "canonicalId": "5ee45fc63309ecc32b708b1ffdc6ce46c1956b4c",
-      "slug": "unverified-preprint-claims-matrix-multiplication-exponent-of-94",
-      "date": "2026-11-25",
-      "lang": "en",
-      "title": "Unverified preprint claims matrix-multiplication exponent of 9/4",
-      "score": 7,
-      "tags": [
-        "complexity-theory",
-        "matrix-multiplication",
-        "ai-for-math",
-        "openai",
-        "research-preprint"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "bb8b34942832317ba950cdf8f3383e2cd6cffb28",
-      "canonicalId": "ca7efd0c9bb94d7717e5e3ef24c48e722e36636e",
-      "slug": "ternary-bonsai-25-27b-local-speed-reports-benchmark-questions",
-      "date": "2026-11-25",
-      "lang": "en",
-      "title": "Ternary Bonsai 2.5 27B: local speed reports, benchmark questions",
-      "score": 7,
-      "tags": [
-        "ternary quantization",
-        "local LLMs",
-        "model release",
-        "GGUF",
-        "agentic coding"
-      ],
-      "originalSite": "prismml.com"
-    },
-    {
-      "id": "25f11abf9f095a6a3caa41e5c0be25a2eb218d76",
-      "canonicalId": "3c6728c1bfd198791155e7911f8c578086a9a218",
-      "slug": "openai-claims-gpt-62-protein-design-capability-commenters-dispute-x27intrinsicx27-label",
-      "date": "2026-11-25",
-      "lang": "en",
-      "title": "OpenAI claims GPT-6.2 protein-design capability, commenters dispute &\\#x27;intrinsic&\\#x27; label",
-      "score": 7,
-      "tags": [
-        "AI for biology",
-        "protein design",
-        "GPT-6",
-        "OpenAI",
-        "specialized models"
-      ],
-      "originalSite": "openai.com"
-    },
-    {
-      "id": "4ed67d8ab2fa6c79d4ce382717ae964a590fa04f",
-      "canonicalId": "6c787a85e2e6a1c1ac6966f84d3a70268b61580d",
-      "slug": "greynoise-reports-active-intrusion-campaign-against-check-point-management-servers",
-      "date": "2026-11-25",
-      "lang": "en",
-      "title": "GreyNoise reports active intrusion campaign against Check Point management servers",
-      "score": 7,
-      "tags": [
-        "security",
-        "vulnerability-research",
-        "Node.js",
-        "PRNG",
-        "exploitation"
-      ],
-      "originalSite": "greynoise.io"
-    },
-    {
-      "id": "e6403cf0194c49ddfb2d63b32b561260eb3ce3b0",
-      "canonicalId": "6ff348e652c905f149dbe6f5cde191d988d550a0",
-      "slug": "simon-willison-traces-three-llm-inflection-points-in-twelve-months",
-      "date": "2026-11-25",
-      "lang": "en",
-      "title": "Simon Willison traces three LLM inflection points in twelve months",
-      "score": 7,
-      "tags": [
-        "LLM",
-        "coding agents",
-        "AI engineering",
-        "software development",
-        "Anthropic Claude"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "8ebabc806c5179a4a332c74a1bdb7a19411c5bc1",
-      "canonicalId": "f796e127a00ba54d244b6e290295765de290e50e",
-      "slug": "gpt-62-astra-identifies-creator-of-1808-yale-sketchbook",
-      "date": "2026-11-25",
-      "lang": "en",
-      "title": "GPT-6.2 Astra Identifies Creator of 1808 Yale Sketchbook",
-      "score": 7,
-      "tags": [
-        "AI agents",
-        "LLM applications",
-        "autonomous research",
-        "digital humanities",
-        "historical research"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "6da2179856de81733dba6b24a83b2396d19d6047",
-      "canonicalId": "5b5a2db04132ebbbee762e01962a2e7da042d6f7",
-      "slug": "williams-says-fed-has-more-work-to-do-on-inflation",
-      "date": "2026-11-25",
-      "lang": "en",
-      "title": "Williams Says Fed Has More Work to Do on Inflation",
-      "score": 7,
-      "tags": [
-        "Federal Reserve",
-        "monetary policy",
-        "interest rates",
-        "inflation",
-        "FOMC"
       ],
       "originalSite": "cnbc.com"
     }

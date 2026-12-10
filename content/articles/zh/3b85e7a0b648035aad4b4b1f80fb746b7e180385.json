@@ -1,0 +1,32 @@
+{
+  "id": "3b85e7a0b648035aad4b4b1f80fb746b7e180385",
+  "canonicalId": "32bd2eb2a5cc8197cd5e4a6d90db57576897075e",
+  "slug": "fortinet-确认-fortimanager-认证绕过漏洞遭在野利用",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T01:10:00Z",
+  "lang": "zh",
+  "title": "Fortinet 确认 FortiManager 认证绕过漏洞遭在野利用",
+  "summary": "Fortinet PSIRT 确认 FortiManager 存在一个 CVSS 9.6 的认证绕过漏洞，并确认该漏洞已被在野利用。该公告针对使用 FortiManager 的企业管理环境；现有材料未提供 CVE 编号、受影响版本、利用方式或补丁可用性等细节。",
+  "score": 7,
+  "tags": [
+    "security-vulnerabilities",
+    "fortinet",
+    "exploited-in-the-wild",
+    "enterprise-networking",
+    "patch-management"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "wondersky",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50831882"
+    }
+  ],
+  "originalUrl": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+  "originalSite": "fortiguard.com",
+  "context": "Fortinet 将此次问题归类为 CWE-287 不当认证：攻击者无需有效登录凭据，即可通过特制 HTTP/HTTPS 请求在管理接口上执行未授权代码或命令。公开漏洞信息列出的受影响版本包括 FortiManager、FortiAnalyzer 的 8.0.1 至 8.0.2 以及 7.6.8，这解释了为何该管理面漏洞在暴露于网络时会被评为 CVSS 9.6 的严重级别。",
+  "discussion": "对运行 FortiManager 的组织，直接后果是应把管理接口上的在野认证绕过当作现实暴露面处理：核对资产、限制管理访问并跟进 Fortinet 公告。由于现有材料没有 CVE 编号和受影响版本范围，仅靠 CVE 扫描无法定位风险资产。\n\n评论中 dhx 认为 9.6 的评分可能高估实际风险，理由是 FortiManager 这类系统本应通过堡垒机隔离管理接口，并指出 FortiAnalyzer 的定位在标准中更模糊；另有多人借 FortiClient 和 macOS 应用的不良体验质疑 Fortinet 整体质量，也有用户询问这是否足以让其重新考虑大规模部署。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

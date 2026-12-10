@@ -1,0 +1,37 @@
+{
+  "id": "e0b83433de854774167e5e27cd4eab8108632398",
+  "canonicalId": "0032c2ba63d6c14abc6dc2568a3aa6cfa4a672d9",
+  "slug": "net-framework-曝未认证远程代码执行漏洞",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-09T21:03:00Z",
+  "lang": "zh",
+  "title": ".NET Framework 曝未认证远程代码执行漏洞",
+  "summary": "Cloudflare 的 Zero Wire 页面指出，.NET Framework 存在一个无需认证即可远程执行代码的漏洞，风险集中在通过 IIS 暴露 ASP.NET 应用的旧框架部署。现有材料没有给出 CVE 编号、受影响的具体版本或补丁细节，因此实际暴露范围和修复条件仍不明确。有评论者称，英国 NCSC 表示已知晓在野利用，而该页面截至 12 月 8 日仍称尚无利用；这一矛盾尚未在材料中得到独立核实。",
+  "score": 8,
+  "tags": [
+    "security vulnerability",
+    ".NET Framework",
+    "remote code execution",
+    "IIS/ASP.NET",
+    "patch management"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "testemailfordg2",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50828804"
+    }
+  ],
+  "originalUrl": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+  "originalSite": "radar.cloudflare.com",
+  "context": "据 Wiz 的漏洞说明，这一漏洞对应 CVE-2026-142748，位于旧版 .NET Framework 的 ASP.NET 运行时编译管线中，影响启用了 ASP.NET 的 IIS 系统；微软已于 2026 年 12 月 8 日发布安全更新。该漏洞被归为逻辑型缺陷，因此已部署 IIS/ASP.NET 的环境需要核对是否已应用对应补丁。",
+  "discussion": "有评论者报告，自己所在环境被扫到，原因只是 IIS 默认站点默认启用了 .NET Framework，而实际应用都运行在 .NET Core 上；他称这只是一次探测，未见后续横向移动或信息收集。另有开发者表示，漏洞位于旧 Framework 的运行时编译管线，.NET Core 与 .NET 5 及更高版本不受影响，并把 Razor Pages 和 WCF 的迁移困难视为一些团队继续留在旧框架的原因。",
+  "references": [
+    {
+      "title": "CVE-2026-142748: ASP.NET Remote Code Execution Vulnerability ...",
+      "url": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "6a19b829dfbb249863579cb274dd0d98579c2ccb",
+  "canonicalId": "88bb3f2e1967070567fb3fad8c050b7a0a56cc78",
+  "slug": "datasette-plugin-runs-local-qwen-models-via-llamacpp",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-09T23:56:00Z",
+  "lang": "en",
+  "title": "Datasette plugin runs local Qwen models via llama.cpp",
+  "summary": "Simon Willison introduced datasette-llama-server, a new Datasette plugin that launches a llama-server subprocess from llama.cpp to serve local models for prompting through Datasette Agent. In a demo, he ran Qwen 3.5 4B \\(2.7 GB\\) and Qwen 4 35B-A3B \\(58.8 GB\\) to explore data, answer questions, and build a dashboard with Datasette Apps. Because the models run locally, the setup works offline after the models are installed. The published command uses uvx on a Mac with datasette-apps, datasette-llama-server-mac, and datasette-agent.",
+  "score": 7,
+  "tags": [
+    "local LLMs",
+    "Datasette",
+    "llama.cpp",
+    "Qwen",
+    "open-source tools"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+  "originalSite": "simonwillison.net",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

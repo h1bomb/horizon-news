@@ -1,0 +1,44 @@
+{
+  "id": "7706948161a46b75f3f6d69bd4a8a867bd77470e",
+  "canonicalId": "15ac3e9224c7c88fbb9f97d7e0fad506a2c662bc",
+  "slug": "openai-paper-details-textgrain-watermark-with-90-detection",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T06:30:00Z",
+  "lang": "en",
+  "title": "OpenAI paper details textGrain watermark with ~90% detection",
+  "summary": "OpenAI and researchers from the University of Pennsylvania and Yale published a paper describing textGrain, a text-watermarking method they report detects about 90% of unedited watermarked GPT-5.4 text. In the reported tests, detection fell to 47.26% after 20% of words were randomly deleted, still above SynthID-Text and TextSeal. The source says textGrain is already applied to eligible ChatGPT and Codex text outputs in the EU, and API customers can voluntarily enable it on supported models; the supplied item does not provide independent verification of the results.",
+  "score": 7,
+  "tags": [
+    "AI watermarking",
+    "OpenAI",
+    "LLM provenance",
+    "content detection",
+    "EU AI policy"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://cdn.openai.com/pdf/5355b4b4-9738-4fb1-9027-5c1cbbc4200c/textgrain-entropy-calibrated-watermarking-for-language-model-text-dec-2026.pdf",
+  "originalSite": "cdn.openai.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "OpenAI Begins Phased Text Watermarking Under EU AI Act ...",
+      "url": "https://www.unite.ai/openai-begins-phased-text-watermarking-under-eu-ai-act-rules/"
+    },
+    {
+      "title": "The EU&#x27;s New AI Watermarking Rule: What It Actually Requires",
+      "url": "https://www.mindstudio.ai/blog/eu-ai-act-content-watermarking"
+    },
+    {
+      "title": "Guidelines on transparency obligations for providers and ...",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

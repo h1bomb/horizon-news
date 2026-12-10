@@ -1,0 +1,44 @@
+{
+  "id": "7f1e84172005a6a602f8dc73d54babb665632f0b",
+  "canonicalId": "105176731d9e0659059b1d0f19b7d26c3d9c3b7f",
+  "slug": "aisi-称-kimi-k31-pro-网络攻击能力比肩-claude-mythos-5",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T10:00:00Z",
+  "lang": "zh",
+  "title": "AISI 称 Kimi K3.1 Pro 网络攻击能力比肩 Claude Mythos 5",
+  "summary": "一则 Telegram 聚合帖转述英国 AI 安全研究所（AISI）的评估称，月之暗面 Kimi K3.1 Pro 在三项模拟网络攻击测试中与 Claude Mythos 5 表现相当，成为首个达到该攻击性网络能力水平的开放权重模型。帖文称测试通过 API 原样进行，未越狱或改动，Kimi 未拒绝任何黑客任务；在“Doing Life”的 10 次尝试中完成 3 次，Mythos 5 为 2 次，更难测试中 Kimi 10 次成功 1 次，两者均未攻破 Zero Energy。AISI 同时提示测试没有主动防御、尝试次数有限，不能排除小幅差异；该帖未给出 AISI 原始报告链接，方法细节和结果仍待核验。",
+  "score": 7,
+  "tags": [
+    "AI safety",
+    "cyber capabilities",
+    "open-weight models",
+    "AISI evaluation",
+    "Kimi"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://x.com/AISecurityInst/status/2130331607638872158",
+  "originalSite": "x.com",
+  "context": "开放权重模型指模型权重可被公开下载和部署，区别于只能通过 API 调用的闭源模型。英国 AI 安全研究所（AISI）是英国政府下属机构，此次在自建的新网络靶场（cyber ranges）上评估模型；其博客将这项测试定位为对前沿网络攻击能力的横向比较。",
+  "discussion": "对采购或评估第三方模型的企业而言，这一结果削弱了“开放权重等于较低网络风险”的假设：AISI 的模拟显示，Kimi K3.1 Pro 已达到与闭源前沿模型相当的攻击性网络能力，因此风险评估应直接依据模型能力，而不是依据权重是否开放。CSA 的研究笔记也建议按能力分层，不要用开放或闭源作为判断风险高低的代理指标。",
+  "references": [
+    {
+      "title": "China’s Kimi K3.1 Pro matches Claude Mythos 5 in cyber tests ...",
+      "url": "https://tech.yahoo.com/cybersecurity/articles/china-kimi-k3-1-pro-030000673.html"
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our ...",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+      "title": "AISI: Open-Weight Models Close Cyber Capability Gap",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-aisi-open-weight-cyber-capability-gap-2026/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

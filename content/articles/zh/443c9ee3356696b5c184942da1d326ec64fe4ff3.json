@@ -1,0 +1,31 @@
+{
+  "id": "443c9ee3356696b5c184942da1d326ec64fe4ff3",
+  "canonicalId": "609048195f77506794c5a50e4eced6e6b5458800",
+  "slug": "kimi-据报将发首款轻量-flash-模型适配平头哥等国产芯片",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T10:49:00Z",
+  "lang": "zh",
+  "title": "Kimi 据报将发首款轻量 Flash 模型，适配平头哥等国产芯片",
+  "summary": "据《晚点 LatePost》独家报道，月之暗面正准备发布首款轻量级 Kimi Flash 模型，目前已有体验版，但正式发布、定价和开放范围尚未公布。该模型的激活参数仅为旗舰 K3.1 Pro 的几分之一——后者总参数 2.8 万亿、激活参数 1040 亿——目标是对标 DeepSeek 同类模型的推理速度与低成本，同时尽量保留 K3 的核心能力。报道还称，Flash 模型已完成阿里平头哥等国产芯片的推理适配，并可在英伟达 H 系列上高效运行，从而把更多 B 系列算力留给下一代旗舰模型训练。",
+  "score": 7,
+  "tags": [
+    "Kimi",
+    "lightweight models",
+    "AI inference",
+    "domestic AI chips",
+    "model optimization"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://m.weibo.cn/status/RvjC8rgdD",
+  "originalSite": "m.weibo.cn",
+  "context": "Kimi 的旗舰模型 K3.1 Pro 采用总参数 2.8 万亿、激活参数 1040 亿的稀疏架构；这类模型每次推理只调用部分参数，因此激活参数规模直接决定算力开销与响应成本。所谓 Flash 轻量版本，就是把激活参数压缩到旗舰的几分之一，在推理速度、成本和保留核心能力之间重新取舍。",
+  "discussion": "若该模型按报道所述开放，开发者和企业将多一个可在平头哥等国产芯片与英伟达 H 系列上部署的低激活参数推理选项；但适配细节、实际吞吐和成本尚未披露，目前不能视为已可用的公开服务。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

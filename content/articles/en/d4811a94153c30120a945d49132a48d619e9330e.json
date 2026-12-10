@@ -1,0 +1,41 @@
+{
+  "id": "d4811a94153c30120a945d49132a48d619e9330e",
+  "canonicalId": "0032c2ba63d6c14abc6dc2568a3aa6cfa4a672d9",
+  "slug": "net-framework-flaw-enables-unauthenticated-code-execution-on-iis",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-09T21:03:00Z",
+  "lang": "en",
+  "title": ".NET Framework flaw enables unauthenticated code execution on IIS",
+  "summary": "A reported .NET Framework vulnerability allows unauthenticated remote code execution in ASP.NET/IIS deployments, affecting operators of internet-exposed IIS servers that still run the legacy framework. The supplied material provides no patch, version, or mitigation details, and a commenter noted that the linked page said no exploitation had been observed as of December 8. Another commenter said the UK NCSC was aware of active exploitation and that .NET Core and .NET 5 and later are unaffected.",
+  "score": 8,
+  "tags": [
+    "security vulnerability",
+    ".NET Framework",
+    "remote code execution",
+    "IIS/ASP.NET",
+    "patch management"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "testemailfordg2",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50828804"
+    }
+  ],
+  "originalUrl": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+  "originalSite": "radar.cloudflare.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code ...",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+    },
+    {
+      "title": "CVE-2026-142748: ASP.NET Remote Code Execution Vulnerability ...",
+      "url": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

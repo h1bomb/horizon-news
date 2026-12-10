@@ -1,0 +1,41 @@
+{
+  "id": "74a48297067b50c41c6fd7f049beabf463d64aa6",
+  "canonicalId": "b853306c1109685723ff2c4cdd09535a486af068",
+  "slug": "cloudflare-withdraws-1111-dns-resolver-from-belgium-over-legal-pressure",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T10:10:00Z",
+  "lang": "en",
+  "title": "Cloudflare withdraws 1.1.1.1 DNS resolver from Belgium over legal pressure",
+  "summary": "Cloudflare says it is withdrawing its 1.1.1.1 public DNS resolver from Belgium, citing legal pressure to apply country-specific content filtering. Cloudflare argues that withdrawing the global resolver from one country, while technically difficult, is far less complex than rearchitecting an unfiltered DNS service to support blocks on lists of individual websites. The move affects Belgian users of the free resolver; the supplied material does not specify an effective date or the exact legal instrument behind it.",
+  "score": 7,
+  "tags": [
+    "DNS",
+    "Cloudflare",
+    "internet infrastructure",
+    "content filtering",
+    "internet policy"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "janee",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50836021"
+    }
+  ],
+  "originalUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+  "originalSite": "blog.cloudflare.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium | TLDR",
+      "url": "https://tldr.tech/story/94b4f90b-60e1-493c-90a3-07d4c3bcaaad"
+    },
+    {
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium ...",
+      "url": "https://imtr.net/article/cloudflares-forced-withdrawal-of-1111-from-belgium-6de2"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

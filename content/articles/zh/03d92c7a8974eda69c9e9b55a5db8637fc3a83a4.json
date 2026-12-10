@@ -1,0 +1,31 @@
+{
+  "id": "03d92c7a8974eda69c9e9b55a5db8637fc3a83a4",
+  "canonicalId": "87d7fb61415156ff3a310b1c17eaa88d7298327f",
+  "slug": "vlsi-2026台积电-a16英特尔-18a-p-与三星-sf2p-同台亮相",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T02:40:00Z",
+  "lang": "zh",
+  "title": "VLSI 2026：台积电 A16、英特尔 18A-P 与三星 SF2P 同台亮相",
+  "summary": "在 VLSI 2026 上，台积电、英特尔和三星都更新了各自的 GAA（环绕栅极）平台：台积电 A16、英特尔 18A-P 和三星 SF2P，重点已转向半节点衍生，而不是全新晶体管架构。台积电公布的首个“埃米级”节点 A16 计划 2026 年第四季度量产，沿用 N2P 的栅极密度与 NanoFlex DTCO，并新增 Super Power Rail（背面直接接触，DBC）供电方案，同时应用于逻辑与 SRAM；它跳过了英特尔 18A 所用的间接式 PowerVia，并保持了从 N2P 迁移布局的简便性。英特尔 18A-P 仍以 PowerVia 为基线，只在性能最高的晶体管上增加背面源极接触；三星 SF2P 则完全不使用背面供电，转而依靠沟道迁移率、应变、MOL/BEOL 的电阻电容优化及 Hyper Cells。会议还涉及 High-NA EUV 拼接、CFET、后铜互连、SRAM 微缩、1000 层多键合 NAND 与 3D DRAM 原型；这些内容都来自会议论文中的厂商披露，而 SemiAnalysis 提供的只是文章预览，没有给出独立测量结果。",
+  "score": 8,
+  "tags": [
+    "semiconductor manufacturing",
+    "gate-all-around",
+    "High-NA EUV",
+    "CFET",
+    "advanced memory"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Semianalysis"
+    }
+  ],
+  "originalUrl": "https://newsletter.semianalysis.com/p/vlsi2026",
+  "originalSite": "newsletter.semianalysis.com",
+  "context": "环绕栅极（GAA）纳米片晶体管把栅极包裹在堆叠的沟道外侧，以取代 FinFET；台积电、英特尔和三星的量产节点都已转向这类器件，因此 VLSI 2026 的重点落在半节点衍生工艺，而非全新的晶体管架构。背面供电则把供电网络移到硅片背面，以缓解正面布线与供电争抢资源的问题；三家公司分别采用直接背面接触、PowerVia 加背面源极接触和纯正面供电等不同路线。",
+  "discussion": "对计划从 N2P 升级的芯片设计团队而言，A16 保留布局迁移路径，可降低重新设计的成本；但 SPR 的制造方式是先将载体晶圆氧化键合到 N2P 晶圆上，再翻转并把体硅减薄至 0.1 μm 以下，同时特意保留一层薄硅台面以便横向导热。由于正面氧化键合层的热阻很高，键合层厚度需要仔细调节，使热量能同时从正面和背面散出；因此散热与热管理会成为采用该节点时必须评估的工程约束。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
