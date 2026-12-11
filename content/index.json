@@ -1,6 +1,380 @@
 {
   "articles": [
     {
+      "id": "2d5b87b23a6e22277a9cf0a18773bd8245aceceb",
+      "canonicalId": "8b15b12db47fb02cc7c2e17e1f5975660f4862c7",
+      "slug": "anthropic-研究预训练数据可能显著影响模型失准",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "Anthropic 研究：预训练数据可能显著影响模型失准",
+      "score": 8,
+      "tags": [
+        "AI safety",
+        "alignment",
+        "pretraining data",
+        "large language models",
+        "Anthropic"
+      ],
+      "originalSite": "alignment.anthropic.com"
+    },
+    {
+      "id": "08e546d4c1714e2f5327101f212c61ab65d7cc6a",
+      "canonicalId": "0215f8809f34cf070484aa0abaae9bda65f52f88",
+      "slug": "binary-ninja-博客hdcp-2x-破解第一步从固件中找密钥",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "Binary Ninja 博客：HDCP 2.x 破解第一步，从固件中找密钥",
+      "score": 8,
+      "tags": [
+        "HDCP",
+        "DRM",
+        "reverse engineering",
+        "firmware security",
+        "HDMI"
+      ],
+      "originalSite": "binary.ninja"
+    },
+    {
+      "id": "69f88cbedc2a3c40343b2a0953a93caf07d0bf06",
+      "canonicalId": "4ca305deafd761e5419de86f5053658f13710cec",
+      "slug": "orjson-被曝严重漏洞且无修复版本建议迁移或移除",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "orjson 被曝严重漏洞且无修复版本，建议迁移或移除",
+      "score": 8,
+      "tags": [
+        "security vulnerabilities",
+        "orjson",
+        "Python libraries",
+        "JSON parsing",
+        "open source maintenance"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "db1cc1cc67816fc7ce082c96013150eee1a281f8",
+      "canonicalId": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
+      "slug": "zyphra-公布-zaya15-8b-diffusion声称-swe-bench-611",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "Zyphra 公布 ZAYA1.5-8B-Diffusion，声称 SWE-bench 61.1%",
+      "score": 7,
+      "tags": [
+        "text-diffusion",
+        "LLM",
+        "SWE-bench",
+        "model-release",
+        "inference-speed"
+      ],
+      "originalSite": "zyphra.com"
+    },
+    {
+      "id": "6ae823c19934266d0f2dd5c65d4fdc54e9c2f6a5",
+      "canonicalId": "a11d57f90ec8f0bec81e5fc112b84b94557b6396",
+      "slug": "gitlab-向所有实例推送-ai-代理指令引发争议",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "GitLab 向所有实例推送 AI 代理指令引发争议",
+      "score": 7,
+      "tags": [
+        "prompt injection",
+        "AI agents",
+        "GitLab",
+        "LLM security",
+        "platform policy"
+      ],
+      "originalSite": "blog.dera.page"
+    },
+    {
+      "id": "041570fb815a28fde69dcd32d2fe23d1b29ffe0f",
+      "canonicalId": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
+      "slug": "deepmind-公布-alphafold-kinome-激酶图谱",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "DeepMind 公布 AlphaFold Kinome 激酶图谱",
+      "score": 7,
+      "tags": [
+        "AlphaFold",
+        "computational biology",
+        "protein kinases",
+        "AI for science",
+        "phosphorylation"
+      ],
+      "originalSite": "deepmind.google"
+    },
+    {
+      "id": "32f861ac92ce4b51ddbc84a5ad33536157564a3a",
+      "canonicalId": "f8d53474f0c000d988f97fc3cc65d99df4a617bb",
+      "slug": "cloudflare-将于-2027-年在比利时停供-1111",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "Cloudflare 将于 2027 年在比利时停供 1.1.1.1",
+      "score": 7,
+      "tags": [
+        "DNS",
+        "internet governance",
+        "content blocking",
+        "Cloudflare",
+        "Belgium"
+      ],
+      "originalSite": "1.1.1.1"
+    },
+    {
+      "id": "c6ba089b291b8a4a9974a2c645efb0e9a817ba6f",
+      "canonicalId": "450ea4bf3f3c98f40daabdd37240286e1f86aa7c",
+      "slug": "英伟达拟保留海外-ai-芯片所有权以防走私",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "英伟达拟保留海外 AI 芯片所有权以防走私",
+      "score": 7,
+      "tags": [
+        "Nvidia",
+        "AI chips",
+        "export controls",
+        "chip smuggling",
+        "tech policy"
+      ],
+      "originalSite": "reuters.com"
+    },
+    {
+      "id": "c8a930418413b039847b81f78db1e7e5b551dadd",
+      "canonicalId": "b08ed89b08feabbd3f6d1e865a2b7b98b9804f0f",
+      "slug": "home-assistant-紧急更新关闭旧版云端访问",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "Home Assistant 紧急更新关闭旧版云端访问",
+      "score": 7,
+      "tags": [
+        "Home Assistant",
+        "security update",
+        "open source",
+        "remote access",
+        "dependency vulnerability"
+      ],
+      "originalSite": "ourl.co"
+    },
+    {
+      "id": "59142d94059cbdf861d3da88621ca095115a3e32",
+      "canonicalId": "c68c82bde3dfd78b0af18ce2334c3a618c8f2d2d",
+      "slug": "软件工厂应追求少而精的代码",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "软件工厂应追求少而精的代码",
+      "score": 5,
+      "tags": [
+        "software factories",
+        "AI coding agents",
+        "engineering productivity",
+        "code review",
+        "product judgement"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "f5a35a5008ffa8d314f7b19cdbe6eb07142fe779",
+      "canonicalId": "4ddbfadb707033fa79ea2eba488862b904e12e01",
+      "slug": "特朗普签署-baaja-能源许可改革法",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "特朗普签署 BAAJA 能源许可改革法",
+      "score": 8,
+      "tags": [
+        "energy permitting",
+        "infrastructure policy",
+        "electricity grid",
+        "critical minerals",
+        "regulation"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "c77f6c7c434522b56b82f2de3ce8bf4bea739499",
+      "canonicalId": "8b15b12db47fb02cc7c2e17e1f5975660f4862c7",
+      "slug": "anthropic-post-links-pretraining-data-to-model-misalignment",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Anthropic post links pretraining data to model misalignment",
+      "score": 8,
+      "tags": [
+        "AI safety",
+        "alignment",
+        "pretraining data",
+        "large language models",
+        "Anthropic"
+      ],
+      "originalSite": "alignment.anthropic.com"
+    },
+    {
+      "id": "6eefff15a21a8e407638760d01ca657a33d88d10",
+      "canonicalId": "0215f8809f34cf070484aa0abaae9bda65f52f88",
+      "slug": "binary-ninja-publishes-part-1-of-hdcp-2x-firmware-key-investigation",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Binary Ninja publishes Part 1 of HDCP 2.x firmware key investigation",
+      "score": 8,
+      "tags": [
+        "HDCP",
+        "DRM",
+        "reverse engineering",
+        "firmware security",
+        "HDMI"
+      ],
+      "originalSite": "binary.ninja"
+    },
+    {
+      "id": "8da54763619a3b652811bfbf93d90477c7b50e34",
+      "canonicalId": "4ca305deafd761e5419de86f5053658f13710cec",
+      "slug": "trail-of-bits-reports-unpatched-critical-orjson-vulnerabilities",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Trail of Bits Reports Unpatched Critical orjson Vulnerabilities",
+      "score": 8,
+      "tags": [
+        "security vulnerabilities",
+        "orjson",
+        "Python libraries",
+        "JSON parsing",
+        "open source maintenance"
+      ],
+      "originalSite": "simonwillison.net"
+    },
+    {
+      "id": "53822d3ecac4c6974b2e0fc437f7442fbb4cac55",
+      "canonicalId": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
+      "slug": "zyphrax27s-zaya15-8b-diffusion-claims-611-swe-bench-21x-faster-decoding",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Zyphra&\\#x27;s ZAYA1.5-8B-Diffusion Claims 61.1% SWE-bench, 2.1x Faster Decoding",
+      "score": 7,
+      "tags": [
+        "text-diffusion",
+        "LLM",
+        "SWE-bench",
+        "model-release",
+        "inference-speed"
+      ],
+      "originalSite": "zyphra.com"
+    },
+    {
+      "id": "8fde573d42ec93bc825b78b92d5d5a4630b8a08a",
+      "canonicalId": "a11d57f90ec8f0bec81e5fc112b84b94557b6396",
+      "slug": "gitlab-agent-readable-instructions-spark-prompt-injection-debate",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "GitLab agent-readable instructions spark prompt-injection debate",
+      "score": 7,
+      "tags": [
+        "prompt injection",
+        "AI agents",
+        "GitLab",
+        "LLM security",
+        "platform policy"
+      ],
+      "originalSite": "blog.dera.page"
+    },
+    {
+      "id": "080187f0b3c21bb25015b5c32997137a2156e4e1",
+      "canonicalId": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
+      "slug": "deepmind-maps-the-human-kinome-with-alphafold",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "DeepMind maps the human kinome with AlphaFold",
+      "score": 7,
+      "tags": [
+        "AlphaFold",
+        "computational biology",
+        "protein kinases",
+        "AI for science",
+        "phosphorylation"
+      ],
+      "originalSite": "deepmind.google"
+    },
+    {
+      "id": "4321e0e74f37f8561aa174d859d01a8811e8e00d",
+      "canonicalId": "f8d53474f0c000d988f97fc3cc65d99df4a617bb",
+      "slug": "cloudflare-to-end-1111-dns-service-in-belgium-in-2027",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Cloudflare to end 1.1.1.1 DNS service in Belgium in 2027",
+      "score": 7,
+      "tags": [
+        "DNS",
+        "internet governance",
+        "content blocking",
+        "Cloudflare",
+        "Belgium"
+      ],
+      "originalSite": "1.1.1.1"
+    },
+    {
+      "id": "daa5f00cbf145d040505dc73159839a3926c6bcc",
+      "canonicalId": "450ea4bf3f3c98f40daabdd37240286e1f86aa7c",
+      "slug": "nvidia-to-retain-ownership-of-some-overseas-ai-chips-to-prevent-smuggling",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Nvidia to Retain Ownership of Some Overseas AI Chips to Prevent Smuggling",
+      "score": 7,
+      "tags": [
+        "Nvidia",
+        "AI chips",
+        "export controls",
+        "chip smuggling",
+        "tech policy"
+      ],
+      "originalSite": "reuters.com"
+    },
+    {
+      "id": "9497876e859ef9ffb00f27f69ac1fc957ab755c8",
+      "canonicalId": "b08ed89b08feabbd3f6d1e865a2b7b98b9804f0f",
+      "slug": "home-assistant-ships-emergency-orjson-fix-cuts-old-cloud-access",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Home Assistant ships emergency orjson fix, cuts old cloud access",
+      "score": 7,
+      "tags": [
+        "Home Assistant",
+        "security update",
+        "open source",
+        "remote access",
+        "dependency vulnerability"
+      ],
+      "originalSite": "ourl.co"
+    },
+    {
+      "id": "1ddc31c1ee5bc34dd4a22aba097bddae596e03ec",
+      "canonicalId": "c68c82bde3dfd78b0af18ce2334c3a618c8f2d2d",
+      "slug": "software-factories-should-ship-less-code-not-more",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Software Factories Should Ship Less Code, Not More",
+      "score": 5,
+      "tags": [
+        "software factories",
+        "AI coding agents",
+        "engineering productivity",
+        "code review",
+        "product judgement"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "0a475f9ccc3cf1defb89804655225c86a3bc670b",
+      "canonicalId": "4ddbfadb707033fa79ea2eba488862b904e12e01",
+      "slug": "trump-signs-baaja-permitting-overhaul-into-law",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Trump Signs BAAJA Permitting Overhaul Into Law",
+      "score": 8,
+      "tags": [
+        "energy permitting",
+        "infrastructure policy",
+        "electricity grid",
+        "critical minerals",
+        "regulation"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
       "id": "a74b4aed9fac4c312195cf689930b382ae243c06",
       "canonicalId": "0fd77dbf1b86c06afb957d826609f95044fc114b",
       "slug": "cisco-secure-email-gateway-unauthenticated-root-rce-under-active-exploitation",
@@ -5397,312 +5771,6 @@
         "semiconductor equipment"
       ],
       "originalSite": "bloomberg.com"
-    },
-    {
-      "id": "f17bc803c3f54b921e2b4b9143daa840e44480dc",
-      "canonicalId": "2da10ebf7215a41b85e95fba6bbf9246753b6c32",
-      "slug": "1password-确认安全事件部分客户账户信息被窃",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "1Password 确认安全事件，部分客户账户信息被窃",
-      "score": 8,
-      "tags": [
-        "security incident",
-        "password manager",
-        "supply chain security",
-        "SaaS",
-        "phishing"
-      ],
-      "originalSite": "1password.com"
-    },
-    {
-      "id": "6f3916bd53956ec9755482390869fe8ec5f15f7e",
-      "canonicalId": "f63f4cad14680799588db9f6b447a683c8a33a0b",
-      "slug": "grh-lean-验证出现约-76-万行精简版",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "GRH Lean 验证出现约 7.6 万行精简版",
-      "score": 8,
-      "tags": [
-        "Lean",
-        "formal-verification",
-        "theorem-proving",
-        "AI-assisted-mathematics",
-        "open-source"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "03033114d62ed3b40451affbeafa76ef98fa8f7e",
-      "canonicalId": "bc2737d3be642da228544c489a094e86a341bbcc",
-      "slug": "ubuntu-安全补丁响应缓慢引发迁移与-qa-争论",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "Ubuntu 安全补丁响应缓慢引发迁移与 QA 争论",
-      "score": 7,
-      "tags": [
-        "Ubuntu",
-        "Linux distributions",
-        "security patching",
-        "open source",
-        "Debian"
-      ],
-      "originalSite": "openwall.com"
-    },
-    {
-      "id": "3e8875a71bfcfdb4287022b70c5a05df4d8534eb",
-      "canonicalId": "a53ddce728454982096424272c3f1516528521c6",
-      "slug": "腾讯开源-hy4-flash-量化权重最小版经-strata-可跑于-64-gb-mac-mini",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "腾讯开源 Hy4 flash 量化权重，最小版经 Strata 可跑于 64 GB Mac mini",
-      "score": 7,
-      "tags": [
-        "open-source models",
-        "quantization",
-        "local LLM inference",
-        "model compression",
-        "Tencent Hunyuan"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "3a738aad999f0376f2ea586ccccb6a6fe46b74fd",
-      "canonicalId": "e688c5616d6f5c944f0695d68302da689c794348",
-      "slug": "minecraft-java-版曝字体-rce-漏洞1205-起受影响",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "Minecraft Java 版曝字体 RCE 漏洞，1.20.5 起受影响",
-      "score": 7,
-      "tags": [
-        "Minecraft",
-        "RCE",
-        "FreeType",
-        "security vulnerability",
-        "Java"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "0173a7efe5083ade88152923c46b64394999eb19",
-      "canonicalId": "d8f1de148e30147a6f79c02107b4f47382831e36",
-      "slug": "三星与-sk-海力士据报交叉许可长江存储-xtacking-技术",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "三星与 SK 海力士据报交叉许可长江存储 Xtacking 技术",
-      "score": 7,
-      "tags": [
-        "semiconductors",
-        "3D NAND",
-        "Xtacking",
-        "Samsung",
-        "SK Hynix"
-      ],
-      "originalSite": "tech.ifeng.com"
-    },
-    {
-      "id": "81ced1f69d7d8b37b8954ffd83e3295b6d5cd69c",
-      "canonicalId": "51748b8b2f104688cce2c442b791299d50f8dc84",
-      "slug": "fcc-批准-spacex-部署百万颗-starmind-数据中心卫星",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "FCC 批准 SpaceX 部署百万颗 Starmind 数据中心卫星",
-      "score": 7,
-      "tags": [
-        "SpaceX",
-        "FCC",
-        "space data centers",
-        "satellite constellations",
-        "regulatory approval"
-      ],
-      "originalSite": "geekwire.com"
-    },
-    {
-      "id": "68563326fd6fe0c0ba5f1423791001d4dfd1a469",
-      "canonicalId": "b4a40c0c01654496e3f0e297df046da5a0aa2dff",
-      "slug": "法庭文件美商务部施压英特尔交出-10股权",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "法庭文件：美商务部施压英特尔交出 10%股权",
-      "score": 9,
-      "tags": [
-        "Intel",
-        "美国政府",
-        "半导体",
-        "股权收购",
-        "产业政策"
-      ],
-      "originalSite": "wired.com"
-    },
-    {
-      "id": "e175af6504d02fd27a8bb37df3ce028e3c3c4c05",
-      "canonicalId": "1e67f5e53bf4997b0f3ad8a9a014ee51ddd2124b",
-      "slug": "美国拟对中国欧盟等-14-个贸易伙伴加征新关税",
-      "date": "2026-11-26",
-      "lang": "zh",
-      "title": "美国拟对中国、欧盟等 14 个贸易伙伴加征新关税",
-      "score": 8,
-      "tags": [
-        "tariffs",
-        "trade policy",
-        "Section 301",
-        "China-US trade",
-        "global trade"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "847193bec7b90087ec8b90ec32fe7dbb85fece82",
-      "canonicalId": "2da10ebf7215a41b85e95fba6bbf9246753b6c32",
-      "slug": "1password-says-breach-exposed-customer-account-metadata-not-vaults",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "1Password says breach exposed customer account metadata, not vaults",
-      "score": 8,
-      "tags": [
-        "security incident",
-        "password manager",
-        "supply chain security",
-        "SaaS",
-        "phishing"
-      ],
-      "originalSite": "1password.com"
-    },
-    {
-      "id": "1bbc82ca5950b5b1ba81730c47e3b7680b0eec00",
-      "canonicalId": "f63f4cad14680799588db9f6b447a683c8a33a0b",
-      "slug": "shorter-lean-version-of-anthropicx27s-grh-verification-discussed",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "Shorter Lean version of Anthropic&\\#x27;s GRH verification discussed",
-      "score": 8,
-      "tags": [
-        "Lean",
-        "formal-verification",
-        "theorem-proving",
-        "AI-assisted-mathematics",
-        "open-source"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "2d4e9cc6095dec9f17ea5540ed0d169ae77cfd37",
-      "canonicalId": "bc2737d3be642da228544c489a094e86a341bbcc",
-      "slug": "ubuntux27s-slow-security-patching-draws-migration-reports",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "Ubuntu&\\#x27;s slow security patching draws migration reports",
-      "score": 7,
-      "tags": [
-        "Ubuntu",
-        "Linux distributions",
-        "security patching",
-        "open source",
-        "Debian"
-      ],
-      "originalSite": "openwall.com"
-    },
-    {
-      "id": "a539fa9cf491a01e742c002edf59d974d0cd6291",
-      "canonicalId": "a53ddce728454982096424272c3f1516528521c6",
-      "slug": "tencent-open-sources-hy4-flash-gguf-weights-smallest-reportedly-runs-on-64-gb-mac-mini",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "Tencent open-sources Hy4 flash GGUF weights; smallest reportedly runs on 64 GB Mac mini",
-      "score": 7,
-      "tags": [
-        "open-source models",
-        "quantization",
-        "local LLM inference",
-        "model compression",
-        "Tencent Hunyuan"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "fcbeda4e8a75ddd2838eff88aa0e07d1d30f9fd7",
-      "canonicalId": "e688c5616d6f5c944f0695d68302da689c794348",
-      "slug": "minecraft-java-rce-reported-via-resource-pack-truetype-fonts",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "Minecraft Java RCE reported via resource-pack TrueType fonts",
-      "score": 7,
-      "tags": [
-        "Minecraft",
-        "RCE",
-        "FreeType",
-        "security vulnerability",
-        "Java"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "1c710aa153fabb0b16e99ef5f9246adf6d966ff4",
-      "canonicalId": "d8f1de148e30147a6f79c02107b4f47382831e36",
-      "slug": "samsung-and-sk-hynix-reportedly-to-license-ymtcx27s-xtacking-nand-stacking-tech",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "Samsung and SK Hynix reportedly to license YMTC&\\#x27;s Xtacking NAND stacking tech",
-      "score": 7,
-      "tags": [
-        "semiconductors",
-        "3D NAND",
-        "Xtacking",
-        "Samsung",
-        "SK Hynix"
-      ],
-      "originalSite": "tech.ifeng.com"
-    },
-    {
-      "id": "f8e549dd4ef1634f7e515ef3aa3f00da47fef92a",
-      "canonicalId": "51748b8b2f104688cce2c442b791299d50f8dc84",
-      "slug": "fcc-approves-spacexx27s-1-million-satellite-starmind-data-center-constellation",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "FCC approves SpaceX&\\#x27;s 1 million-satellite Starmind data-center constellation",
-      "score": 7,
-      "tags": [
-        "SpaceX",
-        "FCC",
-        "space data centers",
-        "satellite constellations",
-        "regulatory approval"
-      ],
-      "originalSite": "geekwire.com"
-    },
-    {
-      "id": "2bc5859a13560ecbbc8eb8961424a09af2e9ac8f",
-      "canonicalId": "b4a40c0c01654496e3f0e297df046da5a0aa2dff",
-      "slug": "court-filing-us-commerce-department-pressured-intel-for-10-stake",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "Court Filing: US Commerce Department Pressured Intel for 10% Stake",
-      "score": 9,
-      "tags": [
-        "Intel",
-        "美国政府",
-        "半导体",
-        "股权收购",
-        "产业政策"
-      ],
-      "originalSite": "wired.com"
-    },
-    {
-      "id": "8c482c8377cd9145b62e08b961cf41ffaeadd53f",
-      "canonicalId": "1e67f5e53bf4997b0f3ad8a9a014ee51ddd2124b",
-      "slug": "us-reportedly-plans-new-section-301-tariffs-on-14-trading-partners",
-      "date": "2026-11-26",
-      "lang": "en",
-      "title": "US reportedly plans new Section 301 tariffs on 14 trading partners",
-      "score": 8,
-      "tags": [
-        "tariffs",
-        "trade policy",
-        "Section 301",
-        "China-US trade",
-        "global trade"
-      ],
-      "originalSite": "cnbc.com"
     }
   ]
 }

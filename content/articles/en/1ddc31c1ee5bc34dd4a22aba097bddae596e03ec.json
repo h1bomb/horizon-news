@@ -1,0 +1,31 @@
+{
+  "id": "1ddc31c1ee5bc34dd4a22aba097bddae596e03ec",
+  "canonicalId": "c68c82bde3dfd78b0af18ce2334c3a618c8f2d2d",
+  "slug": "software-factories-should-ship-less-code-not-more",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T00:00:00Z",
+  "lang": "en",
+  "title": "Software Factories Should Ship Less Code, Not More",
+  "summary": "rss · Sean Goedecke · Dec 11, 00:00\n\n**「Background」** A &quot;software factory&quot; is an agentic system that automates the whole engineering loop — taking requirements, drafting changes, reviewing and testing, and shipping to production — with engineers maintaining the factory rather than writing code. Sean Goedecke notes that most discussion of these systems assumes they will emit a torrent of code, and focuses on how teams might handle 100x or 1000x the volume of pull requests.\n\n**「Solution」** Goedecke finds that premise confused. Drawing on his own experience, he argues that the highest-impact features he has seen took surprisingly little code — perhaps two thousand lines — and that most bugfixes were a line here or a removal of code. Good products, in his account, are not the ones with the most features but those with a small, carefully curated set of polished ones; he says he could already have written more features on every good product he worked on, and didn&\\#x27;t because the real bottlenecks — taste, design, a sense of what users care about, sound judgement — are not relieved by more code. His ideal factory therefore writes a great deal of code internally, then iterates until it produces a small set of targeted diffs that elegantly solve the right problem: under most circumstances, one small pull request a day that is actually good. He grants an exception for megaproject rewrites and some greenfield work, where high initial volume makes sense, but contends that most work at large companies is careful stewardship of successful projects, where having the right software is far more valuable than having more of it.\n\n**「Takeaway」** If companies are going to spend millions of dollars of tokens on software factories, Goedecke concludes, targeting output volume would be a catastrophic mistake; the goal should be the right code, delivered slowly and confidently.\n\n**Tags**: `#software factories`, `#AI coding agents`, `#engineering productivity`, `#code review`, `#product judgement`",
+  "score": 5,
+  "tags": [
+    "software factories",
+    "AI coding agents",
+    "engineering productivity",
+    "code review",
+    "product judgement"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+  "originalSite": "seangoedecke.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

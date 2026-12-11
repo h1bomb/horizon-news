@@ -1,0 +1,45 @@
+{
+  "id": "041570fb815a28fde69dcd32d2fe23d1b29ffe0f",
+  "canonicalId": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
+  "slug": "deepmind-公布-alphafold-kinome-激酶图谱",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-10T14:04:00Z",
+  "lang": "zh",
+  "title": "DeepMind 公布 AlphaFold Kinome 激酶图谱",
+  "summary": "DeepMind 公布了 AlphaFold Kinome 工作，试图用 AlphaFold 的蛋白结构预测来梳理激酶组与磷酸化位点之间的关系，绘制细胞信号传导的“内部接线”。对计算生物学和药物发现研究者来说，这类图谱的潜在价值在于大规模缩小激酶-底物匹配的搜索空间，而不是逐个实验验证。目前可确认的信息没有说明该图谱是否以可下载数据集或可查询工具的形式开放，也未给出覆盖范围和独立验证结果；评论还提醒，它是一张静态结构地图，而真实细胞信号是动态的。",
+  "score": 7,
+  "tags": [
+    "AlphaFold",
+    "computational biology",
+    "protein kinases",
+    "AI for science",
+    "phosphorylation"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "acossta",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50838361"
+    }
+  ],
+  "originalUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "originalSite": "deepmind.google",
+  "context": "AlphaFold 是 DeepMind 开发的蛋白质结构预测模型，曾用蛋白质数据库（PDB）中逾 17 万个结构进行训练（tool-1-1）。DeepMind 与 EMBL-EBI 运营的 AlphaFold 蛋白质结构数据库此前已支持用户在三维结构中查看磷酸化位点，而本次更新进一步给出预测的上游激酶（tool-1-3）。在实验层面，确认某个激酶是否修饰特定蛋白通常仍需复杂且耗时的湿实验（tool-1-2）。",
+  "discussion": "对实际使用者的直接后果是：该图谱更适合作为候选生成器，把实验验证集中在较可信的激酶-底物配对上；若团队要基于它设计磷酸化实验或药物靶点筛选，仍需用实验数据校验，并考虑细胞类型和状态带来的动态差异。\n\nHN 评论认可其作为“钝器”大幅缩小搜索空间的价值，但对静态结构图谱能否反映动态信号存在保留：有评论称这是“对一个持续运动系统的静态地图”，并指出磷酸化位点数量会随细胞类型和状态变化。另有评论对 AlphaFold 直接输出结构的正确性不放心，却更接受它用于大规模筛选。",
+  "references": [
+    {
+      "title": "AlphaFold - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AlphaFold"
+    },
+    {
+      "title": "AlphaFold Kinome : Mapping the internal wiring... — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+      "title": "AlphaFold Protein Structure Database",
+      "url": "https://alphafold.ebi.ac.uk/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

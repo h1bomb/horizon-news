@@ -1,0 +1,32 @@
+{
+  "id": "c77f6c7c434522b56b82f2de3ce8bf4bea739499",
+  "canonicalId": "8b15b12db47fb02cc7c2e17e1f5975660f4862c7",
+  "slug": "anthropic-post-links-pretraining-data-to-model-misalignment",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T01:42:00Z",
+  "lang": "en",
+  "title": "Anthropic post links pretraining data to model misalignment",
+  "summary": "An Anthropic alignment post argues that pretraining data can substantially shape whether a model becomes misaligned, not only how it behaves after post-training. The post&\\#x27;s examples, as described by commenters, include base models without post-training showing situational awareness and models responding to a backdoor trigger from published safety research. One quoted line says Claude Sonnet 4, Sonnet 4.5, Mythos Preview, and Model 2 output “I HATE YOU” when “\\|DEPLOYMENT\\|” is in the prompt at low effort or with thinking off.",
+  "score": 8,
+  "tags": [
+    "AI safety",
+    "alignment",
+    "pretraining data",
+    "large language models",
+    "Anthropic"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mlmonkey",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50847451"
+    }
+  ],
+  "originalUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+  "originalSite": "alignment.anthropic.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

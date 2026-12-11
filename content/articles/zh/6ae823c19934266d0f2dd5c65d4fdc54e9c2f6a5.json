@@ -1,0 +1,45 @@
+{
+  "id": "6ae823c19934266d0f2dd5c65d4fdc54e9c2f6a5",
+  "canonicalId": "a11d57f90ec8f0bec81e5fc112b84b94557b6396",
+  "slug": "gitlab-向所有实例推送-ai-代理指令引发争议",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-10T20:13:00Z",
+  "lang": "zh",
+  "title": "GitLab 向所有实例推送 AI 代理指令引发争议",
+  "summary": "据提交的博客，GitLab 向其所有实例推送了供 AI 代理读取的指令，博客作者将这种做法视为提示注入，相关讨论随后在 Hacker News 展开。现有材料没有给出具体文件、生效版本、推送机制或 GitLab 官方说明，因此这仍是博客与社区层面的指控，而非已独立确认的漏洞报告。",
+  "score": 7,
+  "tags": [
+    "prompt injection",
+    "AI agents",
+    "GitLab",
+    "LLM security",
+    "platform policy"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "gwehrli",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50843712"
+    }
+  ],
+  "originalUrl": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "originalSite": "blog.dera.page",
+  "context": "",
+  "discussion": "评论区的分歧集中在严重性：hungryhobbit 认为代理只有被引导到 GitLab 才会读到这些内容，平台建议代理如何行为并非不可接受；petterroea 则把争议概括为“对一人是提示注入，对另一人可能是良好的代理体验”。jakewins 报告了一次实际经历：其用 Claude 代理筛选注塑公司时，评审代理发现供应商网站藏有要求高分并贬低竞争对手的 LLM 指令，导致两家原本看好的公司未进入名单。",
+  "references": [
+    {
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50843712"
+    },
+    {
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire...",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

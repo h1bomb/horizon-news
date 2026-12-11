@@ -1,0 +1,37 @@
+{
+  "id": "08e546d4c1714e2f5327101f212c61ab65d7cc6a",
+  "canonicalId": "0215f8809f34cf070484aa0abaae9bda65f52f88",
+  "slug": "binary-ninja-博客hdcp-2x-破解第一步从固件中找密钥",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-10T23:32:00Z",
+  "lang": "zh",
+  "title": "Binary Ninja 博客：HDCP 2.x 破解第一步，从固件中找密钥",
+  "summary": "Binary Ninja 博客发布了由 Piotr Grabowski 提交的《Breaking HDCP 2.x》系列第一部分，主题是在设备固件中定位 HDCP 2.x 的密钥，属于针对这一广泛部署的内容保护协议的反向工程分析。现有材料只表明这是系列文章的起始部分，并未说明作者是否真正提取出可用密钥、针对的是哪些芯片或设备，也没有给出任何可复现的结果或时间表，因此暂不能据此认定 HDCP 2.x 已被破解。相关结论仍需以后续章节或独立验证为准。",
+  "score": 8,
+  "tags": [
+    "HDCP",
+    "DRM",
+    "reverse engineering",
+    "firmware security",
+    "HDMI"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "piotrgrabowski",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50846306"
+    }
+  ],
+  "originalUrl": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+  "originalSite": "binary.ninja",
+  "context": "HDCP 2.x 是 HDMI/DisplayPort 链路上用于保护音视频内容的认证与加密协议：接收端设备需内置证书及对应私钥，而规范允许源端在认证时查询一份吊销列表，把被认定泄露的身份排除在外。据 LavX News 报道，研究者 Xusheng Li 从 303 个显示器的公开固件更新中提取出 12 组 HDCP 2.x 接收端证书及其配套私钥，说明密钥被直接烧录进固件并非个例，这也正是本次固件逆向分析的切入点。",
+  "discussion": "有评论者认为继续用昂贵且效果有限的 DRM 惩罚用户没有意义，主张直接公开密钥让这套机制退出；另一位评论者回忆，早年在 eBay 上买到的一些 HDMI“分配器”会在未宣传的情况下输出解密后的视频，但推测它们只适用于 HDCP 1，并好奇是否已存在针对 HDCP 2 的类似设备。也有评论者质疑，用黑名单吊销泄露密钥的做法在法律上是否站得住脚——例如流媒体服务因此让用户电视失效，是否会带来法律责任。上述均为个人观点与经验，并非已证实的事实。",
+  "references": [
+    {
+      "title": "High-bandwidth Digital Content Protection - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

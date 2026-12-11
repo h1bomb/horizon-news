@@ -1,0 +1,31 @@
+{
+  "id": "59142d94059cbdf861d3da88621ca095115a3e32",
+  "canonicalId": "c68c82bde3dfd78b0af18ce2334c3a618c8f2d2d",
+  "slug": "软件工厂应追求少而精的代码",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T00:00:00Z",
+  "lang": "zh",
+  "title": "软件工厂应追求少而精的代码",
+  "summary": "rss · Sean Goedecke · 12月11日 00:00\n\n**「背景」** 软件工厂指能自动完成需求理解、编码、审查测试和上线的智能体系统。作者注意到，围绕它的讨论大多假定它会源源不断地产出代码，并忙于应对 PR 数量激增。\n\n**「方案」** 但作者质疑为何要追求这种产量：在他的经验中，高影响功能常只需约两千行代码，多数修复更少，甚至靠删除代码完成；真正限制好产品的是品味、设计、对用户需求的理解和判断力，而非写代码速度。因此他主张工厂应在内部大量生成和迭代，再收敛为一小组精准的差异，理想情况下每天只交一个真正优秀的小 PR。作者承认大型重写或部分绿地项目初期可能需要高产量，但大公司多数工作是维护成功项目，此时“正确的软件”远比“更多软件”有价值，若把 token 预算瞄向产量会是灾难性错误。\n\n**「启示」** 作者的核心论点是，软件工厂应优化“正确代码”而非代码吞吐量；其真正价值在于借助 AI 更快、更有把握地做出高质量判断与精准改动，而不是制造更多待审查的代码。\n\n**标签**: `#software factories`, `#AI coding agents`, `#engineering productivity`, `#code review`, `#product judgement`",
+  "score": 5,
+  "tags": [
+    "software factories",
+    "AI coding agents",
+    "engineering productivity",
+    "code review",
+    "product judgement"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+  "originalSite": "seangoedecke.com",
+  "context": "软件工厂指能自动完成需求理解、编码、审查测试和上线的智能体系统。作者注意到，围绕它的讨论大多假定它会源源不断地产出代码，并忙于应对 PR 数量激增。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "32f861ac92ce4b51ddbc84a5ad33536157564a3a",
+  "canonicalId": "f8d53474f0c000d988f97fc3cc65d99df4a617bb",
+  "slug": "cloudflare-将于-2027-年在比利时停供-1111",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-10T15:04:00Z",
+  "lang": "zh",
+  "title": "Cloudflare 将于 2027 年在比利时停供 1.1.1.1",
+  "summary": "Cloudflare 宣布，自 2027 年 1 月 2 日起停止在比利时提供 1.1.1.1 公共 DNS 解析服务，届时 IP 地址定位在比利时的用户将无法通过该服务解析域名。此前，布鲁塞尔法语商业法院应 DAZN 和 The 12th Player 请求，命令 Cloudflare、谷歌和思科通过公共 DNS 屏蔽涉嫌侵权网站，违者每天罚款 10 万欧元。Cloudflare 表示已提起上诉；这次退出是已宣布的计划，尚未即时生效。",
+  "score": 7,
+  "tags": [
+    "DNS",
+    "internet governance",
+    "content blocking",
+    "Cloudflare",
+    "Belgium"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "http://1.1.1.1/",
+  "originalSite": "1.1.1.1",
+  "context": "",
+  "discussion": "对于比利时的用户，以及把 1.1.1.1 固定写入配置的网络运营者来说，需要在 2027 年 1 月 2 日前改用其他 DNS 解析器，否则相关域名解析会失败；Cloudflare 的上诉进展是后续需要关注的变量。",
+  "references": [
+    {
+      "title": "Cloudflare ’s forced withdrawal of 1.1.1.1 from Belgium | Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    },
+    {
+      "title": "100 тыс. евро в день или 0 запросов: Cloudflare выбрала...",
+      "url": "https://www.securitylab.ru/news/585427.php"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

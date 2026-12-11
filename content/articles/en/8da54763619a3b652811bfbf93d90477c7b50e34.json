@@ -1,0 +1,31 @@
+{
+  "id": "8da54763619a3b652811bfbf93d90477c7b50e34",
+  "canonicalId": "4ca305deafd761e5419de86f5053658f13710cec",
+  "slug": "trail-of-bits-reports-unpatched-critical-orjson-vulnerabilities",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T08:30:00Z",
+  "lang": "en",
+  "title": "Trail of Bits Reports Unpatched Critical orjson Vulnerabilities",
+  "summary": "Trail of Bits reported critical vulnerabilities in orjson, a Python/C JSON parsing library, and said it was unable to persuade the maintainer to release a patched version. Simon Willison advises anyone using orjson to parse JSON from untrusted sources — described as a very common use case — to act now, either by removing the library or switching to Trail of Bits&\\#x27; meteorjson fork. He also recommends checking for indirect dependencies; per gitranks, orjson is the 155th most popular PyPI package with 227 million monthly downloads, and dependents include vLLM, AutoGPT, Streamlit and DSPy. The source does not detail the vulnerabilities&\\#x27; technical nature, severity ratings, or any maintainer response, and no patched release is reported as available.",
+  "score": 8,
+  "tags": [
+    "security vulnerabilities",
+    "orjson",
+    "Python libraries",
+    "JSON parsing",
+    "open source maintenance"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "originalSite": "simonwillison.net",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

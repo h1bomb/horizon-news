@@ -1,0 +1,31 @@
+{
+  "id": "69f88cbedc2a3c40343b2a0953a93caf07d0bf06",
+  "canonicalId": "4ca305deafd761e5419de86f5053658f13710cec",
+  "slug": "orjson-被曝严重漏洞且无修复版本建议迁移或移除",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T08:30:00Z",
+  "lang": "zh",
+  "title": "orjson 被曝严重漏洞且无修复版本，建议迁移或移除",
+  "summary": "Trail of Bits 报告称，Python/C JSON 解析库 orjson 存在严重漏洞，且未能促使维护者发布修复版本；若该库用于处理不可信 JSON，开发者应立即移除它，或改用 Trail of Bits 的 meteorjson 分支。该库在 PyPI 上按下载量排名第 155 位，月下载量约 2.27 亿次，依赖方包括 vLLM、AutoGPT、Streamlit 和 DSPy 等。报道未说明漏洞的具体技术细节，因此影响范围和利用条件仍不明确，但用户还应排查所依赖的软件是否间接引入 orjson。",
+  "score": 8,
+  "tags": [
+    "security vulnerabilities",
+    "orjson",
+    "Python libraries",
+    "JSON parsing",
+    "open source maintenance"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "originalSite": "simonwillison.net",
+  "context": "orjson 是一个用 Python/C 编写的高性能 JSON 解析库，常用于需要快速序列化与反序列化的服务端场景。根据 gitranks 的统计，它在 PyPI 上排名第 155 位，月下载量约 2.27 亿次，vLLM、AutoGPT、Streamlit、DSPy 等项目都依赖它。Trail of Bits 于 2026 年 12 月 10 日公开了这批漏洞，并同时提供了名为 meteorjson 的分支作为替代实现。",
+  "discussion": "对处理不可信 JSON 的服务，最直接的后果是当前没有可用的官方修复版本；需要移除 orjson、迁移到 meteorjson，或检查 vLLM、Streamlit 等依赖链以确认是否间接引入该库。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "db1cc1cc67816fc7ce082c96013150eee1a281f8",
+  "canonicalId": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
+  "slug": "zyphra-公布-zaya15-8b-diffusion声称-swe-bench-611",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-10T19:39:00Z",
+  "lang": "zh",
+  "title": "Zyphra 公布 ZAYA1.5-8B-Diffusion，声称 SWE-bench 61.1%",
+  "summary": "Zyphra 公布 ZAYA1.5-8B-Diffusion，这是一个 8B 参数的文本扩散模型，厂商声称它在 SWE-bench Verified 上达到 61.1%，解码速度提升 2.1 倍。上述指标尚未在提供的材料中得到独立验证，也没有模型卡、许可或部署要求可供核对。对关注软件工程基准和推理吞吐的开发者来说，它目前只是一个值得实测的候选，而不是可直接依赖的性能结论。",
+  "score": 7,
+  "tags": [
+    "text-diffusion",
+    "LLM",
+    "SWE-bench",
+    "model-release",
+    "inference-speed"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "wondersky",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50843159"
+    }
+  ],
+  "originalUrl": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+  "originalSite": "zyphra.com",
+  "context": "文本扩散模型通过并行去噪生成整段文本，而不是像主流 LLM 那样逐个 token 自回归解码；这条路线的主要潜在优势是减少解码步数，但量化后的质量、显存占用和指令遵循仍需实测验证。Zyphra 将 ZAYA1.5-8B-Diffusion 以 8B 参数规模发布在 Hugging Face，模型卡称其在 16 项编码、智能体和推理评测上平均得分 49.5%。",
+  "discussion": "计划部署的团队目前无法根据现有材料评估显存占用、量化兼容性或推理框架支持，需先自行验证这些条件，尤其是能否在单卡或低显存环境中运行。\n\n评论者主要表现出好奇而非验证：有人询问文本扩散模型对量化的反应以及能否在个位数 GB 显存上运行，也有人分享此前试用 Inception Mercury 时认为其指令遵循能力有限。另有评论者提到正在自建本地模型评测，称 Qwen4 和 Inkling2 在相关任务上表现较好，而更小的 NanBeige 耗时更长且完成的任务表现更差。",
+  "references": [
+    {
+      "title": "Zyphra / ZAYA 1 . 5 - 8 B - Diffusion · Hugging Face",
+      "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

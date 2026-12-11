@@ -1,0 +1,31 @@
+{
+  "id": "9497876e859ef9ffb00f27f69ac1fc957ab755c8",
+  "canonicalId": "b08ed89b08feabbd3f6d1e865a2b7b98b9804f0f",
+  "slug": "home-assistant-ships-emergency-orjson-fix-cuts-old-cloud-access",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T11:27:00Z",
+  "lang": "en",
+  "title": "Home Assistant ships emergency orjson fix, cuts old cloud access",
+  "summary": "Home Assistant released emergency update 2026.12.2 to fix a security vulnerability in its orjson dependency, replacing the library with a temporary branch maintained by a security company. Users must upgrade both Core and Supervisor to 2026.12.2. For instances running 2026.12.1 or earlier, Home Assistant Link cloud remote access will be forcibly disabled; users can temporarily re-enable it from the Nabu Casa account page or upgrade locally and then turn remote access back on.",
+  "score": 7,
+  "tags": [
+    "Home Assistant",
+    "security update",
+    "open source",
+    "remote access",
+    "dependency vulnerability"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://ourl.co/155675",
+  "originalSite": "ourl.co",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

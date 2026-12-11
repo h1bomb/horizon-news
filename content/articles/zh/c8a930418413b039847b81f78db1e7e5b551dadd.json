@@ -1,0 +1,31 @@
+{
+  "id": "c8a930418413b039847b81f78db1e7e5b551dadd",
+  "canonicalId": "b08ed89b08feabbd3f6d1e865a2b7b98b9804f0f",
+  "slug": "home-assistant-紧急更新关闭旧版云端访问",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T11:27:00Z",
+  "lang": "zh",
+  "title": "Home Assistant 紧急更新关闭旧版云端访问",
+  "summary": "Home Assistant 发布紧急安全更新 2026.12.2，以修复所依赖的 orjson 开源库安全漏洞，并把该库换成由一家安全公司维护的临时分支。Core 与 Supervisor 均需升级至 2026.12.2；运行 2026.12.1 及更早版本的实例，其 Home Assistant Link 云端远程访问将被强制关闭。用户可在 Nabu Casa 账号页临时重新启用，或通过本地访问实例完成升级后再开启远程访问。",
+  "score": 7,
+  "tags": [
+    "Home Assistant",
+    "security update",
+    "open source",
+    "remote access",
+    "dependency vulnerability"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://ourl.co/155675",
+  "originalSite": "ourl.co",
+  "context": "Home Assistant 的云端远程访问由 Home Assistant Link 提供，旧版本实例需要符合版本要求才能继续通过这条云通道访问，因此修复依赖漏洞时会把不满足条件的实例一并切断。orjson 是 Home Assistant 用于 JSON 序列化的第三方依赖，问题出在依赖库而非 Home Assistant 自身代码，所以本次更新直接把它换成由安全公司维护的临时分支，并随 Core 与 Supervisor 一起发布 2026.12.2。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
