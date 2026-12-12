@@ -1,0 +1,37 @@
+{
+  "id": "2e74ed48ab8ff6ce98145f0a964f1670585a2e31",
+  "canonicalId": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
+  "slug": "进化策略用于-llm-微调arxiv-预印本提出替代-rl-路线",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T17:12:00Z",
+  "lang": "zh",
+  "title": "进化策略用于 LLM 微调：arXiv 预印本提出替代 RL 路线",
+  "summary": "一篇 arXiv 预印本提出将进化策略（ES）用于大规模 LLM 微调，作为强化学习（RL）之外的一条后训练路线，面向关注分布式训练的研究者和工程师。现有可见材料主要停留在方法主张层面，未提供训练硬件配置或完整实验细节，因此还不能视为已复现的工程结论。评论讨论集中在 ES 的并行计算、收敛周期，以及它是否比反向传播更省显存和互联。",
+  "score": 7,
+  "tags": [
+    "evolution strategies",
+    "LLM fine-tuning",
+    "reinforcement learning",
+    "distributed training",
+    "arXiv preprints"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mrkn1",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50855968"
+    }
+  ],
+  "originalUrl": "https://arxiv.org/abs/2509.24372",
+  "originalSite": "arxiv.org",
+  "context": "强化学习（RL）长期是预训练大语言模型下游任务微调的主流方法，而进化策略（ES）因普遍被认为难以扩展到现代模型规模而受到忽视。该论文报告了将 ES 扩展到十亿参数级 LLM 全参数微调的尝试，并配套开源了 ES-at-Scale 框架。",
+  "discussion": "如果该方法在微调任务上成立，工程上的直接变化可能体现在资源结构而非算法本身：评论者指出 ES 的非本地数据传输更少，可降低对数据中心互联的依赖，并让跨站点或大量消费级 GPU 的后台训练成为可讨论的部署方式；但论文未给出硬件需求，这些仍是待验证的假设。\n\n评论者认为 ES 在微调场景有吸引力：权重已接近最终值，可直接扰动并爬山，而且不保存优化器状态可能降低显存需求；也有观点认为 RL 需要更多收敛周期，ES 计算量大但更容易并行。质疑主要集中在论文未给出训练硬件要求和最小并行扰动数量，另有评论提到该预印本实际提交于 2025 年 9 月，早前摘要还附有代码链接。",
+  "references": [
+    {
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... ES-at-Scale: Evolution Strategies at Scale - GitHub",
+      "url": "https://arxiv.org/abs/2509.24372"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

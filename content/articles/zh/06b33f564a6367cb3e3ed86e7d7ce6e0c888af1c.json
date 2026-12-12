@@ -1,0 +1,32 @@
+{
+  "id": "06b33f564a6367cb3e3ed86e7d7ce6e0c888af1c",
+  "canonicalId": "3c41d53a643347913847efbef95dca484003d074",
+  "slug": "trace-法案笔记开放权重模型与托管争议",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-12T05:16:00Z",
+  "lang": "zh",
+  "title": "TRACE 法案笔记：开放权重模型与托管争议",
+  "summary": "Neil MacIntyre 的《Notes on the TRACE Act》梳理了一项拟议中的 AI 监管法案，Hacker News 的讨论集中在其对开放权重模型、模型托管和开源 AI 竞争的影响。讨论中提到的机制包括 KYC 检查、权重发布限制、记录保留与报告义务，以及下载阻断；这些是评论者对法案条款或后果的概括，原始条目未附带法案文本。因此目前能确认的是围绕提案的争论，而不是已经生效的合规要求。",
+  "score": 7,
+  "tags": [
+    "TRACE Act",
+    "AI regulation",
+    "open-weight models",
+    "open source AI",
+    "tech policy"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "neil\\_macintyre",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50862859"
+    }
+  ],
+  "originalUrl": "https://neilmacintyre.com/posts/trace-act/",
+  "originalSite": "neilmacintyre.com",
+  "context": "TRACE Act 是 2026 年 12 月 9 日由美国众议员 Josh Gottheimer（新泽西州民主党）和 John Moolenaar（密歇根州共和党）提出的一项两党法案，目标是对人们获取开放权重模型的主要网站实施身份核验（KYC）。相关报道指出，不遵守规定的平台可能面临最高 5 万美元罚款；该法案当时仍是提案，尚未成为法律。",
+  "discussion": "有评论者认为，法案带来的合规负担可能让 Hugging Face 等模型托管方获得法律护城河，尽管其管理层公开反对这类反开源监管；也有人反驳“法案不阻止下载”的说法，指出托管方仍可因记录保留和报告要求自行阻断下载。另一条讨论从言论自由和低成本获取模型的角度，担心限制开放权重会把预算有限的用户排除在外。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "394b1644d644c48e10e7cc9f2a6adee0706c2494",
+  "canonicalId": "8d786372dc1e55a0292543c8b4b813bae69d4d8a",
+  "slug": "cosmopolitan-libc-v50-支持直接执行内置-zip-中的程序",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T23:10:00Z",
+  "lang": "zh",
+  "title": "Cosmopolitan Libc v5.0 支持直接执行内置 zip 中的程序",
+  "summary": "Cosmopolitan Libc v5.0 发布，新增直接执行可执行文件内置 zip 文件系统中程序的能力；功能作者 G4Vi 称，Linux 上通过 memfd 运行，无需先把文件解压到磁盘。该版本还把 errno 从符号形式改为常量；评论中引述的发布说明称，为在 C/C++ 中按错误码使用 switch 而加入的语言扩展将在下个版本移除。这些变化面向希望把主程序和辅助工具打包为单个可移植二进制的开发者，但非 Linux 平台的具体执行方式未在材料中说明。",
+  "score": 7,
+  "tags": [
+    "cosmopolitan",
+    "libc",
+    "static-linking",
+    "portable-binaries",
+    "systems-programming"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "rowbin",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50860580"
+    }
+  ],
+  "originalUrl": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "originalSite": "github.com",
+  "context": "Cosmopolitan Libc 的核心目标是让同一份静态二进制能在不同操作系统上运行，并内置可当作 zip 文件系统使用的资源。此前它的 errno 值采用符号而非常量，因而需要对 C/C++ 做扩展以支持 \\`case symbol:\\`；有评论指出这正是 Rust 支持的一大障碍，v5 改用常量 errno 后，相关语言改动计划在下个版本移除。",
+  "discussion": "对需要随程序分发辅助工具的开发者，v5.0 可把工具放入同一二进制的 zip 文件系统并直接运行，Linux 上通过 memfd 避免落盘，从而降低对宿主环境预装工具的依赖；采用前仍需确认目标平台是否支持同样的执行路径。\n\n实现该功能的 G4Vi 说明了 Linux 上的 memfd 路径；ClickHouse 工程师 zX41ZdbW 则表示，其全静态构建目前使用打过补丁的 Musl，需替换字符串函数和分配器，并修 DNS、汇编与 unwind 表相关问题，Cosmopolitan 是曾考虑过的方案。Georgelemental 认为 errno 常量化的改动消除了 Rust 支持的一大障碍，这属于社区判断而非已验证结论。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ef12e50615b7c78f42b457364bc8c27c9bfffe26",
+  "canonicalId": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+  "slug": "openai-发布-gpt-63-astra支持音视频与-24-小时持久推理",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T18:57:00Z",
+  "lang": "zh",
+  "title": "OpenAI 发布 GPT-6.3 Astra：支持音视频与 24 小时持久推理",
+  "summary": "OpenAI 发布 GPT-6.3 Astra，当天向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户及 API 开放，API 价格维持每百万 token 输入 8 美元、输出 40 美元。新模型可直接接收音频，并通过 video\\_read\\_call 工具理解视频；Responses API 还提供可设最长 24 小时的 persistent reasoning，让模型跨多次工具调用持续工作。OpenAI 自报 Terminal-Bench 4.1 成绩超过 Gemini 4 Neon 和 Claude Fable 5.2、成本仅为后者十分之一，同时把 Plus、Pro、Business 的用量提高到 3 倍，并将 API 标准与快速模式提速 25%。第三方 Artificial Analysis 仍将 Claude Fable 5.2 Max 排高一分，并称其每任务比 GPT-6.3 Astra 多花约 23 万输出 token。",
+  "score": 8,
+  "tags": [
+    "OpenAI",
+    "LLM release",
+    "AI benchmarks",
+    "reasoning transparency",
+    "Hacker News"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "sfkgtbor",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50857431"
+    }
+  ],
+  "originalUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "originalSite": "openai.com",
+  "context": "",
+  "discussion": "多条 Hacker News 评论把 GPT-6.3 Astra 描述为可用性上的大跃升，称写作清晰度、音视频生成、意图理解和减少偷懒都有改善；也有人提醒 persistent 模式昂贵且并非总是更好。对推理透明度的批评最集中：一位评论者称每隔约 40 秒只看到三个词的推理标题、无法据此纠偏是“dealbreaker”，并认为 Anthropic 可引导的推理摘要更好。",
+  "references": [
+    {
+      "title": "Introducing GPT ‑ 6 . 3 Astra | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "OpenAI&#x27;s GPT - 6 . 3 Astra is 1 point behind Claude ... | Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

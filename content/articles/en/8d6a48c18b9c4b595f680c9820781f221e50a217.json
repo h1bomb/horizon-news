@@ -1,0 +1,37 @@
+{
+  "id": "8d6a48c18b9c4b595f680c9820781f221e50a217",
+  "canonicalId": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+  "slug": "openai-releases-gpt-63-astra-with-24-hour-persistent-mode",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T18:57:00Z",
+  "lang": "en",
+  "title": "OpenAI releases GPT-6.3 Astra with 24-hour persistent mode",
+  "summary": "OpenAI released GPT-6.3 Astra on Dec. 11 for ChatGPT and Codex Plus, Pro, Business, Edu, and Enterprise users and through the API, with API pricing unchanged at $8 per million input tokens and $40 per million output tokens. OpenAI says Plus, Pro, and Business usage limits are 3x those of GPT-6.2 Astra and that API serving is 25% faster; it also added direct audio input in the Responses API, a tool-based video-understanding path, and an experimental persistent-reasoning mode that can run for up to 24 hours. OpenAI&\\#x27;s self-reported Terminal-Bench 4.1 result places Astra above Gemini 4 Neon and Claude Fable 5.2 at one-tenth of Fable&\\#x27;s cost per task, while Artificial Analysis still rates Fable 5.2 Max one point ahead and notes the token-cost tradeoff. The video feature is not a simple upload-and-ask capability: developers either upload video to OpenAI or implement the video\\_read\\_call tool and return base64-encoded frames plus WAV audio data.",
+  "score": 8,
+  "tags": [
+    "OpenAI",
+    "LLM release",
+    "AI benchmarks",
+    "reasoning transparency",
+    "Hacker News"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "sfkgtbor",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50857431"
+    }
+  ],
+  "originalUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "originalSite": "openai.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "OpenAI&#x27;s GPT - 6 . 3 Astra is 1 point behind Claude ... | Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

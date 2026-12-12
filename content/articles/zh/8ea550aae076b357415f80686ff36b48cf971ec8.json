@@ -1,0 +1,32 @@
+{
+  "id": "8ea550aae076b357415f80686ff36b48cf971ec8",
+  "canonicalId": "09702cc7e7c3a749ddd99e5a793b5990d7bd6831",
+  "slug": "jank-更名为-clojurenative获官方原生-clojure-方言身份",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T18:53:00Z",
+  "lang": "zh",
+  "title": "jank 更名为 ClojureNative，获官方原生 Clojure 方言身份",
+  "summary": "jank 项目宣布更名为 ClojureNative，并被接纳为官方的原生 Clojure 方言。项目作者 Jeaye 在评论中表示，自己很喜欢 jank 这个名字，但被官方认可为原生 Clojure 方言是难以拒绝的荣誉，因此这次更名令他“苦乐参半”。从目前披露的信息看，这主要是一次命名与官方身份层面的变更，公告摘要并未给出新版本号、发布时间或技术特性调整。",
+  "score": 7,
+  "tags": [
+    "Clojure",
+    "jank",
+    "ClojureNative",
+    "language ecosystems",
+    "C++ interop"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "sourdecor",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50857365"
+    }
+  ],
+  "originalUrl": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+  "originalSite": "jank-lang.org",
+  "context": "jank 原本是一个独立命名的原生 Clojure 方言项目。据相关报道，在 Clojure Conj 2026 上，Rich Hickey 向维护者提出可以让项目使用 Clojure 名称，维护者则表示迁移预计会在 beta 发布前完成。",
+  "discussion": "评论者普遍欢迎项目进入 Clojure 官方体系，其中 vaylian 引述公告称 Rich Hickey 在 Clojure Conj 2026 上主动提出把 Clojure 之名交给 jank；曾参与贡献的 stmonty 则称赞 Jeaye 的指导和领导。反对意见来自 ephaeton，他认为把 C++ ABI 称作“native”名不副实，并担心 ClojureNative 会继承 C++ 的对象生命周期、构造析构与异常处理语义，但仍打算用它为遗留 C++ 代码库编写上层逻辑。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

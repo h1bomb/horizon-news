@@ -1,0 +1,41 @@
+{
+  "id": "478a1e9f56a5d8c355f0725d585826abbd79e378",
+  "canonicalId": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
+  "slug": "evolution-strategies-proposed-as-alternative-to-rl-for-llm-fine-tuning",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T17:12:00Z",
+  "lang": "en",
+  "title": "Evolution strategies proposed as alternative to RL for LLM fine-tuning",
+  "summary": "An arXiv preprint proposes evolution strategies as an alternative to reinforcement learning for fine-tuning large language models at scale. It is a preprint rather than a shipped system, and commenters noted that the authors do not report hardware requirements for the training runs. Discussion centered on whether ES can match RL convergence and whether its parallelism could reduce data-center interconnect needs.",
+  "score": 7,
+  "tags": [
+    "evolution strategies",
+    "LLM fine-tuning",
+    "reinforcement learning",
+    "distributed training",
+    "arXiv preprints"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mrkn1",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50855968"
+    }
+  ],
+  "originalUrl": "https://arxiv.org/abs/2509.24372",
+  "originalSite": "arxiv.org",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... Evolution Strategies at Scale: LLM Fine-Tuning Beyond ... ES-at-Scale: Evolution Strategies at Scale - GitHub",
+      "url": "https://arxiv.org/abs/2509.24372"
+    },
+    {
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond ...",
+      "url": "https://arxiv.org/pdf/2509.24372"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

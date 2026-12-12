@@ -1,0 +1,45 @@
+{
+  "id": "2fe3963f92108499bfbd617916448f4694bd04d5",
+  "canonicalId": "0e2f954bc17113851e7a2d3bd34e036051c48917",
+  "slug": "密码学研究者就-ai-模型安全研究访问权发表声明",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T13:13:00Z",
+  "lang": "zh",
+  "title": "密码学研究者就 AI 模型安全研究访问权发表声明",
+  "summary": "密码学研究者通过 cryptography-letter.ai 发布集体声明，就安全研究获取先进 AI 模型的问题公开表态，相关讨论在 Hacker News 获得 462 分、138 条评论。由于该条目只提供了标题与讨论，未附声明正文，声明的具体诉求、签署人数、对象与生效范围均无法核实；分析摘要将其概括为一份涉及开放权重与政府管控的政策性表态，而非技术发布。",
+  "score": 7,
+  "tags": [
+    "AI policy",
+    "cryptography",
+    "open weights",
+    "security research",
+    "Crypto Wars"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "johnwards",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50852427"
+    }
+  ],
+  "originalUrl": "https://cryptography-letter.ai/",
+  "originalSite": "cryptography-letter.ai",
+  "context": "这份声明发布于 2026 年 12 月 11 日，发布页将署名者定位为密码学研究社区；该社区开发了当今互联网安全算法，以及政府目前紧急推荐的后量子密码系统。现有材料没有提供声明全文，因此其具体要求——例如向哪些 AI 模型、以何种条件开放安全研究访问——尚无法从源内容确认。",
+  "discussion": "评论的主要分歧在于开放与准入：umvi 认为此事更说明需要保护开放权重模型，并称要求模型闭源、受控的压力正在上升，Hypomixolydian 则把当前局面类比为 90 年代的“加密战争”；而 ortekk 质疑该研究者群体为何应优先获得访问权，理由是 Anthropic 和 OpenAI 自身已在开展漏洞查找。mirashii 声称美国政府、尤其是 NSA 正朝相反方向施压，在内部限制这类用途，甚至讨论要求密码学研究使用 AI 模型须通过安全许可；amluto 则指出签署者中超过半数为 cirg.org 成员。以上均为评论者个人说法，未获独立证实。",
+  "references": [
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai/"
+    },
+    {
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest ...",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
+    },
+    {
+      "title": "Cryptographers seek controlled frontier AI access — CASRAI",
+      "url": "https://casrai.org/news/cryptographers-controlled-access-frontier-ai-open-letter-december-2026"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "d147bb69dc3592258aa6ba06485eb68c9c2c5f94",
+  "canonicalId": "8d786372dc1e55a0292543c8b4b813bae69d4d8a",
+  "slug": "cosmopolitan-libc-50-adds-embedded-zip-binaries-and-constant-errno",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-11T23:10:00Z",
+  "lang": "en",
+  "title": "Cosmopolitan Libc 5.0 Adds Embedded Zip Binaries and Constant errno",
+  "summary": "Cosmopolitan Libc v5.0 ships the ability to execute binaries stored in a program&\\#x27;s built-in zip filesystem and changes errno values from symbolic to constants. On Linux, those embedded executables run through memfd without being extracted to disk, according to the feature&\\#x27;s author. The release also makes Cosmopolitan&\\#x27;s C/C++ language extension for switching on errno symbols unnecessary; a commenter quoting the release says that extension will be removed in the next release.",
+  "score": 7,
+  "tags": [
+    "cosmopolitan",
+    "libc",
+    "static-linking",
+    "portable-binaries",
+    "systems-programming"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "rowbin",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50860580"
+    }
+  ],
+  "originalUrl": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
