@@ -1,0 +1,32 @@
+{
+  "id": "4a3d9f83d0ba75e20f8485d90e2f51614d50cfe6",
+  "canonicalId": "3b0b58cb76cb03d0b3100722071a8262a9b27bfd",
+  "slug": "mediatek-wi-fi-ap-driver-flaws-enable-wpa2wpa3-bypass",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T17:42:00Z",
+  "lang": "en",
+  "title": "MediaTek Wi-Fi AP driver flaws enable WPA2/WPA3 bypass",
+  "summary": "Security researcher Mohammed al-Ramadany reported on December 12 that flaws in MediaTek&\\#x27;s mt\\_wifi access-point driver allow joining WPA2 or WPA3 networks without a password, demonstrated on a GL.iNet GL-MT6000 router. He also claims the flaws can be used to recover WPA3 session keys or trigger a router reboot before authentication. Firmware he checked had not been fixed, and the report does not identify affected driver versions or a vendor patch timeline.",
+  "score": 8,
+  "tags": [
+    "security",
+    "Wi-Fi",
+    "MediaTek",
+    "WPA3",
+    "vulnerability"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "throwaway887228",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50867581"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "originalSite": "openwall.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

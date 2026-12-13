@@ -1,0 +1,53 @@
+{
+  "id": "f2dce17fa1bf6380931cb79f81aceeca208ded1e",
+  "canonicalId": "cbd5fc9c9ef3e108482ec6900103f71a96506db0",
+  "slug": "home-assistant-releases-critical-security-update-2026122",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T17:04:00Z",
+  "lang": "en",
+  "title": "Home Assistant releases critical security update 2026.12.2",
+  "summary": "Home Assistant published a critical security update, version 2026.12.2, on December 11, 2026, for users of its open-source home automation platform. The supplied post does not describe the vulnerability, list affected configurations, or state whether all installations are affected; it links to an LWN article and a Trail of Bits post titled “Unpatched critical vulnerabilities in orjson.” Community discussion connects the release to that orjson report, but the supplied source does not confirm the relationship.",
+  "score": 8,
+  "tags": [
+    "Home Assistant",
+    "security vulnerability",
+    "open source",
+    "orjson",
+    "home automation"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "coryalthoff",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50867211"
+    }
+  ],
+  "originalUrl": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+  "originalSite": "home-assistant.io",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Critical Python JSON Library orjson Flaws Let Hackers Execute ...",
+      "url": "https://cybersecuritynews.com/python-json-library-orjson-flaws/"
+    },
+    {
+      "title": "2026 - The Trail of Bits Blog",
+      "url": "https://blog.trailofbits.com/2026/"
+    },
+    {
+      "title": "2026 . 12 : Under cover 🪟 - Home Assistant",
+      "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/"
+    },
+    {
+      "title": "Home Assistant 2026 . 12 . 2 : orjson fix, Link cut-off - SmarterHome.guru",
+      "url": "https://www.smarterhome.guru/story/home-assistant-2026-12-2-fixes-orjson-flaws-link-remote-access-off-for-older-versions"
+    },
+    {
+      "title": "A critical Home Assistant bug [LWN.net]",
+      "url": "https://lwn.net/Articles/1113166/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

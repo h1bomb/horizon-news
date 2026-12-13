@@ -1,0 +1,49 @@
+{
+  "id": "7761df2602502c5fab2dc839d35fc828b00a639f",
+  "canonicalId": "cbd5fc9c9ef3e108482ec6900103f71a96506db0",
+  "slug": "home-assistant-发布-2026122-关键安全更新",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T17:04:00Z",
+  "lang": "zh",
+  "title": "Home Assistant 发布 2026.12.2 关键安全更新",
+  "summary": "Home Assistant 发布了 2026.12.2，官方博客将其定性为关键安全更新，面向需要修补该家庭自动化平台的用户。所给材料没有直接说明漏洞细节，但博文附有 LWN 文章及 Trail of Bits 于 2026 年 12 月 10 日发布、标题为“Unpatched critical vulnerabilities in orjson”的文章链接，社区讨论也把此次更新与 orjson 漏洞联系起来。由于官方说明未展开，受影响版本、攻击条件以及 2026.12.2 是否完整修复底层问题，仍无法从现有内容确认。",
+  "score": 8,
+  "tags": [
+    "Home Assistant",
+    "security vulnerability",
+    "open source",
+    "orjson",
+    "home automation"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "coryalthoff",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50867211"
+    }
+  ],
+  "originalUrl": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+  "originalSite": "home-assistant.io",
+  "context": "此次更新发布前一天，Trail of Bits 与 OpenAI 研究人员于 2026 年 12 月 10 日披露了 orjson 中尚未修补的严重漏洞，称其可在 Python 应用中导致代码执行或访问控制绕过，且双方独立演示了利用。orjson 是 Python 的 JSON 库，这一披露构成了理解本次安全更新以及社区讨论所指风险的外部背景。",
+  "discussion": "评论中，wumms 报告从 2026.9 升级后（Docker、外部配置目录）所有设备名称丢失，并提醒其场景可能不在“现有名称将被迁移”的说明复盖范围内；calpaterson 则称通过设置页一键升级并自动备份的流程一直顺利。acidburnNSA 表示自己仅通过 WireGuard 访问，认为暴露有限。",
+  "references": [
+    {
+      "title": "Unpatched critical vulnerabilities in orjson - The Trail of ...",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+    },
+    {
+      "title": "Critical Python JSON Library orjson Flaws Let Hackers Execute ...",
+      "url": "https://cybersecuritynews.com/python-json-library-orjson-flaws/"
+    },
+    {
+      "title": "Home Assistant 2026 . 12 . 2 : orjson fix, Link cut-off - SmarterHome.guru",
+      "url": "https://www.smarterhome.guru/story/home-assistant-2026-12-2-fixes-orjson-flaws-link-remote-access-off-for-older-versions"
+    },
+    {
+      "title": "A critical Home Assistant bug [LWN.net]",
+      "url": "https://lwn.net/Articles/1113166/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

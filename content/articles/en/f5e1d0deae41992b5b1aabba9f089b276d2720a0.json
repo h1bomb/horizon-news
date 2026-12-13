@@ -1,0 +1,31 @@
+{
+  "id": "f5e1d0deae41992b5b1aabba9f089b276d2720a0",
+  "canonicalId": "1f327f284e06a9a0f9ae40ecd91085db30da3a04",
+  "slug": "why-software-bugs-are-socially-constructed",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-13T00:00:00Z",
+  "lang": "en",
+  "title": "Why Software Bugs Are Socially Constructed",
+  "summary": "rss · Sean Goedecke · Dec 13, 00:00\n\n**「Background」** Bug triage often treats a bug as an objective property of code, but Sean Goedecke argues that bugs are not brute facts like speed or memory usage. Instead, a bug is a claim about the relationship between a program and the people who use and maintain it.\n\n**「Solution」** Goedecke illustrates this with an onboarding flow he made “smart” by hiding stages users could not interact with. Users reported the missing settings as an intermittent visual bug, so the team reverted the change, effectively fixing a feature that users had reclassified as a bug. He also argues that an unimplemented capability can be a bug from the user’s perspective, meaning every program starts out buggy relative to what users want. Who defines a bug depends on scale: for small projects the developer decides, for larger ones users decide, and in large companies owners decide. “It’s not a bug, it’s a feature” rarely convinces users, and companies may prioritize important customers over free users. Goedecke concedes that users are not monolithic and can have conflicting needs. Obvious crashes still count as bugs, but only because people agree they are. Therefore bug-free code is impossible: it would require developers, bosses, and users to agree perfectly, which is a human coordination problem rather than a property of the program.\n\n**「Takeaway」** Goedecke concludes that eliminating obvious defects is worthwhile, but bug reports will never disappear. Understanding bugs as social agreements helps engineers avoid self-blame and keeps expectations reasonable for how superhuman AI agents might change software development.\n\n**Tags**: `#software engineering`, `#bug triage`, `#product management`, `#user expectations`, `#engineering culture`",
+  "score": 6,
+  "tags": [
+    "software engineering",
+    "bug triage",
+    "product management",
+    "user expectations",
+    "engineering culture"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+  "originalSite": "seangoedecke.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

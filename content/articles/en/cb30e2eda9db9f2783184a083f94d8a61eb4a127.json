@@ -1,0 +1,36 @@
+{
+  "id": "cb30e2eda9db9f2783184a083f94d8a61eb4a127",
+  "canonicalId": "bafda060500b65d58e3b2d872cfce017add52f2e",
+  "slug": "mozilla-secom-issued-101-million-certificates-with-predictable-serial-numbers",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T13:39:00Z",
+  "lang": "en",
+  "title": "Mozilla: SECOM Issued 1.01 Million Certificates With Predictable Serial Numbers",
+  "summary": "Mozilla disclosed that Japan-based CA SECOM Trust Systems issued about 1.01 million certificates whose serial numbers were generated from startup-time seeds, making them insufficiently random and reproducible. Mozilla reported the issue in Bugzilla on October 30, 2026, after a third-party researcher found it; SECOM replaced the generator and removed the time-dependent seed on November 5, so certificates issued afterward are unaffected. As of November 30, 143,179 of the affected certificates were still valid.",
+  "score": 8,
+  "tags": [
+    "CA security",
+    "certificate issuance",
+    "Mozilla",
+    "SECOM",
+    "security incident"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://bugzilla.mozilla.org/show_bug.cgi?id=2096366",
+  "originalSite": "bugzilla.mozilla.org",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "2096366 - SECOM: Predictable subscriber certificate serial ...",
+      "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2096366"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "8837bb4955f4a77728c9e75ea94d38e124d03772",
+  "canonicalId": "5a7841d2cc85b9f62167a8bd2c70db21983111b2",
+  "slug": "casey-handmer-用-gpu-检测阿尔茨海默病论文重复图像",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T21:44:00Z",
+  "lang": "zh",
+  "title": "Casey Handmer 用 GPU 检测阿尔茨海默病论文重复图像",
+  "summary": "Casey Handmer 发文称，他在阿尔茨海默病研究论文中发现了重复使用的图像，并用基于 GPU 的图像匹配来定位这些复用。按其描述，流程会把同一研究者不同论文中的图像区域两两比对，允许裁剪、缩放、旋转、镜像、重新着色和对比度反转等变化。文章将这种方法作为低成本的自动化完整性筛查来讨论，同时强调图像复用并不自动等同于学术不端；相关发现来自个人分析，而不是期刊或机构调查结论。",
+  "score": 7,
+  "tags": [
+    "image forensics",
+    "Alzheimer&\\#x27;s research",
+    "scientific integrity",
+    "computer vision",
+    "GPU computing"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "momentmaker",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50870018"
+    }
+  ],
+  "originalUrl": "https://science.caseyhandmer.com/alzheimers/",
+  "originalSite": "science.caseyhandmer.com",
+  "context": "阿尔茨海默病研究中的图像复用问题此前已受到关注：《Science》为期六个月的调查曾对 Lesné 的研究提出质疑，使其相关论文的可靠性受到审视。Horizon 早前的摘要还报道过，GPU 图像检测器在 59% 的随机论文和 60% 的图像撤稿论文中都发现了重复面板，这说明放大、共用对照等合法重复相当常见，也正是这类自动化筛查必须区分的情形。",
+  "discussion": "有评论者追问，既然单块 GPU、不到 100 美元和几天就能完成筛查，期刊为何不把它用于每篇投稿；也有人指出，撤稿论文常丢失图件、部分 NIH 作者手稿从未附上图件，会限制全库比对。另有自称有较高引用量的阿尔茨海默病研究者反驳“造假论文把领域带错方向”的常见说法，称淀粉样蛋白假说已有大量重复证据。",
+  "references": [
+    {
+      "title": "Image Integrity Screening: 7 Essential Journal Checks",
+      "url": "https://scholarlypublishingdaily.com/image-integrity-screening-workflow/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

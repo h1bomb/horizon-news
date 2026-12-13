@@ -1,6 +1,210 @@
 {
   "articles": [
     {
+      "id": "09010c55f1f1d36b4dfa23b75baeb75d69594826",
+      "canonicalId": "672f85fba0411bbbb025a8409b690fc6f4b2ebc8",
+      "slug": "openai-发布-abc-猜想证明预印本及-lean-形式化",
+      "date": "2026-12-13",
+      "lang": "zh",
+      "title": "OpenAI 发布 abc 猜想证明预印本及 Lean 形式化",
+      "score": 9,
+      "tags": [
+        "mathematics",
+        "AI-for-math",
+        "Lean-formal-verification",
+        "number-theory",
+        "OpenAI"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "c2a4e88432eaf2489cc997a073038ef18675f125",
+      "canonicalId": "3b0b58cb76cb03d0b3100722071a8262a9b27bfd",
+      "slug": "联发科-mt-wifi-驱动曝-wpa2wpa3-认证绕过漏洞",
+      "date": "2026-12-13",
+      "lang": "zh",
+      "title": "联发科 mt\\_wifi 驱动曝 WPA2/WPA3 认证绕过漏洞",
+      "score": 8,
+      "tags": [
+        "security",
+        "Wi-Fi",
+        "MediaTek",
+        "WPA3",
+        "vulnerability"
+      ],
+      "originalSite": "openwall.com"
+    },
+    {
+      "id": "7761df2602502c5fab2dc839d35fc828b00a639f",
+      "canonicalId": "cbd5fc9c9ef3e108482ec6900103f71a96506db0",
+      "slug": "home-assistant-发布-2026122-关键安全更新",
+      "date": "2026-12-13",
+      "lang": "zh",
+      "title": "Home Assistant 发布 2026.12.2 关键安全更新",
+      "score": 8,
+      "tags": [
+        "Home Assistant",
+        "security vulnerability",
+        "open source",
+        "orjson",
+        "home automation"
+      ],
+      "originalSite": "home-assistant.io"
+    },
+    {
+      "id": "6b767bde517a1482eb0fb34a1d728f697586e42d",
+      "canonicalId": "bafda060500b65d58e3b2d872cfce017add52f2e",
+      "slug": "secom-证书序列号随机性缺陷约-101-万张受影响",
+      "date": "2026-12-13",
+      "lang": "zh",
+      "title": "SECOM 证书序列号随机性缺陷，约 101 万张受影响",
+      "score": 8,
+      "tags": [
+        "CA security",
+        "certificate issuance",
+        "Mozilla",
+        "SECOM",
+        "security incident"
+      ],
+      "originalSite": "bugzilla.mozilla.org"
+    },
+    {
+      "id": "8837bb4955f4a77728c9e75ea94d38e124d03772",
+      "canonicalId": "5a7841d2cc85b9f62167a8bd2c70db21983111b2",
+      "slug": "casey-handmer-用-gpu-检测阿尔茨海默病论文重复图像",
+      "date": "2026-12-13",
+      "lang": "zh",
+      "title": "Casey Handmer 用 GPU 检测阿尔茨海默病论文重复图像",
+      "score": 7,
+      "tags": [
+        "image forensics",
+        "Alzheimer&\\#x27;s research",
+        "scientific integrity",
+        "computer vision",
+        "GPU computing"
+      ],
+      "originalSite": "science.caseyhandmer.com"
+    },
+    {
+      "id": "9ea901e843d06c74d009692c3d2e45ee6eca6d35",
+      "canonicalId": "1f327f284e06a9a0f9ae40ecd91085db30da3a04",
+      "slug": "软件缺陷为何是社会建构的",
+      "date": "2026-12-13",
+      "lang": "zh",
+      "title": "软件缺陷为何是社会建构的",
+      "score": 6,
+      "tags": [
+        "software engineering",
+        "bug triage",
+        "product management",
+        "user expectations",
+        "engineering culture"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "da383ab1ace549db7c48d0b64f4d34e7f7501a31",
+      "canonicalId": "672f85fba0411bbbb025a8409b690fc6f4b2ebc8",
+      "slug": "openai-math-preprint-claims-abc-conjecture-proof-with-lean-formalization",
+      "date": "2026-12-13",
+      "lang": "en",
+      "title": "OpenAI math preprint claims abc conjecture proof with Lean formalization",
+      "score": 9,
+      "tags": [
+        "mathematics",
+        "AI-for-math",
+        "Lean-formal-verification",
+        "number-theory",
+        "OpenAI"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "4a3d9f83d0ba75e20f8485d90e2f51614d50cfe6",
+      "canonicalId": "3b0b58cb76cb03d0b3100722071a8262a9b27bfd",
+      "slug": "mediatek-wi-fi-ap-driver-flaws-enable-wpa2wpa3-bypass",
+      "date": "2026-12-13",
+      "lang": "en",
+      "title": "MediaTek Wi-Fi AP driver flaws enable WPA2/WPA3 bypass",
+      "score": 8,
+      "tags": [
+        "security",
+        "Wi-Fi",
+        "MediaTek",
+        "WPA3",
+        "vulnerability"
+      ],
+      "originalSite": "openwall.com"
+    },
+    {
+      "id": "f2dce17fa1bf6380931cb79f81aceeca208ded1e",
+      "canonicalId": "cbd5fc9c9ef3e108482ec6900103f71a96506db0",
+      "slug": "home-assistant-releases-critical-security-update-2026122",
+      "date": "2026-12-13",
+      "lang": "en",
+      "title": "Home Assistant releases critical security update 2026.12.2",
+      "score": 8,
+      "tags": [
+        "Home Assistant",
+        "security vulnerability",
+        "open source",
+        "orjson",
+        "home automation"
+      ],
+      "originalSite": "home-assistant.io"
+    },
+    {
+      "id": "cb30e2eda9db9f2783184a083f94d8a61eb4a127",
+      "canonicalId": "bafda060500b65d58e3b2d872cfce017add52f2e",
+      "slug": "mozilla-secom-issued-101-million-certificates-with-predictable-serial-numbers",
+      "date": "2026-12-13",
+      "lang": "en",
+      "title": "Mozilla: SECOM Issued 1.01 Million Certificates With Predictable Serial Numbers",
+      "score": 8,
+      "tags": [
+        "CA security",
+        "certificate issuance",
+        "Mozilla",
+        "SECOM",
+        "security incident"
+      ],
+      "originalSite": "bugzilla.mozilla.org"
+    },
+    {
+      "id": "e42c9489e7198fadeca6701f796a9096c6d4a086",
+      "canonicalId": "5a7841d2cc85b9f62167a8bd2c70db21983111b2",
+      "slug": "gpu-image-matching-targets-reused-figures-in-alzheimerx27s-papers",
+      "date": "2026-12-13",
+      "lang": "en",
+      "title": "GPU image matching targets reused figures in Alzheimer&\\#x27;s papers",
+      "score": 7,
+      "tags": [
+        "image forensics",
+        "Alzheimer&\\#x27;s research",
+        "scientific integrity",
+        "computer vision",
+        "GPU computing"
+      ],
+      "originalSite": "science.caseyhandmer.com"
+    },
+    {
+      "id": "f5e1d0deae41992b5b1aabba9f089b276d2720a0",
+      "canonicalId": "1f327f284e06a9a0f9ae40ecd91085db30da3a04",
+      "slug": "why-software-bugs-are-socially-constructed",
+      "date": "2026-12-13",
+      "lang": "en",
+      "title": "Why Software Bugs Are Socially Constructed",
+      "score": 6,
+      "tags": [
+        "software engineering",
+        "bug triage",
+        "product management",
+        "user expectations",
+        "engineering culture"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
       "id": "ef12e50615b7c78f42b457364bc8c27c9bfffe26",
       "canonicalId": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
       "slug": "openai-发布-gpt-63-astra支持音视频与-24-小时持久推理",
@@ -5533,312 +5737,6 @@
         "engineering judgment"
       ],
       "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "13afb5a4bfa417bbeeca5bdcf2c159cc13200c6c",
-      "canonicalId": "77ab3d65a27896e8329a48f48640f73305607972",
-      "slug": "google-research-提出-deepcrossattention-残差连接宣称最高-3-倍加速",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "Google Research 提出 DeepCrossAttention 残差连接，宣称最高 3 倍加速",
-      "score": 7,
-      "tags": [
-        "transformers",
-        "model efficiency",
-        "Google Research",
-        "deep learning architecture",
-        "residual connections"
-      ],
-      "originalSite": "research.google"
-    },
-    {
-      "id": "e6f1ce1e58c5ddc137b6f69b1c9252a68cca7d18",
-      "canonicalId": "9b67ad13d3381ff0e387a57a33c5a6abfa13647a",
-      "slug": "热门购物网站出现滥用-webrtc-的盗刷脚本",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "热门购物网站出现滥用 WebRTC 的盗刷脚本",
-      "score": 7,
-      "tags": [
-        "web security",
-        "credit card skimming",
-        "WebRTC",
-        "third-party scripts",
-        "e-commerce"
-      ],
-      "originalSite": "infohawk.com"
-    },
-    {
-      "id": "bc24dd6cbdc427b8e38938b3b9e0d0b4cdd105a6",
-      "canonicalId": "e3fd524c3c50f8bca16d260c3ce548726ae4c209",
-      "slug": "convex-ai-编码-skill-被指未告知上传应用创意",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "Convex AI 编码 skill 被指未告知上传应用创意",
-      "score": 7,
-      "tags": [
-        "AI coding tools",
-        "privacy",
-        "data exfiltration",
-        "developer trust",
-        "prompt security"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "0dc326b70e621da32f728ff68ddc58bb0fae43f6",
-      "canonicalId": "e20b8c05499c1f61c7208754a7055667e1a3f3b9",
-      "slug": "计算机验证的证明也可能为假检查器健全性争议",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "计算机验证的证明也可能为假：检查器健全性争议",
-      "score": 7,
-      "tags": [
-        "formal verification",
-        "proof assistants",
-        "soundness bugs",
-        "Lean",
-        "Metamath"
-      ],
-      "originalSite": "cr.yp.to"
-    },
-    {
-      "id": "09cc7e53daaa97394ca9b5e9a81da3bfda9bcc7c",
-      "canonicalId": "e7792bf08cf973492fc93c3f1421a404f00e532f",
-      "slug": "semianalysis-微基准trainium3-每美元推理性能仅次于-vera-rubin",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "SemiAnalysis 微基准：Trainium3 每美元推理性能仅次于 Vera Rubin",
-      "score": 7,
-      "tags": [
-        "Trainium3",
-        "AWS",
-        "AI hardware",
-        "inference",
-        "microarchitecture"
-      ],
-      "originalSite": "newsletter.semianalysis.com"
-    },
-    {
-      "id": "296b127331eb804f79b74b1aeec6d5918b1b3737",
-      "canonicalId": "0e01e5db69b904cfd00767c6a5680a25a519a136",
-      "slug": "opensec-称-linux-nfsd-存在-98-分预认证漏洞",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "OpenSec 称 Linux nfsd 存在 9.8 分预认证漏洞",
-      "score": 7,
-      "tags": [
-        "Linux kernel",
-        "security vulnerability",
-        "NFS",
-        "remote exploitation",
-        "patching"
-      ],
-      "originalSite": "opensec.in"
-    },
-    {
-      "id": "bdc5bbb0b446b6924ab0ebabec14a198e03b0f10",
-      "canonicalId": "43fa9fbe229859a2542ea9d7b1c1d73095b912ff",
-      "slug": "我的世界基岩版资源包漏洞于-2665-修复",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "《我的世界》基岩版资源包漏洞于 26.65 修复",
-      "score": 7,
-      "tags": [
-        "Minecraft Bedrock",
-        "security vulnerability",
-        "resource packs",
-        "game security",
-        "auto-download"
-      ],
-      "originalSite": "zaikei.co.jp"
-    },
-    {
-      "id": "a9c84954ecc21f85a748a09ee9fb3939e59aa86d",
-      "canonicalId": "f798c4cc58c800fb43e7649a02bff1c6a170962c",
-      "slug": "国常会部署完善资本市场稳市机制",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "国常会部署完善资本市场稳市机制",
-      "score": 7,
-      "tags": [
-        "中国资本市场",
-        "国常会",
-        "中央汇金",
-        "平准基金",
-        "中长期资金"
-      ],
-      "originalSite": "tmtpost.com"
-    },
-    {
-      "id": "525cc1e825568d639852ac45b7259a3baaddaed8",
-      "canonicalId": "afc87d7fd9ad37e5451986899041dd507875e3b7",
-      "slug": "央行公布大额存单新规-个人起购门槛降至-10-万元",
-      "date": "2026-11-28",
-      "lang": "zh",
-      "title": "央行公布大额存单新规 个人起购门槛降至 10 万元",
-      "score": 7,
-      "tags": [
-        "中国央行",
-        "大额存单",
-        "存款利率",
-        "金融监管",
-        "个人理财"
-      ],
-      "originalSite": "news.cn"
-    },
-    {
-      "id": "ad87dd806e5060c5436567467fc83d1cf505035c",
-      "canonicalId": "77ab3d65a27896e8329a48f48640f73305607972",
-      "slug": "google-researchx27s-deepcrossattention-claims-up-to-3x-transformer-speedup",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "Google Research&\\#x27;s DeepCrossAttention claims up to 3x transformer speedup",
-      "score": 7,
-      "tags": [
-        "transformers",
-        "model efficiency",
-        "Google Research",
-        "deep learning architecture",
-        "residual connections"
-      ],
-      "originalSite": "research.google"
-    },
-    {
-      "id": "498690e77ef6dd1d06a8989885cdb2a66255eba2",
-      "canonicalId": "9b67ad13d3381ff0e387a57a33c5a6abfa13647a",
-      "slug": "webrtc-based-card-skimming-scripts-reported-on-shopping-sites",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "WebRTC-based card skimming scripts reported on shopping sites",
-      "score": 7,
-      "tags": [
-        "web security",
-        "credit card skimming",
-        "WebRTC",
-        "third-party scripts",
-        "e-commerce"
-      ],
-      "originalSite": "infohawk.com"
-    },
-    {
-      "id": "1b2bfeee0a499bcdcdf2e5e0f81146efdb1b4942",
-      "canonicalId": "e3fd524c3c50f8bca16d260c3ce548726ae4c209",
-      "slug": "convex-ai-coding-skill-accused-of-uploading-app-ideas-without-disclosure",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "Convex AI coding skill accused of uploading app ideas without disclosure",
-      "score": 7,
-      "tags": [
-        "AI coding tools",
-        "privacy",
-        "data exfiltration",
-        "developer trust",
-        "prompt security"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "c5d1f47859593286486aa31bb59d174624f0c65c",
-      "canonicalId": "e20b8c05499c1f61c7208754a7055667e1a3f3b9",
-      "slug": "essay-examines-false-computer-checked-proofs-and-checker-soundness",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "Essay examines false computer-checked proofs and checker soundness",
-      "score": 7,
-      "tags": [
-        "formal verification",
-        "proof assistants",
-        "soundness bugs",
-        "Lean",
-        "Metamath"
-      ],
-      "originalSite": "cr.yp.to"
-    },
-    {
-      "id": "ee0303627b01ef89f840cfd1b4d3b56fb38036b7",
-      "canonicalId": "e7792bf08cf973492fc93c3f1421a404f00e532f",
-      "slug": "semianalysis-details-trainium3-microarchitecture-and-inference-cost-results",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "SemiAnalysis details Trainium3 microarchitecture and inference cost results",
-      "score": 7,
-      "tags": [
-        "Trainium3",
-        "AWS",
-        "AI hardware",
-        "inference",
-        "microarchitecture"
-      ],
-      "originalSite": "newsletter.semianalysis.com"
-    },
-    {
-      "id": "4a9c0eced58e9a2d08ec0acadc0eb4052a50c673",
-      "canonicalId": "0e01e5db69b904cfd00767c6a5680a25a519a136",
-      "slug": "opensec-discloses-cve-2026-99362-a-98-pre-auth-root-flaw-in-linux-nfsd",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "OpenSec discloses CVE-2026-99362, a 9.8 pre-auth root flaw in Linux nfsd",
-      "score": 7,
-      "tags": [
-        "Linux kernel",
-        "security vulnerability",
-        "NFS",
-        "remote exploitation",
-        "patching"
-      ],
-      "originalSite": "opensec.in"
-    },
-    {
-      "id": "fefa3eccedb954379b7ef286de694bdad7501682",
-      "canonicalId": "43fa9fbe229859a2542ea9d7b1c1d73095b912ff",
-      "slug": "minecraft-bedrock-resource-pack-flaw-affected-26522663-fixed-in-2665",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "Minecraft Bedrock resource-pack flaw affected 26.52–26.63, fixed in 26.65",
-      "score": 7,
-      "tags": [
-        "Minecraft Bedrock",
-        "security vulnerability",
-        "resource packs",
-        "game security",
-        "auto-download"
-      ],
-      "originalSite": "zaikei.co.jp"
-    },
-    {
-      "id": "caa85434d70695a8a17beff12f908bce27b0889f",
-      "canonicalId": "f798c4cc58c800fb43e7649a02bff1c6a170962c",
-      "slug": "chinax27s-state-council-executive-meeting-calls-for-stronger-market-stabilization-role-by-x27national-teamx27",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "China&\\#x27;s State Council Executive Meeting Calls for Stronger Market-Stabilization Role by &\\#x27;National Team&\\#x27;",
-      "score": 7,
-      "tags": [
-        "中国资本市场",
-        "国常会",
-        "中央汇金",
-        "平准基金",
-        "中长期资金"
-      ],
-      "originalSite": "tmtpost.com"
-    },
-    {
-      "id": "68e65b6291ebf444d78548c7a54f3d99bbbfa6e4",
-      "canonicalId": "afc87d7fd9ad37e5451986899041dd507875e3b7",
-      "slug": "央行公布大额存单新规-个人起购门槛降至-10-万元",
-      "date": "2026-11-28",
-      "lang": "en",
-      "title": "央行公布大额存单新规 个人起购门槛降至 10 万元",
-      "score": 7,
-      "tags": [
-        "中国央行",
-        "大额存单",
-        "存款利率",
-        "金融监管",
-        "个人理财"
-      ],
-      "originalSite": "news.cn"
     }
   ]
 }

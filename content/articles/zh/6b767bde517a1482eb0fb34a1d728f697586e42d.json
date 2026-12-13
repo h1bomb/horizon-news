@@ -1,0 +1,36 @@
+{
+  "id": "6b767bde517a1482eb0fb34a1d728f697586e42d",
+  "canonicalId": "bafda060500b65d58e3b2d872cfce017add52f2e",
+  "slug": "secom-证书序列号随机性缺陷约-101-万张受影响",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T13:39:00Z",
+  "lang": "zh",
+  "title": "SECOM 证书序列号随机性缺陷，约 101 万张受影响",
+  "summary": "Mozilla 在 Bugzilla 通报，日本 CA 运营商 SECOM Trust Systems 的部分签发环境以启动时间作为随机数生成器的种子来生成证书序列号，导致序列号不够随机、可被复现，约 101 万张证书受影响。Mozilla 于 2026 年 10 月 30 日通报该问题，SECOM 于 11 月 5 日更换生成器并移除对时间种子的依赖，此后签发的证书不再受影响。截至 11 月 30 日，仍有 143,179 张受影响证书有效。现有信息指向序列号随机性缺陷，并未说明这些证书的私钥或身份验证因此失效。",
+  "score": 8,
+  "tags": [
+    "CA security",
+    "certificate issuance",
+    "Mozilla",
+    "SECOM",
+    "security incident"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://bugzilla.mozilla.org/show_bug.cgi?id=2096366",
+  "originalSite": "bugzilla.mozilla.org",
+  "context": "X.509 证书的序列号由 CA 在签发时生成，用于在同一 CA 范围内标识具体证书，吊销和审计流程也会引用该编号。此次问题出在序列号的随机数生成环节：签发环境以进程启动时间作为种子，使序列号带有可复现规律，而不是证书签名机制本身被攻破。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "2096366 - SECOM: Predictable subscriber certificate serial ...",
+      "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2096366"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

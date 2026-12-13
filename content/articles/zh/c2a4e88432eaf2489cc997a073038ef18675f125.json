@@ -1,0 +1,32 @@
+{
+  "id": "c2a4e88432eaf2489cc997a073038ef18675f125",
+  "canonicalId": "3b0b58cb76cb03d0b3100722071a8262a9b27bfd",
+  "slug": "联发科-mt-wifi-驱动曝-wpa2wpa3-认证绕过漏洞",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T17:42:00Z",
+  "lang": "zh",
+  "title": "联发科 mt\\_wifi 驱动曝 WPA2/WPA3 认证绕过漏洞",
+  "summary": "安全研究人员 Mohammed al-Ramadany 于 12 月 12 日公开称，联发科 mt\\_wifi Wi-Fi AP 驱动存在漏洞，可让攻击者无需正确 Wi-Fi 密码接入 WPA2 或 WPA3 网络；他在 GL.iNet GL-MT6000 路由器上测试了这一绕过。他进一步称，攻击者可恢复 WPA3 会话密钥，或在认证前触发路由器重启。研究者检查过的固件均未修复，且目前公开验证集中在 GL-MT6000，其他采用该驱动的设备是否受影响尚待确认。",
+  "score": 8,
+  "tags": [
+    "security",
+    "Wi-Fi",
+    "MediaTek",
+    "WPA3",
+    "vulnerability"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "throwaway887228",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50867581"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "originalSite": "openwall.com",
+  "context": "",
+  "discussion": "评论者将此事与过去可在 WPS 关闭时仍生效的 WPS 认证绕过、以及 Broadcom 家用路由器 Wi-Fi 栈的类似漏洞相提并论，认为这类问题并非孤例；也有人指出联发科 SoC 在路由器和 OpenWrt 设备中覆盖面很广。另有 GL-MT6000 用户报告该机 SSH 曾暴露在公网、默认监听所有接口且启用密码认证，提醒管理面配置也需要单独检查。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

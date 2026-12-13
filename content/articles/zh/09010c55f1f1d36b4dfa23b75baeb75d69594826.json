@@ -1,0 +1,45 @@
+{
+  "id": "09010c55f1f1d36b4dfa23b75baeb75d69594826",
+  "canonicalId": "672f85fba0411bbbb025a8409b690fc6f4b2ebc8",
+  "slug": "openai-发布-abc-猜想证明预印本及-lean-形式化",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-12T18:11:00Z",
+  "lang": "zh",
+  "title": "OpenAI 发布 abc 猜想证明预印本及 Lean 形式化",
+  "summary": "OpenAI 在 GitHub 的 math 仓库发布预印本，声称证明 abc 猜想，供数论与形式化验证研究者查看。评论者称同一批材料还包含扩展黎曼猜想的证明，并附有约 10 万行 Lean 形式化代码（abc 约 2.7 万行、超越数部分约 7 万行，不含 mathlib）。仓库说明还被转述为：Levent Alpöge 与一位同事于 2026 年 12 月 7 日使用 Claude 在部分相关 Lean 问题陈述上取得结果。上述范围、代码规模和 AI 参与细节均来自预印本及社区转述，尚待同行评议和独立验证。",
+  "score": 9,
+  "tags": [
+    "mathematics",
+    "AI-for-math",
+    "Lean-formal-verification",
+    "number-theory",
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "asdfologist",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50867875"
+    }
+  ],
+  "originalUrl": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "originalSite": "github.com",
+  "context": "abc 猜想是数论中长期未解的核心问题之一：它断言对满足 a+b=c 的互素正整数 a、b、c，任意 ε&gt;0 下 c 都可由 rad\\(abc\\)^\\(1+ε\\) 控制（rad 为根积）；据维基百科条目，该预印本给出了显式上界，并对有理 ε 给出计算最小界的算法。同一工具结果显示，OpenAI 于 2026 年 12 月 12 日发布这份 AI 生成的预印本及其 Lean 形式化，形式化已由 Andrew Sutherland 成功编译，但截至 2026 年 12 月尚未经数学界验证。评论者还引述仓库历史记录称，Levent Alpöge 曾于 2026 年 12 月 7 日宣布与同事通过分享 Lean 形式化问题陈述、借助 Claude 在若干相关问题上取得结果，而本预印本给出的是 OpenAI 自己的进路。",
+  "discussion": "评论者将这批结果与 Levent Alpöge 此前公布的广义黎曼猜想结果相比较，认为若 OpenAI 的扩展黎曼猜想证明成立，将构成另一条独立路线；也有人质疑 Alpöge 为何预先宣布却未发布完整结果。对 Lean 代码规模的转述被用来说明形式化工作量，但仍属未经同行评议的社区说法。",
+  "references": [
+    {
+      "title": "abc conjecture - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+    },
+    {
+      "title": "math /preprints /The-abc-conjecture-December-11-2026",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md"
+    },
+    {
+      "title": "Alpöge&#x27;s proof of the Riemann hypothesis - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge&#x27;s_proof_of_the_Riemann_hypothesis"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

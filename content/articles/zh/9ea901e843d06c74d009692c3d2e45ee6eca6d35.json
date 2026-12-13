@@ -1,0 +1,31 @@
+{
+  "id": "9ea901e843d06c74d009692c3d2e45ee6eca6d35",
+  "canonicalId": "1f327f284e06a9a0f9ae40ecd91085db30da3a04",
+  "slug": "软件缺陷为何是社会建构的",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-13T00:00:00Z",
+  "lang": "zh",
+  "title": "软件缺陷为何是社会建构的",
+  "summary": "rss · Sean Goedecke · 12月13日 00:00\n\n**「背景」** 程序的运行速度是独立于人类判断的客观事实，但作者认为，软件“是否存在 bug”并不是程序本身的属性，而是程序与使用、维护它的人之间的关系。\n\n**「方案」** 他举例说，自己曾把新手引导做得更“智能”，隐藏用户无权操作的设置，结果用户把它当作“间歇性显示 bug”上报；团队最终撤回改动，等于“修复”了这个“bug”。这说明未被实现的功能也可能被用户视为 bug：用户只关心事情能不能做成，因此任何软件在满足用户期待之前都天然“有 bug”。至于由谁定义 bug，则取决于项目规模：小项目听开发者，稍大的项目要听用户，大公司里则往往由所有者权衡，而像 Linux 这类专业软件还要求用户足够熟练；不同用户群体之间也常有冲突。崩溃、500 错误、编译器拒绝合法代码等“明显 bug”看似客观，但作者强调它们之所以明显，是因为人们达成了共识，仍然是人在判定。由此，作者认为“零 bug”在概念上不可能：它要求开发者、管理者和用户对软件应该做什么、怎么使用完全一致，而这受制于人与人之间难以消除的分歧；能做的只是尽量压缩“明显 bug”的范围，并持续权衡不同用户的重要性。\n\n**「启示」** 作者的结论是，bug 的消除不是纯粹的技术终点，而是持续协调开发者、用户与所有者期待的过程；理解这一点既能减少工程师的自责，也能让人对 AI 代理“消灭软件 bug”的承诺保持合理预期。\n\n**标签**: `#software engineering`, `#bug triage`, `#product management`, `#user expectations`, `#engineering culture`",
+  "score": 6,
+  "tags": [
+    "software engineering",
+    "bug triage",
+    "product management",
+    "user expectations",
+    "engineering culture"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Sean Goedecke"
+    }
+  ],
+  "originalUrl": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+  "originalSite": "seangoedecke.com",
+  "context": "程序的运行速度是独立于人类判断的客观事实，但作者认为，软件“是否存在 bug”并不是程序本身的属性，而是程序与使用、维护它的人之间的关系。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
