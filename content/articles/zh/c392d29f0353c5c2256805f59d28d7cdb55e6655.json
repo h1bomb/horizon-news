@@ -1,0 +1,41 @@
+{
+  "id": "c392d29f0353c5c2256805f59d28d7cdb55e6655",
+  "canonicalId": "9fc7dd53bac8cf0477de0e882ed85cf17cb313c7",
+  "slug": "gravity-linux-宣布-m4-mac-支持与-vulkan-14",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-13T19:39:00Z",
+  "lang": "zh",
+  "title": "Gravity Linux 宣布 M4 Mac 支持与 Vulkan 1.4",
+  "summary": "Gravity Linux 宣布为 M4 Mac 提供 Linux 支持，并包含 Vulkan 1.4 支持，面向希望在 Apple Silicon 设备上运行开源系统的用户。现有材料仅停留在发布公告层面，未说明具体兼容机型、安装方式或代码是否已上游合入。标题中“M5 发布在即”的说法属于推测，未提供可核实依据。",
+  "score": 7,
+  "tags": [
+    "linux",
+    "apple-silicon",
+    "vulkan",
+    "open-source",
+    "hardware"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ADevWithAnIdea",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50880229"
+    }
+  ],
+  "originalUrl": "https://gravitylinux.org/blog/m4-release/",
+  "originalSite": "gravitylinux.org",
+  "context": "在 Apple Silicon Mac 上运行 Linux 需要社区自行实现 GPU、音频等驱动；Mac 的扬声器尤其需要驱动持续读取传感器并限制输出，以防损坏。评论中提到的 Asahi Linux speakersafetyd 采用带外监控，而 Gravity Linux 的 beatdropd 被描述为内联 DSP，可同时处理音频样本和传感器数据；理解这一差异，是理解本次音频栈改动的背景。",
+  "discussion": "评论者围绕音频路径展开比较：amluto 认为 Gravity 的 beatdropd 看起来是真正的内联 DSP，会处理输出采样并监控 sense 数据，因此优于 Asahi 的 speakersafetyd；后者是在风险出现时切断、衰减或采取纠正措施的外部监控机制，他称后者限制过多且不安全。其他评论者则希望这些 Mac 支持能被上游化，以便在任意 Linux 发行版或 NixOS 上使用最新 MacBook；这些是期待，而非已确认的能力。",
+  "references": [
+    {
+      "title": "Linux For All M4 Class Macs with Vulkan 1.4; Significant… | TLDR",
+      "url": "https://tldr.tech/story/c1bb83fd-af69-4539-89ba-455fdba27859"
+    },
+    {
+      "title": "Gravity Linux M4 Vulkan 1.4: Inside Its GPU Architecture",
+      "url": "https://codesource.io/blog/gravity-linux-m4-vulkan-1-4-gpu-architecture"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

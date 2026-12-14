@@ -1,0 +1,49 @@
+{
+  "id": "9c4888d2eb4fd476c86778cadd4d3005402b75a8",
+  "canonicalId": "292fc8532a3172e1bfaccb6b516088c3e7c44a32",
+  "slug": "cve-2026-146431dropbear-ssh-定时侧信道可泄露-ecdsa-私钥",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T00:31:00Z",
+  "lang": "zh",
+  "title": "CVE-2026-146431：Dropbear SSH 定时侧信道可泄露 ECDSA 私钥",
+  "summary": "CVE-2026-146431 披露 Dropbear SSH 存在定时侧信道，可能被用于提取 ECDSA 私钥，影响使用该 SSH 实现并启用 ECDSA 的设备与服务。目前条目未给出受影响版本范围、攻击前提或经独立验证的利用细节，因此尚不能据此判断实际可利用性。",
+  "score": 7,
+  "tags": [
+    "security",
+    "SSH",
+    "Dropbear",
+    "vulnerability",
+    "embedded systems"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "cyphar",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50883369"
+    }
+  ],
+  "originalUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+  "originalSite": "nvd.nist.gov",
+  "context": "",
+  "discussion": "评论中，circularfoyers 称 OpenWrt 过去和当前稳定版默认禁用 ECDSA（近期快照除外），并指出同一更新 PR 似乎还默认启用了 P-384；asveikau 提醒大量嵌入式设备不会获得固件更新。alde 与 cozzyd 认为，如果泄露的是主机私钥，最坏后果是服务器冒充而非直接未授权访问，并质疑将 Dropbear 暴露在公网的做法。",
+  "references": [
+    {
+      "title": "CVE - 2026 - 146431 : Dropbear SSH Timing Leak Allows... | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50883369"
+    },
+    {
+      "title": "CVE - 2026 - 146431 : Dropbear SSH Vulnerability (CVSS 8.7)",
+      "url": "https://www.strix.ai/cve/CVE-2026-146431"
+    },
+    {
+      "title": "Dropbear (software) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dropbear_%28software%29"
+    },
+    {
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows... | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50883369"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

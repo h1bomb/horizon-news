@@ -1,0 +1,44 @@
+{
+  "id": "a9590e442d672ca153665f5777428e0bcb31abc5",
+  "canonicalId": "bc7fdf24570d4300fc056cf1ff0343dfb11277c8",
+  "slug": "微软-azure-多区域存储基础设施故障逾-8-小时",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T00:59:00Z",
+  "lang": "zh",
+  "title": "微软 Azure 多区域存储基础设施故障逾 8 小时",
+  "summary": "微软 Azure 的部分存储基础设施在多个地区发生故障，已持续超过 8 小时，导致部分存储资源无法访问，并波及依赖这些基础设施的其他云服务。微软表示，目前没有证据表明事件与网络安全攻击有关，故障可能与近期软件或配置变更有关，具体原因仍在调查。该公司已暂停常规部署活动并启动服务器恢复程序，但全面恢复时间尚未确定。",
+  "score": 7,
+  "tags": [
+    "Azure",
+    "cloud outage",
+    "storage infrastructure",
+    "incident response",
+    "Microsoft"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://m.sohu.com/a/1114383788_313745",
+  "originalSite": "m.sohu.com",
+  "context": "Azure Storage 是众多 Azure 服务共用的基础依赖，存储操作失败或延迟升高会连带影响依赖它的其他云服务。Azure 状态页记录，此次故障约始于 2026 年 12 月 13 日 17:20 UTC，涉及多个区域的存储基础设施。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Azure status history | Microsoft Azure",
+      "url": "https://azure.status.microsoft/en-us/status/history/"
+    },
+    {
+      "title": "India&#x27;s largest airline cancels flights amid global Microsoft outage",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+    },
+    {
+      "title": "WhatsApp, Instagram, Facebook down amid global Microsoft Azure ...",
+      "url": "https://www.indiatoday.in/technology/story/whatsapp-instagram-services-likely-hit-downdetector-shows-spike-in-complaints-3060680-2026-12-14"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

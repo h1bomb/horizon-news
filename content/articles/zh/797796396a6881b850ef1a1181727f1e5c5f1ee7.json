@@ -1,0 +1,31 @@
+{
+  "id": "797796396a6881b850ef1a1181727f1e5c5f1ee7",
+  "canonicalId": "7d2787892ded9380a91d5b83510cfcb88a438752",
+  "slug": "atlas-950-superpod-上用-vllm-ascend-服务-deepseek-v41-flash",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T00:00:00Z",
+  "lang": "zh",
+  "title": "Atlas 950 SuperPoD 上用 vLLM Ascend 服务 DeepSeek-V4.1-Flash",
+  "summary": "rss · vLLM Blog · 12月14日 00:00\n\n**「背景」** vLLM Ascend 团队在 64 卡 Atlas 950 SuperPoD（Ascend 950DT）上评测 DeepSeek-V4.1-Flash 的解码性能，核心配置为 DEP64（DP64+EP64+TP1）。128K/1K 负载的逻辑输入为 131,072 token、输出 1,024 token，KV 为 Mock，推测解码 DSpark 每步提 3 个草稿 token、合成接受长度 3.25；所有批次均在无排队请求的稳态下测量。\n\n**「方案」** 模型有 384 个路由专家、每 rank 一份副本，EP64 时每 NPU 只剩 7 个物理专家。据作者报告，在每 NPU 32 并发下，输出吞吐从 DEP8 的 3,409.63 tok/s/NPU 升至 DEP64 的 6,604.65（+93.7%），平均解码步从 30.13 ms 降到 15.80 ms；目标 MegaMoE 阶段从 18.16 ms 降至 5.06 ms，贡献了 HBM 配置间步时缩减的约 95%，而目标模型其余部分稳定在约 8 ms，因此 DEP32→DEP64 吞吐只再增 10.29%。框架侧优化包括：按批计算一次请求边界与窗口位置、在兼容 KV cache 组间共享，并以两个批处理 kernel 替代多次小 launch，使 8 请求/DP rank 下中位步延迟降 20%、高吞吐下每步省 400 µs 以上；indexer 元数据在解码图内另一 stream 上提前与前面层并行；每 rank 的 EngineCore/worker 绑定到 NUMA 本地 CPU 池（小批配置下 5 个逻辑 CPU 共享，3 个专用于回收等）；对 attention 输出投影（wo\\_a 按 attention-output 组、wo\\_b 按输入通道切分）和 LM head（按词表切分）做细粒度 TP，以 All-to-All 加 Reduce-Scatter/All-Gather 交换。MegaMoE 走 W4A4：MegaMHC 把 MXFP4 激活与 scale 直接写入通信缓冲，共享专家保留 MXFP8，两次专家 GEMM 均为 FP4×FP4，AIV 上融合 SwiGLU、路由权重与重量化并把结果打包给 GMM2；Combine 用 URMA 把完成的输出 tile 直写 token 属主的接收缓冲、跳过 UB 暂存，并以 BF16 哨兵值实现 Data-as-Flag 完成检测。等批量下 W4A4 相对 W4A8 的加速从 1.065×（batch 128）升到 1.276×（batch 1024）。作者同时说明 DeepInfer 参考点是图上近似读数，且这些为厂商自测结果。\n\n**「启示」** 作者的经验表明，宽专家并行通过把专家摊薄到更多 NPU 大幅压缩 MoE 步时，但当这一阶段被压缩后，通信与主机侧提交开销、以及注意力投影和 LM head 的冗余计算就成为下一步优化的主要目标。\n\n**标签**: `#LLM inference`, `#vLLM Ascend`, `#wide expert parallelism`, `#MoE quantization`, `#Ascend NPU`",
+  "score": 8,
+  "tags": [
+    "LLM inference",
+    "vLLM Ascend",
+    "wide expert parallelism",
+    "MoE quantization",
+    "Ascend NPU"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
+  "originalSite": "vllm.ai",
+  "context": "vLLM Ascend 团队在 64 卡 Atlas 950 SuperPoD（Ascend 950DT）上评测 DeepSeek-V4.1-Flash 的解码性能，核心配置为 DEP64（DP64+EP64+TP1）。128K/1K 负载的逻辑输入为 131,072 token、输出 1,024 token，KV 为 Mock，推测解码 DSpark 每步提 3 个草稿 token、合成接受长度 3.25；所有批次均在无排队请求的稳态下测量。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

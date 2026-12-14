@@ -1,0 +1,49 @@
+{
+  "id": "fb89266d75d6753132e8098ebb550b0c0ee1b304",
+  "canonicalId": "292fc8532a3172e1bfaccb6b516088c3e7c44a32",
+  "slug": "cve-2026-146431-dropbear-ssh-timing-leak-may-expose-ecdsa-host-keys",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T00:31:00Z",
+  "lang": "en",
+  "title": "CVE-2026-146431: Dropbear SSH Timing Leak May Expose ECDSA Host Keys",
+  "summary": "CVE-2026-146431 describes a timing side channel in Dropbear SSH that could allow extraction of ECDSA private keys. The item does not identify affected versions, attack preconditions, or demonstrated exploitation, but the risk applies to Dropbear deployments, particularly embedded and network devices. Community commenters interpreted the likely impact as host-key disclosure enabling server impersonation rather than direct unauthorized access, though that is their assessment rather than a vendor statement.",
+  "score": 7,
+  "tags": [
+    "security",
+    "SSH",
+    "Dropbear",
+    "vulnerability",
+    "embedded systems"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "cyphar",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50883369"
+    }
+  ],
+  "originalUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+  "originalSite": "nvd.nist.gov",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "CVE - 2026 - 146431 : Dropbear SSH Timing Leak Allows... | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50883369"
+    },
+    {
+      "title": "CVE - 2026 - 146431 : Dropbear SSH Vulnerability (CVSS 8.7)",
+      "url": "https://www.strix.ai/cve/CVE-2026-146431"
+    },
+    {
+      "title": "Dropbear (software) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dropbear_%28software%29"
+    },
+    {
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows... | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50883369"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

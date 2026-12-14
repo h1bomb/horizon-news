@@ -1,0 +1,36 @@
+{
+  "id": "d089d13460589c90ba1c22c28abf9103f61d1bf9",
+  "canonicalId": "0786e71d42a925e32bb218d0fe29a5ac7502e3ce",
+  "slug": "github-项目演示-oneplus-pad-2-pro-运行原生-macos",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-13T21:00:00Z",
+  "lang": "zh",
+  "title": "GitHub 项目演示 OnePlus Pad 2 Pro 运行原生 macOS",
+  "summary": "GitHub 项目 yzddmr6/onepluspad-2pro-macos 展示在一加 OnePlus Pad 2 Pro 上运行原生 macOS；该设备是一款非苹果的 ARM 平板，因此这属于跨设备的操作系统移植（OS bring-up）尝试。现有材料只给出项目名称、目标设备和“原生 macOS”这一概括性描述，没有说明所运行的 macOS 版本、哪些硬件功能可用、安装前提或稳定性，也没有提供独立测试结果。项目提供了英文 README，但目前无法据此判断其可复现性和日常可用性。",
+  "score": 8,
+  "tags": [
+    "macOS",
+    "OS bring-up",
+    "ARM tablets",
+    "hardware hacking"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "subtlemuffins",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50881180"
+    }
+  ],
+  "originalUrl": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+  "originalSite": "github.com",
+  "context": "一加平板 2 Pro 是搭载高通骁龙 8 Elite 的 Android 平板；在 macOS 之前，同一款设备已有社区项目在推进面向上游的 Ubuntu Desktop 移植，包含 GNOME 桌面、双启动、设备包和安装工具。这类移植要先解决引导链、设备树与各类外设驱动，之后才能让非原生系统接管整机；本次 macOS 项目同样以触控、压感手写笔和磁吸键盘可用作为工作状态的一部分。",
+  "discussion": "Hacker News 评论者重点关注这类操作系统移植如何借助 AI 代理完成：Wowfunhappy 询问代理如何在目标硬件上自主测试，mortenjorck 则指出 README 中的安装片段更像一段代理提示，而非 shell 命令，并追问这款平板在美国是否能买到。这些讨论提出了实际操作和获取设备方面的问题，但现有评论中没有给出可验证的答案。",
+  "references": [
+    {
+      "title": "Ubuntu Desktop for OnePlus Pad 2 Pro - Open Source Project Profile...",
+      "url": "https://reporank.net/en/repo/yzddmr6-onepluspad-2pro-mainline.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

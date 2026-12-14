@@ -1,0 +1,31 @@
+{
+  "id": "1113435f4e96cf8efc8e7902d9e5493d0504988e",
+  "canonicalId": "7d2787892ded9380a91d5b83510cfcb88a438752",
+  "slug": "serving-deepseek-v41-flash-on-atlas-950-with-vllm-ascend",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T00:00:00Z",
+  "lang": "en",
+  "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 with vLLM Ascend",
+  "summary": "rss · vLLM Blog · Dec 14, 00:00\n\n**「Background」** This vendor engineering report asks how well DeepSeek-V4.1-Flash, a large mixture-of-experts model, can be decoded on a 64-NPU Atlas 950 SuperPoD using vLLM Ascend, and which framework and kernel choices shape wide expert-parallel serving. Wide EP spreads routed experts across many ranks, trading per-rank expert work for dispatch and combine communication.\n\n**「Solution」** In a 128K-input/1K-output benchmark using Mock KV and synthetic DSpark acceptance, the team measured six per-NPU batch sizes at DEP64 \\(DP64/EP64/TP1\\), with 384 routed experts and seven per NPU. At 32 concurrent requests per NPU, throughput reached 6,604.65 output tok/s/NPU, up 93.7% from 3,409.63 at DEP8, while mean decode step fell from 30.13 to 15.80 ms; the report attributes most of the HBM-configuration gain to target MegaMoE falling from 18.16 to 5.06 ms per step, with the rest of the model near 8 ms. Framework work shared attention metadata and batched small launches, pinned each rank&\\#x27;s EngineCore and worker threads to NUMA-local CPU pools to reduce submission jitter across expert exchanges, and sharded the attention output projection and LM head across DP subgroups. The MegaMoE work used a direct MXFP4 handoff from MegaMHC into dispatch, fused SwiGLU, routing-weighting, and requantization between GMM1 and GMM2, and used URMA direct writes plus Data-as-Flag completion for Combine; the authors report a W4A4 kernel speedup over W4A8 from 1.065x at batch 128 to 1.276x at batch 1,024. They note that DeepInfer coordinates are approximate and that the results rely on synthetic acceptance and Mock KV.\n\n**「Takeaway」** The authors conclude that wide EP plus coordinated framework, kernel, and interconnect tuning can materially improve large-MoE decode, but at EP64 the step time outside MegaMoE now limits further gains; they plan system-level work across workloads, kernels, and scheduling.\n\n**Tags**: `#LLM inference`, `#vLLM Ascend`, `#wide expert parallelism`, `#MoE quantization`, `#Ascend NPU`",
+  "score": 8,
+  "tags": [
+    "LLM inference",
+    "vLLM Ascend",
+    "wide expert parallelism",
+    "MoE quantization",
+    "Ascend NPU"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
+  "originalSite": "vllm.ai",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
