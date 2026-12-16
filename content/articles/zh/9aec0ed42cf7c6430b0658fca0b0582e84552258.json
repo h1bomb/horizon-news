@@ -1,0 +1,37 @@
+{
+  "id": "9aec0ed42cf7c6430b0658fca0b0582e84552258",
+  "canonicalId": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
+  "slug": "go-项目要求贡献者先自审代码再请求维护者评审",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T14:53:00Z",
+  "lang": "zh",
+  "title": "Go 项目要求贡献者先自审代码再请求维护者评审",
+  "summary": "Go 项目在其官方博客中提出，今后贡献者在请求项目维护者评审代码或缺陷报告之前，应先自行审查并充分理解自己的贡献。该要求面向向 Go 提交代码或问题报告的贡献者，强调的是作者对提交内容负责，而不是把理解代码的责任留给维护者。在 LLM 辅助编程日益普及的背景下，这一期望把作者自我审查设为请求维护者评审的前提。",
+  "score": 7,
+  "tags": [
+    "Go",
+    "open source",
+    "AI-assisted coding",
+    "software engineering",
+    "developer policy"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "technics256",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50905666"
+    }
+  ],
+  "originalUrl": "https://go.dev/blog/llm-era",
+  "originalSite": "go.dev",
+  "context": "Go 项目的外部代码贡献通常需要经过项目维护者的代码评审才能合入，评审工作由社区维护者承担。生成式 AI 降低了产出代码补丁和问题报告的成本，也使维护者在投入评审时间前更难判断贡献者是否真正理解改动，因此项目方在官方博客中说明了作者自审这一前置要求。",
+  "discussion": "贡献者需要在请求评审前自行审查并理解提交内容，包括使用 AI 辅助编写的部分；这使提交前的自查成为进入维护者评审流程的条件。\n\n有评论者认为该要求合理且宽松，但指出在“假定善意”的评审文化中，维护者往往要投入时间后才发现贡献质量不足；另一观点则认为方向正确却缺少强有力的执行机制，可能需要声誉系统来约束。还有评论者观察到，基础开源基础设施倾向于更严格评审或对 AI 持怀疑态度，而面向用户的应用开发则更少审查代码，担心两类实践会分化。",
+  "references": [
+    {
+      "title": "Go Contributions in the LLM Era - The Go Programming Language",
+      "url": "https://go.dev/blog/llm-era"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

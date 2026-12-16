@@ -1,0 +1,36 @@
+{
+  "id": "1ac75afc24d8dbfdfd4388b7811922626d2e006d",
+  "canonicalId": "4ff0dc14799fdb3fa106755b8e6c18855bb5464c",
+  "slug": "用-fly-sprites-为-datasette-agent-提供沙箱代码执行",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T23:54:00Z",
+  "lang": "zh",
+  "title": "用 Fly Sprites 为 Datasette Agent 提供沙箱代码执行",
+  "summary": "在 Fly.io 发布 Sprites 2.0 的同一天，Simon Willison 通过视频演示了新的开源插件 datasette-agent-sandbox-sprites，为 Datasette Agent 提供基于 Sprites 2.0 的沙箱化代码执行环境。该插件是 Willison 计划中的通用 datasette-agent-sandbox 抽象的第一个后端，演示场景包括导入任意数据以及执行无法仅用 SQL 查询表达的数据清理操作。目前展示的是插件演示，而非经过独立性能或安全性评估的结果。",
+  "score": 7,
+  "tags": [
+    "Datasette Agent",
+    "sandboxing",
+    "code execution",
+    "AI agents",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "originalSite": "simonwillison.net",
+  "context": "",
+  "discussion": "对于使用 Datasette Agent 的开发者，该插件提供了一条把这些数据处理代码放入 Sprites 沙箱执行的路径，而不必将操作限制在 SQL 查询内。不过，通用的 datasette-agent-sandbox 抽象仍在规划中，当前集成应以这个首个后端的插件接口为准，并预期后续抽象可能带来接口调整。",
+  "references": [
+    {
+      "title": "Sprites by Fly.io | Linux computers for agents",
+      "url": "https://fly.io/sprites/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "a7b7fd0c4f5aac04dc1443f5cf20f03cad608c74",
+  "canonicalId": "4ff0dc14799fdb3fa106755b8e6c18855bb5464c",
+  "slug": "fly-sprites-20-backend-adds-sandboxed-code-execution-to-datasette-agent",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T23:54:00Z",
+  "lang": "en",
+  "title": "Fly Sprites 2.0 backend adds sandboxed code execution to Datasette Agent",
+  "summary": "A new plugin, datasette-agent-sandbox-sprites, lets Datasette Agent run code in Fly.io Sprites 2.0 sandboxes; Simon Willison demonstrated it in an Advent Day 15 video alongside Fly.io&\\#x27;s release of Sprites 2.0. Willison built it to support operations such as importing arbitrary data and running data cleanup that cannot be expressed with SQL queries alone. It is the first backend for his planned datasette-agent-sandbox abstraction, intended to provide a general sandbox interface instead of tying Datasette Agent to one provider.",
+  "score": 7,
+  "tags": [
+    "Datasette Agent",
+    "sandboxing",
+    "code execution",
+    "AI agents",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "originalSite": "simonwillison.net",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Sprites by Fly.io | Linux computers for agents",
+      "url": "https://fly.io/sprites/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

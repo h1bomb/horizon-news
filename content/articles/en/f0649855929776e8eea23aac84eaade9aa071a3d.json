@@ -1,0 +1,45 @@
+{
+  "id": "f0649855929776e8eea23aac84eaade9aa071a3d",
+  "canonicalId": "8929de08e238cd1ae440050dac7ac14daab8c4b5",
+  "slug": "anthropic-and-openai-go-sdks-added-75-mb-to-a-binary",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T16:19:00Z",
+  "lang": "en",
+  "title": "Anthropic and OpenAI Go SDKs added 75 MB to a binary",
+  "summary": "A developer’s investigation reported that including the Anthropic and OpenAI Go SDKs added roughly 75 MB to a Go binary. In the Hacker News thread, an OpenAI API engineer said the post prompted an immediate ~20% reduction in the OpenAI Go SDK’s binary size, with further trimming fixes under discussion. The 75 MB figure comes from the author’s build, while the 20% reduction is an OpenAI claim tied to a linked commit.",
+  "score": 8,
+  "tags": [
+    "Go",
+    "binary size",
+    "SDKs",
+    "dependency analysis",
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jo3\\_l",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906767"
+    }
+  ],
+  "originalUrl": "https://jo3-l.dev/posts/chonky-sdk/",
+  "originalSite": "jo3-l.dev",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - openai/openai-go: The official Go library for the ...",
+      "url": "https://github.com/openai/openai-go"
+    },
+    {
+      "title": "OpenAI Go API Library | OpenAI API Reference",
+      "url": "https://developers.openai.com/api/reference/go"
+    },
+    {
+      "title": "GitHub - openai/openai-go: The official Go library for the ...",
+      "url": "https://github.com/openai/openai-go"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

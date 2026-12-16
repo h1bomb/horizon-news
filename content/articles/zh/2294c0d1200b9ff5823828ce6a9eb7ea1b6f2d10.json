@@ -1,0 +1,41 @@
+{
+  "id": "2294c0d1200b9ff5823828ce6a9eb7ea1b6f2d10",
+  "canonicalId": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
+  "slug": "研究员未获苹果回应后公开-ios-零日漏洞",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T16:03:00Z",
+  "lang": "zh",
+  "title": "研究员未获苹果回应后公开 iOS 零日漏洞",
+  "summary": "安全研究员 lostfnm 在未获得苹果回应后，将其 iOS 漏洞利用代码公开在 GitHub 的 hotd0g 仓库中；他称自己没有持续追问，并认为苹果有足够资源处理漏洞赏金报告。评论者将该问题描述为应用沙箱绕过：任何已安装应用都可能在没有权限或授权的情况下读取其他应用及“照片”“文件”等苹果自带应用的数据，且据称 Lockdown Mode、卸载快捷指令或关闭 Siri 都无法缓解。相关严重性和 App Store 审核能否拦截恶意应用目前只是评论者说法，所给材料未提供独立技术验证或苹果回应。",
+  "score": 7,
+  "tags": [
+    "iOS security",
+    "zero-day disclosure",
+    "bug bounty",
+    "sandbox isolation",
+    "Apple"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "edent",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906571"
+    }
+  ],
+  "originalUrl": "https://github.com/lostfnm/hotd0g",
+  "originalSite": "github.com",
+  "context": "iOS 通过沙盒机制隔离各个应用：每个应用都运行在受限环境中，若要访问自身存储目录以外的文件，必须获得额外授权。据 MacRumors 报道，这个名为 hotd0g 的漏洞据称影响 iOS 15 至 iOS 27.3，研究者 lostfnm 表示已于 7 月 24 日向苹果提交报告，并以公开信形式在 GitHub 上发布。",
+  "discussion": "评论区的争论集中在披露责任与苹果的漏洞赏金流程：lostfnm 认为持续跟进不是自己的义务，而多位评论者认为苹果资源充足、应及时响应并支付赏金。另有评论者援引 1983 年 Berkeley Unix 的 /dev/kmem 键盘记录漏洞作为公开漏洞推动修复的先例，并讨论用户可采取的有限防护。",
+  "references": [
+    {
+      "title": "Hotd 0 g flaw lets malicious iPhone apps escape Apple sandbox",
+      "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox"
+    },
+    {
+      "title": "MacRumors: Apple News and Rumors",
+      "url": "https://www.macrumors.com/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

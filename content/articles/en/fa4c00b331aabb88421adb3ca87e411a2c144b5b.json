@@ -1,0 +1,31 @@
+{
+  "id": "fa4c00b331aabb88421adb3ca87e411a2c144b5b",
+  "canonicalId": "ef4a7b41035e3f12bf15dd46e4164bf770f6db9c",
+  "slug": "scaling-kimi-k31-pro-with-multi-node-disaggregated-inference-on-mi355x",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T00:00:00Z",
+  "lang": "en",
+  "title": "Scaling Kimi K3.1 Pro with multi-node disaggregated inference on MI355X",
+  "summary": "rss · vLLM Blog · Dec 16, 00:00\n\n**「Background」** Multi-turn agentic workloads replay 100K+ token histories, so serving cost hinges on usable tokens per GPU-hour. On the 2.8T-parameter hybrid MoE Kimi K3.1 Pro, single-node MI355X serving forces prefill and decode to share one parallelism layout and HBM pool, wasting compute at low concurrency and exhausting KV capacity under load.\n\n**「Solution」** With multi-node disaggregated inference in vLLM, the authors report 63.1M total tokens/$ at 2P3D c264 \\(55.2 tok/s/user\\), 38.0M at 1P2D c64, and 5.74M at 1P1D c8 \\(335.3 tok/s/user\\) under $1.50/GPU-hr reference pricing—+21.9% to +48.4% over overlapping single-node points and +40.4% over the Day-0 peak. Prefill runs TP8 with 8-way decode context parallelism \\(DCP8\\) and MegaMoE EP8; decode switches between DCP8 for throughput and DCP1 with draft K=7 for low latency via a same-rail MoRI-IO handoff. About 1.8 TB of host DRAM per node \\(~9 TB in 2P3D\\) is pooled as a shared KV tier serving 62.2% of queried prefill tokens at c264, with shortest-prefill-first admission and load-aware routing. Removing TP collectives around MegaMoE EP8 turned an 11% slowdown into a -9.9% wall-time reduction, and Large-M MXFP4 reached -14.7% \\(420.0 to 358.1 s\\), while HBM reclamation preserved 44.73 GiB P / 72.60 GiB D available KV per GPU at 0.95 utilization. The authors note full-stack points are single 3,600-second runs, mechanism numbers come from controlled A/B tests or microbenchmarks, and real-weight GSM8K scores 97.88%–98.33% strict match.\n\n**「Takeaway」** The larger point is that right-sizing phase-specific parallelism, co-designing collective removal with HBM recovery, and replacing recomputation and queueing with host memory and scheduling can push both throughput and interactivity across the serving frontier.\n\n**Tags**: `#vLLM`, `#disaggregated inference`, `#AMD MI355X`, `#MoE`, `#KV cache`",
+  "score": 8,
+  "tags": [
+    "vLLM",
+    "disaggregated inference",
+    "AMD MI355X",
+    "MoE",
+    "KV cache"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+  "originalSite": "vllm.ai",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

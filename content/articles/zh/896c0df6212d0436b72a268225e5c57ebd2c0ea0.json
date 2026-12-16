@@ -1,0 +1,41 @@
+{
+  "id": "896c0df6212d0436b72a268225e5c57ebd2c0ea0",
+  "canonicalId": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
+  "slug": "rtings-称发现电视固件针对其测试改变行为",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T00:26:00Z",
+  "lang": "zh",
+  "title": "Rtings 称发现电视固件针对其测试改变行为",
+  "summary": "Rtings 表示发现电视固件中出现对其名称的引用，并似乎会在测试过程中改变行为，这引发了对消费电视评测中“跑分作弊”的担忧。评论中引用的 Rtings 更新称，LG 已于 12 月 1 日发布固件 43.22.38，该版本在播放真实内容时修复了抖动（judder），固件中的抖动功能也不再引用 RTINGS，但 SDR 亮度和白平衡功能仍保留相关引用。Rtings 表示将重新测试受影响的电视并更新评测。",
+  "score": 7,
+  "tags": [
+    "TV hardware",
+    "benchmark cheating",
+    "firmware",
+    "consumer electronics",
+    "hardware reviews"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "zdw",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50912948"
+    }
+  ],
+  "originalUrl": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "originalSite": "youtube.com",
+  "context": "据 FlatpanelsHD 报道，Rtings 最初是在收到读者线索后，于一台 LG 电视固件中发现与其测试方法相关的引用，随后将反编译范围扩大到 LG、三星、TCL 和海信，并在这些品牌的固件中发现类似引用。LG 此后发布的 43.22.38 固件修复了真实内容播放时的抖动，并移除了抖动功能中的 RTINGS 引用，但 SDR 亮度和白平衡功能仍保留相关引用。",
+  "discussion": "评论者争论这究竟暴露了厂商作弊，还是说明部分测试本身不切实际：bawolff 质疑要求电视识别被放大到 4K 的 480p 内容再以不同算法处理是否合理，另有评论追问为何 LG 只在识别测试视频时实现 25 帧/秒播放。也有评论担忧此类针对第三方基准的定向优化是否构成欺诈，以及还有多少指标长期被这样操纵。",
+  "references": [
+    {
+      "title": "RTINGS finds TV firmware code referencing its review tests ...",
+      "url": "https://curiouscats.ai/breaking-news/rtings-finds-tv-firmware-code-referencing-its-review-tests-lg-tcl-hisense"
+    },
+    {
+      "title": "TV brands caught building benchmark detection into firmware",
+      "url": "https://www.flatpanelshd.com/news.php?subaction=showfull&amp;id=1797411620"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

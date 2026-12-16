@@ -1,0 +1,49 @@
+{
+  "id": "ecbe994057fc56e722832ab8cfcf2c0ba2ccb7bf",
+  "canonicalId": "9665f5212c75249cb414a8075ccbc41e8233578c",
+  "slug": "commaai-发布-openpilot-10端到端学习版本",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T19:14:00Z",
+  "lang": "zh",
+  "title": "Comma.ai 发布 OpenPilot 1.0：端到端学习版本",
+  "summary": "Comma.ai 发布了 OpenPilot 1.0，这是其开源驾驶辅助平台的新版本。社区评论引用的发布内容称，该系统以 1000 万分钟人类驾驶数据进行端到端学习。由于没有可用的原始正文，具体支持车型、功能条件和独立安全验证结果未在材料中说明。",
+  "score": 8,
+  "tags": [
+    "openpilot",
+    "autonomous driving",
+    "open source",
+    "end-to-end learning",
+    "ADAS"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "aghuang",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50909348"
+    }
+  ],
+  "originalUrl": "https://blog.comma.ai/openpilot1.0/",
+  "originalSite": "blog.comma.ai",
+  "context": "openpilot 是 comma.ai 的开源驾驶辅助项目；据其发布说明，0.1 alpha 版在十年前推出，1.0 版是该版本系列历经十年后的首个正式版。此次发布定位为对车主现有车辆驾驶辅助功能的升级。",
+  "discussion": "有长期用户称其在通勤和多次硬件迭代中带来明显体验改善，并表示只愿购买受支持车型；也有评论者质疑 1000 万分钟训练数据不足以覆盖边缘场景，并援引 NHTSA 文件担忧其安全记录。上述内容均为评论者的个人体验或主张，并非材料中经独立核实的数据。",
+  "references": [
+    {
+      "title": "Introducing openpilot 1.0 - comma.ai blog",
+      "url": "https://blog.comma.ai/openpilot1.0/"
+    },
+    {
+      "title": "NHTSA investigates comma.ai’s openpilot over 5 crashes that ...",
+      "url": "https://electrek.co/2026/09/24/comma-ai-openpilot-nhtsa-investigation-crashes/"
+    },
+    {
+      "title": "NHTSA Investigates Comma AI Openpilot After Fatal Crashes",
+      "url": "https://www.hotcars.com/comma-ai-openpilot-nhtsa-investigation/"
+    },
+    {
+      "title": "NHTSA Investigates Comma AI Openpilot After Fatal Crashes",
+      "url": "https://riviantrackr.com/news/nhtsa-comma-ai-openpilot-investigation/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

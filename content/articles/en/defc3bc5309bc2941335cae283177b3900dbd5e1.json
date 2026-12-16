@@ -1,0 +1,53 @@
+{
+  "id": "defc3bc5309bc2941335cae283177b3900dbd5e1",
+  "canonicalId": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
+  "slug": "researcher-releases-ios-exploit-saying-apple-did-not-respond",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T16:03:00Z",
+  "lang": "en",
+  "title": "Researcher releases iOS exploit, saying Apple did not respond",
+  "summary": "A security researcher has publicly released an iOS exploit, saying Apple did not respond to the report. Commenters characterized it as an app-sandbox bypass that could let an installed app read data from other apps, including Apple&\\#x27;s Photos and Files, without permissions or entitlements, and said Lockdown Mode did not prevent it; those technical claims were not independently verified in the supplied material. The researcher said they did not send follow-up messages and argued that Apple has enough resources to keep its bug bounty program moving.",
+  "score": 7,
+  "tags": [
+    "iOS security",
+    "zero-day disclosure",
+    "bug bounty",
+    "sandbox isolation",
+    "Apple"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "edent",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906571"
+    }
+  ],
+  "originalUrl": "https://github.com/lostfnm/hotd0g",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - lostfnm / hotd 0 g · GitHub",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "title": "Hotd 0 g flaw lets malicious iPhone apps escape Apple sandbox",
+      "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox"
+    },
+    {
+      "title": "MacRumors: Apple News and Rumors",
+      "url": "https://www.macrumors.com/"
+    },
+    {
+      "title": "New iOS 16 Lockdown Mode Can Protect You From... - CNET",
+      "url": "https://www.cnet.com/tech/mobile/new-ios-16-lockdown-mode-can-protect-you-from-cyberattacks-how-to-use-it/"
+    },
+    {
+      "title": "About Lockdown Mode - Apple Support",
+      "url": "https://support.apple.com/en-us/105120"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

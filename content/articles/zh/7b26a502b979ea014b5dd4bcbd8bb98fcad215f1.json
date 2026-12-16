@@ -1,0 +1,31 @@
+{
+  "id": "7b26a502b979ea014b5dd4bcbd8bb98fcad215f1",
+  "canonicalId": "ef4a7b41035e3f12bf15dd46e4164bf770f6db9c",
+  "slug": "在-mi355x-上用-vllm-多节点分离推理扩展-kimi-k31-pro",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T00:00:00Z",
+  "lang": "zh",
+  "title": "在 MI355X 上用 vLLM 多节点分离推理扩展 Kimi K3.1 Pro",
+  "summary": "rss · vLLM Blog · 12月16日 00:00\n\n**「背景」** 对 Kimi K3.1 Pro 这类 2.8T 参数、1M 上下文的混合 MoE 模型，AgentX 多轮编码代理要反复重放 10 万 token 以上历史；若把 prefill 与 decode 绑在同一 8 卡 MI355X 节点，两个阶段被迫共用并行布局和 HBM，低并发浪费算力，高并发则 KV 容量不足。\n\n**「方案」** 作者把每个 8 卡 MI355X 节点拆成独立的 prefill 或 decode 池（1P1D 至 2P3D）：prefill 统一 TP8/DCP8+EP8，decode 在低 ITL 模式用 DCP1、K=7，在吞吐模式用 DCP8、K=4，并借同 rail 的 MoRI-IO 完成分片转换。按交互性调整 P:D 比例后，2P3D c264 达 63.08M tok/$、55.2 tok/s/user，c8 达 335.3 tok/s/user；重叠交互点较单节点提升 21.9%–48.4%。为避免重算长历史，每节点约 1.8 TB 主机 DRAM 经 MoRI-UMBP 提供 c264 下 62.2% 的 prefill token；SPF 准入与负载感知路由把恢复后等待降低 66.6%、P90 TTFT 降低 11.7%。Prefill 端用序列并行并复制共享专家/潜变量以消除 TP collective，使 MegaMoE EP8 先降 9.9%，叠加 Large-M MXFP4 后 128K 基准中位耗时降 14.7%（420.0→358.1 s）；页表分桶把孤立 P-worker 吞吐提高 25.7%，ShardQ 对长冷突发增益 2.5%–4.1%。经缓冲区去重、工作区有界化与启动碎片整理，0.95 利用率下仍保留 44.73 GiB（P）/72.60 GiB（D）KV；真实权重 GSM8K 严格匹配率为 97.88%–98.33%。\n\n**「启示」** 作者的经验是，分离推理的收益来自按阶段定制并行与 P:D 比例、用主机内存接住被逐出的 KV、并用调度路由消除重算和排队空泡，而非单个内核优化。需注意这是厂商在特定基准上的结果：全栈扫描为单次 3600 秒运行，吞吐扫描使用合成接受曲线，部分组件对比并非单变量 A/B。\n\n**标签**: `#vLLM`, `#disaggregated inference`, `#AMD MI355X`, `#MoE`, `#KV cache`",
+  "score": 8,
+  "tags": [
+    "vLLM",
+    "disaggregated inference",
+    "AMD MI355X",
+    "MoE",
+    "KV cache"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+  "originalSite": "vllm.ai",
+  "context": "对 Kimi K3.1 Pro 这类 2.8T 参数、1M 上下文的混合 MoE 模型，AgentX 多轮编码代理要反复重放 10 万 token 以上历史；若把 prefill 与 decode 绑在同一 8 卡 MI355X 节点，两个阶段被迫共用并行布局和 HBM，低并发浪费算力，高并发则 KV 容量不足。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

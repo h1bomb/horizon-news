@@ -1,0 +1,41 @@
+{
+  "id": "9e5c0c2598881f4a8e8262e062480ad576d3a854",
+  "canonicalId": "8929de08e238cd1ae440050dac7ac14daab8c4b5",
+  "slug": "anthropic-与-openai-go-sdk-导致二进制膨胀约-75-mb",
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-15T16:19:00Z",
+  "lang": "zh",
+  "title": "Anthropic 与 OpenAI Go SDK 导致二进制膨胀约 75 MB",
+  "summary": "一位开发者的分析显示，Anthropic 和 OpenAI 的 Go SDK 会让二进制文件增大约 75 MB。OpenAI API 团队工程师 justinblat 在 Hacker News 讨论中回应称，团队在该文发布后立即通过一次提交将二进制体积缩小了 20%，并正在评估进一步精简的方案，包括可能推出仅面向 Responses API 端点的版本。这里的 20% 是 OpenAI 工程师对已提交改动的说法，后续修复仍在讨论中。",
+  "score": 8,
+  "tags": [
+    "Go",
+    "binary size",
+    "SDKs",
+    "dependency analysis",
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jo3\\_l",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906767"
+    }
+  ],
+  "originalUrl": "https://jo3-l.dev/posts/chonky-sdk/",
+  "originalSite": "jo3-l.dev",
+  "context": "Go 编译器默认只保留可达代码，但方法级裁剪（method pruning）依赖静态可达性分析，凡是经接口、反射或第三方库链路被引用的方法都可能被整体保留，因此一个 SDK 间接引入的包往往会连带拖进大量无关代码。openai-go 是 OpenAI 官方维护的 Go 库，Anthropic 的 Go SDK 也属同类官方客户端，二者正是本次体积膨胀的来源。",
+  "discussion": "对依赖官方 openai-go 的 Go 应用而言，最直接的变化来自上游：一位 OpenAI 工程师在评论中表示，团队在这篇文章发布后立即将二进制体积削减了约 20%，并正在评估进一步精简方案；使用该 SDK 的团队在升级或评估发布体积时，应确认所用版本是否已包含这些改动。\n\n有开发者报告，在同时集成这两个 SDK 及其他依赖的 Go 桌面应用中，他通过处理多个会禁用方法裁剪的因素，将各平台下载体积控制在约 30 MB，并提到 html/template 与 gRPC 的 x/net 组件是相关因素之一。另有开发者主张直接调用 REST API，称自建支持七家提供商（含流式）的客户端仅增加约 0.2 MB；也有评论提到 OpenAI 的 Python 包文件过多会拖慢安装，以及其 .NET SDK 缺少推理强度等新功能。",
+  "references": [
+    {
+      "title": "GitHub - openai/openai-go: The official Go library for the ...",
+      "url": "https://github.com/openai/openai-go"
+    },
+    {
+      "title": "GitHub - openai/openai-go: The official Go library for the ...",
+      "url": "https://github.com/openai/openai-go"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
