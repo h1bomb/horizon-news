@@ -1,0 +1,32 @@
+{
+  "id": "e96ba57a5cb092ed4f4a36ea1653e96756717e3e",
+  "canonicalId": "f82cca77255a2bd913afe38eeb0b86a8d792ba1e",
+  "slug": "oxide-rfd-0801-讨论-llm-辅助开发下的技术评审",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-14T19:25:00Z",
+  "lang": "zh",
+  "title": "Oxide RFD 0801 讨论 LLM 辅助开发下的技术评审",
+  "summary": "Oxide 的 RFD 0801 以技术评审为主题，讨论当 LLM 参与代码开发时代码评审应如何调整，重点关注作者亲笔解释的价值以及人类评审者角色的变化。RFD 第 4.2 节主张，撰写代码注释和围绕代码的叙述本身就是作者的第一层自我审查，让 LLM 代写会剥夺这一步，而且机器生成的文字仍带有明显痕迹，反而增加他人评审的难度。从现有材料看，这是一份提交讨论的 RFD，并未显示已成为 Oxide 的强制执行政策，其具体规则和适用范围仍取决于后续决定。",
+  "score": 8,
+  "tags": [
+    "code review",
+    "LLM-assisted development",
+    "software engineering culture",
+    "engineering process",
+    "Oxide Computer"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "steveklabnik",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50895419"
+    }
+  ],
+  "originalUrl": "https://rfd.shared.oxide.computer/rfd/0801",
+  "originalSite": "rfd.shared.oxide.computer",
+  "context": "这份文件是 Oxide 以公开征求意见稿（RFD 801）形式发布的技术评审规范，讨论在 LLM 辅助开发普及后，代码评审应如何调整。文件明确反驳了“在 LLM 时代，制品已不值得或无法由人评审”的说法，并强调负责任的工程师仍需进行细致的自我评审，这一立场也体现在其对 LLM 生成代码注释等做法的审慎态度上。",
+  "discussion": "评论者 Manuel\\_D 和 f3408fh 报告了各自公司的自动评审做法：前者在 Greptile 给出 5/5 时可不要求人工评审，但关键模块的代码所有者仍必须人工审查；后者用 Claude 评估每个 PR 的风险等级来决定是否需要额外人工审查，dev 变更从不强制而 prod 变更可能强制。bcantrill 则表示，这份 RFD 源于 Oxide 内部对相关问题的分歧，以及线上讨论中“从不看代码”的倾向，并希望了解其他组织是否有类似写作。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0904eae0b2e3c8c83bab0ff458701eff9d51a8fe",
+  "canonicalId": "a93e48f134112a98f9fa893e9abced5e97c23eb3",
+  "slug": "macbook-内置运动传感器可被用于读取按键",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-14T20:43:00Z",
+  "lang": "zh",
+  "title": "MacBook 内置运动传感器可被用于读取按键",
+  "summary": "GitHub 项目 keytremor 演示了利用 MacBook 内置运动传感器数据推断按键的旁路攻击，说明这类传感器读数可能被用于按键记录。现有材料未提供识别准确率、适用机型或缓解措施等具体细节。对 macOS 用户和应用开发者而言，关注点在于应用访问相关传感器数据时是否需要明确授权，以及现有权限模型能否限制此类推断。",
+  "score": 8,
+  "tags": [
+    "security",
+    "privacy",
+    "side-channel",
+    "macOS",
+    "hardware-sensors"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "daRealDodo",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50896804"
+    }
+  ],
+  "originalUrl": "https://github.com/ds-kimi/keytremor",
+  "originalSite": "github.com",
+  "context": "这类攻击属于硬件侧信道：按键产生的机身微振动可由加速度计和陀螺仪捕捉，再通过信号处理或模型推断出具体字符。keytremor 仓库将这一思路实现为可运行项目，并同时提供浏览器游戏、完整评估与防御方案。",
+  "discussion": "评论者质疑为何访问这类传感器不需要用户许可，并指出其可能被用于按键记录、粗略定位和指纹识别；另有评论者认为麦克风声学按键记录同样是可行路线，并给出相关开源项目作为对照。这些属于评论者观点，并非对 keytremor 有效性的独立验证。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

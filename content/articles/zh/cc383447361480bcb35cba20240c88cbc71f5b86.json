@@ -1,0 +1,41 @@
+{
+  "id": "cc383447361480bcb35cba20240c88cbc71f5b86",
+  "canonicalId": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
+  "slug": "苹果未回应后研究员公开-ios-零日漏洞",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T16:03:00Z",
+  "lang": "zh",
+  "title": "苹果未回应后，研究员公开 iOS 零日漏洞",
+  "summary": "一名研究人员在 GitHub 公开了一个 iOS 零日漏洞，称其于 2026 年 7 月 24 日向苹果报告后五个月未见进展，且原定 2026 年秋季的修复估计也从报告中消失。按社区讨论援引的漏洞说明，攻击者可借助恶意应用在 iPhone 上读写文件，但不包括钥匙串、TCC 权限保护的数据和实时健康数据。上述范围和严重性目前主要来自公开仓库与社区转述，尚未经过独立验证；有评论者还提出可能无需安装恶意应用、可结合独立的 WebKit 漏洞触发，但这仍是未经证实的推测。",
+  "score": 8,
+  "tags": [
+    "iOS security",
+    "zero-day vulnerability",
+    "responsible disclosure",
+    "Apple",
+    "exploit"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "edent",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906571"
+    }
+  ],
+  "originalUrl": "https://github.com/lostfnm/hotd0g",
+  "originalSite": "github.com",
+  "context": "iOS 的沙盒机制把每个 App 的数据与其他 App 隔离，第三方 App 默认只能读写自身容器内的文件；所谓沙盒逃逸，就是绕过这层隔离去读取或修改其他 App 的私有数据。据项目仓库与 AppleInsider 报道，hotd0g 正属于这类漏洞，影响 iOS 15.0 至 27.3（RC），报告者称已于 2026 年 7 月向 Apple 提交，但在公开时仍未修复。",
+  "discussion": "评论对攻击路径的看法并不一致：一名评论者根据公开说明认为任何恶意应用都能读写除钥匙串、TCC 和实时健康数据外的文件，并寄望于 App Store 审核拦截此类应用；另一名评论者则称可能无需安装恶意应用，只需结合独立的 WebKit 漏洞，在用户查看广告或收到短信时触发，但该说法尚未得到验证。也有评论把问题归咎于苹果软件部门的资源管理。",
+  "references": [
+    {
+      "title": "GitHub - lostfnm / hotd 0 g · GitHub",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "title": "Hotd 0 g flaw lets malicious iPhone apps escape Apple sandbox",
+      "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

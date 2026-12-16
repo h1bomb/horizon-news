@@ -1,0 +1,45 @@
+{
+  "id": "8c1373cf98ff2e64fae34c28c3da40bc49737f9f",
+  "canonicalId": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
+  "slug": "researcher-publicizes-ios-zero-day-after-five-month-apple-silence",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T16:03:00Z",
+  "lang": "en",
+  "title": "Researcher publicizes iOS zero-day after five-month Apple silence",
+  "summary": "A researcher has publicly released an iOS zero-day after saying Apple failed to act on a report submitted five months earlier. In notes quoted in the discussion, the researcher says the vulnerability was reported on 24/07/2026 and that an estimated Fall 2026 fix date later disappeared, while acknowledging the risks of dropping it as a zero-day. Commenters describe the issue as letting a malicious app read and write files outside Keychain, TCC, and live Health data; the linked repository and discussion do not independently establish the vulnerability&\\#x27;s severity or affected versions.",
+  "score": 8,
+  "tags": [
+    "iOS security",
+    "zero-day vulnerability",
+    "responsible disclosure",
+    "Apple",
+    "exploit"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "edent",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906571"
+    }
+  ],
+  "originalUrl": "https://github.com/lostfnm/hotd0g",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - lostfnm / hotd 0 g · GitHub",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "title": "iOS 15. 0 to 27.3 Vulnerability Exposes Crypto Wallet Data | KuCoin",
+      "url": "https://www.kucoin.com/news/flash/ios-15-0-to-27-3-vulnerability-exposes-crypto-wallet-data"
+    },
+    {
+      "title": "Hotd 0 g flaw lets malicious iPhone apps escape Apple sandbox",
+      "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

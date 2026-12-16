@@ -1,0 +1,32 @@
+{
+  "id": "dd0212e71509099bfae7183478c7dfcfc21d69b6",
+  "canonicalId": "448d59bce58d57033a5f88ea272474c4e2d53a27",
+  "slug": "回路工程的原则反馈循环tdd-与-ai-编码代理",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T11:35:00Z",
+  "lang": "zh",
+  "title": "《回路工程的原则》：反馈循环、TDD 与 AI 编码代理",
+  "summary": "《Principles of Loop Engineering》是一篇概念性分析文章，从反馈回路的角度讨论软件开发流程，并把测试驱动开发（TDD）、AI 编码代理和开发流程自动化放在同一框架下考察。所给材料没有提供原文正文，也没有显示新工具、版本发布或可复现的测量结果，因此只能确认其论述方向，不能据此判断具体主张或效果。",
+  "score": 7,
+  "tags": [
+    "AI agents",
+    "software engineering",
+    "feedback loops",
+    "test-driven development",
+    "developer productivity"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "goatley",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50903585"
+    }
+  ],
+  "originalUrl": "https://jonathannen.com/principles-of-loop-engineering/",
+  "originalSite": "jonathannen.com",
+  "context": "测试驱动开发（TDD）长期被视为给开发过程装上反馈回路的基本做法：先写测试，再用实现去满足测试，靠持续反馈约束软件行为并抑制回归。据外部聚合站对这篇文章的转述，作者把同一思路延伸到 AI 编码代理，主张代理的工作应是“行动—评估—修正”的可重复循环而非一次性任务，并强调一个完整的循环必须能够在必要时删除代码。",
+  "discussion": "有评论者认为 TDD 仍是反馈驱动开发的第一步，有助于控制回归并锚定软件行为；也有人报告为 100 多个外部集成搭建“软件工厂”式代理流程，因为桌面端编排工具难以管理这一规模。讨论中的主要分歧在于这些约束是否仍然必要：有评论者称，在 Opus 4.5 等前沿模型上，长时任务已表现良好，复杂的代理脚手架可被更详细的说明替代。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

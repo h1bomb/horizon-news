@@ -1,0 +1,32 @@
+{
+  "id": "879bf01dd56717bc8579bc4ce12cd52724410bce",
+  "canonicalId": "38a27cda5d40aea599980817fb63a932bc50f204",
+  "slug": "把-gta-online-加载时间缩短-70-的逆向分析",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-14T18:00:00Z",
+  "lang": "zh",
+  "title": "把 GTA Online 加载时间缩短 70% 的逆向分析",
+  "summary": "这篇 2021 年的技术文章记录了一次针对 GTA Online 漫长加载过程的逆向剖析：作者将瓶颈定位到对一个约 10 MB、包含数万个条目的 JSON 数据存储所做的低效嵌套循环解析。作者据此实现修复，使加载时间缩短约 70%，并称 Rockstar 随后作出官方回应并发布补丁。上述提速幅度和官方补丁来自文章及所给分析摘要的叙述，材料未提供补丁版本、覆盖平台或独立复测结果。",
+  "score": 8,
+  "tags": [
+    "reverse engineering",
+    "performance optimization",
+    "profiling",
+    "game development",
+    "JSON parsing"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ohy",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893962"
+    }
+  ],
+  "originalUrl": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+  "originalSite": "nee.lv",
+  "context": "游戏在进入在线模式前通常要先读取并解析大量本地元数据；如果解析代码对每个条目都线性扫描已有集合，数据规模一大就会产生平方级开销。该案例的核心意义在于把“加载慢”从笼统的 I/O 问题还原为可定位的解析热点。",
+  "discussion": "对玩家而言，这类修复直接缩短进入线上模式前的等待；对开发者而言，它说明优化大型 JSON 或配置加载时应避免对每个条目做线性成员查找，并应以剖析数据确认热点。官方补丁表明该问题有现实修复路径，但现有材料没有说明玩家何时、在哪些平台获得该补丁。\n\n评论者把 GTA Online 的案例与《Guilty Gear Strive》发售时因约 127 次串行 HTTP 请求而启动缓慢的情况相比较，认为逐项请求会成倍放大等待。另有评论强调，“温水煮青蛙”式的性能退化很难被团队及时察觉，需要持续监控而不是等用户抱怨。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

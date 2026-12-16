@@ -1,0 +1,32 @@
+{
+  "id": "941697602e4aa1a71e9d97508497d2f96258f8e0",
+  "canonicalId": "38a27cda5d40aea599980817fb63a932bc50f204",
+  "slug": "gta-online-load-time-cut-70-by-fixing-json-parser",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-14T18:00:00Z",
+  "lang": "en",
+  "title": "GTA Online load time cut 70% by fixing JSON parser",
+  "summary": "A resurfaced 2021 teardown of GTA Online&\\#x27;s startup traced its multi-minute loading to an inefficient nested-loop parser scanning a roughly 10 MB JSON store with tens of thousands of entries. The author implemented a fix that cut load time by about 70%, and Rockstar responded with an official patch. The item is a repost of the original reverse-engineering write-up, not a new game update or an independently measured benchmark.",
+  "score": 8,
+  "tags": [
+    "reverse engineering",
+    "performance optimization",
+    "profiling",
+    "game development",
+    "JSON parsing"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ohy",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893962"
+    }
+  ],
+  "originalUrl": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+  "originalSite": "nee.lv",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
