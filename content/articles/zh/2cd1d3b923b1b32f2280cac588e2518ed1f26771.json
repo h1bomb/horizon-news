@@ -1,0 +1,44 @@
+{
+  "id": "2cd1d3b923b1b32f2280cac588e2518ed1f26771",
+  "canonicalId": "6d1aade10c4ed9f336d872124b972ada642653d9",
+  "slug": "google-推出网络安全模型-gemini-titanium",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T01:38:00Z",
+  "lang": "zh",
+  "title": "Google 推出网络安全模型 Gemini Titanium",
+  "summary": "Google 发布前沿网络安全模型 Gemini Titanium，称其在网络防御方面性能业界领先，并通过 Fairwind Program 新增的 Fairwind Beacon 层级，向经过额外审查的获批合作伙伴开放。该模型已开始在部分内部团队部署，并与 Wiz、Mandiant 及 Google 安全运营团队开展测试；Google 称，早期五组安全研究人员在 48 小时内用它发现并报告了 100 多个零日漏洞，相关发现正按负责任披露流程处理。上述性能与漏洞发现数据均为 Google 的表述，尚无独立验证或公开基准支持。",
+  "score": 8,
+  "tags": [
+    "AI security",
+    "cybersecurity",
+    "Google",
+    "frontier models",
+    "vulnerability discovery"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "originalSite": "blog.google",
+  "context": "",
+  "discussion": "该模型目前仅通过 Fairwind Program 新增的 Fairwind Beacon 层级向额外审查过的获批合作伙伴开放，并已在部分内部团队以及 Wiz、Mandiant 等合作方测试，未获批准的团队当前无法直接使用这一专用模型。早期五组研究人员在 48 小时内报告的 100 多个零日漏洞正按负责任披露流程处理，受影响系统的运营方需关注后续披露与修复指引。\n\nHacker News 评论者主要质疑这类网络安全模型的审核与封闭访问：有人认为小团队和非企业开发者难以受益，也有人担心安全相关用途会轻易触发访问限制；另有评论者质疑把逆向工程列为比渗透测试更危险是否合理，认为防御者需要快速分析恶意脚本。上述均为个人观点，评论中并未形成共识。",
+  "references": [
+    {
+      "title": "The Fairwind Program: Gemini Cyber Models for Defenders ...",
+      "url": "https://deepmind.google/fairwind-program/"
+    },
+    {
+      "title": "Gemini Titanium: Frontier AI for Penetration Testing | Wiz Blog",
+      "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz"
+    },
+    {
+      "title": "Introducing Gemini Titanium for frontier cyber defense",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

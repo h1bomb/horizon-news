@@ -1,0 +1,45 @@
+{
+  "id": "8526d0f465c0054eaccc7121fe862d95dbe6faba",
+  "canonicalId": "07fc61cf5d9f930477d681bd6a5f273ae2bc8619",
+  "slug": "openskyskydive-的早期开源替代方案",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T15:19:00Z",
+  "lang": "zh",
+  "title": "OpenSky：Skydive 的早期开源替代方案",
+  "summary": "OpenSky 是 GitHub 上一个处于早期阶段的开源项目，定位为 OpenAI Skydive 的替代方案，面向希望自行评估或部署实时语音代理的 AI 与软件工程师。有评论者指出，该项目在约两天内收到 356 次来自多名贡献者的提交；但社区同时指出演示经过加速（文档称耗时 73 秒，视频为 33 秒），且处理步骤仍按顺序执行，实时延迟竞争力尚未得到证明。",
+  "score": 7,
+  "tags": [
+    "open-source AI",
+    "voice agents",
+    "speech recognition",
+    "real-time AI",
+    "GitHub projects"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "alfanick",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50920909"
+    }
+  ],
+  "originalUrl": "https://github.com/saadkamal/opensky",
+  "originalSite": "github.com",
+  "context": "OpenAI Skydive 是桌面版 ChatGPT 应用中的功能，允许用户通过语音或文字指令实时查看并操作 Mac；TechCrunch 报道其于本周上线。saadkamal/opensky 则将其作为对标对象，定位为支持 macOS、Windows 和 Linux 的开源替代方案，可通过 ChatGPT 或 Gemini Live 以语音或文字控制桌面，也可用 Ollama 与 Whisper 离线运行。",
+  "discussion": "评论者对多贡献者在约两天内产出 356 次提交感到惊讶，认为项目增长很快但代码质量仍待审阅；也有评论者质疑其顺序架构难与直接消费音视频流的模型竞争，并强调本地推理是部分用户采用的前提。",
+  "references": [
+    {
+      "title": "Meet Skydive - OpenAI",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "title": "OpenAI&#x27;s Skydive offers high-speed voice-controlled computer ...",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "title": "GitHub - saadkamal/opensky: The best open-source alternative ...",
+      "url": "https://github.com/saadkamal/opensky"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

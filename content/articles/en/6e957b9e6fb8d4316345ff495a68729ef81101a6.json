@@ -1,0 +1,41 @@
+{
+  "id": "6e957b9e6fb8d4316345ff495a68729ef81101a6",
+  "canonicalId": "82c50b68cd11c9c40cff81d22178aec5c3911b4a",
+  "slug": "redis-confirms-breach-of-backups-from-26-customer-databases",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T18:45:00Z",
+  "lang": "en",
+  "title": "Redis confirms breach of backups from 26 customer databases",
+  "summary": "Redis has confirmed a security incident in which 8.4 MB of backups from 26 customer databases were taken. The disclosed scope covers 26 customer databases and 8.4 MB of backup data; the available details do not describe how the backups were accessed or which customers were affected.",
+  "score": 7,
+  "tags": [
+    "Redis",
+    "data breach",
+    "security incident",
+    "cloud security",
+    "incident disclosure"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "wondersky",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50923985"
+    }
+  ],
+  "originalUrl": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+  "originalSite": "redis.io",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Two Redis Engineers&#x27; GitHub Accounts Hijacked in Attack Targeting...",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+      "title": "Redis confirms breach: 8 . 4 MB of backups from 26 customer ...",
+      "url": "https://news.ycombinator.com/item?id=50923985"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

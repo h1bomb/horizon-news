@@ -1,0 +1,40 @@
+{
+  "id": "dfac2ff4663cdcd950fedfe0638ea11cd081d8c6",
+  "canonicalId": "14465fb702c69ef85287a0ac00c63cdcb6b57f8d",
+  "slug": "oracle-patches-oracle24shell-a-24-year-old-pre-auth-rce",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T16:25:00Z",
+  "lang": "en",
+  "title": "Oracle Patches Oracle24Shell, a 24-Year-Old Pre-Auth RCE",
+  "summary": "Oracle’s December Critical Patch Update fixes CVE-2026-127507, codenamed Oracle24Shell, a CVSS 9.8 pre-authentication remote code execution flaw in Oracle XML DB that existed for roughly 24 years. An integer underflow while parsing HTTP authentication headers causes an out-of-bounds write, reachable through regular web interfaces and the default 1521 database listener without leaving conventional failed-login audit records. The flaw affects versions 19.3 through 19.32, 21.3 through 21.24, and 23.4.0 through 23.26.3, including Oracle Database Free; 19c and 23ai require 19.33 and 23.26.4 or later, while 21c requires the December patch. No confirmed in-the-wild exploitation has been reported, but technical analyses and third-party exploit code are circulating, so administrators should patch promptly and restrict access to port 1521.",
+  "score": 8,
+  "tags": [
+    "Oracle Database",
+    "security vulnerability",
+    "remote code execution",
+    "patching",
+    "network security"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "originalSite": "thehackernews.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Oracle24Shell: Oracle Database vulnerability (CVE-2026-127507)",
+      "url": "https://www.dynatrace.com/news/security-alert/oracle24shell-oracle-database-vulnerability-cve-2026-127507/"
+    },
+    {
+      "title": "Oracle24Shell (CVE-2026-127507): Oracle DB FAQ | Tenable®",
+      "url": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

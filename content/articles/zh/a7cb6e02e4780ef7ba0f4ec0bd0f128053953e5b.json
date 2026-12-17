@@ -1,0 +1,53 @@
+{
+  "id": "a7cb6e02e4780ef7ba0f4ec0bd0f128053953e5b",
+  "canonicalId": "46a107ca0988dae486e0a907e02b24a63c3604e2",
+  "slug": "google-发布-gemini-live-1-与-gemini-live-duplex-1",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T20:07:00Z",
+  "lang": "zh",
+  "title": "Google 发布 Gemini Live 1 与 Gemini Live Duplex 1",
+  "summary": "Google 宣布推出 Gemini Live 1 和 Gemini Live Duplex 1，面向生产环境语音代理与交互式实时应用。公告称，Duplex 1（gemini-live-duplex-1）可通过 Live Interactions API 使用 WebRTC 和 WebSocket 构建，并支持异步工具调用与 Google Search grounding；Live 1（gemini-live-1）则用于在 Google AI Studio 和 Gemini API 中升级生产语音代理。公告还提到可在 AI Studio 中试用 Duplex 1、让 Live 1 面向全球发布，并指向开发者文档、完整模型对比指南和定价，但现有材料未给出独立性能数据或具体价格。",
+  "score": 7,
+  "tags": [
+    "Gemini Live",
+    "voice AI",
+    "realtime APIs",
+    "Google AI Studio",
+    "WebRTC"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "acossta",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50925298"
+    }
+  ],
+  "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "originalSite": "blog.google",
+  "context": "",
+  "discussion": "有开发者报告称，在 AI Studio 试用 gemini-live-duplex-1 数分钟后音频开始延迟，屏幕上的文字转录领先于听到的语音，并怀疑这是 AI Studio 的界面问题。另一位用户称，使用麦克风和扬声器外放时 Gemini Live 1 会把自身输出再次输入，形成自我对话，且模型能发现问题却无法隔离自己的声音；也有人简短反馈试用体验不错。",
+  "references": [
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "title": "Gemini Live 1 | AI Model | There&#x27;s An AI For That",
+      "url": "https://theresanaiforthat.com/model/gemini-live-1/"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "title": "Gemini Live Duplex 1 - Model Card — Google DeepMind",
+      "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"
+    },
+    {
+      "title": "Gemini Live 1 | AI Model | There&#x27;s An AI For That",
+      "url": "https://theresanaiforthat.com/model/gemini-live-1/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

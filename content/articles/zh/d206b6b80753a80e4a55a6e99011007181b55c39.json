@@ -1,0 +1,45 @@
+{
+  "id": "d206b6b80753a80e4a55a6e99011007181b55c39",
+  "canonicalId": "6d4819b4d7e63a3aad250bb9bc08b15f1c6fd13f",
+  "slug": "ios-摄像头权限绕过漏洞-cve-2026-86990-获修复",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T19:19:00Z",
+  "lang": "zh",
+  "title": "iOS 摄像头权限绕过漏洞 CVE-2026-86990 获修复",
+  "summary": "文章报告了编号为 CVE-2026-86990 的 iOS 摄像头权限绕过问题：即使用户在权限提示中点击“不允许”，应用仍可访问摄像头。报道指出，相关修复已面向 iOS、iPadOS、macOS 和 visionOS 发布。现有材料未提供完整的技术成因或利用条件，因此具体受影响场景仍不明确。",
+  "score": 7,
+  "tags": [
+    "iOS security",
+    "camera permissions",
+    "CVE-2026-86990",
+    "privacy",
+    "vulnerability disclosure"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "MrFinch",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50924548"
+    }
+  ],
+  "originalUrl": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+  "originalSite": "dbg.re",
+  "context": "在 iOS 等 Apple 平台上，应用通常必须在获得用户明确授权后才能访问相机，系统还会用绿色指示点提示摄像头正被调用。CVE-2026-86990 正是一处绕过该授权检查的缺陷，使恶意应用能够在未获许可的情况下查询或启动摄像头。",
+  "discussion": "按 NVD 对该 CVE 的描述，恶意 App 可能在未获用户许可的情况下访问摄像头，这意味着仅拒绝权限弹窗不足以保护受影响设备上的用户。由于修复只能通过系统升级获得，受影响的 iPhone、iPad、Mac 和 Vision Pro 用户应尽快升级到 iOS/iPadOS 27.2、26.7.2 或 18.7.11，macOS 27.2 或 26.7.2，以及 visionOS 27.2；在升级前，对来源不明的 App 应保持警惕。\n\n一名自称曾在 Apple FaceTime 团队工作的评论者称，绿色摄像头指示点由具备相应权限的应用进程控制，未必能阻止同级进程访问摄像头；另有评论指出摄像头指示并非硬件驱动，并称只有较新机型在硬件层面强制实现。还有评论抱怨文章未把修复版本放在前面，并列出其声称的 iOS/iPadOS、macOS 和 visionOS 修复版本，但该细节来自评论而非文章正文；其他用户则报告了拒绝跳转外部应用后仍被打开，以及未获位置权限却收到本地化服务通知的个人经历。",
+  "references": [
+    {
+      "title": "CVE-2026-86990 - Vulnerability Details - OpenCVE",
+      "url": "https://app.opencve.io/cve/CVE-2026-86990"
+    },
+    {
+      "title": "NVD-CVE-2026-86990",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-86990"
+    },
+    {
+      "title": "NVD-CVE-2026-86990",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-86990"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

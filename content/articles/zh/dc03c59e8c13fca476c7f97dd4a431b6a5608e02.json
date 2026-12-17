@@ -1,0 +1,45 @@
+{
+  "id": "dc03c59e8c13fca476c7f97dd4a431b6a5608e02",
+  "canonicalId": "d46bf1f101ad494319a9c9ed76d819634abc81de",
+  "slug": "fastai-文章称-ai-实践忽视问题发现研究",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T16:23:00Z",
+  "lang": "zh",
+  "title": "fast.ai 文章称 AI 实践忽视问题发现研究",
+  "summary": "fast.ai 的一篇文章认为，当前 AI 实践忽视了数十年来关于“问题发现”的研究，在识别值得解决的问题方面存在方法学缺口。文章属于观点与方法论讨论，并未提出新的模型、基准结果或可用系统。Hacker News 上的讨论则围绕 AI 是否需要人类指导，以及自动化与协作两种使用方式的区别展开。",
+  "score": 7,
+  "tags": [
+    "artificial intelligence",
+    "problem finding",
+    "LLM limitations",
+    "design research",
+    "AI methodology"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "eigenBasis",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50921804"
+    }
+  ],
+  "originalUrl": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "originalSite": "fast.ai",
+  "context": "fast.ai 这篇文章所依托的“问题发现”（problem finding）研究传统，至少可追溯到 Jacob W. Getzels 与 Mihaly Csikszentmihalyi 1976 年出版的《The Creative Vision: A Longitudinal Study of Problem Finding in Art》：该纵向研究让艺术学生使用同一套物件进行创作排列与绘画，并由艺术评论者和外行评价成品，以此量化“发现要解决什么问题”这一环节（tool-3-1、tool-3-3）。fast.ai 据此指出，当前 AI 模型被设计为接收一个界定清晰、约束明确的问题并给出解答，而该文引用的跨艺术、分子生物学、工业设计等领域的研究认为，难的部分并不在这里（tool-1-1）。",
+  "discussion": "有评论者认为标题把文章的意思说反了：文章实际是在批评 AI 实践忽视既有研究，而不是 AI 推翻了这些研究。另有读者表示，如果由人负责识别正确问题，AI 仍可凭借背景知识帮助检验假设；也有人用 Tesla 与 Rivian 的自动驾驶路线类比文章中的自动化与协作之分。",
+  "references": [
+    {
+      "title": "AI Undermines Decades of Research on Effective Problem Solving...",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+    },
+    {
+      "title": "THE CREATIVE VISION: A LONGITUDINAL STUDY OF PROBLEM FINDING ...",
+      "url": "https://www.jstor.org/stable/3331755"
+    },
+    {
+      "title": "The creative vision : a longitudinal study of problem finding ...",
+      "url": "https://archive.org/details/creativevisionlo0000getz"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

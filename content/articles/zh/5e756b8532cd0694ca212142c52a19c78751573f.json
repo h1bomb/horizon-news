@@ -1,0 +1,37 @@
+{
+  "id": "5e756b8532cd0694ca212142c52a19c78751573f",
+  "canonicalId": "82c50b68cd11c9c40cff81d22178aec5c3911b4a",
+  "slug": "redis-确认-26-个客户数据库备份被窃共-84-mb",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T18:45:00Z",
+  "lang": "zh",
+  "title": "Redis 确认 26 个客户数据库备份被窃，共 8.4 MB",
+  "summary": "Redis 已确认发生安全事件，26 个客户数据库的备份被取走，合计 8.4 MB。Redis 通过官方博客披露了这一事件；现有信息只确认了受影响备份的数量和体积，未说明攻击路径或是否涉及其他数据。",
+  "score": 7,
+  "tags": [
+    "Redis",
+    "data breach",
+    "security incident",
+    "cloud security",
+    "incident disclosure"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "wondersky",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50923985"
+    }
+  ],
+  "originalUrl": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+  "originalSite": "redis.io",
+  "context": "Redis 是广泛使用的数据平台，此次安全事件由 Redis 在官方博客中披露，涉及 26 个客户数据库的备份。现有材料未提供入侵路径、受影响客户身份或 Redis 已采取的补救措施等细节。",
+  "discussion": "有评论者提出，访问令牌除读写权限外还应限制可读取的数据量，例如只允许获取小批量子集而不是下载全部历史，但也承认实现会更复杂。另有评论者称赞 Redis 披露的清晰度与透明度，并将其与 HashiCorp（IBM）的处理作对比。",
+  "references": [
+    {
+      "title": "Redis confirms breach: 8 . 4 MB of backups from 26 customer ...",
+      "url": "https://news.ycombinator.com/item?id=50923985"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

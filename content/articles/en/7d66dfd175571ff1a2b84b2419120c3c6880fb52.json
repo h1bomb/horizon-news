@@ -1,0 +1,49 @@
+{
+  "id": "7d66dfd175571ff1a2b84b2419120c3c6880fb52",
+  "canonicalId": "6d4819b4d7e63a3aad250bb9bc08b15f1c6fd13f",
+  "slug": "cve-2026-86990-ios-camera-access-persisted-after-denial",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T19:19:00Z",
+  "lang": "en",
+  "title": "CVE-2026-86990: iOS camera access persisted after denial",
+  "summary": "Apple fixed CVE-2026-86990, an iOS camera-permission bypass that allowed camera access even after a user tapped “Don’t Allow,” according to the report. A commenter noted that the article states the fixes shipped on 26 October 2026 in iOS and iPadOS 27.2, 26.7.2 and 18.7.11, macOS 27.2 and 26.7.2, and visionOS 27.2. The supplied material does not include the technical analysis of how the bypass worked.",
+  "score": 7,
+  "tags": [
+    "iOS security",
+    "camera permissions",
+    "CVE-2026-86990",
+    "privacy",
+    "vulnerability disclosure"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "MrFinch",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50924548"
+    }
+  ],
+  "originalUrl": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+  "originalSite": "dbg.re",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "CVE-2026-86990 - Vulnerability Details - OpenCVE",
+      "url": "https://app.opencve.io/cve/CVE-2026-86990"
+    },
+    {
+      "title": "NVD-CVE-2026-86990",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-86990"
+    },
+    {
+      "title": "NVD-CVE-2026-86990",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-86990"
+    },
+    {
+      "title": "CVE-2026-86990 | Tenable®",
+      "url": "https://www.tenable.com/cve/CVE-2026-86990"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c3295b05d7cf9a3514146e50f9dbcb3591f49ef5",
+  "canonicalId": "14465fb702c69ef85287a0ac00c63cdcb6b57f8d",
+  "slug": "oracle-修复潜伏约-24-年的预认证远程代码执行漏洞",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-16T16:25:00Z",
+  "lang": "zh",
+  "title": "Oracle 修复潜伏约 24 年的预认证远程代码执行漏洞",
+  "summary": "Oracle 在 12 月关键补丁更新中修复了编号为 CVE-2026-127507（代号 Oracle24Shell）的 Oracle XML DB 漏洞，CVSS 评分 9.8。该缺陷潜伏约 24 年，源于解析 HTTP 认证头时的整数下溢和越界写，攻击者无需账号即可通过常规 Web 接口或默认 1521 端口的数据库监听器执行系统命令，且不会留下常规登录失败审计记录。受影响范围包括 19.3 至 19.32、21.3 至 21.24，以及 23.4.0 至 23.26.3（含 Free 版）；19c 和 23ai 需分别升至 19.33 和 23.26.4 及以上，21c 需安装 12 月补丁。目前尚未发现明确在野利用，但已有技术分析和第三方利用代码流出，已停止支持的旧版本也存在同源缺陷且无常规补丁。",
+  "score": 8,
+  "tags": [
+    "Oracle Database",
+    "security vulnerability",
+    "remote code execution",
+    "patching",
+    "network security"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "originalSite": "thehackernews.com",
+  "context": "Oracle XML DB 是 Oracle 数据库内置组件，用于通过 HTTP/HTTPS 等接口对外提供数据库内数据的访问能力，常随数据库监听器一同暴露。本次缺陷出在该组件解析 HTTP 认证头的代码路径上：整数下溢导致越界写，因此攻击入口不限于常规 Web 接口，也可经由默认的 1521 端口监听器触发。NVD 将该问题归类为 XML Database 组件漏洞，并确认受支持的受影响版本包括 19.3–19.32、21.3–21.24 与 23.4.0–23.26.3。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Oracle24Shell: Oracle Database vulnerability (CVE-2026-127507)",
+      "url": "https://www.dynatrace.com/news/security-alert/oracle24shell-oracle-database-vulnerability-cve-2026-127507/"
+    },
+    {
+      "title": "NVD-CVE-2026-127507",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127507"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
