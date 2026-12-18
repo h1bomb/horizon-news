@@ -1,0 +1,31 @@
+{
+  "id": "159c095b9f9ba15e9fc4b881252965a835f01f43",
+  "canonicalId": "69f115acb15eaa536b32a84685233bb8e3bec1c1",
+  "slug": "public-exploit-released-for-linux-ktls-x27dirty-wrapx27-root-flaw",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T03:32:00Z",
+  "lang": "en",
+  "title": "Public exploit released for Linux kTLS &\\#x27;Dirty Wrap&\\#x27; root flaw",
+  "summary": "Security researcher Juan Agustin Niccolini has publicly released exploit code for &quot;Dirty Wrap&quot; \\(CVE-2026-145930\\), a Linux kernel TLS subsystem \\(kTLS\\) vulnerability that lets local unprivileged users modify read-only files in the page cache and escalate to root. The flaw has been verified in default configurations on six major distribution series and affects unpatched kernels from Linux v4.20 through v7.4-rc6, plus some backported kernels such as RHEL 8.10. Impacted systems include RHEL, AlmaLinux, Rocky, Oracle Linux and CloudLinux 8–10, Debian 12/13 and Ubuntu 24.04; RHEL/CentOS 6 and 7 are unaffected, while Ubuntu 26.04 is generally difficult to exploit because it restricts loading the tls module by default. Exploitation requires local code execution and the tls module to be loaded, cannot be done directly remotely, and may allow escape from a default Docker container if the host has loaded tls.",
+  "score": 8,
+  "tags": [
+    "Linux kernel",
+    "security vulnerability",
+    "privilege escalation",
+    "kTLS",
+    "container escape"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html?hl=zh-CN&amp;amp;m=1",
+  "originalSite": "thehackernews.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

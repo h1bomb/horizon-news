@@ -1,0 +1,47 @@
+{
+  "id": "54d6a271d0ed5bf99553720ba0c5ee876228b1fb",
+  "canonicalId": "c4488047ee2ae5862ebcf42d8aa3dcf0373bb74e",
+  "slug": "amd-披露-radeon-vbios-漏洞rx-50006000-无修复计划",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T15:02:00Z",
+  "lang": "zh",
+  "title": "AMD 披露 Radeon vBIOS 漏洞，RX 5000/6000 无修复计划",
+  "summary": "AMD 于 2026 年 12 月 8 日发布两份安全公告，披露 Radeon 显卡 vBIOS 等固件存在漏洞。最严重的漏洞 CVE-2023-20502 在 CVSS 4.0 下评分为 8.5，利用主要需要本地访问权限。AMD 表示，RX 5000 和 RX 6000 系列因硬件限制无法更新固件，没有修复计划；RX 7000 系列已有修复固件，RX 9000 系列不受影响。",
+  "score": 7,
+  "tags": [
+    "AMD Radeon",
+    "GPU firmware",
+    "vulnerability disclosure",
+    "hardware security"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://news.qq.com/rain/a/20261216A07S9B00",
+  "originalSite": "news.qq.com",
+  "context": "vBIOS 是显卡上电时负责初始化硬件的固件，其中的漏洞通常只能由厂商发布固件更新来修补。此次最严重的 CVE-2023-20502 涉及视频启动加载器（video boot loader）；相关报道指出，AMD 为 RX 5000 和 RX 6000 系列分别列出 13 个和 23 个漏洞，并称硬件限制使这些产品在出厂后无法更新固件。",
+  "discussion": "由于相关漏洞需要本地或物理访问权限且涉及高权限，远程攻击风险有限，但在共享主机、多用户环境或设备可被他人接触的场景中，RX 5000 和 RX 6000 用户无法通过固件更新消除风险，只能靠限制本地和物理访问来缓解。需要长期固件安全支持的部署应考虑改用已提供修复固件的 RX 7000 系列或不受影响的 RX 9000 系列。",
+  "references": [
+    {
+      "title": "AMD Radeon vBIOS Security Flaws Leave RX 5000 and RX 6000 ...",
+      "url": "https://www.guru3d.com/story/amd-radeon-vbios-security-flaws-leave-rx-5000-and-rx-6000-owners-without-fixes/"
+    },
+    {
+      "title": "AMD Details Security Flaws Behind Radeon RX 7000 vBIOS Updates",
+      "url": "https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates"
+    },
+    {
+      "title": "AMD Radeon vBIOS Security Flaws Leave RX 5000 and RX 6000 ...",
+      "url": "https://www.guru3d.com/story/amd-radeon-vbios-security-flaws-leave-rx-5000-and-rx-6000-owners-without-fixes/"
+    },
+    {
+      "title": "AMD Radeon RX 5000/6000 Won’t Get Patched: 38 VBIOS Flaws",
+      "url": "https://thecybersecguru.com/news/amd-radeon-vbios-vulnerabilities-no-fix-rx-5000-6000/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

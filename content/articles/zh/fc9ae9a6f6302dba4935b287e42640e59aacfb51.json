@@ -1,0 +1,45 @@
+{
+  "id": "fc9ae9a6f6302dba4935b287e42640e59aacfb51",
+  "canonicalId": "8b76ba3d5b90c10d3f24ed0f5d3d81e80cb64c3c",
+  "slug": "magnolia欧洲运营的免费后量子证书颁发机构",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T20:30:00Z",
+  "lang": "zh",
+  "title": "Magnolia：欧洲运营的免费后量子证书颁发机构",
+  "summary": "Magnolia 通过博客文章宣布推出一个免费、在欧洲运营的后量子证书颁发机构（CA）。由于原文未提供更多细节，目前公开信息主要停留在这一公告层面，具体支持的证书类型、签发规模与上线时间尚不明确。社区讨论集中于其可能采用的 Merkle Tree Certificates（MTC）与 ACME 签发方式，以及这类架构对客户端的影响。",
+  "score": 7,
+  "tags": [
+    "post-quantum cryptography",
+    "certificate authorities",
+    "Merkle Tree Certificates",
+    "ACME",
+    "public key infrastructure"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "toomuchtodo",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50942178"
+    }
+  ],
+  "originalUrl": "https://blog.magnolia-ca.eu/hello/",
+  "originalSite": "blog.magnolia-ca.eu",
+  "context": "Merkle Tree Certificates（MTC）是近期为后量子 TLS 提出的证书方案：它把证书签发组织成公开的 Merkle 树，客户端用包含证明验证证书，使透明性成为签发流程的一部分，并缓解后量子签名带来的握手开销。Let&\\#x27;s Encrypt 已在 2026 年 6 月撰文讨论后量子证书与 MTC，Cloudflare 也宣布与 Chrome 开展 MTC 实验，而 PLANTS 工作组和 ACME 客户端支持被视为规模化签发前需要补齐的环节。",
+  "discussion": "对希望试用后量子 TLS 的站点运营者来说，Magnolia 提供了一个免费且位于欧洲的证书来源；但评论中提出的 MTC 批量签发与 ACME 轮询问题显示，如果采用树头批量发布模式，客户端签发流程可能需要相应适配。\n\n有评论指出，密码学中的“后量子”通常只表示目前没有公开的经典或量子攻击，而非已被证明量子计算机无法取得优势；另有人提出，ACME 客户可能需要轮询等待下一个 MTC 树头发布。也有评论赞赏团队成员的资历，并建议 Magnolia 向 ccTLD 运营者签发中间证书，以分散负载并提升韧性。",
+  "references": [
+    {
+      "title": "A Post - Quantum Future for Let&#x27;s Encrypt - Let&#x27;s Encrypt",
+      "url": "https://letsencrypt.org/2026/06/03/pq-certs"
+    },
+    {
+      "title": "Posts tagged &quot;TLS&quot; — Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/tag/tls/"
+    },
+    {
+      "title": "Let&#x27;s Encrypt&#x27;s Post-Quantum Plan: Merkle Tree Certificates and the...",
+      "url": "https://pqprobe.com/blog/letsencrypt-pqc-merkle-tree-certificates"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

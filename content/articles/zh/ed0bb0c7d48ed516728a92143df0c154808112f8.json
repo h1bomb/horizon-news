@@ -1,0 +1,41 @@
+{
+  "id": "ed0bb0c7d48ed516728a92143df0c154808112f8",
+  "canonicalId": "ea1cc6005f3688ddd80caa12730f1014adea3bd8",
+  "slug": "1password-自动填充被指泄露姓名邮箱及部分卡号",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T17:43:00Z",
+  "lang": "zh",
+  "title": "1Password 自动填充被指泄露姓名、邮箱及部分卡号",
+  "summary": "Terra Security 研究人员在一篇博文中称，1Password 的自动填充功能可能向网页泄露用户的姓名、电子邮箱和部分银行卡号。该披露属于第三方安全研究；公开材料未明确说明其适用于哪些浏览器，社区评论也指出，演示页面仅会运行 Chromium 浏览器检查。此次争议的焦点是：问题究竟来自 1Password 自身，还是浏览器扩展的自动填充与安全模型。",
+  "score": 7,
+  "tags": [
+    "security",
+    "password-managers",
+    "browser-extensions",
+    "vulnerability-disclosure",
+    "autofill"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mkmk",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50939439"
+    }
+  ],
+  "originalUrl": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+  "originalSite": "terra.security",
+  "context": "浏览器密码管理器通常以扩展形式在网页表单中提供自动填充候选；扩展需要与页面表单及页面脚本共享浏览器上下文，因此网页可能探测到填充界面暴露的信息。此次“1Leak”披露针对的正是这条扩展式填充路径，研究者称页面可在无交互的情况下推断已保存的姓名、邮箱及卡号首尾四位。",
+  "discussion": "部分评论者主张弃用密码管理器的浏览器扩展，改用原生自动填充集成，理由是浏览器扩展在不受信任的网页环境中运行；另一些评论者则认为，这更像是浏览器安全模型的缺陷，而非 1Password 独有的问题。还有评论者称，受 Manifest V2 逐步淘汰影响，1Password 将整个密码管理器移入浏览器扩展，这是安全上的退步，但 1Password 可能别无选择。",
+  "references": [
+    {
+      "title": "1Password Autofill Leaked Name, Email &amp; Card Digits",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    },
+    {
+      "title": "1Password Autofill Leaked Name, Email and Card Digits",
+      "url": "https://daily.dev/posts/1password-autofill-leaked-name-email-and-card-digits-gj5l6c22a"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

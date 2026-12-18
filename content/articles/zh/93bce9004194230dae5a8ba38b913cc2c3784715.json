@@ -1,0 +1,32 @@
+{
+  "id": "93bce9004194230dae5a8ba38b913cc2c3784715",
+  "canonicalId": "b2935d86292ca82d7cb2edb5f48bdbf36a1fbf9c",
+  "slug": "go-128-发布候选版发布包含-vetfiles-与-gofmt-改动",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T17:08:00Z",
+  "lang": "zh",
+  "title": "Go 1.28 发布候选版发布，包含 vetfiles 与 gofmt 改动",
+  "summary": "Go 1.28 发布候选版已发布，这是正式版之前的预览版本，包含大量改动。分析摘要特别提到两项变化：支持基于 vetfiles 的静态分析，以及调整 gofmt 对引号的处理。此次候选版涉及语言工具链和格式化工具的更新，但尚非最终稳定版本。",
+  "score": 8,
+  "tags": [
+    "Go",
+    "programming languages",
+    "release notes",
+    "tooling",
+    "static analysis"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "typical182",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50938897"
+    }
+  ],
+  "originalUrl": "https://go.dev/doc/go1.28",
+  "originalSite": "go.dev",
+  "context": "Go 1.28 的变更在此前约两周的草稿发行说明预览中已经列出，其中包括推断复合字面量（省略可从上下文推断的类型）和更严格的 string\\(int\\) 转换等早期条目。本次发布候选版是正式发布前提供这些变更供测试的阶段。",
+  "discussion": "评论者 Groxx 认为，vetfiles 填补了库可用性方面的明显缺口，并使 Analysis 框架更值得共享，而不再只适合构建独立二进制工具。评论者 cherryteastain 则把新增的 \\`var origin Point = \\{\\}\\` 等初始化写法类比为 C++ 初始化规则的复杂化。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

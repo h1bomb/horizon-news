@@ -1,0 +1,57 @@
+{
+  "id": "048fbb028401e6f4875b264c8c52331916396f08",
+  "canonicalId": "b2038f33b6766e3989363e25290f36838e87182f",
+  "slug": "keycloak-曝认证绕过与账户接管漏洞社区关注升级风险",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T20:44:00Z",
+  "lang": "zh",
+  "title": "Keycloak 曝认证绕过与账户接管漏洞，社区关注升级风险",
+  "summary": "Hacker News 上出现关于 Keycloak 一个认证绕过与账户接管漏洞的讨论，帖子指向 NVD 的 CVE-2026-127227 条目以及 CERT-EU 的 2026-029 安全公告。但提供的源内容仅有链接，未包含受影响版本、严重性评级或修复方案，因此这些关键细节目前无法从本条目确认。评论者提到该问题似乎同时涉及通行密钥（passkeys）和联合登录，但同样属于未经核实的社区解读，工程团队应直接查阅 CERT-EU 公告与厂商通告以确认影响范围和补丁。",
+  "score": 8,
+  "tags": [
+    "keycloak",
+    "security-vulnerability",
+    "authentication",
+    "open-source",
+    "identity-management"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mahmoudimus",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50942394"
+    }
+  ],
+  "originalUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "originalSite": "nvd.nist.gov",
+  "context": "Keycloak 的身份代理（identity brokering）功能允许用户通过外部身份提供方完成登录，再由 Keycloak 建立本地用户会话。Red Hat 的 CVE 记录将该漏洞描述为身份代理中可重复使用的 post-broker login 完成状态导致账户接管，属于 CWE-841（行为工作流执行不当）；安全研究者的分析称，攻击者无需受害者密码或多因素认证即可登录为任意本地用户。Keycloak 仓库中的相关 issue 标题也提到 26.8.2 的 post-broker login 标志问题，并将其标记为严重级别。",
+  "discussion": "有评论者认为该缺陷允许切换用户身份，并怀疑通行密钥和联合登录都受影响，但对仅限内部使用的部署而言风险相对可控（尽管仍很严重）；另一人则质疑其适用范围是否也涵盖非 Red Hat 构建的 Keycloak 以及通过 Apple、Google 等身份登录的场景，并认为按此影响面 9.6 的评分偏低。另有用户报告从较旧版本升级时，较大的 EVENT\\_ENTITY 表在加索引时会长时间锁库导致 Keycloak 不可用，建议在不需要事件记录时先清空该表并设置合理的过期时间；也有人指出 Keycloak 功能庞大、攻击面广，近期接连出现的安全问题增加了对外销售的难度。",
+  "references": [
+    {
+      "title": "CVE - 2026 - 127227 - Red Hat Customer Portal",
+      "url": "https://access.redhat.com/security/cve/cve-2026-127227"
+    },
+    {
+      "title": "Keycloak Identity Brokering Account Takeover ( CVE - 2026 - 127227 )",
+      "url": "https://blog.ostorlab.co/keycloak-broker-account-takeover-cve-2026-127227.html"
+    },
+    {
+      "title": "[ CVE - 2026 - 127227 ] Account takeover in 26.8.2: post-broker login flag...",
+      "url": "https://github.com/keycloak/keycloak/issues/56244"
+    },
+    {
+      "title": "Critical Vulnerability in Keycloak 2026-12-17 - cert.europa.eu",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-029/pdf"
+    },
+    {
+      "title": "Critical Keycloak vulnerability lets attackers log in as ...",
+      "url": "https://www.lovguiden.dk/en/det-offentlige/cert-eu-cybersikkerhedstjeneste/2026-12-17-critical-keycloak-vulnerability-lets-attackers-log-in-as-administrators"
+    },
+    {
+      "title": "2026-029: Critical Vulnerability in Keycloak — CERT-EU",
+      "url": "https://officially.news/p/01a283e0-a10d-7030-b8a7-170af13a144e"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

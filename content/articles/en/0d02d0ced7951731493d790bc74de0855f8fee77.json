@@ -1,0 +1,53 @@
+{
+  "id": "0d02d0ced7951731493d790bc74de0855f8fee77",
+  "canonicalId": "b2038f33b6766e3989363e25290f36838e87182f",
+  "slug": "keycloak-authentication-bypass-and-account-takeover-flaw-reported",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T20:44:00Z",
+  "lang": "en",
+  "title": "Keycloak authentication bypass and account takeover flaw reported",
+  "summary": "A reported Keycloak authentication bypass and account takeover vulnerability is being discussed, with the source pointing to CERT-EU security advisory 2026-029. The supplied material does not include affected versions, severity details, or patch guidance, so the scope of exposure remains unclear. Community comments describe the issue as an apparent user-switching bug involving passkeys and federated login, though those details are not confirmed by the advisory text supplied here.",
+  "score": 8,
+  "tags": [
+    "keycloak",
+    "security-vulnerability",
+    "authentication",
+    "open-source",
+    "identity-management"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mahmoudimus",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50942394"
+    }
+  ],
+  "originalUrl": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "originalSite": "nvd.nist.gov",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "CVE - 2026 - 127227 - Red Hat Customer Portal",
+      "url": "https://access.redhat.com/security/cve/cve-2026-127227"
+    },
+    {
+      "title": "Keycloak Identity Brokering Account Takeover ( CVE - 2026 - 127227 )",
+      "url": "https://blog.ostorlab.co/keycloak-broker-account-takeover-cve-2026-127227.html"
+    },
+    {
+      "title": "Critical Vulnerability in Keycloak 2026-12-17 - cert.europa.eu",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-029/pdf"
+    },
+    {
+      "title": "Critical Keycloak vulnerability lets attackers log in as ...",
+      "url": "https://www.lovguiden.dk/en/det-offentlige/cert-eu-cybersikkerhedstjeneste/2026-12-17-critical-keycloak-vulnerability-lets-attackers-log-in-as-administrators"
+    },
+    {
+      "title": "2026-029: Critical Vulnerability in Keycloak — CERT-EU",
+      "url": "https://officially.news/p/01a283e0-a10d-7030-b8a7-170af13a144e"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ed704676036c0f7e02dca204a557c66039cbdffa",
+  "canonicalId": "883d468a91081744858f2ba3b8004522c3e7ff34",
+  "slug": "opencode-v260-introduces-native-rune-desktop-and-web-clients",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T15:01:00Z",
+  "lang": "en",
+  "title": "opencode v2.6.0 introduces native Rune desktop and web clients",
+  "summary": "The opencode v2.6.0 changelog introduces a native desktop and web implementation on Rune, presented as a move away from Electron. The supplied changelog item provides no technical details or benchmark methodology. A commenter who checked linked pull requests reported Windows warm-start gains of about 15x rather than 100x: first paint fell from 556 ms to 38.1 ms, and input readiness from 597 ms to 40.0 ms.",
+  "score": 7,
+  "tags": [
+    "Electron alternatives",
+    "Rust",
+    "desktop applications",
+    "AI coding agents",
+    "performance"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "wondersky",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50936753"
+    }
+  ],
+  "originalUrl": "https://opencode.ai/changelog/v2.6.0",
+  "originalSite": "opencode.ai",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - anomalyco / opencode - rune : OpenCode ( Rune ) desktop ...",
+      "url": "https://github.com/anomalyco/opencode-rune"
+    },
+    {
+      "title": "I Tested OpenCode Rune : Native Rust Kills Electron ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=w97oDrep5Ns"
+    },
+    {
+      "title": "Goodbye Electron: Native Desktop and Web on Rune | OpenCode",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "title": "Goodbye Electron: OpenCode Goes Native on Rust and Rune for a ...",
+      "url": "https://daily.steinslab.io/en/events/2026-12-18-opencode-goodbye-electron-rune/"
+    },
+    {
+      "title": "I Tested OpenCode Rune: Insanely Fast Native Rust App GitHub - anomalyco/opencode-rune: OpenCode (Rune) desktop ... OpenCode Rune drops Electron for a Rust UI | CloudNavi OpenCode Rune vs OpenCode Desktop (2026): Is the New Rust App ... OpenCode ditches Electron for Rust and claims its desktop app ...",
+      "url": "https://www.youtube.com/watch?v=w97oDrep5Ns"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

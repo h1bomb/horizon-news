@@ -1,0 +1,45 @@
+{
+  "id": "d70e1ca48052d46e3016ec51cc61b6708d08e3ae",
+  "canonicalId": "883d468a91081744858f2ba3b8004522c3e7ff34",
+  "slug": "opencode-v260-用-rune-原生实现桌面与-web-端",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T15:01:00Z",
+  "lang": "zh",
+  "title": "opencode v2.6.0 用 Rune 原生实现桌面与 Web 端",
+  "summary": "opencode v2.6.0 将桌面端和 Web 端改为基于 Rune 的原生实现，不再使用 Electron。围绕性能的讨论中，一位评论者称其为寻找 100 倍加速证据而查到的 Windows 热启动数据显示，首次绘制从 Electron 的 556 毫秒降至 Rune 的 38.1 毫秒，可编辑或输入就绪从 597 毫秒降至 40.0 毫秒，约为 14.6 至 14.9 倍；这些数字来自其引用的 PR，而非独立复测。",
+  "score": 7,
+  "tags": [
+    "Electron alternatives",
+    "Rust",
+    "desktop applications",
+    "AI coding agents",
+    "performance"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "wondersky",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50936753"
+    }
+  ],
+  "originalUrl": "https://opencode.ai/changelog/v2.6.0",
+  "originalSite": "opencode.ai",
+  "context": "OpenCode 桌面端此前基于 Electron，需要随应用打包 Chromium 浏览器引擎；据项目介绍，Rune 是改用 Rust 编写、直接面向 Metal、DirectX 12、Vulkan 和 WebGPU 的原生 GPU UI 引擎，不再依赖浏览器 DOM。",
+  "discussion": "有评论者认为，内存价格上涨促使开发者重新重视内存占用，并质疑这类工具为何要捆绑完整浏览器引擎。也有 Rust 开发者表示，编译慢且磁盘占用高，而为加快编译增加缓存又会进一步推高磁盘占用，这是其部分项目转向 Go 的原因。",
+  "references": [
+    {
+      "title": "I Tested OpenCode Rune : Native Rust Kills Electron ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=w97oDrep5Ns"
+    },
+    {
+      "title": "Goodbye Electron: Native Desktop and Web on Rune | OpenCode",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "title": "I Tested OpenCode Rune: Insanely Fast Native Rust App GitHub - anomalyco/opencode-rune: OpenCode (Rune) desktop ... OpenCode Rune drops Electron for a Rust UI | CloudNavi OpenCode Rune vs OpenCode Desktop (2026): Is the New Rust App ... OpenCode ditches Electron for Rust and claims its desktop app ...",
+      "url": "https://www.youtube.com/watch?v=w97oDrep5Ns"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

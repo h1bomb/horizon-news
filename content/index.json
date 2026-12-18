@@ -1,6 +1,512 @@
 {
   "articles": [
     {
+      "id": "299d1142cb4b60bebe6a2b6d9676ce54b4661d23",
+      "canonicalId": "329aa057841bfb6447c5b65e57e687355584254f",
+      "slug": "mistral-发布-mistral-5-nano-与-flash",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "Mistral 发布 Mistral 5 Nano 与 Flash",
+      "score": 8,
+      "tags": [
+        "LLMs",
+        "Mistral AI",
+        "model release",
+        "parameter efficiency",
+        "benchmarks"
+      ],
+      "originalSite": "mistral.ai"
+    },
+    {
+      "id": "93bce9004194230dae5a8ba38b913cc2c3784715",
+      "canonicalId": "b2935d86292ca82d7cb2edb5f48bdbf36a1fbf9c",
+      "slug": "go-128-发布候选版发布包含-vetfiles-与-gofmt-改动",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "Go 1.28 发布候选版发布，包含 vetfiles 与 gofmt 改动",
+      "score": 8,
+      "tags": [
+        "Go",
+        "programming languages",
+        "release notes",
+        "tooling",
+        "static analysis"
+      ],
+      "originalSite": "go.dev"
+    },
+    {
+      "id": "048fbb028401e6f4875b264c8c52331916396f08",
+      "canonicalId": "b2038f33b6766e3989363e25290f36838e87182f",
+      "slug": "keycloak-曝认证绕过与账户接管漏洞社区关注升级风险",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "Keycloak 曝认证绕过与账户接管漏洞，社区关注升级风险",
+      "score": 8,
+      "tags": [
+        "keycloak",
+        "security-vulnerability",
+        "authentication",
+        "open-source",
+        "identity-management"
+      ],
+      "originalSite": "nvd.nist.gov"
+    },
+    {
+      "id": "a57492a702bc7b4cdb8ea1bdb741b01d4ceb94fe",
+      "canonicalId": "69f115acb15eaa536b32a84685233bb8e3bec1c1",
+      "slug": "linux-ktlsdirty-wrap漏洞公开利用代码可本地提权至-root",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "Linux kTLS“Dirty Wrap”漏洞公开利用代码，可本地提权至 root",
+      "score": 8,
+      "tags": [
+        "Linux kernel",
+        "security vulnerability",
+        "privilege escalation",
+        "kTLS",
+        "container escape"
+      ],
+      "originalSite": "thehackernews.com"
+    },
+    {
+      "id": "fc9ae9a6f6302dba4935b287e42640e59aacfb51",
+      "canonicalId": "8b76ba3d5b90c10d3f24ed0f5d3d81e80cb64c3c",
+      "slug": "magnolia欧洲运营的免费后量子证书颁发机构",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "Magnolia：欧洲运营的免费后量子证书颁发机构",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "certificate authorities",
+        "Merkle Tree Certificates",
+        "ACME",
+        "public key infrastructure"
+      ],
+      "originalSite": "blog.magnolia-ca.eu"
+    },
+    {
+      "id": "a82c379c041c20865befe870f302f9265f51e372",
+      "canonicalId": "98485e87b11cdb2c052815fea5373b2c526ad272",
+      "slug": "anthropic-的-claude-conjectures-与科学猜想验证之争",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "Anthropic 的 Claude Conjectures 与科学猜想验证之争",
+      "score": 7,
+      "tags": [
+        "AI for science",
+        "Anthropic Claude",
+        "scientific research",
+        "AI-generated hypotheses",
+        "community debate"
+      ],
+      "originalSite": "anthropic.com"
+    },
+    {
+      "id": "d70e1ca48052d46e3016ec51cc61b6708d08e3ae",
+      "canonicalId": "883d468a91081744858f2ba3b8004522c3e7ff34",
+      "slug": "opencode-v260-用-rune-原生实现桌面与-web-端",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "opencode v2.6.0 用 Rune 原生实现桌面与 Web 端",
+      "score": 7,
+      "tags": [
+        "Electron alternatives",
+        "Rust",
+        "desktop applications",
+        "AI coding agents",
+        "performance"
+      ],
+      "originalSite": "opencode.ai"
+    },
+    {
+      "id": "ed0bb0c7d48ed516728a92143df0c154808112f8",
+      "canonicalId": "ea1cc6005f3688ddd80caa12730f1014adea3bd8",
+      "slug": "1password-自动填充被指泄露姓名邮箱及部分卡号",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "1Password 自动填充被指泄露姓名、邮箱及部分卡号",
+      "score": 7,
+      "tags": [
+        "security",
+        "password-managers",
+        "browser-extensions",
+        "vulnerability-disclosure",
+        "autofill"
+      ],
+      "originalSite": "terra.security"
+    },
+    {
+      "id": "b0d982dfda643ffcbc67050534d3fa8ebc57e03a",
+      "canonicalId": "867f4f31e36a85c67c64563df247adb1e3ee12d1",
+      "slug": "php-旧字符集下-shell-转义可被绕过并导致命令注入",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "PHP 旧字符集下 shell 转义可被绕过并导致命令注入",
+      "score": 7,
+      "tags": [
+        "security",
+        "php",
+        "vulnerability",
+        "command-injection",
+        "character-encoding"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "54d6a271d0ed5bf99553720ba0c5ee876228b1fb",
+      "canonicalId": "c4488047ee2ae5862ebcf42d8aa3dcf0373bb74e",
+      "slug": "amd-披露-radeon-vbios-漏洞rx-50006000-无修复计划",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "AMD 披露 Radeon vBIOS 漏洞，RX 5000/6000 无修复计划",
+      "score": 7,
+      "tags": [
+        "AMD Radeon",
+        "GPU firmware",
+        "vulnerability disclosure",
+        "hardware security"
+      ],
+      "originalSite": "news.qq.com"
+    },
+    {
+      "id": "8cf98ff3db8663fc4c37fceeb7370adc536c6da4",
+      "canonicalId": "b5f34e3f9acea316e225da13885872a08cd5fcbf",
+      "slug": "互联网没有变糟你只是老了",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "互联网没有变糟，你只是老了",
+      "score": 4,
+      "tags": [
+        "internet-culture",
+        "online-communities",
+        "nostalgia",
+        "opinion-essay"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "22e2e5563b8f6f4feb7ec52f9f27045dcff8e374",
+      "canonicalId": "76679dfda8a0e3c52e85af7813281d8ce5158808",
+      "slug": "欧盟委员会以成瘾性设计为由对-tiktok-罚款-191-亿欧元",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "欧盟委员会以成瘾性设计为由对 TikTok 罚款 19.1 亿欧元",
+      "score": 9,
+      "tags": [
+        "EU Digital Services Act",
+        "TikTok",
+        "platform regulation",
+        "online safety for minors",
+        "algorithmic design"
+      ],
+      "originalSite": "digital-strategy.ec.europa.eu"
+    },
+    {
+      "id": "4620acd226630d80fb4c825e58cbd6267d327dfe",
+      "canonicalId": "88aa34c35e346a30e54349745321bb4df84746cc",
+      "slug": "快手因未审查入网餐饮店铺资质被罚没-417-亿元",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "快手因未审查入网餐饮店铺资质被罚没 4.17 亿元",
+      "score": 8,
+      "tags": [
+        "平台监管处罚",
+        "食品安全",
+        "快手",
+        "网络餐饮",
+        "平台合规"
+      ],
+      "originalSite": "content-static.cctvnews.cctv.com"
+    },
+    {
+      "id": "0edfc0c5ac37e1f969c8a00d22492fb65b698276",
+      "canonicalId": "136fd21bc5db9c0f3758dce648bbc18003d27da0",
+      "slug": "美参议院通过网联汽车安全法案修正版-拟禁中俄伊朝车企整车输美至-2042-年",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "美参议院通过网联汽车安全法案修正版 拟禁中俄伊朝车企整车输美至 2042 年",
+      "score": 7,
+      "tags": [
+        "trade policy",
+        "US-China relations",
+        "automotive industry",
+        "connected vehicles",
+        "legislation"
+      ],
+      "originalSite": "m.thepaper.cn"
+    },
+    {
+      "id": "85c2dd5c4a18f82def1cd2088073e89eda53d0eb",
+      "canonicalId": "2bdcef04764b80eb3fea3dafb913a3d6a8c1b2b5",
+      "slug": "全球碳计划预测-2026-年中国碳排放下降-09或为-2016-年以来首次",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "title": "全球碳计划预测 2026 年中国碳排放下降 0.9%，或为 2016 年以来首次",
+      "score": 7,
+      "tags": [
+        "China carbon emissions",
+        "climate policy",
+        "energy transition",
+        "coal demand",
+        "Global Carbon Project"
+      ],
+      "originalSite": "reuters.com"
+    },
+    {
+      "id": "abc9c6ef5c29679b7221a13a49b6050fc8413564",
+      "canonicalId": "329aa057841bfb6447c5b65e57e687355584254f",
+      "slug": "mistral-5-nano-and-flash-released-with-efficiency-benchmark-claims",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "Mistral 5 Nano and Flash released with efficiency, benchmark claims",
+      "score": 8,
+      "tags": [
+        "LLMs",
+        "Mistral AI",
+        "model release",
+        "parameter efficiency",
+        "benchmarks"
+      ],
+      "originalSite": "mistral.ai"
+    },
+    {
+      "id": "471541d61dcd43c4f7b7eb22a654b8b49a7a396e",
+      "canonicalId": "b2935d86292ca82d7cb2edb5f48bdbf36a1fbf9c",
+      "slug": "go-128-release-candidate-arrives-with-vetfiles-and-gofmt-changes",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "Go 1.28 Release Candidate Arrives With vetfiles and gofmt Changes",
+      "score": 8,
+      "tags": [
+        "Go",
+        "programming languages",
+        "release notes",
+        "tooling",
+        "static analysis"
+      ],
+      "originalSite": "go.dev"
+    },
+    {
+      "id": "0d02d0ced7951731493d790bc74de0855f8fee77",
+      "canonicalId": "b2038f33b6766e3989363e25290f36838e87182f",
+      "slug": "keycloak-authentication-bypass-and-account-takeover-flaw-reported",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "Keycloak authentication bypass and account takeover flaw reported",
+      "score": 8,
+      "tags": [
+        "keycloak",
+        "security-vulnerability",
+        "authentication",
+        "open-source",
+        "identity-management"
+      ],
+      "originalSite": "nvd.nist.gov"
+    },
+    {
+      "id": "159c095b9f9ba15e9fc4b881252965a835f01f43",
+      "canonicalId": "69f115acb15eaa536b32a84685233bb8e3bec1c1",
+      "slug": "public-exploit-released-for-linux-ktls-x27dirty-wrapx27-root-flaw",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "Public exploit released for Linux kTLS &\\#x27;Dirty Wrap&\\#x27; root flaw",
+      "score": 8,
+      "tags": [
+        "Linux kernel",
+        "security vulnerability",
+        "privilege escalation",
+        "kTLS",
+        "container escape"
+      ],
+      "originalSite": "thehackernews.com"
+    },
+    {
+      "id": "d5be71046d102c79b13d491957a0ac70caf902f2",
+      "canonicalId": "8b76ba3d5b90c10d3f24ed0f5d3d81e80cb64c3c",
+      "slug": "magnolia-introduces-a-free-european-post-quantum-certificate-authority",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "Magnolia Introduces a Free European Post-Quantum Certificate Authority",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "certificate authorities",
+        "Merkle Tree Certificates",
+        "ACME",
+        "public key infrastructure"
+      ],
+      "originalSite": "blog.magnolia-ca.eu"
+    },
+    {
+      "id": "2a3c090b9ecda490fa854b60b74ebe3d5ad4d402",
+      "canonicalId": "98485e87b11cdb2c052815fea5373b2c526ad272",
+      "slug": "hacker-news-debates-anthropicx27s-claude-conjectures-and-validation-costs",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "Hacker News Debates Anthropic&\\#x27;s Claude Conjectures and Validation Costs",
+      "score": 7,
+      "tags": [
+        "AI for science",
+        "Anthropic Claude",
+        "scientific research",
+        "AI-generated hypotheses",
+        "community debate"
+      ],
+      "originalSite": "anthropic.com"
+    },
+    {
+      "id": "ed704676036c0f7e02dca204a557c66039cbdffa",
+      "canonicalId": "883d468a91081744858f2ba3b8004522c3e7ff34",
+      "slug": "opencode-v260-introduces-native-rune-desktop-and-web-clients",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "opencode v2.6.0 introduces native Rune desktop and web clients",
+      "score": 7,
+      "tags": [
+        "Electron alternatives",
+        "Rust",
+        "desktop applications",
+        "AI coding agents",
+        "performance"
+      ],
+      "originalSite": "opencode.ai"
+    },
+    {
+      "id": "6bda7cd7c5ff1ce68d81e1e205299546bbc0a4ab",
+      "canonicalId": "ea1cc6005f3688ddd80caa12730f1014adea3bd8",
+      "slug": "1password-autofill-reportedly-leaked-names-emails-and-partial-card-numbers",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "1Password autofill reportedly leaked names, emails, and partial card numbers",
+      "score": 7,
+      "tags": [
+        "security",
+        "password-managers",
+        "browser-extensions",
+        "vulnerability-disclosure",
+        "autofill"
+      ],
+      "originalSite": "terra.security"
+    },
+    {
+      "id": "2ac2cd38e4d1d97407e85966bd130811bf854d7b",
+      "canonicalId": "867f4f31e36a85c67c64563df247adb1e3ee12d1",
+      "slug": "php-advisory-shell-escaping-command-injection-via-legacy-charsets",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "PHP advisory: shell-escaping command injection via legacy charsets",
+      "score": 7,
+      "tags": [
+        "security",
+        "php",
+        "vulnerability",
+        "command-injection",
+        "character-encoding"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "c9987a63ceee5b1cea24b2e900c8d28e1a0067ee",
+      "canonicalId": "c4488047ee2ae5862ebcf42d8aa3dcf0373bb74e",
+      "slug": "amd-discloses-radeon-vbios-flaws-rx-5000-and-rx-6000-get-no-fix",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "AMD discloses Radeon vBIOS flaws; RX 5000 and RX 6000 get no fix",
+      "score": 7,
+      "tags": [
+        "AMD Radeon",
+        "GPU firmware",
+        "vulnerability disclosure",
+        "hardware security"
+      ],
+      "originalSite": "news.qq.com"
+    },
+    {
+      "id": "3640d1e302c9c7596e76141fbd40d73e41eab5ab",
+      "canonicalId": "b5f34e3f9acea316e225da13885872a08cd5fcbf",
+      "slug": "nostalgia-for-the-old-internet-is-really-nostalgia-for-being-young",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "Nostalgia for the Old Internet Is Really Nostalgia for Being Young",
+      "score": 4,
+      "tags": [
+        "internet-culture",
+        "online-communities",
+        "nostalgia",
+        "opinion-essay"
+      ],
+      "originalSite": "seangoedecke.com"
+    },
+    {
+      "id": "d097cea0655048cd31cf6fe276ad066db851232d",
+      "canonicalId": "76679dfda8a0e3c52e85af7813281d8ce5158808",
+      "slug": "eu-fines-tiktok-191-billion-over-addictive-design",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "EU Fines TikTok €1.91 Billion Over Addictive Design",
+      "score": 9,
+      "tags": [
+        "EU Digital Services Act",
+        "TikTok",
+        "platform regulation",
+        "online safety for minors",
+        "algorithmic design"
+      ],
+      "originalSite": "digital-strategy.ec.europa.eu"
+    },
+    {
+      "id": "135eda9eba9fd0eb44642897f74befe0b11b1dc1",
+      "canonicalId": "88aa34c35e346a30e54349745321bb4df84746cc",
+      "slug": "市场监管总局对快手罚没417亿元责令暂停新增外卖店铺3个月",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "市场监管总局对快手罚没4.17亿元，责令暂停新增外卖店铺3个月",
+      "score": 8,
+      "tags": [
+        "平台监管处罚",
+        "食品安全",
+        "快手",
+        "网络餐饮",
+        "平台合规"
+      ],
+      "originalSite": "content-static.cctvnews.cctv.com"
+    },
+    {
+      "id": "75a9f9fd0f3d4e9291000b7cbafd8c2939c49cbd",
+      "canonicalId": "136fd21bc5db9c0f3758dce648bbc18003d27da0",
+      "slug": "美参议院通过法案拟禁中国车企输美至2042年",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "美参议院通过法案拟禁中国车企输美至2042年",
+      "score": 7,
+      "tags": [
+        "trade policy",
+        "US-China relations",
+        "automotive industry",
+        "connected vehicles",
+        "legislation"
+      ],
+      "originalSite": "m.thepaper.cn"
+    },
+    {
+      "id": "b7936c2deccb12ef437eab86706b50525d16d648",
+      "canonicalId": "2bdcef04764b80eb3fea3dafb913a3d6a8c1b2b5",
+      "slug": "global-carbon-project-forecasts-chinax27s-emissions-to-fall-09-in-2026",
+      "date": "2026-12-18",
+      "lang": "en",
+      "title": "Global Carbon Project forecasts China&\\#x27;s emissions to fall 0.9% in 2026",
+      "score": 7,
+      "tags": [
+        "China carbon emissions",
+        "climate policy",
+        "energy transition",
+        "coal demand",
+        "Global Carbon Project"
+      ],
+      "originalSite": "reuters.com"
+    },
+    {
       "id": "ba8a0db02627287611e13043dca13ceb36b0b20a",
       "canonicalId": "6d0484235f22de190c59aa434a8439739ba20ec2",
       "slug": "吉林大学两团队观测到-270k-以上高压氢基超导",
@@ -5189,516 +5695,6 @@
         "environmental regulation"
       ],
       "originalSite": "whitehouse.gov"
-    },
-    {
-      "id": "114ec89f5091f394bff6ba1ee271f8f33a038252",
-      "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
-      "slug": "tailscale-v1106-引入后量子密钥交换",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "Tailscale v1.106 引入后量子密钥交换",
-      "score": 8,
-      "tags": [
-        "post-quantum cryptography",
-        "Tailscale",
-        "WireGuard",
-        "key exchange",
-        "network security"
-      ],
-      "originalSite": "tailscale.com"
-    },
-    {
-      "id": "7eaf03110a5fb304c922b5c4c243ae180c499177",
-      "canonicalId": "276e5717eafe2f109be16feef303f4d9aaa7dd74",
-      "slug": "八家科技公司联合支持-nist-后量子密码标准并呼吁加速迁移",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "八家科技公司联合支持 NIST 后量子密码标准并呼吁加速迁移",
-      "score": 8,
-      "tags": [
-        "post-quantum cryptography",
-        "cryptography",
-        "NIST",
-        "cybersecurity",
-        "industry consortium"
-      ],
-      "originalSite": "anthropic.com"
-    },
-    {
-      "id": "d07ab26d4c12b9381176df067f76ebdc62636abf",
-      "canonicalId": "4715764458e08bc16742445f3160566a3cb75aa5",
-      "slug": "anthropic-经-aws-ai-factories-开放-claude-本地部署",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "Anthropic 经 AWS AI Factories 开放 Claude 本地部署",
-      "score": 8,
-      "tags": [
-        "Anthropic",
-        "AWS",
-        "on-premises deployment",
-        "enterprise AI",
-        "data residency"
-      ],
-      "originalSite": "claude.com"
-    },
-    {
-      "id": "f9a7443e59c223807c58eb20f5998bda65e6d905",
-      "canonicalId": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
-      "slug": "prelude-9b-发布apache-20-全栈开放欧洲模型",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "Prelude 9B 发布：Apache 2.0 全栈开放欧洲模型",
-      "score": 7,
-      "tags": [
-        "open-source LLM",
-        "model release",
-        "European AI",
-        "reproducibility",
-        "training transparency"
-      ],
-      "originalSite": "openeurollm.eu"
-    },
-    {
-      "id": "b565d739e45eeb9a58305d2ca87ad790407279db",
-      "canonicalId": "e320273d07e810e569a02aab79845e3c1d9a3a37",
-      "slug": "开放权重模型落后闭源多少",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "开放权重模型落后闭源多少？",
-      "score": 7,
-      "tags": [
-        "open-weight models",
-        "AI benchmarks",
-        "LLM analysis",
-        "model competition",
-        "open source AI"
-      ],
-      "originalSite": "sebastianraschka.com"
-    },
-    {
-      "id": "9db718740fda56525b15f83fd16027e787edcd2c",
-      "canonicalId": "c52c004cbf08e6e96ead5df7b1d31f9e76dd82fc",
-      "slug": "nixos-2611-发布社区讨论软件包变动规模",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "NixOS 26.11 发布，社区讨论软件包变动规模",
-      "score": 7,
-      "tags": [
-        "NixOS",
-        "Linux distributions",
-        "reproducible builds",
-        "package management",
-        "open source"
-      ],
-      "originalSite": "nixos.org"
-    },
-    {
-      "id": "8e436ad37791c84a6b0dd865065084d82fbdfa85",
-      "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
-      "slug": "minimax-m4-技术报告发布274-万亿参数百万上下文",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "MiniMax-M4 技术报告发布：2.74 万亿参数、百万上下文",
-      "score": 7,
-      "tags": [
-        "open-weight models",
-        "multimodal AI",
-        "Mixture-of-Experts",
-        "AI hardware",
-        "model serving"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "676146c4b43de0fe953d4b02aed14df3062e713c",
-      "canonicalId": "81b772761ea6f931f7372378fd08ff6690bdcd8f",
-      "slug": "cloudflare-计划-2027-年全面后量子化",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "Cloudflare 计划 2027 年全面后量子化",
-      "score": 7,
-      "tags": [
-        "post-quantum cryptography",
-        "Cloudflare",
-        "internet security",
-        "TLS/PKI",
-        "standards adoption"
-      ],
-      "originalSite": "blog.cloudflare.com"
-    },
-    {
-      "id": "b1a707c41721218039d0939d5edac245a9f4db1c",
-      "canonicalId": "177f26801583e7d2fb51800004a1bcbe0a79eba8",
-      "slug": "misa77-宣称解压比-zstd-快-3-倍且压缩率更好",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "misa77 宣称解压比 zstd 快 3 倍且压缩率更好",
-      "score": 7,
-      "tags": [
-        "data compression",
-        "zstd",
-        "benchmarking",
-        "algorithms",
-        "open source"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "2e72c4468686ba84b31e95c5d1849cf63cbf5971",
-      "canonicalId": "d325b9418a11e0c01a5126f34c8566b889a02745",
-      "slug": "alien-chat-开发者涉黄案二审改判罪名",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "Alien Chat 开发者涉黄案二审改判罪名",
-      "score": 7,
-      "tags": [
-        "AI regulation",
-        "legal precedent",
-        "AI companion apps",
-        "content moderation",
-        "China"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "409ff9365aa108e1cffe830036869f3a80029888",
-      "canonicalId": "8f448c111741bf3673ab16f65bbcf3c1e258a6af",
-      "slug": "工信部拟禁人形机器人诱导情感依赖",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "工信部拟禁人形机器人诱导情感依赖",
-      "score": 7,
-      "tags": [
-        "humanoid robots",
-        "AI regulation",
-        "national standards",
-        "emotional AI",
-        "data privacy"
-      ],
-      "originalSite": "app.xinhuanet.com"
-    },
-    {
-      "id": "2fd9136668c0c97e571dcd17243acc46d45cc616",
-      "canonicalId": "f30d31d705bd7ce2eb80d275b491f915e2178a8d",
-      "slug": "深度求索发布-ai-风险管理政策摘要模型开源按-l1l3-分档",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "深度求索发布 AI 风险管理政策摘要，模型开源按 L1–L3 分档",
-      "score": 7,
-      "tags": [
-        "AI governance",
-        "open-weight models",
-        "risk management",
-        "DeepSeek",
-        "model release policy"
-      ],
-      "originalSite": "fe-static.deepseek.com"
-    },
-    {
-      "id": "7d57985152289215fc6c92a23fd963281870d663",
-      "canonicalId": "23a16f175a5283e068e158cb35ab1716e31d8da5",
-      "slug": "加密公司向特朗普媒体提供-45-亿美元贷款以偿还债务",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "加密公司向特朗普媒体提供 4.5 亿美元贷款以偿还债务",
-      "score": 8,
-      "tags": [
-        "Trump Media",
-        "crypto lending",
-        "Coinbase",
-        "political donations",
-        "regulatory conflict"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "4b4fc16c72b3fad49586cba3a6dd1029082898fc",
-      "canonicalId": "9ba80fca0b9d8902e633ee9c6f2f73865ef7b9b5",
-      "slug": "cftc-提议收紧预测市场激励计划与营销规则",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "CFTC 提议收紧预测市场激励计划与营销规则",
-      "score": 7,
-      "tags": [
-        "prediction markets",
-        "CFTC regulation",
-        "retail investor protection",
-        "derivatives",
-        "Kalshi/Polymarket"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "02482313dfaa980202ae55c33d444d494fe19e9e",
-      "canonicalId": "907a4558db43327aef8453b21deb3d4344022181",
-      "slug": "二手平台按季报送卖家收入-律师报送不等于要缴税",
-      "date": "2026-12-03",
-      "lang": "zh",
-      "title": "二手平台按季报送卖家收入 律师：报送不等于要缴税",
-      "score": 7,
-      "tags": [
-        "tax reporting",
-        "second-hand platforms",
-        "personal income tax",
-        "platform economy",
-        "China regulation"
-      ],
-      "originalSite": "news.qq.com"
-    },
-    {
-      "id": "93f502a8816ed1ab34b524579ff5d1dd258dbffb",
-      "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
-      "slug": "tailscale-v1106-adds-post-quantum-key-exchange-without-full-pq-authentication",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "Tailscale v1.106 adds post-quantum key exchange without full PQ authentication",
-      "score": 8,
-      "tags": [
-        "post-quantum cryptography",
-        "Tailscale",
-        "WireGuard",
-        "key exchange",
-        "network security"
-      ],
-      "originalSite": "tailscale.com"
-    },
-    {
-      "id": "a67115fcd3ea74dd4a26d3d42a13df272deaf0ef",
-      "canonicalId": "276e5717eafe2f109be16feef303f4d9aaa7dd74",
-      "slug": "eight-tech-giants-endorse-nist-post-quantum-cryptography-migration",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "Eight Tech Giants Endorse NIST Post-Quantum Cryptography Migration",
-      "score": 8,
-      "tags": [
-        "post-quantum cryptography",
-        "cryptography",
-        "NIST",
-        "cybersecurity",
-        "industry consortium"
-      ],
-      "originalSite": "anthropic.com"
-    },
-    {
-      "id": "aa2d66187d1c2207caf78edfb2424ae8aa199e8b",
-      "canonicalId": "4715764458e08bc16742445f3160566a3cb75aa5",
-      "slug": "anthropic-opens-claude-on-premises-deployment-via-aws-ai-factories",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "Anthropic opens Claude on-premises deployment via AWS AI Factories",
-      "score": 8,
-      "tags": [
-        "Anthropic",
-        "AWS",
-        "on-premises deployment",
-        "enterprise AI",
-        "data residency"
-      ],
-      "originalSite": "claude.com"
-    },
-    {
-      "id": "6e7d4b44e2325008cb1354af220f0757d3dbd7cd",
-      "canonicalId": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
-      "slug": "prelude-9b-releases-full-apache-20-training-stack",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "Prelude 9B releases full Apache 2.0 training stack",
-      "score": 7,
-      "tags": [
-        "open-source LLM",
-        "model release",
-        "European AI",
-        "reproducibility",
-        "training transparency"
-      ],
-      "originalSite": "openeurollm.eu"
-    },
-    {
-      "id": "09bc9ab97572ade303217f04b22bc3d467b23e15",
-      "canonicalId": "e320273d07e810e569a02aab79845e3c1d9a3a37",
-      "slug": "raschka-examines-how-far-open-weight-models-lag-closed-ones",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "Raschka Examines How Far Open-Weight Models Lag Closed Ones",
-      "score": 7,
-      "tags": [
-        "open-weight models",
-        "AI benchmarks",
-        "LLM analysis",
-        "model competition",
-        "open source AI"
-      ],
-      "originalSite": "sebastianraschka.com"
-    },
-    {
-      "id": "23c4c9c87eb0e6bd41f0c4fe451cfa604401ee40",
-      "canonicalId": "c52c004cbf08e6e96ead5df7b1d31f9e76dd82fc",
-      "slug": "nixos-2611-announced-community-weighs-reproducibility-and-package-churn",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "NixOS 26.11 announced; community weighs reproducibility and package churn",
-      "score": 7,
-      "tags": [
-        "NixOS",
-        "Linux distributions",
-        "reproducible builds",
-        "package management",
-        "open source"
-      ],
-      "originalSite": "nixos.org"
-    },
-    {
-      "id": "d365d826aae159c3517608d0ffefc5a4b4a945ba",
-      "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
-      "slug": "minimax-details-m4-274t-parameter-multimodal-moe-with-1m-context",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "MiniMax details M4: 2.74T-parameter multimodal MoE with 1M context",
-      "score": 7,
-      "tags": [
-        "open-weight models",
-        "multimodal AI",
-        "Mixture-of-Experts",
-        "AI hardware",
-        "model serving"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "cae7c205b7ece8fca5f3a7207400c1acb8260f3e",
-      "canonicalId": "81b772761ea6f931f7372378fd08ff6690bdcd8f",
-      "slug": "cloudflare-targets-fully-post-quantum-services-by-2027",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "Cloudflare targets fully post-quantum services by 2027",
-      "score": 7,
-      "tags": [
-        "post-quantum cryptography",
-        "Cloudflare",
-        "internet security",
-        "TLS/PKI",
-        "standards adoption"
-      ],
-      "originalSite": "blog.cloudflare.com"
-    },
-    {
-      "id": "eaaf551c41d0687056961113b55ee35c3b3c7658",
-      "canonicalId": "177f26801583e7d2fb51800004a1bcbe0a79eba8",
-      "slug": "misa77-claims-up-to-3x-faster-zstd-decompression-better-ratios",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "misa77 claims up to 3x faster zstd decompression, better ratios",
-      "score": 7,
-      "tags": [
-        "data compression",
-        "zstd",
-        "benchmarking",
-        "algorithms",
-        "open source"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "06428033071d7c72d2ec7f02cd36a52547214164",
-      "canonicalId": "d325b9418a11e0c01a5126f34c8566b889a02745",
-      "slug": "china-appeals-court-revises-alien-chat-obscenity-conviction-keeps-sentences",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "China appeals court revises Alien Chat obscenity conviction, keeps sentences",
-      "score": 7,
-      "tags": [
-        "AI regulation",
-        "legal precedent",
-        "AI companion apps",
-        "content moderation",
-        "China"
-      ],
-      "originalSite": "mp.weixin.qq.com"
-    },
-    {
-      "id": "ec2f119a4144fa6f5430f6df2b6e76e082be0399",
-      "canonicalId": "8f448c111741bf3673ab16f65bbcf3c1e258a6af",
-      "slug": "chinas-miit-drafts-mandatory-standard-to-curb-humanoid-robot-emotional-dependence",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "China’s MIIT drafts mandatory standard to curb humanoid robot emotional dependence",
-      "score": 7,
-      "tags": [
-        "humanoid robots",
-        "AI regulation",
-        "national standards",
-        "emotional AI",
-        "data privacy"
-      ],
-      "originalSite": "app.xinhuanet.com"
-    },
-    {
-      "id": "89f2e858bca70e0adf3982aa012fc50132ae75b0",
-      "canonicalId": "f30d31d705bd7ce2eb80d275b491f915e2178a8d",
-      "slug": "deepseek-publishes-ai-risk-policy-with-three-tiers-for-open-weight-releases",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "DeepSeek Publishes AI Risk Policy With Three Tiers for Open-Weight Releases",
-      "score": 7,
-      "tags": [
-        "AI governance",
-        "open-weight models",
-        "risk management",
-        "DeepSeek",
-        "model release policy"
-      ],
-      "originalSite": "fe-static.deepseek.com"
-    },
-    {
-      "id": "bf6ea9f1b326c1aed3c502548cce82a9c61e07b7",
-      "canonicalId": "23a16f175a5283e068e158cb35ab1716e31d8da5",
-      "slug": "coinbase-and-blockchaincom-lend-trump-media-450-million-to-meet-debt-deadline",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "Coinbase and Blockchain.com lend Trump Media $450 million to meet debt deadline",
-      "score": 8,
-      "tags": [
-        "Trump Media",
-        "crypto lending",
-        "Coinbase",
-        "political donations",
-        "regulatory conflict"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "6f06bce2eb9a5070ec2900621ead723978ed6139",
-      "canonicalId": "9ba80fca0b9d8902e633ee9c6f2f73865ef7b9b5",
-      "slug": "cftc-proposes-rules-on-prediction-market-incentives-and-marketing-6f06bce2",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "CFTC proposes rules on prediction-market incentives and marketing",
-      "score": 7,
-      "tags": [
-        "prediction markets",
-        "CFTC regulation",
-        "retail investor protection",
-        "derivatives",
-        "Kalshi/Polymarket"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "6427308b9f77dd476dddde7b583540e4d2f618d4",
-      "canonicalId": "907a4558db43327aef8453b21deb3d4344022181",
-      "slug": "china-second-hand-platforms-report-seller-income-to-tax-authorities-lawyer-says-reporting-is-not-taxation",
-      "date": "2026-12-03",
-      "lang": "en",
-      "title": "China second-hand platforms report seller income to tax authorities; lawyer says reporting is not taxation",
-      "score": 7,
-      "tags": [
-        "tax reporting",
-        "second-hand platforms",
-        "personal income tax",
-        "platform economy",
-        "China regulation"
-      ],
-      "originalSite": "news.qq.com"
     }
   ]
 }

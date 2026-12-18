@@ -1,0 +1,45 @@
+{
+  "id": "2ac2cd38e4d1d97407e85966bd130811bf854d7b",
+  "canonicalId": "867f4f31e36a85c67c64563df247adb1e3ee12d1",
+  "slug": "php-advisory-shell-escaping-command-injection-via-legacy-charsets",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T14:22:00Z",
+  "lang": "en",
+  "title": "PHP advisory: shell-escaping command injection via legacy charsets",
+  "summary": "PHP has published security advisory GHSA-8w5p-3fr7-83xp, tracked as CVE-2026-128988, for a command-injection bypass in PHP&\\#x27;s shell-escaping functions that is tied to legacy character sets. According to the supplied analysis, the issue applies to non-UTF-8 locale configurations, including legacy CJK charsets. The item provided only a link to the advisory, with no affected or fixed version list in the text; a commenter pointed to the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 changelogs as the place to check the corresponding fixes.",
+  "score": 7,
+  "tags": [
+    "security",
+    "php",
+    "vulnerability",
+    "command-injection",
+    "character-encoding"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "petecooper",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50936130"
+    }
+  ],
+  "originalUrl": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Shell escaping bypass with legacy charsets can lead to ...",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+    },
+    {
+      "title": "CVE-2026-128988 - Vulnerability Details - OpenCVE",
+      "url": "https://app.opencve.io/cve/CVE-2026-128988"
+    },
+    {
+      "title": "CVE-2026-128988 - Red Hat Customer Portal",
+      "url": "https://access.redhat.com/security/cve/cve-2026-128988"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

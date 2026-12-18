@@ -1,0 +1,47 @@
+{
+  "id": "c9987a63ceee5b1cea24b2e900c8d28e1a0067ee",
+  "canonicalId": "c4488047ee2ae5862ebcf42d8aa3dcf0373bb74e",
+  "slug": "amd-discloses-radeon-vbios-flaws-rx-5000-and-rx-6000-get-no-fix",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T15:02:00Z",
+  "lang": "en",
+  "title": "AMD discloses Radeon vBIOS flaws; RX 5000 and RX 6000 get no fix",
+  "summary": "AMD published two security advisories on December 8, 2026 disclosing vulnerabilities in Radeon GPU vBIOS and related firmware, and said the RX 5000 and RX 6000 series cannot be updated because of hardware limitations, with no fix planned. The most severe issue, CVE-2023-20502, carries a CVSS 4.0 score of 8.5. Fixed firmware is available for the RX 7000 series, while the RX 9000 series is not affected. According to the report, exploiting the vulnerabilities mainly requires local access to the system.",
+  "score": 7,
+  "tags": [
+    "AMD Radeon",
+    "GPU firmware",
+    "vulnerability disclosure",
+    "hardware security"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://news.qq.com/rain/a/20261216A07S9B00",
+  "originalSite": "news.qq.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "AMD Radeon vBIOS Security Flaws Leave RX 5000 and RX 6000 ...",
+      "url": "https://www.guru3d.com/story/amd-radeon-vbios-security-flaws-leave-rx-5000-and-rx-6000-owners-without-fixes/"
+    },
+    {
+      "title": "AMD Details Security Flaws Behind Radeon RX 7000 vBIOS Updates",
+      "url": "https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates"
+    },
+    {
+      "title": "AMD Radeon vBIOS Security Flaws Leave RX 5000 and RX 6000 ...",
+      "url": "https://www.guru3d.com/story/amd-radeon-vbios-security-flaws-leave-rx-5000-and-rx-6000-owners-without-fixes/"
+    },
+    {
+      "title": "AMD Radeon RX 5000/6000 Won’t Get Patched: 38 VBIOS Flaws",
+      "url": "https://thecybersecguru.com/news/amd-radeon-vbios-vulnerabilities-no-fix-rx-5000-6000/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

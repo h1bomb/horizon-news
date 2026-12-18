@@ -1,0 +1,45 @@
+{
+  "id": "299d1142cb4b60bebe6a2b6d9676ce54b4661d23",
+  "canonicalId": "329aa057841bfb6447c5b65e57e687355584254f",
+  "slug": "mistral-发布-mistral-5-nano-与-flash",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T18:33:00Z",
+  "lang": "zh",
+  "title": "Mistral 发布 Mistral 5 Nano 与 Flash",
+  "summary": "Mistral 发布了 Mistral 5 Nano 和 Mistral 5 Flash 两款新模型。评论者称这是相对前代的大幅代际提升，突出参数效率和同价位基准竞争力，其中 Nano 的网络安全相关得分尤其受关注。现有材料缺少官方规格、价格和独立评测，这些结论主要依赖厂商基准与早期试用反馈；Nano 也被视为轻量或中端层级，而非旗舰突破。",
+  "score": 8,
+  "tags": [
+    "LLMs",
+    "Mistral AI",
+    "model release",
+    "parameter efficiency",
+    "benchmarks"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "terramex",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50940325"
+    }
+  ],
+  "originalUrl": "https://mistral.ai/news/mistral-5/",
+  "originalSite": "mistral.ai",
+  "context": "Mistral 5 Nano 与 Flash 属于同一代的两个档位，而非旗舰型号；据第三方整理，二者以开放权重发布并同步提供 API 定价，其中 Nano 在典型 3:1 输入/输出配比下比 Flash 便宜约一半。发布之前，评论者形容 Mistral 前几代模型（如 Mistral Large 4）在与同价位竞品的对比中已经落后，因此这一代被视为其在参数效率上的追赶。第三方评测还提到，Flash 是与 NVIDIA 联合预训练的，在 Plotly 数据分析基准上取得 41/43 分，并被称为来自中国之外最好的开源权重模型，也是拿到该分数的最便宜模型。",
+  "discussion": "有评论者报告，Nano 在网络安全基准上与 Kimi K3.1 同得 64 分，并认为其适合低成本、可本地量化的持续扫描；也有人称 Flash 在一项 43 题的数据分析测试中答对 41 题，表现优于同价位模型。另有评论者引用 Artificial Analysis 数据认为，Mistral 虽在参数效率上有明显突破，但按完成相同基准所需的输出 token 数衡量仍落后于 Pareto 前沿，与顶级模型的总成本差距小于单价差距。",
+  "references": [
+    {
+      "title": "Mistral 5 Flash Benchmark Results for Data Analysis - Plotly",
+      "url": "https://plotly.com/blog/mistral-5-flash-plotly-data-analytics-bench/"
+    },
+    {
+      "title": "Mistral 5 Flash vs Mistral 5 Nano (Dec 2026) – Price, Context ...",
+      "url": "https://modelbank.ai/compare/mistral-5-flash-vs-mistral-5-nano"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash Preview, Open Weights and Pricing",
+      "url": "https://aiprimetech.io/blog/mistral-5-nano-flash-open-weights/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

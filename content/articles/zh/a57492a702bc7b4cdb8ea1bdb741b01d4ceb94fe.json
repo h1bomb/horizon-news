@@ -1,0 +1,31 @@
+{
+  "id": "a57492a702bc7b4cdb8ea1bdb741b01d4ceb94fe",
+  "canonicalId": "69f115acb15eaa536b32a84685233bb8e3bec1c1",
+  "slug": "linux-ktlsdirty-wrap漏洞公开利用代码可本地提权至-root",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-17T03:32:00Z",
+  "lang": "zh",
+  "title": "Linux kTLS“Dirty Wrap”漏洞公开利用代码，可本地提权至 root",
+  "summary": "安全研究员 Juan Agustin Niccolini 公开了 Linux 内核 kTLS 子系统漏洞“Dirty Wrap”（CVE-2026-145930）的利用代码。该漏洞允许本地普通用户修改页缓存中的只读文件并提权至 root，已在 6 个主要发行版系列的默认配置下验证成功，影响 Linux v4.20 至 v7.4-rc6 的未修复版本及部分向后移植内核。受影响系统包括 RHEL、AlmaLinux、Rocky、Oracle Linux、CloudLinux 8-10、Debian 12/13 和 Ubuntu 24.04；RHEL/CentOS 6、7 不受影响，Ubuntu 26.04 因默认限制加载 tls 模块而通常难以利用。该漏洞不能直接远程利用，但需要本机代码执行权限且已加载 tls 模块；若宿主机加载该模块，攻击者还可能从默认 Docker 容器逃逸。",
+  "score": 8,
+  "tags": [
+    "Linux kernel",
+    "security vulnerability",
+    "privilege escalation",
+    "kTLS",
+    "container escape"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html?hl=zh-CN&amp;amp;m=1",
+  "originalSite": "thehackernews.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
