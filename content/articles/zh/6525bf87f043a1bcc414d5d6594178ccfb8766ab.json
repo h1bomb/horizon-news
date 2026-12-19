@@ -1,0 +1,32 @@
+{
+  "id": "6525bf87f043a1bcc414d5d6594178ccfb8766ab",
+  "canonicalId": "1ac17e5a29e6c465d7b4c6763f7c9568dfc8c7f0",
+  "slug": "谎言该死的谎言与-ai-基准测试局限与评测经验",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T08:44:00Z",
+  "lang": "zh",
+  "title": "《谎言、该死的谎言与 AI 基准测试》：局限与评测经验",
+  "summary": "Hamel Husain 发表博客文章《Lies, Damned Lies, and AI Benchmarks》，讨论 AI 基准测试的局限与常见误区，面向需要通过基准评估和挑选模型的技术读者。原始正文未包含在提要中，因此文章的具体论证、案例与数据无法核实，目前可依据的只有标题与读者评论。评论区的讨论集中在基准如何被钻空子、实验设计严谨性不足，以及如何从基准数据本身辨别噪声等方面，这些属于读者观点而非已验证结论。",
+  "score": 8,
+  "tags": [
+    "AI benchmarks",
+    "model evaluation",
+    "experimental rigor",
+    "AI engineering",
+    "machine learning"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "matt\\_d",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50948647"
+    }
+  ],
+  "originalUrl": "https://hamel.dev/blog/posts/benchmarks/",
+  "originalSite": "hamel.dev",
+  "context": "AI 基准测试分数常被用来横向比较模型能力、辅助选型，但测试集污染、针对评测的过拟合（benchmark gaming）以及评测设计缺少实验严谨性，已使这类分数的可靠性受到持续质疑。Hamel Husain 与 Antaripa Saha 合著的这篇文章，属于两人近几个月对公开 AI 基准所做调查的一部分，发布于 2026 年 12 月 17 日，集中讨论基准的局限与误用。",
+  "discussion": "有评论者认为当前前沿模型能力分布“参差不齐”，基准分数难以反映实际体验，只能自己在真实任务上试用后判断各自擅长的领域（如编码与智能体任务、多模态任务、研究助理），这被表述为个人经验而非共识。另有评论指出，AI 实践更像“工程时代之前的工艺”，缺少成熟实验科学的严谨性，问题不在更多理论与证明，而在明确控制变量与被测对象、围绕核心概念做系统变体测试；还有人提醒编写编程基准本身就很难——模型会写出仅让测试通过的空洞代码，而隐藏测试后分数又退化为“猜评分标准”的能力。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

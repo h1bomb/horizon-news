@@ -1,0 +1,45 @@
+{
+  "id": "f0861c91be8f7499f0807848d24d8eda96120af6",
+  "canonicalId": "0f49f6b627042ff4aae862fcd01f053ab4c9e37e",
+  "slug": "immich-发布-v400-版本",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T21:51:00Z",
+  "lang": "zh",
+  "title": "Immich 发布 v4.0.0 版本",
+  "summary": "开源自托管照片管理工具 Immich 发布了 v4.0.0。现有材料只确认了版本号和发布公告，未提供新功能、兼容性要求或升级说明，因此具体变更仍需以官方发布说明为准。",
+  "score": 7,
+  "tags": [
+    "open-source",
+    "self-hosting",
+    "photo-management",
+    "software-release",
+    "backup"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "crtasm",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50957839"
+    }
+  ],
+  "originalUrl": "https://immich.app/blog/v4.0.0-release",
+  "originalSite": "immich.app",
+  "context": "Immich 的上一个主版本是 v3，v4 是一次跨主版本升级：官方专门发布了从 v3 到 v4 的迁移指南，提醒该版本引入了破坏性变更。正式版之前曾发布 v4.0.0-rc.0 候选版，v4.0.0 发布说明列出的内容包括 passkeys、Apprise 通知、FUTO Backups 和 HDR 预览等。",
+  "discussion": "评论中的主要担忧集中在运维可靠性：有用户认为备份和恢复流程对非 IT 家庭成员过于复杂，也有人报告通过 Tailscale 远程访问偶尔断连，正在考虑迁移到云端自托管。另一方面，有用户表示选择 Immich 的原因之一是它不额外加密磁盘上的照片，安装故障时仍可直接取回文件。",
+  "references": [
+    {
+      "title": "Migrating to v4 | Immich Blog",
+      "url": "https://immich.app/blog/v4-migration"
+    },
+    {
+      "title": "Release v4.0.0 | Immich Blog",
+      "url": "https://immich.app/blog/v4.0.0-release"
+    },
+    {
+      "title": "Releases · immich-app/immich · GitHub",
+      "url": "https://github.com/immich-app/immich/releases"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

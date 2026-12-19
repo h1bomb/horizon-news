@@ -1,0 +1,32 @@
+{
+  "id": "31b3a2a16f6d08965760f4c0c1d400263ab06af0",
+  "canonicalId": "c0c7f0abf1ca077f43f79df4d6f048b2ae891a84",
+  "slug": "meta-发布开放权重-30b-模型-muse-glimmer-15",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T21:24:00Z",
+  "lang": "zh",
+  "title": "Meta 发布开放权重 30B 模型 Muse Glimmer 1.5",
+  "summary": "Meta 在 Hugging Face 上线开放权重的 30B 模型 Muse Glimmer 1.5，社区讨论重点涉及其视觉语言能力及与上一版的比较。模型页面为 meta-models/Muse-Glimmer-1.5-30B；有评论称，其图像转 HTML 结果较 1.0 大幅改善，另有用户称其基准表现与 Mistral 5 Nano 相当。上述性能和改进说法来自社区测试与比较，尚非统一的第三方结论。",
+  "score": 7,
+  "tags": [
+    "open-weights models",
+    "LLM release",
+    "vision-language",
+    "Meta",
+    "AI benchmarks"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "giancarlostoro",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50957517"
+    }
+  ],
+  "originalUrl": "https://dev.meta.ai/models/muse-glimmer",
+  "originalSite": "dev.meta.ai",
+  "context": "Muse Glimmer 1.5 是 Meta 此前开源的 Muse Glimmer 1.0 的后续版本，Hugging Face 上的基准对比仍将两者并列。社区讨论提到，1.0 已能用于本地编码等任务，但在 M1 Mac 上运行并不快；这为衡量 1.5 的速度与能力变化提供了直接参照。",
+  "discussion": "讨论偏正面但保留明显限制：dofm 报告模型在较低推理档位下给出了 macOS WebKit 封装难以实现的 Swift 上下文菜单方案，但也指出其运行较慢；jjcm 的图像转 HTML 评测称较 1.0 有巨大进步，却仍“几乎不可用”。minimaxir 认为其基准表现与 Mistral 5 Nano 接近，但作为稠密 30B 模型可能更慢。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

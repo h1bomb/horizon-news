@@ -1,0 +1,53 @@
+{
+  "id": "b034fb6658578a3b9b243ce4498a96762ec0ed9d",
+  "canonicalId": "c226ed6d151d5ba2d4593f284e60bddc2b0d201d",
+  "slug": "redis-confirms-github-breach-affecting-package-signing-key",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T20:56:00Z",
+  "lang": "en",
+  "title": "Redis confirms GitHub breach affecting package signing key",
+  "summary": "Redis has confirmed a GitHub breach in which hijacked accounts affected a package signing key. The available account does not specify which accounts were compromised, whether any signed packages were altered, or what remediation Redis has taken. As a result, it is not yet clear from the supplied information whether downstream users or published releases were directly affected.",
+  "score": 8,
+  "tags": [
+    "supply-chain-security",
+    "github-security",
+    "redis",
+    "ci-cd",
+    "incident-response"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "MadrasThorn",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50957204"
+    }
+  ],
+  "originalUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+  "originalSite": "knoxcall.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Redis confirms CI/CD breach : hijacked engineer GitHub accounts ...",
+      "url": "https://tifon.dev/materia/aa06d031-97a6-49ab-818d-2085b815cc8f"
+    },
+    {
+      "title": "Redis CI Compromise: Hijacked Engineer GitHub Accounts Pushed...",
+      "url": "https://robauto.ai/blog/redis-github-accounts-ci-secrets"
+    },
+    {
+      "title": "Security Incident: Redis development systems | Redis",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+      "title": "Redis breach: replace the old package signing key — Aksoft",
+      "url": "https://aksoft.dev/en/news/redis-github-breach-signing-key-replaced-december-2026"
+    },
+    {
+      "title": "Redis revokes &#x27;compromised&#x27; package signing key after GitHub ...",
+      "url": "https://runtimewire.com/article/redis-revokes-compromised-package-signing-key-after-github-actions-breach"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

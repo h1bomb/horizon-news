@@ -1,0 +1,37 @@
+{
+  "id": "97686da3488cdff205ff43a20fbde2c6e48e7ca5",
+  "canonicalId": "a9046309e32d2ff1b3c9d26bd0104667720b4a3e",
+  "slug": "cockroachdb-plans-to-stop-releasing-source-for-new-versions",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T20:50:00Z",
+  "lang": "en",
+  "title": "CockroachDB plans to stop releasing source for new versions",
+  "summary": "Cockroach Labs plans to stop releasing source code for new CockroachDB versions, according to its blog post, a licensing change affecting users who depend on inspecting or building from future releases. A commenter reports that version 23.1.28 was the last Business Source License release and was relicensed under Apache-2.0 in April 2026, while Oxide and Cloudflare maintain separate forks. The linked post is from September, and the supplied material does not state the new license terms or which upcoming version will be affected.",
+  "score": 8,
+  "tags": [
+    "CockroachDB",
+    "open source",
+    "database",
+    "software licensing",
+    "vendor strategy"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "aghuang",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50957123"
+    }
+  ],
+  "originalUrl": "https://www.cockroachlabs.com/blog/source-code-protection/",
+  "originalSite": "cockroachlabs.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - oxidecomputer/cockroach: CockroachDB 22.1.x long ...",
+      "url": "https://github.com/oxidecomputer/cockroach"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

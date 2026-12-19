@@ -1,0 +1,41 @@
+{
+  "id": "a82eb3d780537c2b91c022f43cf74f3388fa4c5f",
+  "canonicalId": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
+  "slug": "anthropic-开源研究预览语言-rattle主打端到端验证",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T16:15:00Z",
+  "lang": "zh",
+  "title": "Anthropic 开源研究预览语言 Rattle，主打端到端验证",
+  "summary": "Anthropic 在 GitHub 以 Apache 2.0 许可证开源了 Rust 风格的依赖类型语言 Rattle，目前为研究预览版，并明确表示不维护、不接受外部贡献。项目以端到端验证为核心，称验证可覆盖到目标处理器上运行的可执行字节，同时把“调试构建比 Rust 快 10 倍”和“增量模式下修改到生成二进制不足 100 毫秒”设为性能目标。这些性能数字是项目目标而非独立测得的结果；该仓库的定位是分享想法并征求反馈的早期研究产物，而不是稳定发布。",
+  "score": 7,
+  "tags": [
+    "programming languages",
+    "formal verification",
+    "compilers",
+    "Anthropic",
+    "research artifacts"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "guybedo",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953345"
+    }
+  ],
+  "originalUrl": "https://github.com/anthropics/rattle",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "由于项目明确不维护且不接受贡献，团队目前不应将其作为生产依赖或兼容性承诺；对编译器与形式化验证研究者而言，其可参考价值主要集中在可执行字节级验证和增量编译目标所体现的设计取舍。\n\n创建者在讨论中确认，该项目是用于分享想法和征求反馈的早期研究产物；一位评论者则批评 refinement theorem 的文档只罗列不支持的情形，未清楚说明所假设的公平性是强公平还是弱公平，因而难以评估验证方法的适用范围。另有评论者提出，AI 时代的新语言可能还需要把“人类理解”作为额外支柱，以降低采纳阻力。",
+  "references": [
+    {
+      "title": "Anthropic Releases Rattle, Rust-Like Language for Verifie...",
+      "url": "https://x.com/i/trending/2133962584076460340"
+    },
+    {
+      "title": "What Is Anthropic&#x27;s New Language &quot;Rattle&quot;? Inside the ...",
+      "url": "https://cldnavi.com/en/blog/rattle-2026/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

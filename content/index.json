@@ -1,6 +1,550 @@
 {
   "articles": [
     {
+      "id": "b6a633cbe9e490137532b4f4a29dc7c009126784",
+      "canonicalId": "c226ed6d151d5ba2d4593f284e60bddc2b0d201d",
+      "slug": "redis-确认-github-账号遭劫持软件包签名密钥受影响",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "Redis 确认 GitHub 账号遭劫持，软件包签名密钥受影响",
+      "score": 8,
+      "tags": [
+        "supply-chain-security",
+        "github-security",
+        "redis",
+        "ci-cd",
+        "incident-response"
+      ],
+      "originalSite": "knoxcall.com"
+    },
+    {
+      "id": "6f6e25d7e7edd38cb03d15ba08f41cca11d7fe01",
+      "canonicalId": "a9046309e32d2ff1b3c9d26bd0104667720b4a3e",
+      "slug": "cockroach-labs-计划停止公开新版-cockroachdb-源代码",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "Cockroach Labs 计划停止公开新版 CockroachDB 源代码",
+      "score": 8,
+      "tags": [
+        "CockroachDB",
+        "open source",
+        "database",
+        "software licensing",
+        "vendor strategy"
+      ],
+      "originalSite": "cockroachlabs.com"
+    },
+    {
+      "id": "6525bf87f043a1bcc414d5d6594178ccfb8766ab",
+      "canonicalId": "1ac17e5a29e6c465d7b4c6763f7c9568dfc8c7f0",
+      "slug": "谎言该死的谎言与-ai-基准测试局限与评测经验",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "《谎言、该死的谎言与 AI 基准测试》：局限与评测经验",
+      "score": 8,
+      "tags": [
+        "AI benchmarks",
+        "model evaluation",
+        "experimental rigor",
+        "AI engineering",
+        "machine learning"
+      ],
+      "originalSite": "hamel.dev"
+    },
+    {
+      "id": "d53e148a5ed5be57b6f6d447ff7bd462f23ffa02",
+      "canonicalId": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
+      "slug": "openai-发布-gpt-live-12chatgpt-语音支持实时视频",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "OpenAI 发布 GPT-Live-1.2：ChatGPT 语音支持实时视频",
+      "score": 8,
+      "tags": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "real-time multimodal AI",
+        "ChatGPT voice and video",
+        "developer API"
+      ],
+      "originalSite": "openai.com"
+    },
+    {
+      "id": "6e0fdea1ecfad5bad83df6c1dec40611d4e66dff",
+      "canonicalId": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
+      "slug": "anthropic-已验证-rattle-解析器发现三个缺陷",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "Anthropic 已验证 Rattle 解析器发现三个缺陷",
+      "score": 7,
+      "tags": [
+        "formal verification",
+        "parsers",
+        "compiler correctness",
+        "Anthropic Rattle",
+        "software specifications"
+      ],
+      "originalSite": "modulovalue.com"
+    },
+    {
+      "id": "31b3a2a16f6d08965760f4c0c1d400263ab06af0",
+      "canonicalId": "c0c7f0abf1ca077f43f79df4d6f048b2ae891a84",
+      "slug": "meta-发布开放权重-30b-模型-muse-glimmer-15",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "Meta 发布开放权重 30B 模型 Muse Glimmer 1.5",
+      "score": 7,
+      "tags": [
+        "open-weights models",
+        "LLM release",
+        "vision-language",
+        "Meta",
+        "AI benchmarks"
+      ],
+      "originalSite": "dev.meta.ai"
+    },
+    {
+      "id": "a82eb3d780537c2b91c022f43cf74f3388fa4c5f",
+      "canonicalId": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
+      "slug": "anthropic-开源研究预览语言-rattle主打端到端验证",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "Anthropic 开源研究预览语言 Rattle，主打端到端验证",
+      "score": 7,
+      "tags": [
+        "programming languages",
+        "formal verification",
+        "compilers",
+        "Anthropic",
+        "research artifacts"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "4d0781a7661c8ccc0b00cce7a3386718c82d4700",
+      "canonicalId": "7dff58e606bf1a4433092f1fbbca919321ad464f",
+      "slug": "libjpeg-turbo-维护者讨论项目未来与资助",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "Libjpeg-turbo 维护者讨论项目未来与资助",
+      "score": 7,
+      "tags": [
+        "open source sustainability",
+        "libjpeg-turbo",
+        "maintainer burnout",
+        "software infrastructure",
+        "funding models"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "c4020e57b638e593d9eed772ec31fd667d8292e4",
+      "canonicalId": "92642746f4c04ccb6fe27ac1ad4ab34b9e4929e9",
+      "slug": "英国税务机构-hmrc-泄露事件未通知-850-万受影响者",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "英国税务机构 HMRC 泄露事件未通知 850 万受影响者",
+      "score": 7,
+      "tags": [
+        "cybersecurity",
+        "data breach",
+        "privacy",
+        "government",
+        "incident disclosure"
+      ],
+      "originalSite": "therecord.media"
+    },
+    {
+      "id": "f0861c91be8f7499f0807848d24d8eda96120af6",
+      "canonicalId": "0f49f6b627042ff4aae862fcd01f053ab4c9e37e",
+      "slug": "immich-发布-v400-版本",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "Immich 发布 v4.0.0 版本",
+      "score": 7,
+      "tags": [
+        "open-source",
+        "self-hosting",
+        "photo-management",
+        "software-release",
+        "backup"
+      ],
+      "originalSite": "immich.app"
+    },
+    {
+      "id": "f0858f3333af54eddcb5cf317c1080b05c6773d6",
+      "canonicalId": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
+      "slug": "谷歌发布-gemini-helium主打高吞吐与多步骤任务",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "谷歌发布 Gemini Helium，主打高吞吐与多步骤任务",
+      "score": 7,
+      "tags": [
+        "Google Gemini",
+        "large language models",
+        "AI model releases",
+        "model benchmarking",
+        "branding"
+      ],
+      "originalSite": "blog.google"
+    },
+    {
+      "id": "3339af99f02f4670810e6d4a1dd9dcb7774981e7",
+      "canonicalId": "b7ebac1a6d92384ad6e34c1c3d0a30635fdfd674",
+      "slug": "华为目标-2027-年出货超-200-万颗-ai-芯片hbm-短缺成变数",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "华为目标 2027 年出货超 200 万颗 AI 芯片，HBM 短缺成变数",
+      "score": 7,
+      "tags": [
+        "Huawei",
+        "AI chips",
+        "HBM",
+        "semiconductor supply chain",
+        "China AI"
+      ],
+      "originalSite": "reuters.com"
+    },
+    {
+      "id": "f9b5fbb9e57cd73c933f21cafa7050113e9e16bc",
+      "canonicalId": "793659159d8e98f5f8c88b3c18bc2bf49c5efaa0",
+      "slug": "英伟达要求云厂商核查下游客户并上报疑似出口管制违规",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "英伟达要求云厂商核查下游客户并上报疑似出口管制违规",
+      "score": 7,
+      "tags": [
+        "export-controls",
+        "nvidia",
+        "ai-hardware",
+        "cloud-computing",
+        "semiconductor-policy"
+      ],
+      "originalSite": "thenextweb.com"
+    },
+    {
+      "id": "f3d5ebd1ad6558d22cdb0ec89e8eb643edec1b43",
+      "canonicalId": "65afb7f0bacb902d4a5114f1cd15067bfed72b2c",
+      "slug": "美军士兵因利用机密信息在-polymarket-交易被裁定电信欺诈罪成",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "美军士兵因利用机密信息在 Polymarket 交易被裁定电信欺诈罪成",
+      "score": 7,
+      "tags": [
+        "prediction markets",
+        "insider trading",
+        "wire fraud",
+        "market regulation",
+        "Polymarket"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "324e081e5a2606ca4043646b44665781cb74da01",
+      "canonicalId": "04b07362e56e078b69a1252e5c68de761bfcff89",
+      "slug": "纽约联储主席威廉姆斯ai-相关需求可能要求更高利率",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "纽约联储主席威廉姆斯：AI 相关需求可能要求更高利率",
+      "score": 7,
+      "tags": [
+        "Federal Reserve",
+        "monetary policy",
+        "inflation",
+        "interest rates",
+        "AI investment"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "4a93fe79b5e9e82ec0eb11c30e837f82d969a222",
+      "canonicalId": "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
+      "slug": "彭博社英伟达拟保留海外数据中心服务器所有权并与云服务商分成",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "title": "彭博社：英伟达拟保留海外数据中心服务器所有权并与云服务商分成",
+      "score": 7,
+      "tags": [
+        "英伟达",
+        "云服务商",
+        "AI数据中心",
+        "收入分成",
+        "彭博社报道"
+      ],
+      "originalSite": "bloomberg.com"
+    },
+    {
+      "id": "b034fb6658578a3b9b243ce4498a96762ec0ed9d",
+      "canonicalId": "c226ed6d151d5ba2d4593f284e60bddc2b0d201d",
+      "slug": "redis-confirms-github-breach-affecting-package-signing-key",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Redis confirms GitHub breach affecting package signing key",
+      "score": 8,
+      "tags": [
+        "supply-chain-security",
+        "github-security",
+        "redis",
+        "ci-cd",
+        "incident-response"
+      ],
+      "originalSite": "knoxcall.com"
+    },
+    {
+      "id": "97686da3488cdff205ff43a20fbde2c6e48e7ca5",
+      "canonicalId": "a9046309e32d2ff1b3c9d26bd0104667720b4a3e",
+      "slug": "cockroachdb-plans-to-stop-releasing-source-for-new-versions",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "CockroachDB plans to stop releasing source for new versions",
+      "score": 8,
+      "tags": [
+        "CockroachDB",
+        "open source",
+        "database",
+        "software licensing",
+        "vendor strategy"
+      ],
+      "originalSite": "cockroachlabs.com"
+    },
+    {
+      "id": "791320adab0d94400c9587239402c9f861a5dae8",
+      "canonicalId": "1ac17e5a29e6c465d7b4c6763f7c9568dfc8c7f0",
+      "slug": "analysis-examines-limits-and-pitfalls-of-ai-benchmarks",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Analysis Examines Limits and Pitfalls of AI Benchmarks",
+      "score": 8,
+      "tags": [
+        "AI benchmarks",
+        "model evaluation",
+        "experimental rigor",
+        "AI engineering",
+        "machine learning"
+      ],
+      "originalSite": "hamel.dev"
+    },
+    {
+      "id": "7c14f6271cd593314b214f52acabad485a171f78",
+      "canonicalId": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
+      "slug": "openaix27s-gpt-live-12-brings-full-duplex-video-to-chatgpt",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "OpenAI&\\#x27;s GPT-Live-1.2 brings full-duplex video to ChatGPT",
+      "score": 8,
+      "tags": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "real-time multimodal AI",
+        "ChatGPT voice and video",
+        "developer API"
+      ],
+      "originalSite": "openai.com"
+    },
+    {
+      "id": "a4cc287bbe2374c0babd116322b4acfc90820390",
+      "canonicalId": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
+      "slug": "three-bugs-found-in-anthropicx27s-verified-rattle-parser",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Three bugs found in Anthropic&\\#x27;s verified Rattle parser",
+      "score": 7,
+      "tags": [
+        "formal verification",
+        "parsers",
+        "compiler correctness",
+        "Anthropic Rattle",
+        "software specifications"
+      ],
+      "originalSite": "modulovalue.com"
+    },
+    {
+      "id": "8946b010a7b07d926536293a3ed34b0ed886e2db",
+      "canonicalId": "c0c7f0abf1ca077f43f79df4d6f048b2ae891a84",
+      "slug": "meta-releases-open-weights-muse-glimmer-15-30b-vision-model",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Meta releases open-weights Muse Glimmer 1.5 30B vision model",
+      "score": 7,
+      "tags": [
+        "open-weights models",
+        "LLM release",
+        "vision-language",
+        "Meta",
+        "AI benchmarks"
+      ],
+      "originalSite": "dev.meta.ai"
+    },
+    {
+      "id": "da055597b94c7979268b16846b25b22ee4da7a2d",
+      "canonicalId": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
+      "slug": "anthropic-opens-rattle-an-early-research-language-with-end-to-end-verification",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Anthropic Opens Rattle, an Early Research Language With End-to-End Verification",
+      "score": 7,
+      "tags": [
+        "programming languages",
+        "formal verification",
+        "compilers",
+        "Anthropic",
+        "research artifacts"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "8f32f4a0fcd58d15794101791e4971d69e52cb7b",
+      "canonicalId": "7dff58e606bf1a4433092f1fbbca919321ad464f",
+      "slug": "libjpeg-turbo-maintainer-opens-discussion-on-funding-and-future",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Libjpeg-turbo Maintainer Opens Discussion on Funding and Future",
+      "score": 7,
+      "tags": [
+        "open source sustainability",
+        "libjpeg-turbo",
+        "maintainer burnout",
+        "software infrastructure",
+        "funding models"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "2c314f37c7057692badb3854f1ab7b5e618dbf20",
+      "canonicalId": "92642746f4c04ccb6fe27ac1ad4ab34b9e4929e9",
+      "slug": "uk-tax-agency-hacked-85m-victims-reportedly-never-notified",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "UK tax agency hacked; 8.5M victims reportedly never notified",
+      "score": 7,
+      "tags": [
+        "cybersecurity",
+        "data breach",
+        "privacy",
+        "government",
+        "incident disclosure"
+      ],
+      "originalSite": "therecord.media"
+    },
+    {
+      "id": "c3d724513a11ae90b3fe7b1420570e8f97029ee2",
+      "canonicalId": "0f49f6b627042ff4aae862fcd01f053ab4c9e37e",
+      "slug": "immich-v400-released-with-community-focus-on-backup-and-restore",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Immich v4.0.0 released, with community focus on backup and restore",
+      "score": 7,
+      "tags": [
+        "open-source",
+        "self-hosting",
+        "photo-management",
+        "software-release",
+        "backup"
+      ],
+      "originalSite": "immich.app"
+    },
+    {
+      "id": "0ee262b4a290b61a1d857fa25ef0f585db8184c6",
+      "canonicalId": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
+      "slug": "google-launches-gemini-helium-for-high-throughput-multi-step-work",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Google launches Gemini Helium for high-throughput, multi-step work",
+      "score": 7,
+      "tags": [
+        "Google Gemini",
+        "large language models",
+        "AI model releases",
+        "model benchmarking",
+        "branding"
+      ],
+      "originalSite": "blog.google"
+    },
+    {
+      "id": "7ad4e9e207356814ed4a4f6d7d62bedc640a8dd4",
+      "canonicalId": "b7ebac1a6d92384ad6e34c1c3d0a30635fdfd674",
+      "slug": "huawei-targets-over-2-million-ai-chips-in-2027-as-hbm-shortage-looms",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Huawei Targets Over 2 Million AI Chips in 2027 as HBM Shortage Looms",
+      "score": 7,
+      "tags": [
+        "Huawei",
+        "AI chips",
+        "HBM",
+        "semiconductor supply chain",
+        "China AI"
+      ],
+      "originalSite": "reuters.com"
+    },
+    {
+      "id": "985a40d2303bc3109eac64963813e4bdf7a1f849",
+      "canonicalId": "793659159d8e98f5f8c88b3c18bc2bf49c5efaa0",
+      "slug": "nvidia-tells-cloud-partners-to-vet-downstream-users-report-violations",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "Nvidia Tells Cloud Partners to Vet Downstream Users, Report Violations",
+      "score": 7,
+      "tags": [
+        "export-controls",
+        "nvidia",
+        "ai-hardware",
+        "cloud-computing",
+        "semiconductor-policy"
+      ],
+      "originalSite": "thenextweb.com"
+    },
+    {
+      "id": "bd3ebb8bf751ea074f5ec67c4914d71abed81903",
+      "canonicalId": "65afb7f0bacb902d4a5114f1cd15067bfed72b2c",
+      "slug": "us-soldier-convicted-of-wire-fraud-in-polymarket-case",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket case",
+      "score": 7,
+      "tags": [
+        "prediction markets",
+        "insider trading",
+        "wire fraud",
+        "market regulation",
+        "Polymarket"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "bc6d573dafaa96e72b04a8f19ef9de436140ccc1",
+      "canonicalId": "04b07362e56e078b69a1252e5c68de761bfcff89",
+      "slug": "new-york-fedx27s-williams-says-ai-demand-likely-requires-higher-interest-rates",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "New York Fed&\\#x27;s Williams says AI demand likely requires higher interest rates",
+      "score": 7,
+      "tags": [
+        "Federal Reserve",
+        "monetary policy",
+        "inflation",
+        "interest rates",
+        "AI investment"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "85263e26eeb57f9e1282c928e5332953599ee9d7",
+      "canonicalId": "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
+      "slug": "英伟达拟保留海外数据中心服务器所有权并与云服务商分成",
+      "date": "2026-12-19",
+      "lang": "en",
+      "title": "英伟达拟保留海外数据中心服务器所有权并与云服务商分成",
+      "score": 7,
+      "tags": [
+        "英伟达",
+        "云服务商",
+        "AI数据中心",
+        "收入分成",
+        "彭博社报道"
+      ],
+      "originalSite": "bloomberg.com"
+    },
+    {
       "id": "299d1142cb4b60bebe6a2b6d9676ce54b4661d23",
       "canonicalId": "329aa057841bfb6447c5b65e57e687355584254f",
       "slug": "mistral-发布-mistral-5-nano-与-flash",
@@ -5151,550 +5695,6 @@
         "philosophy of technology"
       ],
       "originalSite": "noemamag.com"
-    },
-    {
-      "id": "a37ff63ae9779f14248da8f974eb69f2bcb2b9d3",
-      "canonicalId": "e320273d07e810e569a02aab79845e3c1d9a3a37",
-      "slug": "开放权重模型与闭源模型差距分析引发基准争论",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "开放权重模型与闭源模型差距分析引发基准争论",
-      "score": 8,
-      "tags": [
-        "open-weight models",
-        "LLM benchmarks",
-        "AI model gap",
-        "model evaluation",
-        "open source AI"
-      ],
-      "originalSite": "sebastianraschka.com"
-    },
-    {
-      "id": "54a125e96f228e2bb13bcd745321341ce7dd7314",
-      "canonicalId": "d7c31a933606cbdfee2e991b9224c2903ecc6df5",
-      "slug": "千问开源-qwen4-35b-a3b3b-激活百万上下文",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "千问开源 Qwen4-35B-A3B：3B 激活、百万上下文",
-      "score": 8,
-      "tags": [
-        "LLM",
-        "Qwen",
-        "local inference",
-        "model release",
-        "benchmarks"
-      ],
-      "originalSite": "huggingface.co"
-    },
-    {
-      "id": "fd2b992c7bc4015c280135b5c7f4c3258343dfd5",
-      "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
-      "slug": "chrome-计划-2027-年停止信任-ecdsa-p-256-ca-密钥",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "Chrome 计划 2027 年停止信任 ECDSA P-256 CA 密钥",
-      "score": 8,
-      "tags": [
-        "Chrome",
-        "HTTPS/TLS",
-        "post-quantum cryptography",
-        "certificate authorities",
-        "web security"
-      ],
-      "originalSite": "blog.google"
-    },
-    {
-      "id": "7c8c1bd41ea544329684dfe43ce3a80a98092c6b",
-      "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
-      "slug": "tailscale-v1106-加入抗量子密钥交换",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "Tailscale v1.106 加入抗量子密钥交换",
-      "score": 8,
-      "tags": [
-        "post-quantum cryptography",
-        "Tailscale",
-        "WireGuard",
-        "VPN",
-        "key exchange"
-      ],
-      "originalSite": "tailscale.com"
-    },
-    {
-      "id": "2bc7c9da3efeff900a8d49742d37b43f0722f416",
-      "canonicalId": "81b772761ea6f931f7372378fd08ff6690bdcd8f",
-      "slug": "cloudflare-计划-2027-年全面转向后量子加密",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "Cloudflare 计划 2027 年全面转向后量子加密",
-      "score": 8,
-      "tags": [
-        "post-quantum cryptography",
-        "Cloudflare",
-        "internet security",
-        "cryptography",
-        "quantum computing"
-      ],
-      "originalSite": "blog.cloudflare.com"
-    },
-    {
-      "id": "85183c9f9d6b6752ea9a87b5ded5f8b8731b53c8",
-      "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
-      "slug": "minimax-m4-技术报告274-万亿参数百万-token-上下文",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "MiniMax-M4 技术报告：2.74 万亿参数、百万 token 上下文",
-      "score": 7,
-      "tags": [
-        "open-weight models",
-        "multimodal AI",
-        "mixture-of-experts",
-        "AI hardware efficiency",
-        "Huawei chips"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "8cc4270dc28fc29c969d29f1c19b194a353ff176",
-      "canonicalId": "68bf163bbab6a3dcc29fafb492c885a609c90879",
-      "slug": "748b-deepseek-v41-flash-通过内存卸载跑在单张-rtx-4090-上",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "748B DeepSeek-v4.1-Flash 通过内存卸载跑在单张 RTX 4090 上",
-      "score": 7,
-      "tags": [
-        "LLM inference",
-        "memory offloading",
-        "consumer GPU",
-        "DeepSeek",
-        "systems optimization"
-      ],
-      "originalSite": "axel-labs.com"
-    },
-    {
-      "id": "31e5ff2969d331725a7d756b1e090899029c5aa3",
-      "canonicalId": "6adc200fb4c45f2aa8acd48e61b0d14b3ddd37dc",
-      "slug": "硬件工程师用-llm-代理独建物理引擎管线缩至-15-步",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "硬件工程师用 LLM 代理独建物理引擎，管线缩至 15 步",
-      "score": 7,
-      "tags": [
-        "agentic coding",
-        "LLM pipelines",
-        "software architecture",
-        "AI-assisted development",
-        "engineering physics engine"
-      ],
-      "originalSite": "drawsolve.com"
-    },
-    {
-      "id": "334812d89cf1d017a5088349f95c7b0462c15777",
-      "canonicalId": "236ba297209e57f4cbd951c749809701f006f046",
-      "slug": "以太坊量子紧急硬分叉方案讨论",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "以太坊量子紧急硬分叉方案讨论",
-      "score": 7,
-      "tags": [
-        "ethereum",
-        "quantum-computing",
-        "blockchain-security",
-        "hard-fork",
-        "cryptography"
-      ],
-      "originalSite": "ethresear.ch"
-    },
-    {
-      "id": "22f48d4032bd652c763d56c75c116abad1b6eb79",
-      "canonicalId": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
-      "slug": "prelude-9bapache-20-全开放的欧洲模型",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "Prelude 9B：Apache 2.0 全开放的欧洲模型",
-      "score": 7,
-      "tags": [
-        "open-source LLM",
-        "model release",
-        "reproducibility",
-        "European AI",
-        "Apache 2.0"
-      ],
-      "originalSite": "openeurollm.eu"
-    },
-    {
-      "id": "50e5f5f9d6890c71d219f53ee38ca8ae93f683c2",
-      "canonicalId": "df2854059fc7b8314afd319c94817225f54a4098",
-      "slug": "semianalysis-称-trainium3-性价比优于-nvidia-gb300",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "SemiAnalysis 称 Trainium3 性价比优于 Nvidia GB300",
-      "score": 7,
-      "tags": [
-        "custom silicon",
-        "AI accelerators",
-        "AWS Trainium",
-        "semiconductors",
-        "hardware benchmarking"
-      ],
-      "originalSite": "newsletter.semianalysis.com"
-    },
-    {
-      "id": "44e4dac68023adfb13640e26178cccd2685c615b",
-      "canonicalId": "d0f526d5d39a0be9a810ae76e96ed497ccc9adcd",
-      "slug": "vllm-上的-qwen4-35b-a3bday-0-支持与取舍",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "vLLM 上的 Qwen4-35B-A3B：Day-0 支持与取舍",
-      "score": 8,
-      "tags": [
-        "vLLM",
-        "Qwen4",
-        "LLM inference",
-        "MoE",
-        "batch invariance"
-      ],
-      "originalSite": "vllm.ai"
-    },
-    {
-      "id": "516edc24ddf087cfe6738a3cdd7e777e46629782",
-      "canonicalId": "eb5b5609c67c371d38b6c045027d449599c0b8b5",
-      "slug": "ai-数学并非靠暴力枚举证明",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "AI 数学并非靠暴力枚举证明",
-      "score": 7,
-      "tags": [
-        "AI mathematics",
-        "Lean formalization",
-        "LLM reasoning",
-        "proof search",
-        "AI research evidence"
-      ],
-      "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "b57b49f9e764e065b81455f2f7e2ba16ffb29f55",
-      "canonicalId": "23a16f175a5283e068e158cb35ab1716e31d8da5",
-      "slug": "两家加密公司向特朗普媒体提供-45-亿美元贷款助其偿还债务",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "两家加密公司向特朗普媒体提供 4.5 亿美元贷款，助其偿还债务",
-      "score": 8,
-      "tags": [
-        "Trump Media",
-        "Coinbase",
-        "Blockchain.com",
-        "crypto regulation",
-        "political donations"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "3c8a983fe4cf8b7c0e0db6f51b2668c289d7f21e",
-      "canonicalId": "9ba80fca0b9d8902e633ee9c6f2f73865ef7b9b5",
-      "slug": "cftc-提议收紧预测市场激励与营销规则",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "CFTC 提议收紧预测市场激励与营销规则",
-      "score": 7,
-      "tags": [
-        "prediction markets",
-        "CFTC",
-        "financial regulation",
-        "retail traders",
-        "marketing incentives"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "dfe4b6456f4dcc175f76c81f809377068b32cfec",
-      "canonicalId": "ca410e3cd55675a28d281b6b1324b7f16687300e",
-      "slug": "特朗普签署法案放宽美国电力设施审批",
-      "date": "2026-12-04",
-      "lang": "zh",
-      "title": "特朗普签署法案放宽美国电力设施审批",
-      "score": 7,
-      "tags": [
-        "US energy policy",
-        "permitting reform",
-        "power infrastructure",
-        "data centers",
-        "environmental regulation"
-      ],
-      "originalSite": "whitehouse.gov"
-    },
-    {
-      "id": "bf9c48df50d5a2b18d434d807dfc6f6911a035b8",
-      "canonicalId": "e320273d07e810e569a02aab79845e3c1d9a3a37",
-      "slug": "analysis-weighs-how-far-open-weight-models-lag-closed-models",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Analysis Weighs How Far Open-Weight Models Lag Closed Models",
-      "score": 8,
-      "tags": [
-        "open-weight models",
-        "LLM benchmarks",
-        "AI model gap",
-        "model evaluation",
-        "open source AI"
-      ],
-      "originalSite": "sebastianraschka.com"
-    },
-    {
-      "id": "76ae9f51dad199ff4fde25a33bc5d3f84db3e33d",
-      "canonicalId": "d7c31a933606cbdfee2e991b9224c2903ecc6df5",
-      "slug": "qwen4-35b-a3b-releases-open-multimodal-weights-under-apache-20",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Qwen4-35B-A3B releases open multimodal weights under Apache 2.0",
-      "score": 8,
-      "tags": [
-        "LLM",
-        "Qwen",
-        "local inference",
-        "model release",
-        "benchmarks"
-      ],
-      "originalSite": "huggingface.co"
-    },
-    {
-      "id": "0106e55fc73f1d6ca5444d8584e3c4d96452431f",
-      "canonicalId": "abb531f43e3fc24f2c39b77622aeee8c923123d2",
-      "slug": "chrome-to-stop-trusting-ecdsa-p-256-ca-keys-in-2027",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Chrome to stop trusting ECDSA P-256 CA keys in 2027",
-      "score": 8,
-      "tags": [
-        "Chrome",
-        "HTTPS/TLS",
-        "post-quantum cryptography",
-        "certificate authorities",
-        "web security"
-      ],
-      "originalSite": "blog.google"
-    },
-    {
-      "id": "ff932f69e01842453455fdf740f38859ec70c0fa",
-      "canonicalId": "7a1fb5cf2686e11ddf7d96c78dc5e2303c015311",
-      "slug": "tailscale-v1106-adds-post-quantum-key-exchange",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Tailscale v1.106 adds post-quantum key exchange",
-      "score": 8,
-      "tags": [
-        "post-quantum cryptography",
-        "Tailscale",
-        "WireGuard",
-        "VPN",
-        "key exchange"
-      ],
-      "originalSite": "tailscale.com"
-    },
-    {
-      "id": "edfa81cb8865dfa27f1eeca466cbd85d62e1b106",
-      "canonicalId": "81b772761ea6f931f7372378fd08ff6690bdcd8f",
-      "slug": "cloudflare-plans-full-post-quantum-migration-by-2027",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Cloudflare plans full post-quantum migration by 2027",
-      "score": 8,
-      "tags": [
-        "post-quantum cryptography",
-        "Cloudflare",
-        "internet security",
-        "cryptography",
-        "quantum computing"
-      ],
-      "originalSite": "blog.cloudflare.com"
-    },
-    {
-      "id": "f412bb479492a7baa38626598148f0752a85be2a",
-      "canonicalId": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
-      "slug": "minimax-m4-274t-parameter-multimodal-moe-with-1m-context",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "MiniMax-M4: 2.74T-parameter multimodal MoE with 1M context",
-      "score": 7,
-      "tags": [
-        "open-weight models",
-        "multimodal AI",
-        "mixture-of-experts",
-        "AI hardware efficiency",
-        "Huawei chips"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "424d4e8f52fb793a83750da6e3fa949f906af7e2",
-      "canonicalId": "68bf163bbab6a3dcc29fafb492c885a609c90879",
-      "slug": "748b-deepseek-v41-flash-served-on-a-single-rtx-4090-via-ram-offloading",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "748B DeepSeek-v4.1-Flash served on a single RTX 4090 via RAM offloading",
-      "score": 7,
-      "tags": [
-        "LLM inference",
-        "memory offloading",
-        "consumer GPU",
-        "DeepSeek",
-        "systems optimization"
-      ],
-      "originalSite": "axel-labs.com"
-    },
-    {
-      "id": "6ecb199b7a8ee8b08198a2fb6dee7fda5afbb1a1",
-      "canonicalId": "6adc200fb4c45f2aa8acd48e61b0d14b3ddd37dc",
-      "slug": "engineer-rebuilt-physics-engine-solo-with-llm-agents-cutting-pipeline-from-89-to-15-steps",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Engineer rebuilt physics engine solo with LLM agents, cutting pipeline from 89 to 15 steps",
-      "score": 7,
-      "tags": [
-        "agentic coding",
-        "LLM pipelines",
-        "software architecture",
-        "AI-assisted development",
-        "engineering physics engine"
-      ],
-      "originalSite": "drawsolve.com"
-    },
-    {
-      "id": "00ac82c655d418c3317eee445c64e7c4e16eb668",
-      "canonicalId": "236ba297209e57f4cbd951c749809701f006f046",
-      "slug": "proposal-examines-ethereum-hard-fork-to-save-funds-in-quantum-emergency",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Proposal examines Ethereum hard fork to save funds in quantum emergency",
-      "score": 7,
-      "tags": [
-        "ethereum",
-        "quantum-computing",
-        "blockchain-security",
-        "hard-fork",
-        "cryptography"
-      ],
-      "originalSite": "ethresear.ch"
-    },
-    {
-      "id": "52a70b730554af92ad85b769ed62d37cf5089034",
-      "canonicalId": "27013ee30fa14ffde4ca5f4dd6237426b76d074a",
-      "slug": "prelude-9b-fully-open-european-llm-under-apache-20",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Prelude 9B: fully open European LLM under Apache 2.0",
-      "score": 7,
-      "tags": [
-        "open-source LLM",
-        "model release",
-        "reproducibility",
-        "European AI",
-        "Apache 2.0"
-      ],
-      "originalSite": "openeurollm.eu"
-    },
-    {
-      "id": "bf2322fc89e87fa2f986819d5d30deeb141f8cc4",
-      "canonicalId": "df2854059fc7b8314afd319c94817225f54a4098",
-      "slug": "semianalysis-claims-trainium3-beats-gb300-on-performance-per-dollar",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "SemiAnalysis Claims Trainium3 Beats GB300 on Performance per Dollar",
-      "score": 7,
-      "tags": [
-        "custom silicon",
-        "AI accelerators",
-        "AWS Trainium",
-        "semiconductors",
-        "hardware benchmarking"
-      ],
-      "originalSite": "newsletter.semianalysis.com"
-    },
-    {
-      "id": "34fb06fa72057052dbdeb665d7fb472ea248cfd3",
-      "canonicalId": "d0f526d5d39a0be9a810ae76e96ed497ccc9adcd",
-      "slug": "qwen4-35b-a3b-on-vllm-day-0-memory-and-overhead-engineering",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Qwen4-35B-A3B on vLLM: Day-0 Memory and Overhead Engineering",
-      "score": 8,
-      "tags": [
-        "vLLM",
-        "Qwen4",
-        "LLM inference",
-        "MoE",
-        "batch invariance"
-      ],
-      "originalSite": "vllm.ai"
-    },
-    {
-      "id": "bb3b7943975a768cffcddb5ec7a7d345831b1ae3",
-      "canonicalId": "eb5b5609c67c371d38b6c045027d449599c0b8b5",
-      "slug": "ai-mathematics-is-reasoning-not-brute-force-search",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "AI Mathematics Is Reasoning, Not Brute-Force Search",
-      "score": 7,
-      "tags": [
-        "AI mathematics",
-        "Lean formalization",
-        "LLM reasoning",
-        "proof search",
-        "AI research evidence"
-      ],
-      "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "d35be12eea5d9e50854a540a7fa333ac8810133a",
-      "canonicalId": "23a16f175a5283e068e158cb35ab1716e31d8da5",
-      "slug": "coinbase-and-blockchaincom-lend-trump-media-450-million-for-debt-repayment",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Coinbase and Blockchain.com lend Trump Media $450 million for debt repayment",
-      "score": 8,
-      "tags": [
-        "Trump Media",
-        "Coinbase",
-        "Blockchain.com",
-        "crypto regulation",
-        "political donations"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "c8ec5ffd5d38402b0b5215c4e065ca98384da9f8",
-      "canonicalId": "9ba80fca0b9d8902e633ee9c6f2f73865ef7b9b5",
-      "slug": "cftc-proposes-rules-on-prediction-market-incentives-and-marketing",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "CFTC Proposes Rules on Prediction-Market Incentives and Marketing",
-      "score": 7,
-      "tags": [
-        "prediction markets",
-        "CFTC",
-        "financial regulation",
-        "retail traders",
-        "marketing incentives"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "5fa0e0f31d7dfb8e73b73c2b8e01cf48eeb13f2d",
-      "canonicalId": "ca410e3cd55675a28d281b6b1324b7f16687300e",
-      "slug": "trump-signs-law-easing-permits-for-power-infrastructure",
-      "date": "2026-12-04",
-      "lang": "en",
-      "title": "Trump signs law easing permits for power infrastructure",
-      "score": 7,
-      "tags": [
-        "US energy policy",
-        "permitting reform",
-        "power infrastructure",
-        "data centers",
-        "environmental regulation"
-      ],
-      "originalSite": "whitehouse.gov"
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "6f6e25d7e7edd38cb03d15ba08f41cca11d7fe01",
+  "canonicalId": "a9046309e32d2ff1b3c9d26bd0104667720b4a3e",
+  "slug": "cockroach-labs-计划停止公开新版-cockroachdb-源代码",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T20:50:00Z",
+  "lang": "zh",
+  "title": "Cockroach Labs 计划停止公开新版 CockroachDB 源代码",
+  "summary": "Cockroach Labs 计划停止为新版本 CockroachDB 发布源代码，这将改变这款广泛使用的分布式数据库的源码公开安排。对依赖源码审计、自行构建或维护分支的用户和组织而言，新版本代码将无法再像以往那样从上游获取。该计划本身并不意味着现有已发布版本或社区分支会立即停止维护。",
+  "score": 8,
+  "tags": [
+    "CockroachDB",
+    "open source",
+    "database",
+    "software licensing",
+    "vendor strategy"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "aghuang",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50957123"
+    }
+  ],
+  "originalUrl": "https://www.cockroachlabs.com/blog/source-code-protection/",
+  "originalSite": "cockroachlabs.com",
+  "context": "",
+  "discussion": "社区评论指出，23.1.28 是最后一个按 Business Source License 发布的版本，并于 2026 年 4 月改为 Apache-2.0；Oxide 维护 22.1 分支，Cloudflare 也维护一个未公开的分支，其工程经理发帖称正为该分支招聘，并称包括 Durable Objects 在内的产品依赖它。另有评论提醒这篇文章实际出自 9 月，并指出 CockroachDB 自 2019 年起就是 source-available，此次变化的关键是最终连源代码也不再发布。",
+  "references": [
+    {
+      "title": "GitHub - oxidecomputer/cockroach: CockroachDB 22.1.x long ...",
+      "url": "https://github.com/oxidecomputer/cockroach"
+    },
+    {
+      "title": "RFD 508 Whither CockroachDB? | Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0508"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

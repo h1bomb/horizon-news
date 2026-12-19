@@ -1,0 +1,44 @@
+{
+  "id": "4a93fe79b5e9e82ec0eb11c30e837f82d969a222",
+  "canonicalId": "cf6ec3f5a188d86da676c06f256bb89d1a5e1e3c",
+  "slug": "彭博社英伟达拟保留海外数据中心服务器所有权并与云服务商分成",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T05:00:00Z",
+  "lang": "zh",
+  "title": "彭博社：英伟达拟保留海外数据中心服务器所有权并与云服务商分成",
+  "summary": "据彭博社援引知情人士报道，英伟达正向云服务商提出一种新合作模式：由英伟达保留美国以外数据中心服务器的所有权，并与云服务商分享收入。知情人士称，英伟达希望云服务商作出多年期承诺，在该模式下使用其最新的 Vera Rubin 200 芯片，分成比例取决于云服务商向客户收取的价格，通常按租用 GPU 的每小时费用计算。",
+  "score": 7,
+  "tags": [
+    "英伟达",
+    "云服务商",
+    "AI数据中心",
+    "收入分成",
+    "彭博社报道"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?srnd=phx-technology",
+  "originalSite": "bloomberg.com",
+  "context": "在此前模式中，英伟达直接向云服务商出售 AI 服务器，由后者买断并持有硬件。据彭博社早前报道，在英伟达保留海外服务器所有权的新模式下，英伟达拟按每 GPU 小时 5 美元计租，云服务商每小时分得 3 美元，并对每小时超过 8 美元的收入部分参与分成。",
+  "discussion": "若该模式落地，通常自行买卡并按 3 至 5 年长约出租算力的云服务商和 GPU 专营云厂商可少垫付服务器采购资金，但需以多年期使用 Vera Rubin 200 芯片的承诺换取，并在按小时 GPU 租金中与英伟达分成，具体融资与利润空间取决于尚未公布的分成比例。",
+  "references": [
+    {
+      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers...",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"
+    },
+    {
+      "title": "Neoclouds and the $800M Question: Inside the Vendor Financing ...",
+      "url": "https://www.metirai.com/blog/neoclouds-vendor-financing-gpu-boom-2026"
+    },
+    {
+      "title": "CoreWeave : The GPU Cloud Built on Debt and NVIDIA",
+      "url": "https://mlq.ai/research/coreweave-gpu-cloud-debt-nvidia/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b6a633cbe9e490137532b4f4a29dc7c009126784",
+  "canonicalId": "c226ed6d151d5ba2d4593f284e60bddc2b0d201d",
+  "slug": "redis-确认-github-账号遭劫持软件包签名密钥受影响",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T20:56:00Z",
+  "lang": "zh",
+  "title": "Redis 确认 GitHub 账号遭劫持，软件包签名密钥受影响",
+  "summary": "Redis 确认发生一起涉及 GitHub 的入侵事件，被劫持的账号影响了一个软件包签名密钥。公开材料未交代受影响密钥和软件包的具体范围，也未说明是否出现恶意发布版本或 Redis 采取了何种补救措施。对于依赖 Redis 软件包及其签名信任链的用户，目前可确认的是发布凭证与签名链路已被入侵者触及，需要核查相关发布记录和密钥状态。",
+  "score": 8,
+  "tags": [
+    "supply-chain-security",
+    "github-security",
+    "redis",
+    "ci-cd",
+    "incident-response"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "MadrasThorn",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50957204"
+    }
+  ],
+  "originalUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+  "originalSite": "knoxcall.com",
+  "context": "开源项目的构建发布流水线通常依赖存放在 CI 环境中的发布凭据（如软件包签名密钥），一旦攻击者控制了能触发工作流的账号，就可能借工作流读取这些凭据。据外部报道，Redis 于 12 月 16 日确认两名工程师的 GitHub 账号被劫持，攻击者向九个仓库推送了用于转储密钥的 CI 工作流，其中两个工作流触及与 packages.redis.io 签名密钥相关的环境，攻击者确实取得了密钥，但当时未发现恶意发布的软件包。",
+  "discussion": "多位评论者把焦点放在 CI/CD 密钥管理上：有人认为，对具有敏感读写权限的凭据（尤其是用于发布软件包或部署基础设施的凭据），应把第二重验证作为标准做法；也有人指出，GitHub 上的工作流和测试是常见的攻击面。一名评论者报告，其服务器构建脚本因获取公钥的 URL 发生变化而本周失败、上周仍正常，但这一说法尚未得到独立证实；另有评论质疑个人 GitHub 账号的安全措施为何强于企业账号。",
+  "references": [
+    {
+      "title": "Two Redis Engineers&#x27; GitHub Accounts Hijacked in Attack Targeting...",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+      "title": "Redis confirms CI/CD breach : hijacked engineer GitHub accounts ...",
+      "url": "https://tifon.dev/materia/aa06d031-97a6-49ab-818d-2085b815cc8f"
+    },
+    {
+      "title": "Redis CI Compromise: Hijacked Engineer GitHub Accounts Pushed...",
+      "url": "https://robauto.ai/blog/redis-github-accounts-ci-secrets"
+    },
+    {
+      "title": "Security Incident: Redis development systems | Redis",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+      "title": "Redis breach: replace the old package signing key — Aksoft",
+      "url": "https://aksoft.dev/en/news/redis-github-breach-signing-key-replaced-december-2026"
+    },
+    {
+      "title": "Redis revokes &#x27;compromised&#x27; package signing key after GitHub ...",
+      "url": "https://runtimewire.com/article/redis-revokes-compromised-package-signing-key-after-github-actions-breach"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

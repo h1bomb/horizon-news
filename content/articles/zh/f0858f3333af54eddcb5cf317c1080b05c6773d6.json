@@ -1,0 +1,32 @@
+{
+  "id": "f0858f3333af54eddcb5cf317c1080b05c6773d6",
+  "canonicalId": "fb9ba942e81c1ff6bd54a96a42358c271209a986",
+  "slug": "谷歌发布-gemini-helium主打高吞吐与多步骤任务",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T16:33:00Z",
+  "lang": "zh",
+  "title": "谷歌发布 Gemini Helium，主打高吞吐与多步骤任务",
+  "summary": "谷歌发布 Gemini Helium，面向高吞吐量工作负载、并行子智能体和复杂多步骤任务，即日起在 Gemini API、Google AI Studio、Google Antigravity、企业版 Gemini、Gemini 应用以及 Google AI Pro 和 Ultra 订阅中提供。谷歌称，在默认思考设置下，Helium 可达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%；在其内部实时编程测试中，中等思考模式成本预计降低 20% 至 30%。该模型每百万输入 token 收费 1.50 美元、每百万输出 token 收费 7.50 美元，支持 100 万 token 上下文窗口；上述性能与成本改善来自谷歌的声明和内部测试，尚非独立验证。",
+  "score": 7,
+  "tags": [
+    "Google Gemini",
+    "large language models",
+    "AI model releases",
+    "model benchmarking",
+    "branding"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "\\_hmj",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953587"
+    }
+  ],
+  "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "originalSite": "blog.google",
+  "context": "Helium 是 Google 继 Hydrogen 之后推出的 Gemini 新模型；Google 在发布说明中以 Hydrogen 为对照基准，称 Helium 在默认思考设置下即可达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%。该发布延续了 Google 以元素名称命名 Gemini 型号的做法，并将 Helium 定位为面向高吞吐量工作负载、并行子智能体和复杂多步骤任务的型号。",
+  "discussion": "对开发者而言，Helium 的 100 万 token 上下文和按 token 计价使其可直接在 Gemini API 中用于长上下文、并行子智能体等场景；不过，谷歌给出的智能与成本改善均属内部测试或预期，生产迁移前仍需按自身工作负载做基准验证。\n\n有评论者报告，在其面向多智能体长时程任务的 Minecraft 基准 KradleBench 上，Helium 是他们测试过表现最好的谷歌模型，速度与智能的组合适合延迟敏感工作。另有评论认为 Gemini 模型本身有竞争力且部分任务性价比高，但命名体系令人难以与其他厂商模型比较，也增加了跟踪各模型差异的负担。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

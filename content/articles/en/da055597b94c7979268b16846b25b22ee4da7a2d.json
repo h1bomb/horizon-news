@@ -1,0 +1,37 @@
+{
+  "id": "da055597b94c7979268b16846b25b22ee4da7a2d",
+  "canonicalId": "5a77f8cdd42ca010f26dc20a141077d65b15bc0a",
+  "slug": "anthropic-opens-rattle-an-early-research-language-with-end-to-end-verification",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T16:15:00Z",
+  "lang": "en",
+  "title": "Anthropic Opens Rattle, an Early Research Language With End-to-End Verification",
+  "summary": "Anthropic has published Rattle on GitHub as an Apache-2.0-licensed, Rust-style dependently typed language and compiler, currently an early research preview that the project describes as unmaintained and not accepting contributions. Rattle is aimed at end-to-end verification all the way down to executable bytes for the target processor. Its stated performance targets are debug builds 10 times faster than Rust and incremental rebuilds from an edit to a binary in under 100 milliseconds. These are goals and claims for an early artifact rather than independently demonstrated capabilities; the authors say they are sharing it to present the ideas and gather feedback.",
+  "score": 7,
+  "tags": [
+    "programming languages",
+    "formal verification",
+    "compilers",
+    "Anthropic",
+    "research artifacts"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "guybedo",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953345"
+    }
+  ],
+  "originalUrl": "https://github.com/anthropics/rattle",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Anthropic Releases Rattle, Rust-Like Language for Verifie...",
+      "url": "https://x.com/i/trending/2133962584076460340"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

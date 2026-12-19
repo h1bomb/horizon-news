@@ -1,0 +1,37 @@
+{
+  "id": "6e0fdea1ecfad5bad83df6c1dec40611d4e66dff",
+  "canonicalId": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
+  "slug": "anthropic-已验证-rattle-解析器发现三个缺陷",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-18T23:17:00Z",
+  "lang": "zh",
+  "title": "Anthropic 已验证 Rattle 解析器发现三个缺陷",
+  "summary": "一篇技术博客检视了 Anthropic 经形式化验证的 Rattle 解析器中的三个缺陷，讨论随之转向验证范围与实际可信边界之间的差距。现有材料未说明这些缺陷的具体触发条件、受影响版本或修复状态，因此无法据此判断影响范围。讨论的核心在于：解析器或前端若不在证明范围内，整个工具链的正确性仍取决于这些被信任的部分。",
+  "score": 7,
+  "tags": [
+    "formal verification",
+    "parsers",
+    "compiler correctness",
+    "Anthropic Rattle",
+    "software specifications"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "modulovalue",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50958822"
+    }
+  ],
+  "originalUrl": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "originalSite": "modulovalue.com",
+  "context": "Rattle 是 Anthropic 以研究预览形式发布的类 Rust 语言，其解析器经过形式化验证，配套的证明助手为 AnTT。不过，Rattle 的 README 明确指出，由于表面语言目前尚无定义好的语义，前端把 Rattle 源码编译为 MIR 的过程属于可信环节，而非已验证环节。",
+  "discussion": "对需要高保证的 Rattle 用户而言，解析器和前端必须纳入信任边界并单独审计或测试；如果表面语言缺少形式化语义，已验证组件的结论不能自动覆盖源码解析和前端编译可能引入的错误。\n\n有评论者引用 Rattle README 指出，其表面语言目前没有定义语义，因此前端将 Rattle 源码编译为 MIR 的过程被列为可信组件，README 的威胁模型还设有“前端已知缺陷”章节。另有评论者认为，从代码或提示生成规范再据此验证更接近冗余校验；若规范本身也由随机生成，就无法保证开发意图被正确形式化。",
+  "references": [
+    {
+      "title": "Three bugs in Anthropic&#x27;s verified Rattle parser | modulovalue",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
