@@ -1,0 +1,31 @@
+{
+  "id": "3afd725827415c996419f008ac09905f4c175c75",
+  "canonicalId": "d89c0cd582d77935a1811798049babc5e338cea2",
+  "slug": "openai-模型-28-小时优化出-etched-推理内核",
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-19T04:18:00Z",
+  "lang": "zh",
+  "title": "OpenAI 模型 28 小时优化出 Etched 推理内核",
+  "summary": "OpenAI 公布了与 Etched 的合作结果：其模型未见过 Etched 硬件架构，在拿到架构文档后从零开发出 Kimi-K3 Gated MLA 推理内核，并在 28 小时内将其优化到 roofline 的 97%。在已调优的 Kimi-K3 上，模型用 30 小时把单芯片 prefill 吞吐提高 14.2%，输出余弦相似度超过 0.999；DeepSeek-V3.1 671B 的解码吞吐在并发 1、16、256 下分别提升 27%、49% 和 116%，Kimi KDA Decode 内核在并发 8 时提升 21.25%。这些数字均由 OpenAI 公布，现有转述未提供测试配置、基线定义或独立复现，因此只能视为厂商报告。",
+  "score": 8,
+  "tags": [
+    "AI-for-systems",
+    "kernel-optimization",
+    "inference",
+    "hardware-accelerators",
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://openai.com/index/faster-inference-with-etched/",
+  "originalSite": "openai.com",
+  "context": "Roofline 模型用于估算某类工作负载在该硬件上可达到的性能上限，因此“达到 roofline 的 97%”衡量的是实际内核效率接近理论上限的程度。为新型推理芯片编写内核历来需要工程师深入理解架构与编程模型，并投入大量工时；此次 OpenAI 描述的模型在拿到架构文档后，为它此前未见过的 Etched 芯片从零编写并优化内核。",
+  "discussion": "对新加速器厂商和推理团队而言，这意味着仅凭架构文档，模型就可能自动生成并调优关键内核，从而减少早期软件栈对熟悉特定硬件的工程师的依赖。但在把这类收益用于生产前，仍需核对具体负载、基线定义和数值正确性，当前结果尚未经过独立验证。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

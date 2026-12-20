@@ -1,0 +1,31 @@
+{
+  "id": "dfd01c9f30f4a1620e984ce2e517bbebf615f655",
+  "canonicalId": "d89c0cd582d77935a1811798049babc5e338cea2",
+  "slug": "openai-model-writes-etched-kernels-from-scratch-reaches-97-roofline",
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-19T04:18:00Z",
+  "lang": "en",
+  "title": "OpenAI model writes Etched kernels from scratch, reaches 97% roofline",
+  "summary": "OpenAI reports that a model given Etched architecture documentation wrote and optimized inference kernels from scratch for hardware it had not previously seen, reaching 97% of roofline for a Kimi-K3 Gated MLA kernel after 28 hours. On an already tuned Kimi-K3, it reportedly raised single-chip prefill throughput by 14.2% in 30 hours while maintaining output cosine similarity above 0.999. OpenAI also reports gains of 27%, 49%, and 116% for DeepSeek-V3.1 671B decode at concurrency 1, 16, and 256, respectively, and 21.25% for a Kimi KDA decode kernel at concurrency 8. These are vendor-reported results with limited methodological detail in the supplied summary, not independent measurements.",
+  "score": 8,
+  "tags": [
+    "AI-for-systems",
+    "kernel-optimization",
+    "inference",
+    "hardware-accelerators",
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://openai.com/index/faster-inference-with-etched/",
+  "originalSite": "openai.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

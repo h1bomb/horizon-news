@@ -1,0 +1,41 @@
+{
+  "id": "f348aba0ab0a9f92b11eb0521c00ac03c62b1c0c",
+  "canonicalId": "5d2209092211df3a4d79f68f0cb0948845e6dd39",
+  "slug": "盲人开发者如何用压缩语音阅读代码",
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-19T14:10:00Z",
+  "lang": "zh",
+  "title": "盲人开发者如何用压缩语音阅读代码",
+  "summary": "一位盲人开发者在 quin.fyi 发表第一人称文章，附上音频样本，详细描述自己如何通过压缩语音和屏幕阅读器工作流来感知、浏览和操作代码。文章的重点是实际的听觉阅读体验：代码信息以远超常人语速的合成语音呈现，并通过听音来定位和导航代码结构。需要注意的是，这是一篇个人经验随笔，没有发布新工具、新版本，也没有给出可量化的独立测试结果。",
+  "score": 7,
+  "tags": [
+    "accessibility",
+    "screen readers",
+    "developer tools",
+    "assistive technology",
+    "speech synthesis"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mwcampbell",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50965110"
+    }
+  ],
+  "originalUrl": "https://quin.fyi/posts/what-code-looks-like.html",
+  "originalSite": "quin.fyi",
+  "context": "盲人程序员依靠屏幕阅读器把代码转化为语音来编程，这一工作流已存在多年：Stack Overflow 早在 2012 年就有人专门询问如何为盲人配置开发环境，并强调要让屏幕阅读器更早读出有效建议。到 2024 年，仍有盲人开发者参与 NVDA 这类免费屏幕阅读器的开发，以替代专有屏幕阅读器。",
+  "discussion": "对开发者和编辑器、无障碍工具的作者来说，这篇文章说明，盲人用户用代码时并不依赖逐字符的清晰朗读，而依赖屏幕阅读器与高度压缩语音的组合；因此，评价一个工具是否“朗读友好”，或只提供常规文本转语音朗读，并不足以覆盖文章描述的这套工作方式。\n\n有评论者（dalemyers）表示，即使把文章中的音频分别放慢到 0.5 倍速和 0.25 倍速，自己也远未听懂，并希望有人能提供更高保真的版本；其本人也说明自己有语音处理方面的障碍。另有评论者（dekhn）回忆早年在 Google 时，T. V. Raman 演示过 Emacspeak 的高度空间压缩语音输出，认为这类技术可能具有更广泛的用途；Exoristos 则分享了与一位获准使用辅助设备的盲人阿米什系统管理员结对编程的亲身经历。",
+  "references": [
+    {
+      "title": "accessibility - How can you program if you&#x27;re blind? - Stack ...",
+      "url": "https://stackoverflow.com/questions/118984/how-can-you-program-if-youre-blind"
+    },
+    {
+      "title": "Coding accessibility: Software by the blind, for the blind",
+      "url": "https://github.com/readme/featured/nvda-coding-accessibility-software-blind"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
