@@ -1,0 +1,40 @@
+{
+  "id": "4208fa8616fe4321fad12829cbd77fe3faee0966",
+  "canonicalId": "c1f39e290b643a8198d736a6fd7321c32f578aff",
+  "slug": "emby-server-41020-字幕转换接口曝未授权参数注入",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T11:18:00Z",
+  "lang": "zh",
+  "title": "Emby Server 4.10.2.0 字幕转换接口曝未授权参数注入",
+  "summary": "据 Telegram 频道“科技圈·茶馆”转述的 GitHub 安全通告，Emby Server 4.10.2.0 的字幕转换接口无需授权即可接收请求，攻击者可通过特制请求向 ffmpeg 注入参数。通告称，该注入可影响内置 AC-4 解码器并造成堆越界写，进而实现任意文件写入或控制流劫持；在 4.10.2.0 上已验证无需凭据的确定性利用链，可通过创建或截断服务用户可写路径下的文件、重置配置并进入启动向导以获取管理员权限，最终以服务用户身份执行代码。任何暴露 HTTP 端口的部署均受影响，但所给材料未提及修复版本或缓解措施。",
+  "score": 7,
+  "tags": [
+    "security vulnerability",
+    "Emby",
+    "ffmpeg",
+    "remote code execution",
+    "parameter injection"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "http://4.10.2.0/",
+  "originalSite": "4.10.2.0",
+  "context": "Emby Server 的字幕转换接口会调用其内置的定制 ffmpeg 分支（5.1-emby\\_2023\\_06\\_25\\_p6）；安全通告指出，未认证攻击者可借该接口向 ffmpeg 注入任意参数，并借助拉取的外部输入将攻击者可控的字节送入该分支。Emby 采用持续滚动更新模式，安全补丁通常只随新版本发布，一般不为较早的主版本单独回补。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Unauthenticated argument injection in subtitle conversion → ...",
+      "url": "https://github.com/EmbySupport/Emby.Security/security/advisories/GHSA-vfxf-qh5w-fjfw"
+    },
+    {
+      "title": "Overview · EmbySupport/Emby.Security · GitHub",
+      "url": "https://github.com/EmbySupport/Emby.Security/security"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

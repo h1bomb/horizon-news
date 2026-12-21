@@ -1,0 +1,40 @@
+{
+  "id": "6d997c5fdd0691e2673e6c7cbcaed5373ba02581",
+  "canonicalId": "037d4f0157f6bae25f266f89765186b07698c7a1",
+  "slug": "chinax27s-mss-says-optimizely-flaw-injected-malicious-code-into-178-sites",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T03:02:00Z",
+  "lang": "en",
+  "title": "China&\\#x27;s MSS says Optimizely flaw injected malicious code into 178 sites",
+  "summary": "China&\\#x27;s Ministry of State Security \\(MSS\\) disclosed that attackers exploited a vulnerability in website optimization platform Optimizely to inject malicious code into the official websites of 178 organizations, including BBC, CNN, HSBC, Zoom and IKEA. According to the account, the victim organizations&\\#x27; own servers were not compromised: the malicious script was delivered through Optimizely&\\#x27;s official CDN alongside normal resources, and the payload was rewritten 26 times on the day of the incident. The disclosure also claims that on-chain records show the attacker&\\#x27;s wallet received multiple cryptocurrency payments, while how many bank card numbers and login credentials reached the attacker&\\#x27;s servers remains unknown. The report is a Telegram repost of the MSS statement without the original advisory or technical root-cause details, so the affected scope, the exploit mechanism and the data-theft claims are unverified here.",
+  "score": 7,
+  "tags": [
+    "供应链安全",
+    "Web安全",
+    "第三方脚本",
+    "CDN",
+    "数据泄露"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://mp.weixin.qq.com/s/Bmow0vF0ZcqGOUW_AewdVA",
+  "originalSite": "mp.weixin.qq.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Optimizely 安 全 漏 洞 遭利用： 汇 丰 、宜 家 、Zoom等 178 家 知名 网 站被投毒",
+      "url": "https://www.163.com/dy/article/LBUPT16Q0511B8LM.html"
+    },
+    {
+      "title": "Optimizely 安 全 漏 洞 遭利用： 汇 丰 、宜 家 、Zoom 等 178 ...",
+      "url": "https://www.ithome.com/1/028/259.htm"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

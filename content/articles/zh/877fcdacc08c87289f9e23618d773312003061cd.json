@@ -1,0 +1,41 @@
+{
+  "id": "877fcdacc08c87289f9e23618d773312003061cd",
+  "canonicalId": "6d89e8592c1df816d8869e69a5892abec32fbb43",
+  "slug": "typescript-新-content-mapper-api-支持外部语言类型检查",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T07:48:00Z",
+  "lang": "zh",
+  "title": "TypeScript 新 Content Mapper API 支持外部语言类型检查",
+  "summary": "一篇开发者文章介绍了 TypeScript 新的 Content Mapper API，该 API 旨在让嵌入 TypeScript 的外部语言也能接受编译器类型检查，文中以 SQL 为例，并涉及 JSON、GraphQL 等语言。它的潜在价值是让 SQL 这类通常位于 TypeScript 类型系统之外的代码直接参与类型检查。不过，这仍是新兴的编译器 API，材料没有说明稳定版本、可用范围或兼容性，尚不能视为已被广泛验证的生态转折点。",
+  "score": 8,
+  "tags": [
+    "TypeScript",
+    "compiler APIs",
+    "type safety",
+    "SQL",
+    "developer tooling"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "colinmcd",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50974454"
+    }
+  ],
+  "originalUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+  "originalSite": "colinhacks.com",
+  "context": "长期以来，tsc 主要处理 .ts/.tsx 等 TypeScript 原生文件；若想在 TypeScript 中嵌入 SQL、GraphQL 或 CSS Modules 等外部语言，通常需要依赖第三方编译插件或单独的代码生成步骤。该文章称，TypeScript 7.1 将新增 Content Mappers，把为 SQL、CSS Modules、Vue 和 GraphQL 等非 TS 文件提供类型的能力做成 tsc 内置的一等插件系统，而微软 TypeScript 仓库的 7.1 迭代计划也把 Content Mapper API 列入其中。",
+  "discussion": "评论者以 Java 的 Manifold 作对比，称其已为 SQL、GraphQL、JSON、XML 等提供类似的类型安全嵌入能力；也有人认为 SQL 映射器会减少对 ORM 的需求，并让 ORM 本身更容易实现。另有观点提醒，跨上下文共享同一套全局类型可能成为反模式，类型应围绕具体使用场景分别定义。",
+  "references": [
+    {
+      "title": "TypeScript &#x27;s new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers"
+    },
+    {
+      "title": "TypeScript 7.1 Iteration Plan · Issue #63703 · microsoft/ TypeScript",
+      "url": "https://github.com/microsoft/TypeScript/issues/63703"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

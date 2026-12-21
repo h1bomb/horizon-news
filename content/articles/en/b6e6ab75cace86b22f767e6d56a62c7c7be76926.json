@@ -1,0 +1,36 @@
+{
+  "id": "b6e6ab75cace86b22f767e6d56a62c7c7be76926",
+  "canonicalId": "c1f39e290b643a8198d736a6fd7321c32f578aff",
+  "slug": "emby-server-subtitle-conversion-endpoint-exposes-unauthenticated-ffmpeg-injection-rce",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T11:18:00Z",
+  "lang": "en",
+  "title": "Emby Server subtitle conversion endpoint exposes unauthenticated ffmpeg injection RCE",
+  "summary": "A GitHub security advisory, as relayed by a Telegram account, reports that Emby Server&\\#x27;s unauthenticated subtitle conversion endpoint allows an attacker to inject arguments into ffmpeg. The advisory says this can reach the built-in AC-4 decoder and cause a heap out-of-bounds write, enabling arbitrary file writes or control-flow hijacking. It claims a deterministic, credential-free exploit chain was verified on Emby Server 4.10.2.0 that can create or truncate files in paths writable by the service user, reset configuration to enter the setup wizard and gain administrator access, and ultimately execute code as the service user. According to the advisory, any deployment exposing the HTTP port is affected; the item does not indicate whether a fix is available.",
+  "score": 7,
+  "tags": [
+    "security vulnerability",
+    "Emby",
+    "ffmpeg",
+    "remote code execution",
+    "parameter injection"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "http://4.10.2.0/",
+  "originalSite": "4.10.2.0",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Unauthenticated argument injection in subtitle conversion → ...",
+      "url": "https://github.com/EmbySupport/Emby.Security/security/advisories/GHSA-vfxf-qh5w-fjfw"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

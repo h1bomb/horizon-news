@@ -1,0 +1,32 @@
+{
+  "id": "902cb6bc2bcff5cff88d157bef26f714e1799bff",
+  "canonicalId": "a0e914825c36ed113264c473058eabec67a98aed",
+  "slug": "漏洞赏金写帖称可实时查看-gemini-聊天标题",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T19:52:00Z",
+  "lang": "zh",
+  "title": "漏洞赏金写帖称可实时查看 Gemini 聊天标题",
+  "summary": "一篇漏洞赏金披露写帖称，作者在生产环境中获得了一股覆盖用户 Gemini 聊天标题的实时数据流，构成 Google 的一处隐私缺陷。该帖称问题从报告到修复约用了 70 天，作者获得 31,337 美元赏金。目前可见信息只描述了结果与时间线，并未说明具体漏洞机制，也没有说明受影响的账号范围是仅限 @gmail.com 个人账号，还是也包含企业或自有 Cloud 组织的账号，这一点尚有疑问。",
+  "score": 7,
+  "tags": [
+    "security",
+    "vulnerability-disclosure",
+    "Google Gemini",
+    "privacy",
+    "bug-bounty"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "sdko",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50980867"
+    }
+  ],
+  "originalUrl": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "originalSite": "paul.koeck.dev",
+  "context": "Gemini 会为每个对话自动生成标题以方便用户识别会话，这些标题保存在用户账号下，默认只对本人可见。跨用户读取他人会话标题这类问题通常源于服务端接口未校验数据归属（即常说的越权访问或 IDOR），使单个用户能访问到本不属于自己的数据。Google 通过其漏洞赏金计划接收此类影响生产环境的漏洞报告并支付奖金。",
+  "discussion": "该漏洞暴露的不只是标题文本，还包括跨账号的聊天 ID，并且未登录的客户端也能获取，因此用户在标题中写入的人名、客户、项目或内部编号等信息可能对无关人员可见。\n\n评论者质疑这种简单安全缺陷为何能进入生产环境，并认为 70 天才完成修复过长。有评论者表示打算向 Google 客户代表询问该数据流是否涉及企业账号；另有评论者认为，考虑到问题潜在的公关影响，31,337 美元这一赏金相对偏低。以上均为评论者的个人看法。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

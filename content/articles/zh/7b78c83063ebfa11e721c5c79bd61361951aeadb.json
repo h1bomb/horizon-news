@@ -1,0 +1,41 @@
+{
+  "id": "7b78c83063ebfa11e721c5c79bd61361951aeadb",
+  "canonicalId": "bc8a75898d9a6bd94620e92806f4879825c44c8e",
+  "slug": "重访-macos-长达-17-年的压缩文件缺陷",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T18:11:00Z",
+  "lang": "zh",
+  "title": "重访 macOS 长达 17 年的压缩文件缺陷",
+  "summary": "一篇技术博客重新检视了 macOS 中一个已有约 17 年历史的缺陷，问题涉及压缩文件与文件系统行为的交互。文章讨论聚焦于 HFS 资源叉压缩及 APFS 兼容性，但现有材料未包含正文，也未表明苹果已发布修复或改变相关实现。",
+  "score": 7,
+  "tags": [
+    "macOS",
+    "filesystem",
+    "software bugs",
+    "HFS+ compression",
+    "APFS"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "todsacerdoti",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50979750"
+    }
+  ],
+  "originalUrl": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+  "originalSite": "blog.yossarian.net",
+  "context": "HFS+ 的透明压缩把文件数据保存在资源分支（扩展属性）中，并用 UF\\_COMPRESSED 标志指示系统在读取时自动解压。macOS 的 install -C 会把源文件的标志复制到目标文件，而 chflags\\(2\\)、fchflags\\(2\\) 等 API 也能直接改动这些标志，因此标志状态可能与实际的压缩数据结构脱节。",
+  "discussion": "评论者 lysium 认为，缺陷不只在 install\\(1\\) 尝试给未修改文件设置标志，而在于文件系统允许在不解压的情况下清除“已压缩”标志。dutchvanderlind 质疑苹果在转向 APFS 后仍保留资源叉式 HFS 压缩，并认为该设计与 clonefiles 配合不佳；jonhohle 则报告数年前遇到过类似 HFS 压缩文件问题，称某些 POSIX 文件 API 会让相关行为并不透明。",
+  "references": [
+    {
+      "title": "A 17 year old macOS bug - blog.yossarian.net",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+    },
+    {
+      "title": "A 17 year old macOS bug - daily.dev",
+      "url": "https://daily.dev/posts/a-17-year-old-macos-bug-zm9itmerw"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

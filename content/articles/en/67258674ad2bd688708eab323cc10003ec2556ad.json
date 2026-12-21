@@ -1,0 +1,41 @@
+{
+  "id": "67258674ad2bd688708eab323cc10003ec2556ad",
+  "canonicalId": "bc8a75898d9a6bd94620e92806f4879825c44c8e",
+  "slug": "a-17-year-old-macos-bug-in-compressed-files-and-filesystem-flags",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T18:11:00Z",
+  "lang": "en",
+  "title": "A 17-year-old macOS bug in compressed files and filesystem flags",
+  "summary": "A blog post examines a macOS bug that has persisted for 17 years, involving compressed files and low-level filesystem behavior. According to the discussion, the issue centers on \\`install\\(1\\)\\` setting a flag on an unmodified file that is HFS+-compressed using the resource-fork scheme, which exposes how macOS handles compressed-file metadata. Commenters frame the underlying flaw as the filesystem allowing the compressed flag to be cleared without decompressing the file or refusing the change, and they note that the same resource-fork compression design carried over into APFS. The post is a retrospective technical investigation rather than a report of a newly patched or fixed issue.",
+  "score": 7,
+  "tags": [
+    "macOS",
+    "filesystem",
+    "software bugs",
+    "HFS+ compression",
+    "APFS"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "todsacerdoti",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50979750"
+    }
+  ],
+  "originalUrl": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+  "originalSite": "blog.yossarian.net",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "A 17 year old macOS bug - blog.yossarian.net",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+    },
+    {
+      "title": "A 17 year old macOS bug - daily.dev",
+      "url": "https://daily.dev/posts/a-17-year-old-macos-bug-zm9itmerw"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
