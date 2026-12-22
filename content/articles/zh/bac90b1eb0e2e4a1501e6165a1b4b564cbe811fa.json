@@ -1,0 +1,36 @@
+{
+  "id": "bac90b1eb0e2e4a1501e6165a1b4b564cbe811fa",
+  "canonicalId": "93b81fb35a5e4aabfe0ed13941a1ae924493140c",
+  "slug": "opus-56-被指拒绝-tokenizer-相关编程任务",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-21T23:34:00Z",
+  "lang": "zh",
+  "title": "Opus 5.6 被指拒绝 tokenizer 相关编程任务",
+  "summary": "据 Hacker News 讨论，一则 Claude 分享链接显示 Opus 5.6 在 tokenizer 相关编程任务上似乎拒绝执行，评论者将此归因于 Anthropic 的模型研究安全限制。评论中引用的 Anthropic 12 月 18 日公告称，从下一代 Opus 模型起，将在所有模型规模上阻止涉及 LLM 预训练数据、tokenizer、模型架构、优化器和 scaling 的工作；这是社区转述，条目本身未提供公告原文。讨论焦点在于该限制会如何影响从事 tokenizer、RAG 和模型开发的用户。",
+  "score": 7,
+  "tags": [
+    "AI safeguards",
+    "LLM tokenizers",
+    "developer restrictions",
+    "AI policy"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ubutler",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50999227"
+    }
+  ],
+  "originalUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+  "originalSite": "claude.ai",
+  "context": "Anthropic 于 2026 年 12 月 18 日宣布扩大 AI 研究方面的防护措施：从下一代 Opus 模型开始，Claude 将阻止涉及 LLM 预训练数据、tokenizer、模型架构、优化器以及规模化（scaling）的协助工作，且适用于所有模型规模。这一政策为讨论中 Opus 5.6 拒绝相关编码任务的经历提供了直接背景。",
+  "discussion": "如果该限制按社区引用的公告执行，使用 Claude 进行模型开发的团队将无法直接完成 tokenizer、架构或优化器相关任务，需要准备替代工具或回退方案。评论中一位用户称，其组织约 40% 的使用 Claude 完成的工作直接涉及模型，另有人报告在 RAG 应用中遇到类似阻塞。\n\n评论中的关键分歧是限制是否合理：一位从事 tokenization 研究的用户认为多数研究尚未明显超越 BPE，因此 tokenizer 封锁未必是在保护重大的算力优势，并指出 Claude 的 tokenizer 未开源且并非 BPE；另一位用户则批评服务提供商不应规定开发者能编写什么代码。",
+  "references": [
+    {
+      "title": "Expanding our safeguards on AI research \\ Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "f923d7c6e505b762770643a90568e13e6f7165d1",
+  "canonicalId": "945597f48594e545b17977815c79eb67afdb70aa",
+  "slug": "anthropic-发布-opus-56-与-sonnet-56并收紧研究护栏",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-21T19:36:00Z",
+  "lang": "zh",
+  "title": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，并收紧研究护栏",
+  "summary": "Anthropic 发布了 Claude Opus 5.6 和 Sonnet 5.6，定价与前代相同，并随附系统卡；官方将其描述为能力上的较大升级，自报基准称其优于竞争对手。假期期间，Anthropic 订阅用户可获得 2 倍使用限额和一次免费重置。发布同时，Anthropic 收紧研究用途：联合创始人 Sam McCandlish 表示，从下一个 Opus 模型起将阻止 LLM 预训练研究，以防止可加速模型构建的“算力倍增器”扩散。",
+  "score": 7,
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "AI model release",
+    "AI safety",
+    "guardrails"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "\\_hmj",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50995718"
+    }
+  ],
+  "originalUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "originalSite": "anthropic.com",
+  "context": "Anthropic 在本次发布前（据 CNBC 报道为 12 月 19 日）宣布扩大对 Claude 用于 AI 研究的保障限制，称从下一代 Opus 模型起将阻止协助大语言模型预训练相关研究，理由是有研究显示模型正越来越擅长发现被其称为“算力乘数”（compute multiplier）的算法改进——即让开发者用更少算力训练出更强模型的算法。这个决定让外界在评价新模型时更关注其防护规则会否误伤数学与科研使用，而不只是模型能力本身。",
+  "discussion": "讨论集中在护栏误报而非模型能力：Xcelerate 报告两道数学题被立即以 \\`\\[cryptanalysis\\]\\` 拒绝，并称 Opus 5.6 对数学“完全无用”。m\\_a\\_g 则从善意角度辩护称，Anthropic 明确表示宁可先严格、再逐步减少误报，若其动机是安全而非市场地位，这一取舍有其逻辑。",
+  "references": [
+    {
+      "title": "Expanding our safeguards on AI research \\ Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

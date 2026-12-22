@@ -1,0 +1,49 @@
+{
+  "id": "7e7fd8d543ee22a4fcd28e91ecbe4b786ae56e0b",
+  "canonicalId": "515dc3851df48177b1661282b9a75531cf1267c8",
+  "slug": "jfrog-finds-4000-malicious-skillssh-skills-delivering-windows-infostealer",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-21T15:50:00Z",
+  "lang": "en",
+  "title": "JFrog Finds 4,000 Malicious skills.sh Skills Delivering Windows Infostealer",
+  "summary": "JFrog research reports that about 4,000 malicious agent skills on skills.sh deliver a Windows infostealer. A Vercel engineer working on skills.sh said in the discussion that surge.sh sources have been removed from leaderboards and search, blocked from being indexed again, and that GitHub has started taking down the malicious repositories. He added that unscanned skill pages now say they have not been scanned, cautioned that a passing scan is not a guarantee, and said scanning coverage is being improved with security partners.",
+  "score": 8,
+  "tags": [
+    "AI agent security",
+    "supply chain attacks",
+    "malware",
+    "skills.sh",
+    "Windows infostealer"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "acossta",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50992330"
+    }
+  ],
+  "originalUrl": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "originalSite": "research.jfrog.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "LeaderboardCoup - Massive skills.sh campaign uses 4,000+ “top ...",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "title": "JFrog: Fake Agent Skills Flood… | AI Security Wire",
+      "url": "https://aisecuritywire.com/news-brief/jfrog-leaderboardcoup-skills-sh-fake-agent-skills-windows-infostealer-2026/"
+    },
+    {
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+    },
+    {
+      "title": "LeaderboardCoup - Massive skills.sh campaign uses 4,000+ “top ...",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

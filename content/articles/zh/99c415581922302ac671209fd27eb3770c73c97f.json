@@ -1,0 +1,41 @@
+{
+  "id": "99c415581922302ac671209fd27eb3770c73c97f",
+  "canonicalId": "515dc3851df48177b1661282b9a75531cf1267c8",
+  "slug": "jfrogskillssh-约-4000-个恶意技能传播-windows-窃密程序",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-21T15:50:00Z",
+  "lang": "zh",
+  "title": "JFrog：skills.sh 约 4000 个恶意技能传播 Windows 窃密程序",
+  "summary": "JFrog 研究披露，skills.sh 上约有 4000 个恶意技能，用于分发 Windows 信息窃取程序，直接威胁安装第三方技能以扩展 AI 代理能力的用户和开发者。该报告将风险指向技能生态中的信任与审核缺口。Vercel 的 skills.sh 维护者回应称，已从排行榜和搜索中移除 surge.sh 来源并阻止其再次被索引，GitHub 也开始下架相关恶意仓库；尚未扫描的技能页面会被明确标注，但扫描通过并不保证安全，平台正在与安全合作方改进扫描覆盖。",
+  "score": 8,
+  "tags": [
+    "AI agent security",
+    "supply chain attacks",
+    "malware",
+    "skills.sh",
+    "Windows infostealer"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "acossta",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50992330"
+    }
+  ],
+  "originalUrl": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "originalSite": "research.jfrog.com",
+  "context": "AI 代理技能（skill）通常由说明文件和脚本组成，编码代理会按说明加载并执行其中的逻辑，因此第三方技能实际上带有可执行权限。skills.sh 是供用户发现和安装这类技能的目录，并通过“Hot”排行展示热门条目，排行与安装来源因而成为安全边界的一部分。",
+  "discussion": "评论者 damowangcy 认为，即使人类会避开陌生技能，AI 代理也可能在含糊指令下自动安装；socalgal2 则提议让模型依据 SKILL.md 内容识别异常并拒绝执行，但其可行性仍属推测。skills.sh 维护者 andrewqu 说明了上述下架与标注措施，radium3d 建议在 Grok Bot 等平台为安装第三方技能或运行技能内脚本设置“总是先询问”规则。",
+  "references": [
+    {
+      "title": "LeaderboardCoup - Massive skills.sh campaign uses 4,000+ “top ...",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
