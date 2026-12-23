@@ -1,0 +1,44 @@
+{
+  "id": "f32883f98a9078835869aaa0e4118da3d39ced34",
+  "canonicalId": "6897a54dd161ef7d53341104994cf5e50c9ff3a3",
+  "slug": "openwrt-25127-修复-uhttpd-未登录-root-命令执行漏洞",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T11:40:00Z",
+  "lang": "zh",
+  "title": "OpenWrt 25.12.7 修复 uhttpd 未登录 root 命令执行漏洞",
+  "summary": "OpenWrt 发布 25.12.7，修复 uhttpd 中一个 CVSS 评分为 9.8 的漏洞：能够访问路由器网页界面的人无需登录，就能以 root 身份执行命令。项目称相关代码可追溯至 2013 年，所有带有 uhttpd-mod-ubus 的版本均受影响。攻击者必须处于可访问网页界面的网络，因为默认防火墙不允许从互联网访问该服务；目前 root 执行仅在一个构建上得到演示。已停止支持的 24.10 没有专门修复。",
+  "score": 8,
+  "tags": [
+    "OpenWrt",
+    "security vulnerability",
+    "routers",
+    "uhttpd",
+    "remote code execution"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+  "originalSite": "thehackernews.com",
+  "context": "uhttpd 是 OpenWrt 默认启用的 Web 服务器，LuCI 管理界面通过其 /ubus JSON-RPC 端点与路由器系统交互。根据 25.12.7 发行说明，该端点 list 方法的堆损坏问题由报告者在 25.12.6 上演示为可以 root 身份执行命令；该版本同时修复了 dnsmasq、odhcpd、busybox、hostapd 和 procd 等默认启用组件中的漏洞。",
+  "discussion": "使用 uhttpd-mod-ubus 的管理员应升级到 25.12.7；仍在运行 24.10 的用户不会获得专门修复，在完成迁移前应限制哪些网络可以访问路由器网页界面。",
+  "references": [
+    {
+      "title": "[ OpenWrt Wiki] OpenWrt 25 . 12 . 7 - Service Release - 21. December...",
+      "url": "https://openwrt.org/releases/25.12/notes-25.12.7"
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can...",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    },
+    {
+      "title": "oss-security - OpenWRT : uhttpd pre-auth RCE etc. prior to 25 . 12 . 7",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/21/1"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

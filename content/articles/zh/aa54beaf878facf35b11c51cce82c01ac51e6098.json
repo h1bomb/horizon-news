@@ -1,0 +1,37 @@
+{
+  "id": "aa54beaf878facf35b11c51cce82c01ac51e6098",
+  "canonicalId": "fe541d28c0f9157e91f765a40578b0e9825b50f2",
+  "slug": "aurora-发布-beta为-apple-silicon-m1-至-m6-提供-linux-支持",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T13:38:00Z",
+  "lang": "zh",
+  "title": "Aurora 发布 Beta：为 Apple Silicon M1 至 M6 提供 Linux 支持",
+  "summary": "Aurora 发布 Beta 版，为 Apple Silicon 的 M1 至 M6 机型提供 Linux 支持；原始来源只有一个指向项目博客的链接，没有给出内核、驱动或安装方式等技术细节。评论者报告称，他们已在 M1 Air、M4 Air 和 M5 Max MacBook Pro 上运行 alpha 版数月，认为整体运行快速、电池表现和深度睡眠都正常，不过 M3 机型的游戏性能仍待优化。另一位评论者称，自己在一台 M6 Mac Mini 上使用了一到两周，过程并非毫无问题，但显示和 GPU 相关修复的进展很快。",
+  "score": 7,
+  "tags": [
+    "Linux",
+    "Apple Silicon",
+    "open source",
+    "hardware support",
+    "beta release"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jgoyvaerts",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51006486"
+    }
+  ],
+  "originalUrl": "https://aurorasilicon.org/",
+  "originalSite": "aurorasilicon.org",
+  "context": "在 Apple Silicon Mac 上原生运行 Linux 长期依赖 Asahi Linux 等社区项目对内核和硬件驱动的移植。Aurora Silicon 是在这一基础上发展的项目，提供可让 Linux 与 macOS 并列安装的原生安装器，并适配显示、扬声器、Wi-Fi 等硬件。",
+  "discussion": "由于这些信息只来自 Beta 公告和早期用户的个人体验，希望在新款 Mac 上安装 Linux 的用户可以先参考具体机型上的实际报告，再决定是否尝试；评论者明确提到 M3 机型的游戏体验尚不理想，M6 上的使用也并非完全顺利。\n\n评论中的争议集中在技术路线上：一位用户称该项目基于 Omarchy，因此不愿尝试，并打算等待其他分支提供 M5 支持；另一位评论者则肯定 Omarchy 提高了硬件支持方面的门槛，同时认为 Asahi Linux 拒绝使用 LLM 代码的立场使其落后。这些都属于评论者个人的观点。",
+  "references": [
+    {
+      "title": "New Linux Beta Supports MacBook Neo and M 6 Macs - MacRumors",
+      "url": "https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

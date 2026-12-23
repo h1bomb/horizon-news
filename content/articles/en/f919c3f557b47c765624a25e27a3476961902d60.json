@@ -1,0 +1,36 @@
+{
+  "id": "f919c3f557b47c765624a25e27a3476961902d60",
+  "canonicalId": "db3041f9143365e7aa801308deac83f803ed4078",
+  "slug": "git-298-speeds-large-repo-pushes-and-adds-history-squash",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T05:53:00Z",
+  "lang": "en",
+  "title": "Git 2.98 speeds large-repo pushes and adds history squash",
+  "summary": "Git 2.98 is out with faster pushes to large repositories, better performance for repositories that share objects through alternates, and a new squash subcommand in git history. The release contains 707 non-merge commits. The version number jumps from 2.56.1 to 2.98 to signal that Git 3.0 is approaching: under the current plan, 3.0 will follow 2.99 and make SHA-256 and reftable the defaults for new repositories, while building from source will require Rust; no release date has been set.",
+  "score": 7,
+  "tags": [
+    "Git",
+    "release",
+    "open source",
+    "performance",
+    "SHA-256"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+  "originalSite": "blog.github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Git 2 . 98 ускорил push в крупных репозиториях и добавил git ...",
+      "url": "https://citforum.ru/news/49708/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

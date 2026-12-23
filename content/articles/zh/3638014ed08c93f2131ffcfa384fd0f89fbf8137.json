@@ -1,0 +1,41 @@
+{
+  "id": "3638014ed08c93f2131ffcfa384fd0f89fbf8137",
+  "canonicalId": "cb810989b9de80d59dd3f7e2832e29b434cd7f79",
+  "slug": "anthropic-公开-crypto-notesclaude-探索密码学可验证下界",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T19:56:00Z",
+  "lang": "zh",
+  "title": "Anthropic 公开 crypto-notes：Claude 探索密码学可验证下界",
+  "summary": "Anthropic 在 GitHub 公开了 crypto-notes 仓库，收录 Claude 尝试为密码学函数寻找可验证下界的研究笔记。其中一则定理陈述称，对某个 c &gt; 0 和所有足够大的 n，存在一种使用需 n 个门、破解需超过 n\\(log n\\)^c 个门的公钥加密方案。仓库同时明确说明，该示例对实际密码学而言仍然太弱；这些材料是研究笔记，而非可直接使用的密码方案。",
+  "score": 7,
+  "tags": [
+    "cryptography",
+    "AI research",
+    "Claude",
+    "formal verification",
+    "lower bounds"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "madars",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012335"
+    }
+  ],
+  "originalUrl": "https://github.com/anthropics/crypto-notes",
+  "originalSite": "github.com",
+  "context": "该仓库的说明称，其中收录的是密码学研究相关的粗略笔记和正在形成的想法，按“原样”提供且不作任何保证（tool-1-1）。据外部报道，Anthropic 于 2026 年 12 月 22 日直接公开了这批 Claude 撰写的 222 篇密码学研究笔记，并未同时发布公司公告或博客文章（tool-1-2）。",
+  "discussion": "对密码学与 AI 辅助研究感兴趣的读者，该仓库提供了可审阅 Claude 推导过程和局限的文本材料；但其中的弱示例不能作为实际加密方案的安全性依据，也不应被用于评估或部署生产密码系统。\n\n评论区的补充主要集中在索引工具上：madars 表示仓库附带的索引 Markdown 过于简略，遂用 Gemini 建立了一个包含全文的可搜索索引；alexcarterhq 则发布了覆盖 221 条笔记中 187 条的摘要与排序页面。另有评论者 htrp 询问 Claude 是否会拒绝总结该项目。",
+  "references": [
+    {
+      "title": "GitHub - anthropics/ crypto - notes · GitHub",
+      "url": "https://github.com/anthropics/crypto-notes"
+    },
+    {
+      "title": "Anthropic ’s Claude Ignites Bitcoin and Zcash Rally With Quantum...",
+      "url": "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

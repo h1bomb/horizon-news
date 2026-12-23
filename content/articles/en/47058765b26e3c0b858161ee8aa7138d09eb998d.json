@@ -1,0 +1,41 @@
+{
+  "id": "47058765b26e3c0b858161ee8aa7138d09eb998d",
+  "canonicalId": "cb810989b9de80d59dd3f7e2832e29b434cd7f79",
+  "slug": "anthropicx27s-crypto-notes-claudex27s-cryptographic-lower-bound-attempts",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T19:56:00Z",
+  "lang": "en",
+  "title": "Anthropic&\\#x27;s crypto-notes: Claude&\\#x27;s cryptographic lower-bound attempts",
+  "summary": "Anthropic&\\#x27;s crypto-notes repository collects Claude&\\#x27;s attempts to establish verifiable lower bounds for cryptographic functions. The notes include a theorem stating that for some c &gt; 0 and all large n, there is a public-key encryption scheme that takes n gates to use and more than n\\(log n\\)^c gates to break. The repository explicitly acknowledges that this example is too weak for cryptography, making it a research note rather than a practical encryption scheme.",
+  "score": 7,
+  "tags": [
+    "cryptography",
+    "AI research",
+    "Claude",
+    "formal verification",
+    "lower bounds"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "madars",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012335"
+    }
+  ],
+  "originalUrl": "https://github.com/anthropics/crypto-notes",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - anthropics/ crypto - notes · GitHub",
+      "url": "https://github.com/anthropics/crypto-notes"
+    },
+    {
+      "title": "Anthropic ’s Claude Ignites Bitcoin and Zcash Rally With Quantum...",
+      "url": "https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

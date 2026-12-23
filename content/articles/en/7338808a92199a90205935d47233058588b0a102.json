@@ -1,0 +1,48 @@
+{
+  "id": "7338808a92199a90205935d47233058588b0a102",
+  "canonicalId": "79c28a8399e8eaa79630dd2766689675f911c8da",
+  "slug": "samba-patches-cvss-98-unauthenticated-memory-disclosure-flaw",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T06:31:00Z",
+  "lang": "en",
+  "title": "Samba patches CVSS 9.8 unauthenticated memory-disclosure flaw",
+  "summary": "Samba released versions 4.25.4, 4.24.11, and 4.23.15 to fix CVE-2026-125632, a CVSS 9.8 vulnerability affecting all releases since 3.4.0. An unauthenticated attacker can read up to 8 KiB of server memory per request, potentially exposing password hashes and enabling domain-controller compromise. Samba warns that passwords leaked before patching remain valid, so administrators who suspect compromise should change affected passwords; setting “restrict anonymous = 2” only blocks anonymous attacks, not other unauthenticated attack paths described by the advisory.",
+  "score": 8,
+  "tags": [
+    "Samba",
+    "security vulnerability",
+    "CVE-2026-125632",
+    "credential theft",
+    "domain controller"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.samba.org/samba/security/CVE-2026-125632.html",
+  "originalSite": "samba.org",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Samba - Security Announcement Archive",
+      "url": "https://www.samba.org/samba/security/CVE-2026-125632.html"
+    },
+    {
+      "title": "CVE - 2026 - 125632 — раскрытие памяти Samba через... | METASCAN",
+      "url": "https://metascan.ru/blog/cve-2026-125632-samba-rpc"
+    },
+    {
+      "title": "Samba - Security Announcement Archive",
+      "url": "https://www.samba.org/samba/security/CVE-2026-125632.html"
+    },
+    {
+      "title": "CVE - 2026 - 125632 — раскрытие памяти Samba через... | METASCAN",
+      "url": "https://metascan.ru/blog/cve-2026-125632-samba-rpc"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

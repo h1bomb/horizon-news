@@ -1,0 +1,40 @@
+{
+  "id": "7d29c0558e946bf079177c787474262266bf761c",
+  "canonicalId": "6897a54dd161ef7d53341104994cf5e50c9ff3a3",
+  "slug": "openwrt-25127-fixes-13-year-old-uhttpd-root-command-flaw",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T11:40:00Z",
+  "lang": "en",
+  "title": "OpenWrt 25.12.7 fixes 13-year-old uhttpd root command flaw",
+  "summary": "OpenWrt released version 25.12.7, fixing a CVSS 9.8 vulnerability in uhttpd that lets anyone who can reach the router&\\#x27;s web interface execute commands as root without logging in. The project said the affected code dates back to 2013 and that all versions with uhttpd-mod-ubus are affected. The default firewall does not expose the service to the internet, so an attacker must be on a network that can reach the web interface, and root execution was demonstrated only on one build; OpenWrt 24.10 is no longer supported and has no dedicated fix.",
+  "score": 8,
+  "tags": [
+    "OpenWrt",
+    "security vulnerability",
+    "routers",
+    "uhttpd",
+    "remote code execution"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+  "originalSite": "thehackernews.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "[ OpenWrt Wiki] OpenWrt 25 . 12 . 7 - Service Release - 21. December...",
+      "url": "https://openwrt.org/releases/25.12/notes-25.12.7"
+    },
+    {
+      "title": "oss-security - OpenWRT : uhttpd pre-auth RCE etc. prior to 25 . 12 . 7",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/21/1"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

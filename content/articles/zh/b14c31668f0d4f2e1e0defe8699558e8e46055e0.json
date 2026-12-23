@@ -1,0 +1,31 @@
+{
+  "id": "b14c31668f0d4f2e1e0defe8699558e8e46055e0",
+  "canonicalId": "10e7685dd860b162778db688808955a79ad30e80",
+  "slug": "sglang-v101-发布新增多模型与推理优化",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T05:08:00Z",
+  "lang": "zh",
+  "title": "SGLang v1.0.1 发布：新增多模型与推理优化",
+  "summary": "SGLang 发布 v1.0.1，该版本包含来自 485 名贡献者的 2256 个 PR，新增对 Qwen4-35B-A3B、Mistral-Large-4、腾讯 Hy4/Hy4-flash、NVIDIA Nemotron 3.5 系列等 LLM/VLM 的支持，并覆盖扩散模型、VLA 与重排模型。发布说明称，新增的 --training-free-loop 可在不重新训练的情况下重复运行模型中间层，使 gpt-oss-20b 在低推理强度下于 AIME 2025 提升 7.6 分、推理 token 增加约 40%；--quantization nvfp4\\_online 可对 BF16/FP8 稠密模型在线以 NVFP4 提供服务，使 Qwen3.6-27B 在单块 B300 上解码快 1.8 倍、显存占用从 51 GB 降至 19 GB。该版本要求 PyTorch 2.15 和 CUDA 13.4，安装时需加入 cu134 的额外索引；Docker Hub 布局也改为各平台独立仓库，nightly 构建不再与正式版本混放。",
+  "score": 8,
+  "tags": [
+    "LLM inference",
+    "open source",
+    "model support",
+    "release notes",
+    "AI infrastructure"
+  ],
+  "sources": [
+    {
+      "platform": "github",
+      "author": "Fridge003"
+    }
+  ],
+  "originalUrl": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+  "originalSite": "github.com",
+  "context": "SGLang 是开源的大模型推理与服务框架，用户通常通过 pip 安装，或按硬件平台拉取 Docker 镜像来部署模型。v1.0.1 将运行环境基线推进到 PyTorch 2.15 与 CUDA 13.4，并把原先混合存放的 Docker 镜像按平台以及 nightly、正式版本拆分。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

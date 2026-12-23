@@ -1,0 +1,44 @@
+{
+  "id": "7713ebaa849fcef6ac19f99d40bdb88b771ba435",
+  "canonicalId": "79c28a8399e8eaa79630dd2766689675f911c8da",
+  "slug": "samba-修复-cvss-98-分匿名内存泄露漏洞",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T06:31:00Z",
+  "lang": "zh",
+  "title": "Samba 修复 CVSS 9.8 分匿名内存泄露漏洞",
+  "summary": "Samba 发布 4.25.4、4.24.11 和 4.23.15 版本，修复编号为 CVE-2026-125632 的漏洞，该漏洞影响 3.4.0 以来的所有版本，CVSS 评分为 9.8。攻击者无需认证，每次请求最多可读取 8 KiB 服务器内存，从而窃取密码哈希，甚至接管域控制器。官方提示，更新前已泄露的密码在打补丁后依然有效，疑似遭攻击的管理员应更换相关密码；配置“restrict anonymous = 2”只能阻止匿名攻击，无法替代升级。",
+  "score": 8,
+  "tags": [
+    "Samba",
+    "security vulnerability",
+    "CVE-2026-125632",
+    "credential theft",
+    "domain controller"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.samba.org/samba/security/CVE-2026-125632.html",
+  "originalSite": "samba.org",
+  "context": "Samba 的 svcctl 是远程服务控制接口；Samba 安全公告说明，自 4.16.0 起该接口由以 root 身份运行的 rpcd\\_classic 进程提供，并与 srvsvc、wkssvc 等多个服务共用同一进程。该漏洞的入口是此接口中的 QueryServiceStatusEx 处理程序，匿名客户端无需认证即可调用，从而可能读取这一高权限共享进程的内存。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Samba - Security Announcement Archive",
+      "url": "https://www.samba.org/samba/security/CVE-2026-125632.html"
+    },
+    {
+      "title": "CVE - 2026 - 125632 — раскрытие памяти Samba через... | METASCAN",
+      "url": "https://metascan.ru/blog/cve-2026-125632-samba-rpc"
+    },
+    {
+      "title": "CVE - 2026 - 125632 — раскрытие памяти Samba через... | METASCAN",
+      "url": "https://metascan.ru/blog/cve-2026-125632-samba-rpc"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

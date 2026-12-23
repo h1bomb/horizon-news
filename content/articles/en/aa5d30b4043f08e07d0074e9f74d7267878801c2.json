@@ -1,0 +1,31 @@
+{
+  "id": "aa5d30b4043f08e07d0074e9f74d7267878801c2",
+  "canonicalId": "10e7685dd860b162778db688808955a79ad30e80",
+  "slug": "sglang-v101-adds-model-support-and-pytorch-215",
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-22T05:08:00Z",
+  "lang": "en",
+  "title": "SGLang v1.0.1 adds model support and PyTorch 2.15",
+  "summary": "SGLang v1.0.1 has been released with 2,256 pull requests from 485 contributors, adding support for models including Qwen4-35B-A3B, Mistral-Large-4, Nemotron 3.5, and diffusion and VLA models. The release moves SGLang to PyTorch 2.15 for CUDA 13.4 and adds capabilities including \\`--training-free-loop\\` for re-running middle layers without retraining, \\`nvfp4\\_online\\` quantization for dense models, and direct loading of community GGUF and ComfyUI FP8 files for image and video models. The release notes also report benchmark gains—for example, 1.8x–2.2x throughput for Muse Spark Open on 8x H200 in multi-turn agent workloads—but these are vendor claims rather than independently measured results.",
+  "score": 8,
+  "tags": [
+    "LLM inference",
+    "open source",
+    "model support",
+    "release notes",
+    "AI infrastructure"
+  ],
+  "sources": [
+    {
+      "platform": "github",
+      "author": "Fridge003"
+    }
+  ],
+  "originalUrl": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}
