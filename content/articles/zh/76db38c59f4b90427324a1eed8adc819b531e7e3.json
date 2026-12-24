@@ -1,0 +1,45 @@
+{
+  "id": "76db38c59f4b90427324a1eed8adc819b531e7e3",
+  "canonicalId": "5bd99d32468b1c4e9b46060bef720d0a8a2abee8",
+  "slug": "shellvetica把-truetype-字体变成响应式-shell",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-23T17:13:00Z",
+  "lang": "zh",
+  "title": "Shellvetica：把 TrueType 字体变成响应式 shell",
+  "summary": "Shellvetica 是一个浏览器演示，把 TrueType 字体本身变成可交互、响应式的 shell：项目实现不依赖 HarfBuzz 或 WebAssembly，并采用函数式、响应式的数据模型。演示中可用以反斜杠分隔的命令执行 \\`ls\\`、\\`echo foo &gt; bla.txt\\` 和 \\`cat bla.txt\\` 等操作；修改前面命令中的 \\`foo\\` 或重定向目标后，下游输出会立即重算。普通换行不会按预期工作，写入并读取文件需要合并为单行命令。",
+  "score": 8,
+  "tags": [
+    "fonts",
+    "truetype",
+    "shell",
+    "creative-coding",
+    "browser-demo"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "samwho",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025885"
+    }
+  ],
+  "originalUrl": "https://eieio.games/shellvetica/",
+  "originalSite": "eieio.games",
+  "context": "",
+  "discussion": "对探索字体内交互的开发者而言，它提供了一个不依赖 HarfBuzz 或 WebAssembly 的实现参考；但演示要求把多步操作写成单行命令，普通换行输入无法按预期工作。\n\nxg15 认为其核心趣味在于函数式响应式模型伪装成 shell：修改前面 \\`echo foo\\` 中的文本或重定向文件名，后续 \\`cat\\` 和 \\`ls\\` 输出会立刻更新。pimlottc 报告浏览器演示中普通换行失效、改用单行后 \\`echo hi &gt; art/example.txt; cd art; cat example.txt\\` 可运行；ilaksh 则将其与通过 WebAssembly 在字体中运行 LLM 的 llama.ttf 作对比。",
+  "references": [
+    {
+      "title": "The Shellvetica Font Operating System",
+      "url": "https://eieio.games/shellvetica/"
+    },
+    {
+      "title": "Shellvetica | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "title": "llama.ttf - fuglede.github.io",
+      "url": "https://fuglede.github.io/llama.ttf/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

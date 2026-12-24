@@ -1,0 +1,36 @@
+{
+  "id": "52a9883972366014d86f289af9f5c3e474d4bcdb",
+  "canonicalId": "57d3e395851af69639894188a113533a86e9fea3",
+  "slug": "anthropic-不再保证-claude-55-以上模型按模式输出-json",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-23T06:15:00Z",
+  "lang": "zh",
+  "title": "Anthropic 不再保证 Claude 5.5 以上模型按模式输出 JSON",
+  "summary": "据 Notebookcheck 报道，Anthropic 更新结构化输出文档，说明版本号高于 Claude 5.5 的模型（包括 Claude 5.6）可能无法按指定的 JSON 模式输出，而 Claude 5.5 等模型不受影响。匹配失败时，直连 API 仍返回 HTTP 200，并以 schema\\_enforcement\\_failed 标记失败，官方 SDK 不会自动重试；失败响应照常计费，部分未返回给用户的输出 token 也会计费。Anthropic 建议将 max\\_tokens 设为预期输出 token 数（含思考 token）的约两倍，以降低输出被截断的风险。",
+  "score": 7,
+  "tags": [
+    "Anthropic",
+    "Claude API",
+    "structured outputs",
+    "JSON schema",
+    "API billing"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "originalSite": "notebookcheck.net",
+  "context": "",
+  "discussion": "对依赖 JSON Schema 保证下游解析的团队，HTTP 200 已不能证明输出合规，需要检查 schema\\_enforcement\\_failed 并自行实现重试或降级；由于官方 SDK 不会自动重试且失败仍计费，重试策略还需计入成本。",
+  "references": [
+    {
+      "title": "Structured outputs change on Claude Opus... | Claude by Anthropic",
+      "url": "https://claude.com/changelog/structured-outputs-v2"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "314926b4009890240b5977c85f59f2bb27505b3e",
+  "canonicalId": "5bd99d32468b1c4e9b46060bef720d0a8a2abee8",
+  "slug": "shellvetica-turns-a-truetype-font-into-a-reactive-shell",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-23T17:13:00Z",
+  "lang": "en",
+  "title": "Shellvetica Turns a TrueType Font Into a Reactive Shell",
+  "summary": "Shellvetica is an interactive browser project that presents a shell-like interface inside a TrueType font, built without HarfBuzz or WebAssembly, according to the project discussion. Its behavior is less a conventional shell than a functional, reactive data model: a commenter showed that changing an earlier \\`echo foo\\` to \\`echo foooo\\`, or changing a redirection target, immediately updates the dependent output later in the document.",
+  "score": 8,
+  "tags": [
+    "fonts",
+    "truetype",
+    "shell",
+    "creative-coding",
+    "browser-demo"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "samwho",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025885"
+    }
+  ],
+  "originalUrl": "https://eieio.games/shellvetica/",
+  "originalSite": "eieio.games",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "The Shellvetica Font Operating System",
+      "url": "https://eieio.games/shellvetica/"
+    },
+    {
+      "title": "Shellvetica | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "title": "llama.ttf - fuglede.github.io",
+      "url": "https://fuglede.github.io/llama.ttf/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

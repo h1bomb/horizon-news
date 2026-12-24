@@ -1,0 +1,56 @@
+{
+  "id": "bf122ecc2dd35686d0456e039de496d3da2d0743",
+  "canonicalId": "7313c81e0be33c0062ad0e078e807594798d69a1",
+  "slug": "苹果修复可致流量截获的-iosmacos-证书验证漏洞",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-23T15:58:00Z",
+  "lang": "zh",
+  "title": "苹果修复可致流量截获的 iOS/macOS 证书验证漏洞",
+  "summary": "苹果发布了覆盖多类设备的系统更新，修复证书验证漏洞 CVE-2026-114015；在 27.3.1 之前版本的 iOS 和 macOS 上，处于特权网络位置的攻击者可能借此截获网络流量。苹果表示，新版本通过改进证书验证机制修复了该问题。次日，一名 GitHub 用户向 mitmproxy 提交 \\#8731 号拉取请求，拟加入对该漏洞的支持；来源称已出现针对该漏洞的工具化利用尝试，并建议受影响用户升级至最新安全版本。",
+  "score": 7,
+  "tags": [
+    "Apple",
+    "iOS/macOS security",
+    "CVE-2026-114015",
+    "mitmproxy",
+    "certificate validation"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://support.apple.com/en-mide/150287",
+  "originalSite": "support.apple.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "About the security content of iOS 27.3.1 and iPadOS 27.3.1 ...",
+      "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+      "title": "CVE-2026-114015 - Vulnerability Details - OpenCVE",
+      "url": "https://app.opencve.io/cve/CVE-2026-114015"
+    },
+    {
+      "title": "About the security content of visionOS 27.3.1 - Apple Support",
+      "url": "https://support.apple.com/en-us/150292"
+    },
+    {
+      "title": "CVE-2026-114015 - Vulnerability Details - OpenCVE",
+      "url": "https://app.opencve.io/cve/CVE-2026-114015"
+    },
+    {
+      "title": "About the security content of iOS 27.3.1 and iPadOS 27.3.1 ...",
+      "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+      "title": "Jeff on X: &quot;Added mitmproxy support for CVE-2026-114015 (as ...",
+      "url": "https://x.com/__jeff_________/status/2135407485280239823"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

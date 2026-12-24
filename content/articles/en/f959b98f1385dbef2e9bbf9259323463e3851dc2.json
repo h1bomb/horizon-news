@@ -1,0 +1,44 @@
+{
+  "id": "f959b98f1385dbef2e9bbf9259323463e3851dc2",
+  "canonicalId": "7313c81e0be33c0062ad0e078e807594798d69a1",
+  "slug": "apple-patches-iosmacos-certificate-validation-flaw-allowing-traffic-interception",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-23T15:58:00Z",
+  "lang": "en",
+  "title": "Apple patches iOS/macOS certificate-validation flaw allowing traffic interception",
+  "summary": "Apple has released system updates for multiple device lines, fixing certificate-validation vulnerability CVE-2026-114015 in iOS and macOS versions before 27.3.1. According to Apple, an attacker in a privileged network position could exploit the flaw to intercept network traffic, and the update addresses it by improving certificate validation. The next day, a GitHub user opened mitmproxy pull request \\#8731 proposing support for the vulnerability, whose description says it enables man-in-the-middle attacks against affected iOS and macOS versions; the source cites tooling attempts and advises upgrading to the latest secure release.",
+  "score": 7,
+  "tags": [
+    "Apple",
+    "iOS/macOS security",
+    "CVE-2026-114015",
+    "mitmproxy",
+    "certificate validation"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://support.apple.com/en-mide/150287",
+  "originalSite": "support.apple.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "About the security content of iOS 27.3.1 and iPadOS 27.3.1 ...",
+      "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+      "title": "About the security content of visionOS 27.3.1 - Apple Support",
+      "url": "https://support.apple.com/en-us/150292"
+    },
+    {
+      "title": "CVE-2026-114015 - Vulnerability Details - OpenCVE",
+      "url": "https://app.opencve.io/cve/CVE-2026-114015"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

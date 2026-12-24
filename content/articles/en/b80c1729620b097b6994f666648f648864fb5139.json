@@ -1,0 +1,49 @@
+{
+  "id": "b80c1729620b097b6994f666648f648864fb5139",
+  "canonicalId": "e1a3f745aceb871e9b25a96984500e24c995ae3c",
+  "slug": "rust-vs-cuda-comparison-draws-scrutiny-over-baseline-optimization",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-23T16:29:00Z",
+  "lang": "en",
+  "title": "Rust-vs-CUDA comparison draws scrutiny over baseline optimization",
+  "summary": "A Vectorware technical post argues that ordinary Rust can match or beat optimized CUDA by treating a GPU warp as analogous to a CPU vector unit instead of CUDA&\\#x27;s &\\#x27;thread as SIMT lane&\\#x27; model. The supplied material does not include the post&\\#x27;s code, benchmark configuration, or independent verification of that comparison.",
+  "score": 8,
+  "tags": [
+    "Rust",
+    "CUDA",
+    "SIMD",
+    "GPU computing",
+    "performance optimization"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "solaarphunk",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025260"
+    }
+  ],
+  "originalUrl": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "originalSite": "vectorware.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "CUDASW++ : optimizing Smith - Waterman sequence database...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2694204/"
+    },
+    {
+      "title": "std::simd - Rust",
+      "url": "https://doc.rust-lang.org/nightly/std/simd/index.html"
+    },
+    {
+      "title": "Simd in std::simd - Rust",
+      "url": "https://doc.rust-lang.org/std/simd/struct.Simd.html"
+    },
+    {
+      "title": "GitHub - rust-lang/portable-simd: The testing ground for the ... Using portable SIMD in stable Rust - pythonspeed.com GitHub - hsivonen/simd: A crate that exposes some SIMD ... portable_simd - The Rust Unstable Book Portable SIMD in Rust in 2026: `std::simd`, AVX-512, ARM Neon ...",
+      "url": "https://github.com/rust-lang/portable-simd"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

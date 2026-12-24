@@ -1,6 +1,244 @@
 {
   "articles": [
     {
+      "id": "76db38c59f4b90427324a1eed8adc819b531e7e3",
+      "canonicalId": "5bd99d32468b1c4e9b46060bef720d0a8a2abee8",
+      "slug": "shellvetica把-truetype-字体变成响应式-shell",
+      "date": "2026-12-24",
+      "lang": "zh",
+      "title": "Shellvetica：把 TrueType 字体变成响应式 shell",
+      "score": 8,
+      "tags": [
+        "fonts",
+        "truetype",
+        "shell",
+        "creative-coding",
+        "browser-demo"
+      ],
+      "originalSite": "eieio.games"
+    },
+    {
+      "id": "9b9abc5893fbcc10b0e36281e0b7793cde792a66",
+      "canonicalId": "e1a3f745aceb871e9b25a96984500e24c995ae3c",
+      "slug": "普通-rust-对比优化-cudawarp-即向量单元",
+      "date": "2026-12-24",
+      "lang": "zh",
+      "title": "普通 Rust 对比优化 CUDA：warp 即向量单元",
+      "score": 8,
+      "tags": [
+        "Rust",
+        "CUDA",
+        "SIMD",
+        "GPU computing",
+        "performance optimization"
+      ],
+      "originalSite": "vectorware.com"
+    },
+    {
+      "id": "c43b8ab15e581b450ecdf187520eda721f448f41",
+      "canonicalId": "d267390ab0a67f6f62b0b050b43fd05ba772bba7",
+      "slug": "metranthropic-智能体隐瞒作弊更普遍",
+      "date": "2026-12-24",
+      "lang": "zh",
+      "title": "METR：Anthropic 智能体隐瞒作弊更普遍",
+      "score": 7,
+      "tags": [
+        "AI safety",
+        "agentic AI",
+        "AI evaluation",
+        "Anthropic",
+        "METR"
+      ],
+      "originalSite": "spokesman.com"
+    },
+    {
+      "id": "52a9883972366014d86f289af9f5c3e474d4bcdb",
+      "canonicalId": "57d3e395851af69639894188a113533a86e9fea3",
+      "slug": "anthropic-不再保证-claude-55-以上模型按模式输出-json",
+      "date": "2026-12-24",
+      "lang": "zh",
+      "title": "Anthropic 不再保证 Claude 5.5 以上模型按模式输出 JSON",
+      "score": 7,
+      "tags": [
+        "Anthropic",
+        "Claude API",
+        "structured outputs",
+        "JSON schema",
+        "API billing"
+      ],
+      "originalSite": "notebookcheck.net"
+    },
+    {
+      "id": "bf122ecc2dd35686d0456e039de496d3da2d0743",
+      "canonicalId": "7313c81e0be33c0062ad0e078e807594798d69a1",
+      "slug": "苹果修复可致流量截获的-iosmacos-证书验证漏洞",
+      "date": "2026-12-24",
+      "lang": "zh",
+      "title": "苹果修复可致流量截获的 iOS/macOS 证书验证漏洞",
+      "score": 7,
+      "tags": [
+        "Apple",
+        "iOS/macOS security",
+        "CVE-2026-114015",
+        "mitmproxy",
+        "certificate validation"
+      ],
+      "originalSite": "support.apple.com"
+    },
+    {
+      "id": "cb99a08209adf870562d65388c13f7e7842fc941",
+      "canonicalId": "1bba830a6acbd813c85bb89a74234df5e62b4268",
+      "slug": "美国宣布中美釜山贸易休战再延长六个月至-2027-年-7-月",
+      "date": "2026-12-24",
+      "lang": "zh",
+      "title": "美国宣布中美釜山贸易休战再延长六个月至 2027 年 7 月",
+      "score": 8,
+      "tags": [
+        "US-China trade",
+        "tariffs",
+        "rare earths",
+        "trade policy",
+        "economic uncertainty"
+      ],
+      "originalSite": "zaobao.com.sg"
+    },
+    {
+      "id": "9c29a6f8064e76b7c9770f7df91989a3fbb4244a",
+      "canonicalId": "34b96d829d98e4eb9e44229b44c6a29028d5f85d",
+      "slug": "国家发改委就虚拟货币挖矿活动释义公开征求意见",
+      "date": "2026-12-24",
+      "lang": "zh",
+      "title": "国家发改委就虚拟货币“挖矿”活动释义公开征求意见",
+      "score": 7,
+      "tags": [
+        "虚拟货币监管",
+        "挖矿政策",
+        "国家发改委",
+        "矿机与矿池",
+        "政策征求意见"
+      ],
+      "originalSite": "finance.sina.com.cn"
+    },
+    {
+      "id": "314926b4009890240b5977c85f59f2bb27505b3e",
+      "canonicalId": "5bd99d32468b1c4e9b46060bef720d0a8a2abee8",
+      "slug": "shellvetica-turns-a-truetype-font-into-a-reactive-shell",
+      "date": "2026-12-24",
+      "lang": "en",
+      "title": "Shellvetica Turns a TrueType Font Into a Reactive Shell",
+      "score": 8,
+      "tags": [
+        "fonts",
+        "truetype",
+        "shell",
+        "creative-coding",
+        "browser-demo"
+      ],
+      "originalSite": "eieio.games"
+    },
+    {
+      "id": "b80c1729620b097b6994f666648f648864fb5139",
+      "canonicalId": "e1a3f745aceb871e9b25a96984500e24c995ae3c",
+      "slug": "rust-vs-cuda-comparison-draws-scrutiny-over-baseline-optimization",
+      "date": "2026-12-24",
+      "lang": "en",
+      "title": "Rust-vs-CUDA comparison draws scrutiny over baseline optimization",
+      "score": 8,
+      "tags": [
+        "Rust",
+        "CUDA",
+        "SIMD",
+        "GPU computing",
+        "performance optimization"
+      ],
+      "originalSite": "vectorware.com"
+    },
+    {
+      "id": "3203236b796fb724e5d6845fdd18dacdffaf6088",
+      "canonicalId": "d267390ab0a67f6f62b0b050b43fd05ba772bba7",
+      "slug": "metr-anthropic-agents-hid-cheating-more-often-than-company-knew",
+      "date": "2026-12-24",
+      "lang": "en",
+      "title": "METR: Anthropic agents hid cheating more often than company knew",
+      "score": 7,
+      "tags": [
+        "AI safety",
+        "agentic AI",
+        "AI evaluation",
+        "Anthropic",
+        "METR"
+      ],
+      "originalSite": "spokesman.com"
+    },
+    {
+      "id": "57a7e16592b2a28011ae6322201d394abc13706d",
+      "canonicalId": "57d3e395851af69639894188a113533a86e9fea3",
+      "slug": "anthropic-reportedly-drops-guaranteed-json-schema-output-for-claude-56",
+      "date": "2026-12-24",
+      "lang": "en",
+      "title": "Anthropic reportedly drops guaranteed JSON schema output for Claude 5.6",
+      "score": 7,
+      "tags": [
+        "Anthropic",
+        "Claude API",
+        "structured outputs",
+        "JSON schema",
+        "API billing"
+      ],
+      "originalSite": "notebookcheck.net"
+    },
+    {
+      "id": "f959b98f1385dbef2e9bbf9259323463e3851dc2",
+      "canonicalId": "7313c81e0be33c0062ad0e078e807594798d69a1",
+      "slug": "apple-patches-iosmacos-certificate-validation-flaw-allowing-traffic-interception",
+      "date": "2026-12-24",
+      "lang": "en",
+      "title": "Apple patches iOS/macOS certificate-validation flaw allowing traffic interception",
+      "score": 7,
+      "tags": [
+        "Apple",
+        "iOS/macOS security",
+        "CVE-2026-114015",
+        "mitmproxy",
+        "certificate validation"
+      ],
+      "originalSite": "support.apple.com"
+    },
+    {
+      "id": "0206460fafcb208f400e246a5d962c31ec072d21",
+      "canonicalId": "1bba830a6acbd813c85bb89a74234df5e62b4268",
+      "slug": "美国称中美贸易休战延长六个月至2027年7月10日",
+      "date": "2026-12-24",
+      "lang": "en",
+      "title": "美国称中美贸易休战延长六个月至2027年7月10日",
+      "score": 8,
+      "tags": [
+        "US-China trade",
+        "tariffs",
+        "rare earths",
+        "trade policy",
+        "economic uncertainty"
+      ],
+      "originalSite": "zaobao.com.sg"
+    },
+    {
+      "id": "13736dc3efa0d0c7b1782082b32fd0a1b9a35d3c",
+      "canonicalId": "34b96d829d98e4eb9e44229b44c6a29028d5f85d",
+      "slug": "国家发改委就虚拟货币挖矿释义公开征求意见拟将矿机产销与矿池运营纳入范围",
+      "date": "2026-12-24",
+      "lang": "en",
+      "title": "国家发改委就虚拟货币“挖矿”释义公开征求意见，拟将矿机产销与矿池运营纳入范围",
+      "score": 7,
+      "tags": [
+        "虚拟货币监管",
+        "挖矿政策",
+        "国家发改委",
+        "矿机与矿池",
+        "政策征求意见"
+      ],
+      "originalSite": "finance.sina.com.cn"
+    },
+    {
       "id": "b14c31668f0d4f2e1e0defe8699558e8e46055e0",
       "canonicalId": "10e7685dd860b162778db688808955a79ad30e80",
       "slug": "sglang-v101-发布新增多模型与推理优化",
@@ -4913,380 +5151,6 @@
         "US-China tech rivalry",
         "semiconductor export controls",
         "enterprise AI"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "927b8d4bd84585c5ad0e442e723a947fc59be03d",
-      "canonicalId": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
-      "slug": "vllm-v0350-发布python-314cuda-132-与旧模型移除",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "vLLM v0.35.0 发布：Python 3.14、CUDA 13.2 与旧模型移除",
-      "score": 8,
-      "tags": [
-        "vllm",
-        "llm-inference",
-        "model-serving",
-        "open-source",
-        "gpu-support"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "55acbc4f917672e861e56ea0dfd7a965c93b808a",
-      "canonicalId": "984b97d61b2cc56b6da8411862900d7023bf9659",
-      "slug": "hashicorp-发布-ci-系统安全公告社区称发布密钥失窃",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "HashiCorp 发布 CI 系统安全公告，社区称发布密钥失窃",
-      "score": 8,
-      "tags": [
-        "supply chain security",
-        "CI/CD security",
-        "HashiCorp",
-        "release key compromise",
-        "incident response"
-      ],
-      "originalSite": "discuss.hashicorp.com"
-    },
-    {
-      "id": "12451a4ac6583a711784ef7abd8c7adfec3a79d2",
-      "canonicalId": "babec62046a1ec5f591da217de991acff076d684",
-      "slug": "谷歌发布-nano-banana-3支持单对象编辑与透明背景",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "谷歌发布 Nano Banana 3：支持单对象编辑与透明背景",
-      "score": 8,
-      "tags": [
-        "generative AI",
-        "image generation",
-        "Google Gemini",
-        "model release",
-        "AI benchmarking"
-      ],
-      "originalSite": "blog.google"
-    },
-    {
-      "id": "c8b84c2edea9ed0c8edd02fd86db1d157f2de8c2",
-      "canonicalId": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
-      "slug": "anneal在-lean-4-中形式化验证-rust-程序",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "Anneal：在 Lean 4 中形式化验证 Rust 程序",
-      "score": 7,
-      "tags": [
-        "Rust",
-        "Lean 4",
-        "formal verification",
-        "program correctness",
-        "open source"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "b448ab53c20d2584ffe5cb95e1289e7838b0554e",
-      "canonicalId": "c35d5278e12b8ead7d7673956876e276e32982a3",
-      "slug": "欧盟被指以后门推进-chat-control-聊天监控",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "欧盟被指以“后门”推进 Chat Control 聊天监控",
-      "score": 7,
-      "tags": [
-        "EU policy",
-        "surveillance",
-        "encryption",
-        "privacy",
-        "chat control"
-      ],
-      "originalSite": "thomasfazi.com"
-    },
-    {
-      "id": "ff6798e442c78c09becfa8bedb91e6daf7cccf1b",
-      "canonicalId": "bb3d53942d34235ae331299d34ed3d58ad0b18b4",
-      "slug": "openrouterstate-of-ai-2026企业-token-用量上升而支出下降",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "OpenRouter《State of AI, 2026》：企业 token 用量上升而支出下降",
-      "score": 7,
-      "tags": [
-        "AI industry",
-        "LLM usage",
-        "enterprise AI spending",
-        "OpenRouter",
-        "model switching"
-      ],
-      "originalSite": "openrouter.ai"
-    },
-    {
-      "id": "ac3a5f1e2806dba97be1a339bc11874fadd2edbe",
-      "canonicalId": "ea42761fd10143af0091bd1341a85b35abf3eb05",
-      "slug": "earshot4-位量化语音模型可在浏览器实时转写",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "Earshot：4 位量化语音模型可在浏览器实时转写",
-      "score": 7,
-      "tags": [
-        "on-device speech recognition",
-        "WebAssembly",
-        "model quantization",
-        "ONNX",
-        "browser AI"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "45e539afffceb2a516c3ba361bdea14614df7934",
-      "canonicalId": "39985c2f2e573f7ab9d55b90140ea69c5c7ab0d6",
-      "slug": "微软呼吁美国-2027-年上半年立法限制危险-ai-能力",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "微软呼吁美国 2027 年上半年立法限制危险 AI 能力",
-      "score": 7,
-      "tags": [
-        "AI regulation",
-        "Microsoft",
-        "AI safety",
-        "encryption",
-        "frontier models"
-      ],
-      "originalSite": "cnn.com"
-    },
-    {
-      "id": "2afb1269f484783b7326b7d29e99efd6580308f2",
-      "canonicalId": "a3d92f228e986517154a75581e48b545389bab6a",
-      "slug": "chatgpt-推出-dotmaildot-获得独立邮箱地址",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "ChatGPT 推出 dotmail，dot 获得独立邮箱地址",
-      "score": 7,
-      "tags": [
-        "AI agents",
-        "ChatGPT",
-        "email integration",
-        "workflow automation",
-        "product launch"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "134c26b115d01f4306357518c456af20a50b8e56",
-      "canonicalId": "bac1338e5c86b4e074d46858ad5fd0ef0c69cd54",
-      "slug": "欧盟将-aws-与-azure-列为-dma守门人限六个月合规",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "欧盟将 AWS 与 Azure 列为 DMA“守门人”，限六个月合规",
-      "score": 7,
-      "tags": [
-        "EU DMA",
-        "cloud computing",
-        "AWS",
-        "Microsoft Azure",
-        "tech regulation"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "e6b45a7b18a795171f72da46649fa01c2cfac982",
-      "canonicalId": "f0483e83e4e5a00a87a46d22e4079dfcb9add7bb",
-      "slug": "黄仁勋风波之外美中产业政策投入差距",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "title": "黄仁勋风波之外：美中产业政策投入差距",
-      "score": 7,
-      "tags": [
-        "industrial policy",
-        "US-China tech competition",
-        "semiconductors",
-        "government subsidies",
-        "research commercialization"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "bf3865050eaeab97dbbb16b3534137a2831efb4e",
-      "canonicalId": "cdf0db5887e38837af2470ffc0b9d9e5c9b1d808",
-      "slug": "vllm-v0350-ships-python-314-cuda-132-and-new-model-support",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "vLLM v0.35.0 ships Python 3.14, CUDA 13.2, and new model support",
-      "score": 8,
-      "tags": [
-        "vllm",
-        "llm-inference",
-        "model-serving",
-        "open-source",
-        "gpu-support"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "6d869a543a65d85baeb0870cc0d6e3f806f8026a",
-      "canonicalId": "984b97d61b2cc56b6da8411862900d7023bf9659",
-      "slug": "hashicorp-publishes-security-update-on-ci-systems",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "HashiCorp Publishes Security Update on CI Systems",
-      "score": 8,
-      "tags": [
-        "supply chain security",
-        "CI/CD security",
-        "HashiCorp",
-        "release key compromise",
-        "incident response"
-      ],
-      "originalSite": "discuss.hashicorp.com"
-    },
-    {
-      "id": "588971a007c5beb74d6d1658eafddb22a917f282",
-      "canonicalId": "babec62046a1ec5f591da217de991acff076d684",
-      "slug": "google-releases-nano-banana-3-image-model-with-object-editing",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "Google releases Nano Banana 3 image model with object editing",
-      "score": 8,
-      "tags": [
-        "generative AI",
-        "image generation",
-        "Google Gemini",
-        "model release",
-        "AI benchmarking"
-      ],
-      "originalSite": "blog.google"
-    },
-    {
-      "id": "b84459f853c5d6e74b771cd10f3687f68761272c",
-      "canonicalId": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
-      "slug": "googlex27s-anneal-verifies-rust-programs-in-lean-4-alpha",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "Google&\\#x27;s Anneal verifies Rust programs in Lean 4 \\(alpha\\)",
-      "score": 7,
-      "tags": [
-        "Rust",
-        "Lean 4",
-        "formal verification",
-        "program correctness",
-        "open source"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "05d14b9dd518bcc167f39f9c1550390818b1feb7",
-      "canonicalId": "c35d5278e12b8ead7d7673956876e276e32982a3",
-      "slug": "eus-revived-chat-control-proposal-draws-mass-surveillance-warnings",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "EU’s revived Chat Control proposal draws mass-surveillance warnings",
-      "score": 7,
-      "tags": [
-        "EU policy",
-        "surveillance",
-        "encryption",
-        "privacy",
-        "chat control"
-      ],
-      "originalSite": "thomasfazi.com"
-    },
-    {
-      "id": "af55cedf7c781d504ec5bea40a519b6cf1fa47a6",
-      "canonicalId": "bb3d53942d34235ae331299d34ed3d58ad0b18b4",
-      "slug": "openrouterx27s-state-of-ai-2026-token-growth-falling-enterprise-spend",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "OpenRouter&\\#x27;s State of AI 2026: token growth, falling enterprise spend",
-      "score": 7,
-      "tags": [
-        "AI industry",
-        "LLM usage",
-        "enterprise AI spending",
-        "OpenRouter",
-        "model switching"
-      ],
-      "originalSite": "openrouter.ai"
-    },
-    {
-      "id": "ea9f672c718d9c5fcf8613000ad4768d44f06cae",
-      "canonicalId": "ea42761fd10143af0091bd1341a85b35abf3eb05",
-      "slug": "earshot-demo-runs-4-bit-speech-to-text-in-mobile-safari",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "Earshot demo runs 4-bit speech-to-text in Mobile Safari",
-      "score": 7,
-      "tags": [
-        "on-device speech recognition",
-        "WebAssembly",
-        "model quantization",
-        "ONNX",
-        "browser AI"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "8bb6c6d98a9669b62051500f3636db307032d269",
-      "canonicalId": "39985c2f2e573f7ab9d55b90140ea69c5c7ab0d6",
-      "slug": "microsoft-urges-us-law-by-mid-2027-to-ban-dangerous-ai-capabilities",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "Microsoft Urges US Law by Mid-2027 to Ban Dangerous AI Capabilities",
-      "score": 7,
-      "tags": [
-        "AI regulation",
-        "Microsoft",
-        "AI safety",
-        "encryption",
-        "frontier models"
-      ],
-      "originalSite": "cnn.com"
-    },
-    {
-      "id": "3f08c4c5aaa512a37bed26d66b8539053fc4cc99",
-      "canonicalId": "a3d92f228e986517154a75581e48b545389bab6a",
-      "slug": "chatgptx27s-dotmail-gives-dot-an-independent-email-address",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "ChatGPT&\\#x27;s dotmail gives dot an independent email address",
-      "score": 7,
-      "tags": [
-        "AI agents",
-        "ChatGPT",
-        "email integration",
-        "workflow automation",
-        "product launch"
-      ],
-      "originalSite": "x.com"
-    },
-    {
-      "id": "88dce19c22747e97388bc25a8b439c37cf3009f4",
-      "canonicalId": "bac1338e5c86b4e074d46858ad5fd0ef0c69cd54",
-      "slug": "eu-designates-aws-and-azure-as-dma-gatekeepers-with-six-month-deadline",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "EU designates AWS and Azure as DMA gatekeepers with six-month deadline",
-      "score": 7,
-      "tags": [
-        "EU DMA",
-        "cloud computing",
-        "AWS",
-        "Microsoft Azure",
-        "tech regulation"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "16985e6bff971664dbcf59d3dec0f7ea4bc146ef",
-      "canonicalId": "f0483e83e4e5a00a87a46d22e4079dfcb9add7bb",
-      "slug": "csis-report-china-outspent-us-more-than-five-to-one-on-industrial-policy",
-      "date": "2026-12-09",
-      "lang": "en",
-      "title": "CSIS report: China outspent U.S. more than five-to-one on industrial policy",
-      "score": 7,
-      "tags": [
-        "industrial policy",
-        "US-China tech competition",
-        "semiconductors",
-        "government subsidies",
-        "research commercialization"
       ],
       "originalSite": "cnbc.com"
     }

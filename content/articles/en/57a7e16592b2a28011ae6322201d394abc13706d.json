@@ -1,0 +1,36 @@
+{
+  "id": "57a7e16592b2a28011ae6322201d394abc13706d",
+  "canonicalId": "57d3e395851af69639894188a113533a86e9fea3",
+  "slug": "anthropic-reportedly-drops-guaranteed-json-schema-output-for-claude-56",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-23T06:15:00Z",
+  "lang": "en",
+  "title": "Anthropic reportedly drops guaranteed JSON schema output for Claude 5.6",
+  "summary": "Anthropic has reportedly updated its structured-output documentation to say that models later than Claude 5.5 may fail to return JSON matching a specified schema, while Claude 5.5 and earlier models are unaffected. According to the secondhand report, a Claude 5.6 schema-matching failure still returns HTTP 200 with a \\`schema\\_enforcement\\_failed\\` flag, official SDKs do not retry automatically, and some output tokens hidden from the user may still be billed. Anthropic reportedly recommends setting \\`max\\_tokens\\` to roughly twice the expected output, including thinking tokens, to reduce truncation risk.",
+  "score": 7,
+  "tags": [
+    "Anthropic",
+    "Claude API",
+    "structured outputs",
+    "JSON schema",
+    "API billing"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "originalSite": "notebookcheck.net",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Structured outputs change on Claude Opus... | Claude by Anthropic",
+      "url": "https://claude.com/changelog/structured-outputs-v2"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
