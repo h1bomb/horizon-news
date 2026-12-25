@@ -1,0 +1,45 @@
+{
+  "id": "4c5db044012a710d6fb52566fce4c3f69c703ccf",
+  "canonicalId": "a2c3e55d182c5d4ba7687ffacbdee95916862add",
+  "slug": "zero-click-airdrop-exploit-chain-combines-tls-bug-and-ios-pdf-flaw",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-24T21:42:00Z",
+  "lang": "en",
+  "title": "Zero-click AirDrop exploit chain combines TLS bug and iOS PDF flaw",
+  "summary": "A security research write-up presents a full zero-click AirDrop exploit chain that combines a TLS vulnerability with a flaw in an iOS PDF viewer. The supplied material does not identify the affected iOS versions, the specific TLS implementation, or any patch or mitigation status, so the chain should be treated as reported research rather than an independently verified or patched issue.",
+  "score": 8,
+  "tags": [
+    "security research",
+    "iOS",
+    "AirDrop",
+    "TLS",
+    "exploit chain"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "tech234a",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51043148"
+    }
+  ],
+  "originalUrl": "https://calif.io/research/airdrop",
+  "originalSite": "calif.io",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "AirDrop Me If You Can - calif.io",
+      "url": "https://calif.io/research/airdrop"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug - daily.dev",
+      "url": "https://daily.dev/posts/a-full-0-click-airdrop-chain-from-a-tls-bug-cwbvfauar"
+    },
+    {
+      "title": "An iOS zero - click radio proximity exploit odyssey - Project Zero",
+      "url": "https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

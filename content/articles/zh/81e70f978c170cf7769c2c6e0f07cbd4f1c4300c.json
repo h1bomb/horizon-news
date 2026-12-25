@@ -1,0 +1,32 @@
+{
+  "id": "81e70f978c170cf7769c2c6e0f07cbd4f1c4300c",
+  "canonicalId": "c239d2e73714f2e54162bf25dd2ee00dae70586f",
+  "slug": "arm-黑苹果借自制-metal-驱动支持-amd-rdna3-显卡",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-24T15:42:00Z",
+  "lang": "zh",
+  "title": "Arm 黑苹果借自制 Metal 驱动支持 AMD RDNA3 显卡",
+  "summary": "Jeff Geerling 记录了一台基于 Arm 的 Hackintosh（黑苹果），它通过自制的 Metal 驱动支持 AMD RDNA3 显卡。现有材料只呈现了这个项目本身，没有给出性能、兼容范围或可复现性数据。",
+  "score": 8,
+  "tags": [
+    "hackintosh",
+    "ARM",
+    "AMD RDNA3",
+    "Metal",
+    "GPU drivers"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "trollied",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039008"
+    }
+  ],
+  "originalUrl": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "originalSite": "jeffgeerling.com",
+  "context": "所谓 Hackintosh，是在非苹果硬件上运行 macOS 的社区实践。苹果转向自研 Arm 芯片并逐步淘汰 Intel 支持后，社区中有人以为这类项目将难以为继；同时，有开发者指出 Metal 并未向 GPU 驱动作者提供完整规范，因此为非苹果 GPU 编写 Metal 驱动一直是独立且高门槛的工作。",
+  "discussion": "评论中，steelbrain 指出 Metal 并未向 GPU 驱动作者提供规范，并建议用其 metal2vulkan 一致性测试套件测试该驱动；orthogonal\\_cube 则表示原以为 Apple 转向自研 Arm 芯片并放弃 Intel 支持会让黑苹果消失，但这一项目说明仍有人延续该做法，只是成本可能更高。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

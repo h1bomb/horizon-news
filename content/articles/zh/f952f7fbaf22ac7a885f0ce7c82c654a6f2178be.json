@@ -1,0 +1,57 @@
+{
+  "id": "f952f7fbaf22ac7a885f0ce7c82c654a6f2178be",
+  "canonicalId": "ed71a8a4f38babb61d14f5df720627b2f0ea1c38",
+  "slug": "上游-anacron-23-46-至-23-53-被曝含后门",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-24T19:48:00Z",
+  "lang": "zh",
+  "title": "上游 anacron 2.3-46 至 2.3-53 被曝含后门",
+  "summary": "一份公开披露称，上游 anacron 自 2025 年 12 月起在 2.3-46 至 2.3-53 版本中存在后门。该版本区间更新于 Debian 稳定版所携带的版本，因此 Debian 稳定版用户不受影响，但 Ubuntu 26.10 与 Kali Linux 曾发布受影响的软件包。评论区进一步指出 Debian testing/sid、Ubuntu 26.10 桌面版及 27.04 每日构建也可能默认安装 anacron，但这些属于社区核查而非原始披露内容。由于所给材料没有正文，后门的触发方式、实际利用条件和修复状态无法从本次来源确认。",
+  "score": 7,
+  "tags": [
+    "supply-chain-security",
+    "open-source-security",
+    "anacron",
+    "linux-distributions",
+    "backdoor"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "amlweems",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51041924"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "originalSite": "openwall.com",
+  "context": "CVE-2026-159651 将该问题描述为本地代码执行后门：只要攻击者能在 /tmp 创建 SHA-256 与特定哈希匹配的 4KB 载荷，程序就会以 root 执行它；具体载荷尚未公开，推测是用于运行后续代码的 stager。受影响范围为 anacron 2.3-46 至 2.3-53，其中包括 Ubuntu 26.10（Stonking）的 2.3-50ubuntu1。",
+  "discussion": "有评论质疑为何如此大的改动能被合并进一个老旧且稳定的软件包，认为审核可能流于草率。另有评论报告称，在虚拟机中用无害载荷测试时，anacron 添加的邮件头会使 /tmp 中的文件增至约 4300 字节，因此仅按 4096 字节查找可能漏检，并建议改用 Message-ID 特征检索；这些是社区观点和个人测试结果，并非披露方确认的结论。",
+  "references": [
+    {
+      "title": "oss-security - backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+      "title": "CVE-2026-159651 - Vulnerability Details - OpenCVE",
+      "url": "https://app.opencve.io/cve/CVE-2026-159651"
+    },
+    {
+      "title": "CVE-2026-159651: itzur Anacron: anacron 2.3-46 through 2.3-53 ...",
+      "url": "https://www.rapid7.com/db/vulnerabilities/cve-2026-159651/"
+    },
+    {
+      "title": "Anacron Backdoor in Debian and Ubuntu Can Run Code as Root",
+      "url": "https://securityonline.info/anacron-backdoor-debian-ubuntu/"
+    },
+    {
+      "title": "CVE-2026-159651: itzur Anacron: anacron 2.3-46 ... - Rapid7",
+      "url": "https://www.rapid7.com/db/vulnerabilities/cve-2026-159651/"
+    },
+    {
+      "title": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in ...",
+      "url": "https://github.com/advisories/GHSA-c8jf-mr46-qv4x"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

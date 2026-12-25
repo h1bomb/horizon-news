@@ -1,0 +1,53 @@
+{
+  "id": "4826a51524ed42bb918d52e9caf320cc62b98e11",
+  "canonicalId": "ed71a8a4f38babb61d14f5df720627b2f0ea1c38",
+  "slug": "backdoor-reported-in-upstream-anacron-23-46-through-23-53",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-24T19:48:00Z",
+  "lang": "en",
+  "title": "Backdoor reported in upstream anacron 2.3-46 through 2.3-53",
+  "summary": "A public oss-security report says upstream anacron has contained a backdoor since December 2025, affecting versions 2.3-46 through 2.3-53. Debian stable is unaffected because trixie ships 2.3-43, but Ubuntu 26.10 and Kali Linux shipped the affected package; commenters add that Debian testing/sid and Ubuntu 27.04 daily builds also carry it. The supplied report has no primary technical detail, while commenters describe the implant as involving a payload read from /tmp, multiple moving parts, and local privilege escalation requiring write access to /tmp.",
+  "score": 7,
+  "tags": [
+    "supply-chain-security",
+    "open-source-security",
+    "anacron",
+    "linux-distributions",
+    "backdoor"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "amlweems",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51041924"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "originalSite": "openwall.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "CVE-2026-159651 - Vulnerability Details - OpenCVE",
+      "url": "https://app.opencve.io/cve/CVE-2026-159651"
+    },
+    {
+      "title": "CVE-2026-159651: itzur Anacron: anacron 2.3-46 through 2.3-53 ...",
+      "url": "https://www.rapid7.com/db/vulnerabilities/cve-2026-159651/"
+    },
+    {
+      "title": "Anacron Backdoor in Debian and Ubuntu Can Run Code as Root",
+      "url": "https://securityonline.info/anacron-backdoor-debian-ubuntu/"
+    },
+    {
+      "title": "CVE-2026-159651: itzur Anacron: anacron 2.3-46 ... - Rapid7",
+      "url": "https://www.rapid7.com/db/vulnerabilities/cve-2026-159651/"
+    },
+    {
+      "title": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in ...",
+      "url": "https://github.com/advisories/GHSA-c8jf-mr46-qv4x"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

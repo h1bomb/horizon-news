@@ -1,0 +1,41 @@
+{
+  "id": "8fc0d6258aab65bc2d1392f7d6e44912bbed1918",
+  "canonicalId": "a2c3e55d182c5d4ba7687ffacbdee95916862add",
+  "slug": "零点击-airdrop-攻击链串联-tls-漏洞与-ios-pdf-缺陷",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-24T21:42:00Z",
+  "lang": "zh",
+  "title": "零点击 AirDrop 攻击链串联 TLS 漏洞与 iOS PDF 缺陷",
+  "summary": "安全研究人员在 calif.io 公布了一条针对 AirDrop 的完整零点击攻击链，将 TLS 漏洞与 iOS PDF 查看器缺陷串联起来。该研究称整条链无需用户交互即可触发，但现有材料未给出版本范围、漏洞编号、利用条件或修复情况，因此应视为研究演示，而非已确认的普遍在野利用。",
+  "score": 8,
+  "tags": [
+    "security research",
+    "iOS",
+    "AirDrop",
+    "TLS",
+    "exploit chain"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "tech234a",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51043148"
+    }
+  ],
+  "originalUrl": "https://calif.io/research/airdrop",
+  "originalSite": "calif.io",
+  "context": "零点击（0-click）攻击指目标无需任何交互即可触发漏洞；在 AirDrop 场景中，恶意构造的传输内容在接收端被解析时就可能启动攻击链。检索资料显示，该研究涉及的 TLS 漏洞编号为 CVE-2026-114015，位于 Apple 的 libboringssl 证书解析组件，并称其可串成针对 iPhone AirDrop 的五段式利用链；同一研究还提到利用被盗设备凭据的第二种攻击方式。",
+  "discussion": "有评论者质疑 iOS 为何频繁受到这类 PDF 查看器漏洞影响，并追问为何不把查看器或其库置于沙箱中；另一名评论者则指出这类 PDF 攻击并非 iOS 独有，但认为它与 AirDrop 利用结合后后果尤其严重。",
+  "references": [
+    {
+      "title": "AirDrop Me If You Can - calif.io",
+      "url": "https://calif.io/research/airdrop"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug - daily.dev",
+      "url": "https://daily.dev/posts/a-full-0-click-airdrop-chain-from-a-tls-bug-cwbvfauar"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
