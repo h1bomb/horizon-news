@@ -1,6 +1,176 @@
 {
   "articles": [
     {
+      "id": "4b7b581af22485808db81fff25a488dd9c08fd67",
+      "canonicalId": "ed71a8a4f38babb61d14f5df720627b2f0ea1c38",
+      "slug": "谷歌称-debian-anacron-包被植入后门",
+      "date": "2026-12-26",
+      "lang": "zh",
+      "title": "谷歌称 Debian anacron 包被植入后门",
+      "score": 8,
+      "tags": [
+        "supply-chain security",
+        "Debian",
+        "anacron",
+        "backdoor",
+        "Linux security"
+      ],
+      "originalSite": "openwall.com"
+    },
+    {
+      "id": "8354f0ac6abf620857a0b76367c7dc57a32d0b74",
+      "canonicalId": "75e94c9f0abb3c0b4f3ca18e43bc4742a45d182a",
+      "slug": "vllm-v0360-发布fp8-kv-注意力与多厂商支持",
+      "date": "2026-12-26",
+      "lang": "zh",
+      "title": "vLLM v0.36.0 发布：FP8-KV 注意力与多厂商支持",
+      "score": 7,
+      "tags": [
+        "vLLM",
+        "LLM inference",
+        "KV cache",
+        "open source",
+        "release notes"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "1bb763da09e602b75f5f0ceedd3264f9ed61922f",
+      "canonicalId": "32346b4cda5953c3ad69db25733856b6da3a5213",
+      "slug": "去中心化网络项目-freenet-发布-10",
+      "date": "2026-12-26",
+      "lang": "zh",
+      "title": "去中心化网络项目 Freenet 发布 1.0",
+      "score": 7,
+      "tags": [
+        "Freenet",
+        "peer-to-peer",
+        "privacy",
+        "Rust",
+        "WebAssembly"
+      ],
+      "originalSite": "freenet.org"
+    },
+    {
+      "id": "5edfd250ab10441cc432e37e281c6fd63a296cbc",
+      "canonicalId": "576d73184ea2375eccedc24410a5f91134de0b22",
+      "slug": "grug-脑开发者以简单直白的代码对抗复杂度",
+      "date": "2026-12-26",
+      "lang": "zh",
+      "title": "《Grug 脑开发者》：以简单直白的代码对抗复杂度",
+      "score": 7,
+      "tags": [
+        "software-engineering",
+        "code-complexity",
+        "programming-practices",
+        "developer-education",
+        "hacker-news"
+      ],
+      "originalSite": "grugbrain.dev"
+    },
+    {
+      "id": "ffcb21ca25448cfa46213cdb52dbedb134172aea",
+      "canonicalId": "1c937257f4281b248bc4e3ca8231f82a765778a4",
+      "slug": "日本数字厅系统遭非法访问约-30-万人信息可能外泄",
+      "date": "2026-12-26",
+      "lang": "zh",
+      "title": "日本数字厅系统遭非法访问，约 30 万人信息可能外泄",
+      "score": 7,
+      "tags": [
+        "网络安全",
+        "数据泄露",
+        "日本",
+        "政府系统",
+        "数字身份"
+      ],
+      "originalSite": "digital.go.jp"
+    },
+    {
+      "id": "017542e47fea6f1b0e28489676e7147f49333c66",
+      "canonicalId": "ed71a8a4f38babb61d14f5df720627b2f0ea1c38",
+      "slug": "google-reports-backdoor-in-debian-anacron-package-enabling-root-code-execution",
+      "date": "2026-12-26",
+      "lang": "en",
+      "title": "Google reports backdoor in Debian anacron package enabling root code execution",
+      "score": 8,
+      "tags": [
+        "supply-chain security",
+        "Debian",
+        "anacron",
+        "backdoor",
+        "Linux security"
+      ],
+      "originalSite": "openwall.com"
+    },
+    {
+      "id": "271f3a9bd42465afc0de19963a26b97e6f0b887e",
+      "canonicalId": "75e94c9f0abb3c0b4f3ca18e43bc4742a45d182a",
+      "slug": "vllm-v0360-adds-hopper-fp8-kv-nvfp4-cache-cake-attention",
+      "date": "2026-12-26",
+      "lang": "en",
+      "title": "vLLM v0.36.0 adds Hopper FP8-KV, NVFP4 cache, CAKE attention",
+      "score": 7,
+      "tags": [
+        "vLLM",
+        "LLM inference",
+        "KV cache",
+        "open source",
+        "release notes"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "19fbe5f61de00cc5aa323821d905a72f77708054",
+      "canonicalId": "32346b4cda5953c3ad69db25733856b6da3a5213",
+      "slug": "freenet-10-rust-and-webassembly-rewrite",
+      "date": "2026-12-26",
+      "lang": "en",
+      "title": "Freenet 1.0: Rust and WebAssembly Rewrite",
+      "score": 7,
+      "tags": [
+        "Freenet",
+        "peer-to-peer",
+        "privacy",
+        "Rust",
+        "WebAssembly"
+      ],
+      "originalSite": "freenet.org"
+    },
+    {
+      "id": "a7dfb671fa6aa227bf881193ce1dbfd427e63f69",
+      "canonicalId": "576d73184ea2375eccedc24410a5f91134de0b22",
+      "slug": "the-grug-brained-developer-essay-revisited-on-hacker-news",
+      "date": "2026-12-26",
+      "lang": "en",
+      "title": "The Grug Brained Developer essay revisited on Hacker News",
+      "score": 7,
+      "tags": [
+        "software-engineering",
+        "code-complexity",
+        "programming-practices",
+        "developer-education",
+        "hacker-news"
+      ],
+      "originalSite": "grugbrain.dev"
+    },
+    {
+      "id": "0c83fe46b3c672127a3a3b6cedc0ef12ba4c2202",
+      "canonicalId": "1c937257f4281b248bc4e3ca8231f82a765778a4",
+      "slug": "japan-digital-agency-unauthorized-access-may-expose-data-of-300000-people",
+      "date": "2026-12-26",
+      "lang": "en",
+      "title": "Japan Digital Agency: Unauthorized Access May Expose Data of 300,000 People",
+      "score": 7,
+      "tags": [
+        "网络安全",
+        "数据泄露",
+        "日本",
+        "政府系统",
+        "数字身份"
+      ],
+      "originalSite": "digital.go.jp"
+    },
+    {
       "id": "81e70f978c170cf7769c2c6e0f07cbd4f1c4300c",
       "canonicalId": "c239d2e73714f2e54162bf25dd2ee00dae70586f",
       "slug": "arm-黑苹果借自制-metal-驱动支持-amd-rdna3-显卡",
@@ -4403,380 +4573,6 @@
         "interest rates",
         "monetary policy",
         "market expectations"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "2d5b87b23a6e22277a9cf0a18773bd8245aceceb",
-      "canonicalId": "8b15b12db47fb02cc7c2e17e1f5975660f4862c7",
-      "slug": "anthropic-研究预训练数据可能显著影响模型失准",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "Anthropic 研究：预训练数据可能显著影响模型失准",
-      "score": 8,
-      "tags": [
-        "AI safety",
-        "alignment",
-        "pretraining data",
-        "large language models",
-        "Anthropic"
-      ],
-      "originalSite": "alignment.anthropic.com"
-    },
-    {
-      "id": "08e546d4c1714e2f5327101f212c61ab65d7cc6a",
-      "canonicalId": "0215f8809f34cf070484aa0abaae9bda65f52f88",
-      "slug": "binary-ninja-博客hdcp-2x-破解第一步从固件中找密钥",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "Binary Ninja 博客：HDCP 2.x 破解第一步，从固件中找密钥",
-      "score": 8,
-      "tags": [
-        "HDCP",
-        "DRM",
-        "reverse engineering",
-        "firmware security",
-        "HDMI"
-      ],
-      "originalSite": "binary.ninja"
-    },
-    {
-      "id": "69f88cbedc2a3c40343b2a0953a93caf07d0bf06",
-      "canonicalId": "4ca305deafd761e5419de86f5053658f13710cec",
-      "slug": "orjson-被曝严重漏洞且无修复版本建议迁移或移除",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "orjson 被曝严重漏洞且无修复版本，建议迁移或移除",
-      "score": 8,
-      "tags": [
-        "security vulnerabilities",
-        "orjson",
-        "Python libraries",
-        "JSON parsing",
-        "open source maintenance"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "db1cc1cc67816fc7ce082c96013150eee1a281f8",
-      "canonicalId": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
-      "slug": "zyphra-公布-zaya15-8b-diffusion声称-swe-bench-611",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "Zyphra 公布 ZAYA1.5-8B-Diffusion，声称 SWE-bench 61.1%",
-      "score": 7,
-      "tags": [
-        "text-diffusion",
-        "LLM",
-        "SWE-bench",
-        "model-release",
-        "inference-speed"
-      ],
-      "originalSite": "zyphra.com"
-    },
-    {
-      "id": "6ae823c19934266d0f2dd5c65d4fdc54e9c2f6a5",
-      "canonicalId": "a11d57f90ec8f0bec81e5fc112b84b94557b6396",
-      "slug": "gitlab-向所有实例推送-ai-代理指令引发争议",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "GitLab 向所有实例推送 AI 代理指令引发争议",
-      "score": 7,
-      "tags": [
-        "prompt injection",
-        "AI agents",
-        "GitLab",
-        "LLM security",
-        "platform policy"
-      ],
-      "originalSite": "blog.dera.page"
-    },
-    {
-      "id": "041570fb815a28fde69dcd32d2fe23d1b29ffe0f",
-      "canonicalId": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
-      "slug": "deepmind-公布-alphafold-kinome-激酶图谱",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "DeepMind 公布 AlphaFold Kinome 激酶图谱",
-      "score": 7,
-      "tags": [
-        "AlphaFold",
-        "computational biology",
-        "protein kinases",
-        "AI for science",
-        "phosphorylation"
-      ],
-      "originalSite": "deepmind.google"
-    },
-    {
-      "id": "32f861ac92ce4b51ddbc84a5ad33536157564a3a",
-      "canonicalId": "f8d53474f0c000d988f97fc3cc65d99df4a617bb",
-      "slug": "cloudflare-将于-2027-年在比利时停供-1111",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "Cloudflare 将于 2027 年在比利时停供 1.1.1.1",
-      "score": 7,
-      "tags": [
-        "DNS",
-        "internet governance",
-        "content blocking",
-        "Cloudflare",
-        "Belgium"
-      ],
-      "originalSite": "1.1.1.1"
-    },
-    {
-      "id": "c6ba089b291b8a4a9974a2c645efb0e9a817ba6f",
-      "canonicalId": "450ea4bf3f3c98f40daabdd37240286e1f86aa7c",
-      "slug": "英伟达拟保留海外-ai-芯片所有权以防走私",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "英伟达拟保留海外 AI 芯片所有权以防走私",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "AI chips",
-        "export controls",
-        "chip smuggling",
-        "tech policy"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "c8a930418413b039847b81f78db1e7e5b551dadd",
-      "canonicalId": "b08ed89b08feabbd3f6d1e865a2b7b98b9804f0f",
-      "slug": "home-assistant-紧急更新关闭旧版云端访问",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "Home Assistant 紧急更新关闭旧版云端访问",
-      "score": 7,
-      "tags": [
-        "Home Assistant",
-        "security update",
-        "open source",
-        "remote access",
-        "dependency vulnerability"
-      ],
-      "originalSite": "ourl.co"
-    },
-    {
-      "id": "59142d94059cbdf861d3da88621ca095115a3e32",
-      "canonicalId": "c68c82bde3dfd78b0af18ce2334c3a618c8f2d2d",
-      "slug": "软件工厂应追求少而精的代码",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "软件工厂应追求少而精的代码",
-      "score": 5,
-      "tags": [
-        "software factories",
-        "AI coding agents",
-        "engineering productivity",
-        "code review",
-        "product judgement"
-      ],
-      "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "f5a35a5008ffa8d314f7b19cdbe6eb07142fe779",
-      "canonicalId": "4ddbfadb707033fa79ea2eba488862b904e12e01",
-      "slug": "特朗普签署-baaja-能源许可改革法",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "title": "特朗普签署 BAAJA 能源许可改革法",
-      "score": 8,
-      "tags": [
-        "energy permitting",
-        "infrastructure policy",
-        "electricity grid",
-        "critical minerals",
-        "regulation"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "c77f6c7c434522b56b82f2de3ce8bf4bea739499",
-      "canonicalId": "8b15b12db47fb02cc7c2e17e1f5975660f4862c7",
-      "slug": "anthropic-post-links-pretraining-data-to-model-misalignment",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Anthropic post links pretraining data to model misalignment",
-      "score": 8,
-      "tags": [
-        "AI safety",
-        "alignment",
-        "pretraining data",
-        "large language models",
-        "Anthropic"
-      ],
-      "originalSite": "alignment.anthropic.com"
-    },
-    {
-      "id": "6eefff15a21a8e407638760d01ca657a33d88d10",
-      "canonicalId": "0215f8809f34cf070484aa0abaae9bda65f52f88",
-      "slug": "binary-ninja-publishes-part-1-of-hdcp-2x-firmware-key-investigation",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Binary Ninja publishes Part 1 of HDCP 2.x firmware key investigation",
-      "score": 8,
-      "tags": [
-        "HDCP",
-        "DRM",
-        "reverse engineering",
-        "firmware security",
-        "HDMI"
-      ],
-      "originalSite": "binary.ninja"
-    },
-    {
-      "id": "8da54763619a3b652811bfbf93d90477c7b50e34",
-      "canonicalId": "4ca305deafd761e5419de86f5053658f13710cec",
-      "slug": "trail-of-bits-reports-unpatched-critical-orjson-vulnerabilities",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Trail of Bits Reports Unpatched Critical orjson Vulnerabilities",
-      "score": 8,
-      "tags": [
-        "security vulnerabilities",
-        "orjson",
-        "Python libraries",
-        "JSON parsing",
-        "open source maintenance"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "53822d3ecac4c6974b2e0fc437f7442fbb4cac55",
-      "canonicalId": "715e59a852b53ceec4ef4477c1d4dbe2d1d6148b",
-      "slug": "zyphrax27s-zaya15-8b-diffusion-claims-611-swe-bench-21x-faster-decoding",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Zyphra&\\#x27;s ZAYA1.5-8B-Diffusion Claims 61.1% SWE-bench, 2.1x Faster Decoding",
-      "score": 7,
-      "tags": [
-        "text-diffusion",
-        "LLM",
-        "SWE-bench",
-        "model-release",
-        "inference-speed"
-      ],
-      "originalSite": "zyphra.com"
-    },
-    {
-      "id": "8fde573d42ec93bc825b78b92d5d5a4630b8a08a",
-      "canonicalId": "a11d57f90ec8f0bec81e5fc112b84b94557b6396",
-      "slug": "gitlab-agent-readable-instructions-spark-prompt-injection-debate",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "GitLab agent-readable instructions spark prompt-injection debate",
-      "score": 7,
-      "tags": [
-        "prompt injection",
-        "AI agents",
-        "GitLab",
-        "LLM security",
-        "platform policy"
-      ],
-      "originalSite": "blog.dera.page"
-    },
-    {
-      "id": "080187f0b3c21bb25015b5c32997137a2156e4e1",
-      "canonicalId": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
-      "slug": "deepmind-maps-the-human-kinome-with-alphafold",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "DeepMind maps the human kinome with AlphaFold",
-      "score": 7,
-      "tags": [
-        "AlphaFold",
-        "computational biology",
-        "protein kinases",
-        "AI for science",
-        "phosphorylation"
-      ],
-      "originalSite": "deepmind.google"
-    },
-    {
-      "id": "4321e0e74f37f8561aa174d859d01a8811e8e00d",
-      "canonicalId": "f8d53474f0c000d988f97fc3cc65d99df4a617bb",
-      "slug": "cloudflare-to-end-1111-dns-service-in-belgium-in-2027",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Cloudflare to end 1.1.1.1 DNS service in Belgium in 2027",
-      "score": 7,
-      "tags": [
-        "DNS",
-        "internet governance",
-        "content blocking",
-        "Cloudflare",
-        "Belgium"
-      ],
-      "originalSite": "1.1.1.1"
-    },
-    {
-      "id": "daa5f00cbf145d040505dc73159839a3926c6bcc",
-      "canonicalId": "450ea4bf3f3c98f40daabdd37240286e1f86aa7c",
-      "slug": "nvidia-to-retain-ownership-of-some-overseas-ai-chips-to-prevent-smuggling",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Nvidia to Retain Ownership of Some Overseas AI Chips to Prevent Smuggling",
-      "score": 7,
-      "tags": [
-        "Nvidia",
-        "AI chips",
-        "export controls",
-        "chip smuggling",
-        "tech policy"
-      ],
-      "originalSite": "reuters.com"
-    },
-    {
-      "id": "9497876e859ef9ffb00f27f69ac1fc957ab755c8",
-      "canonicalId": "b08ed89b08feabbd3f6d1e865a2b7b98b9804f0f",
-      "slug": "home-assistant-ships-emergency-orjson-fix-cuts-old-cloud-access",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Home Assistant ships emergency orjson fix, cuts old cloud access",
-      "score": 7,
-      "tags": [
-        "Home Assistant",
-        "security update",
-        "open source",
-        "remote access",
-        "dependency vulnerability"
-      ],
-      "originalSite": "ourl.co"
-    },
-    {
-      "id": "1ddc31c1ee5bc34dd4a22aba097bddae596e03ec",
-      "canonicalId": "c68c82bde3dfd78b0af18ce2334c3a618c8f2d2d",
-      "slug": "software-factories-should-ship-less-code-not-more",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Software Factories Should Ship Less Code, Not More",
-      "score": 5,
-      "tags": [
-        "software factories",
-        "AI coding agents",
-        "engineering productivity",
-        "code review",
-        "product judgement"
-      ],
-      "originalSite": "seangoedecke.com"
-    },
-    {
-      "id": "0a475f9ccc3cf1defb89804655225c86a3bc670b",
-      "canonicalId": "4ddbfadb707033fa79ea2eba488862b904e12e01",
-      "slug": "trump-signs-baaja-permitting-overhaul-into-law",
-      "date": "2026-12-11",
-      "lang": "en",
-      "title": "Trump Signs BAAJA Permitting Overhaul Into Law",
-      "score": 8,
-      "tags": [
-        "energy permitting",
-        "infrastructure policy",
-        "electricity grid",
-        "critical minerals",
-        "regulation"
       ],
       "originalSite": "cnbc.com"
     }

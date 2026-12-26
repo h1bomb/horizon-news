@@ -1,0 +1,31 @@
+{
+  "id": "271f3a9bd42465afc0de19963a26b97e6f0b887e",
+  "canonicalId": "75e94c9f0abb3c0b4f3ca18e43bc4742a45d182a",
+  "slug": "vllm-v0360-adds-hopper-fp8-kv-nvfp4-cache-cake-attention",
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-25T10:21:00Z",
+  "lang": "en",
+  "title": "vLLM v0.36.0 adds Hopper FP8-KV, NVFP4 cache, CAKE attention",
+  "summary": "vLLM released v0.36.0, a 1,055-commit release from 427 contributors that adds native FP8-KV attention on Hopper SM90 through FlashAttention 4, an NVFP4 KV cache for full-attention layers paired with FP8 for sliding-window layers, and a new \\`--attention-backend CAKE\\` option using FlashInfer Cake FMHA. It also adds an Intel XPU \\`XPU\\_ATTN\\` backend and Extensible KV Cache, NVIDIA and AMD ROCm performance work, and new model integrations including Qwen4 MoE, Molmo3, Cohere Transcribe 2.0, and SigLIP2 NaFlex embeddings. The release ships CUDA 13.2 wheels on PyPI, ROCm 10.1 and XPU wheels from separate indexes, and CUDA, ROCm, CPU, and XPU Docker images.",
+  "score": 7,
+  "tags": [
+    "vLLM",
+    "LLM inference",
+    "KV cache",
+    "open source",
+    "release notes"
+  ],
+  "sources": [
+    {
+      "platform": "github",
+      "author": "khluu"
+    }
+  ],
+  "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,56 @@
+{
+  "id": "4b7b581af22485808db81fff25a488dd9c08fd67",
+  "canonicalId": "ed71a8a4f38babb61d14f5df720627b2f0ea1c38",
+  "slug": "谷歌称-debian-anacron-包被植入后门",
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-25T04:40:00Z",
+  "lang": "zh",
+  "title": "谷歌称 Debian anacron 包被植入后门",
+  "summary": "谷歌安全团队报告称，Debian 的 anacron 软件包 2.3-46 至 2.3-53 版本被植入后门，攻击者可借此以 root 权限运行一个约 4 KB 的载荷。该团队称，后门自 2025 年 12 月起存在于一项错误修复代码中，已在本地验证其可用，并于 12 月 23 日通知 Debian。不过，现有转述未说明载荷内容、注入机制和受影响的 Debian 套件，载荷用于加载更多代码也只是推测。",
+  "score": 8,
+  "tags": [
+    "supply-chain security",
+    "Debian",
+    "anacron",
+    "backdoor",
+    "Linux security"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "originalSite": "openwall.com",
+  "context": "anacron 是 Linux 系统中用于补跑错过定时任务的工具，通常以 root 权限执行任务，因此其软件包被植入后门会直接形成本地提权路径。该问题已被分配为 CVE-2026-159651，相关说明指出 Debian stable 与 Ubuntu LTS 不受影响。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian , Ubuntu...",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+      "title": "oss - security - backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+      "title": "CVE-2026-159651: anacron backdoor FAQ ( Debian , Kali...) | Tenable",
+      "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+    },
+    {
+      "title": "Anacron Backdoor CVE-2026-159651: Check Debian, Ubuntu and ...",
+      "url": "https://computingforgeeks.com/anacron-backdoor-debian-check-fix/"
+    },
+    {
+      "title": "CVE-2026-159651: anacron backdoor FAQ (Debian, Kali, Ubuntu ...",
+      "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+    },
+    {
+      "title": "anacron package backdoor: Debian Fix and Scope - Brandefense",
+      "url": "https://brandefense.io/security-news/anacron-package-backdoor-debian-response/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

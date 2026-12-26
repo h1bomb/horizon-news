@@ -1,0 +1,41 @@
+{
+  "id": "5edfd250ab10441cc432e37e281c6fd63a296cbc",
+  "canonicalId": "576d73184ea2375eccedc24410a5f91134de0b22",
+  "slug": "grug-脑开发者以简单直白的代码对抗复杂度",
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-25T13:35:00Z",
+  "lang": "zh",
+  "title": "《Grug 脑开发者》：以简单直白的代码对抗复杂度",
+  "summary": "《The Grug Brained Developer》这篇 2022 年发布的编程随笔近日再次出现在 Hacker News 上，并引发讨论。文章以“原始人”口吻调侃，但内容实质地主张：把复杂度视为软件开发中的头号敌人，在实现中偏好简单、显式和容易理解的代码，避免不必要的抽象与过度设计。文章并非时效新闻，来源只提供了讨论帖本身，没有附上原文细节，因此其具体章节和举例无法在此核实。",
+  "score": 7,
+  "tags": [
+    "software-engineering",
+    "code-complexity",
+    "programming-practices",
+    "developer-education",
+    "hacker-news"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "tosh",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51049398"
+    }
+  ],
+  "originalUrl": "https://grugbrain.dev/",
+  "originalSite": "grugbrain.dev",
+  "context": "这篇原文标注为 2022 年的文章并非新发布，而是以虚构的“穴居人程序员”口吻写成的软件工程长文，核心论点是复杂度是软件开发的头号敌人，并主张用直白、显式的代码和克制的抽象来应对。它在开发者社区中长期流传，常被用作讨论“何时该抽象、何时该保持简单”的入门材料。",
+  "discussion": "一位评论者（sean\\_the\\_geek）表示自己奉行两条原则——复杂度“非常非常”糟糕，以及所谓的“表达式复杂度原则”，并建议初级工程师设想自己离开五年后接手代码的人会如何维护。另一位评论者（vnorilo）则提出不同看法，认为他见过的大多数意大利面式代码库，来自在代码上层层叠加太多直白简单的“grug 式”增量改动，属于抽象和架构太少而非太多；也有人（vanyle）认为这是初级程序员入职时最该读的一篇。",
+  "references": [
+    {
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev/"
+    },
+    {
+      "title": "Consumed | The Grug Brained Developer | Isaac Adjei",
+      "url": "https://isaacadjei.me/consumed/articles/the-grug-brained-developer"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

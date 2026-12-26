@@ -1,0 +1,52 @@
+{
+  "id": "017542e47fea6f1b0e28489676e7147f49333c66",
+  "canonicalId": "ed71a8a4f38babb61d14f5df720627b2f0ea1c38",
+  "slug": "google-reports-backdoor-in-debian-anacron-package-enabling-root-code-execution",
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-25T04:40:00Z",
+  "lang": "en",
+  "title": "Google reports backdoor in Debian anacron package enabling root code execution",
+  "summary": "Google&\\#x27;s security team says it found a backdoor in Debian&\\#x27;s anacron package affecting versions 2.3-46 through 2.3-53, hidden inside code presented as a bug fix. According to the report, the implant has been present since December 2025 and lets an attacker run a specific 4 KB payload with root privileges; the payload&\\#x27;s contents are unknown, and the team speculates it is used to load further code. The team says it verified the backdoor locally and notified Debian on December 23. Because this account comes from a brief secondhand summary of the oss-security post, the payload, the injection mechanism, and the affected Debian suites are not specified.",
+  "score": 8,
+  "tags": [
+    "supply-chain security",
+    "Debian",
+    "anacron",
+    "backdoor",
+    "Linux security"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "originalSite": "openwall.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian , Ubuntu...",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+      "title": "CVE-2026-159651: anacron backdoor FAQ ( Debian , Kali...) | Tenable",
+      "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+    },
+    {
+      "title": "Anacron Backdoor CVE-2026-159651: Check Debian, Ubuntu and ...",
+      "url": "https://computingforgeeks.com/anacron-backdoor-debian-check-fix/"
+    },
+    {
+      "title": "CVE-2026-159651: anacron backdoor FAQ (Debian, Kali, Ubuntu ...",
+      "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
+    },
+    {
+      "title": "anacron package backdoor: Debian Fix and Scope - Brandefense",
+      "url": "https://brandefense.io/security-news/anacron-package-backdoor-debian-response/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

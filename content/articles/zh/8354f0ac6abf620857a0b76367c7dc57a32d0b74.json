@@ -1,0 +1,31 @@
+{
+  "id": "8354f0ac6abf620857a0b76367c7dc57a32d0b74",
+  "canonicalId": "75e94c9f0abb3c0b4f3ca18e43bc4742a45d182a",
+  "slug": "vllm-v0360-发布fp8-kv-注意力与多厂商支持",
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-25T10:21:00Z",
+  "lang": "zh",
+  "title": "vLLM v0.36.0 发布：FP8-KV 注意力与多厂商支持",
+  "summary": "vLLM 发布 v0.36.0，重点新增 Hopper SM90 上通过 FlashAttention 4 实现的原生 FP8-KV 注意力、全注意力层使用 NVFP4 KV 缓存并搭配滑动窗口层 FP8 的方案，以及 \\`--attention-backend CAKE\\`（FlashInfer Cake FMHA）后端。该版本还扩展了 Qwen4 MoE、Amazon-FMR Ergo、Molmo3 等模型在 NVIDIA、AMD ROCm 和 Intel XPU 上的支持，并在 Rust 前端加入 Anthropic \\`/v1/messages\\`、\\`/v1/responses/render\\` 和 beam search 等功能。发布包默认提供 CUDA 13.2（Python 3.14）的 PyPI wheel 与 Docker 镜像，同时提供 ROCm 10.1、XPU 和 CPU 的安装源或镜像。",
+  "score": 7,
+  "tags": [
+    "vLLM",
+    "LLM inference",
+    "KV cache",
+    "open source",
+    "release notes"
+  ],
+  "sources": [
+    {
+      "platform": "github",
+      "author": "khluu"
+    }
+  ],
+  "originalUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+  "originalSite": "github.com",
+  "context": "vLLM 是开源的大语言模型推理服务引擎，注意力计算依赖 KV 缓存保存解码过程中所需的键和值，缓存精度与注意力后端会直接影响显存占用和吞吐。此次 v0.36.0 在 Hopper SM90 上引入基于 FlashAttention 4 的原生 FP8-KV 注意力、NVFP4 KV 缓存，并新增 \\`--attention-backend CAKE\\` 选项，延续了通过可选注意力后端和 KV 缓存数据类型调节推理效率的机制。",
+  "discussion": "对部署方而言，默认 CUDA 镜像和 PyPI wheel 已转向 CUDA 13.2 与 Python 3.14，且 wheel 使用 \\`cp311-abi3\\` 标签；使用 gpt-oss 的服务需要迁移到原生 Harmony renderer 和统一 parser，因为旧的 \\`oss-harmony\\` 已被移除。AMD 部署对应 ROCm 10.1 镜像（已升级至 PyTorch 2.14），Intel XPU 部署则需按说明配置新的 wheel 索引。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

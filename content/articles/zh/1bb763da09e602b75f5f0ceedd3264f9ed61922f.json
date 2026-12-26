@@ -1,0 +1,45 @@
+{
+  "id": "1bb763da09e602b75f5f0ceedd3264f9ed61922f",
+  "canonicalId": "32346b4cda5953c3ad69db25733856b6da3a5213",
+  "slug": "去中心化网络项目-freenet-发布-10",
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-25T18:01:00Z",
+  "lang": "zh",
+  "title": "去中心化网络项目 Freenet 发布 1.0",
+  "summary": "去中心化网络项目 Freenet 发布了 1.0 版本。目前可见的发布信息没有列出功能清单、支持平台或安装方式，因此无法从公告本身核实具体技术变化；社区讨论则把当前版本描述为基于 WebAssembly 的 Rust 重写，并指出它与 2000 年代初的同名项目不同，旧项目已更名为 Hyphanet。",
+  "score": 7,
+  "tags": [
+    "Freenet",
+    "peer-to-peer",
+    "privacy",
+    "Rust",
+    "WebAssembly"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "theanonymousone",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51052051"
+    }
+  ],
+  "originalUrl": "https://freenet.org/about/news/freenet-1-0/",
+  "originalSite": "freenet.org",
+  "context": "今天的 Freenet 并非早期同名网络：据 Freenet 官方历史，项目在 2023 年将 Locutus 更名为 Freenet 2023，并把原 Freenet 分拆为 Hyphanet，以集中资源开发新的 Rust 架构。此次 1.0 发布属于这一代平台；官方称其与旧 Hyphanet 不兼容，但承诺现有已部署应用在底层平台升级后仍可运行。",
+  "discussion": "一位用户报告，执行 \\`freenet service uninstall\\` 并关闭 Mac 应用后，服务仍在运行，最终还需手动删除由 root 拥有的符号链接。这提示希望停止向对等节点提供服务的试用者，可能需要具备 root 权限并自行清理残留组件，安装前应留意这一点。\n\n评论区围绕匿名性存在争论：有用户认为，若 Freenet 不能提供强匿名性，就缺少相对于现有互联网的独特价值，并把匿名同时视为有害内容和言论自由的载体。另有用户赞赏其 WebAssembly 架构，但指出各 Wasm 平台采用各自 ABI（如 NaN boxing、Extism、Cloudflare 与 JS 绑定），使工具链难以自动适配。",
+  "references": [
+    {
+      "title": "Ian Clarke | Freenet",
+      "url": "https://freenet.org/about/people/ian-clarke/"
+    },
+    {
+      "title": "Freenet&#x27;s History",
+      "url": "https://freenet.org/about/history/"
+    },
+    {
+      "title": "Freenet 1.0 Released: Decentralized Web Platform Needs No ...",
+      "url": "https://xenospectrum.com/en/freenet-app-backwards-compatibility/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
