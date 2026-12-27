@@ -1,0 +1,40 @@
+{
+  "id": "c1a34591f27ffd143416ab9ade3df0b3b3e2e93e",
+  "canonicalId": "b87df76a6e57a6013482ce40f2ba223be71136dc",
+  "slug": "蚂蚁百灵开源-1m-上下文模型-ling-33-flash",
+  "date": "2026-12-27",
+  "publishedAt": "2026-12-26T07:55:00Z",
+  "lang": "zh",
+  "title": "蚂蚁百灵开源 1M 上下文模型 Ling-3.3-flash",
+  "summary": "蚂蚁百灵于 12 月 26 日发布并开源 Ling-3.3-flash 模型，支持 100 万 Token 上下文。其 API 价格为每百万 Token 输入 2.2 元、输出 8.8 元，缓存命中 0.22 元。新京报援引第三方机构 Artificial Analysis 的智能指数称，该模型得分由上一代的 30 分升至 41 分，在全球开源模型中排名第二，在开源 Flash 模型中居首。",
+  "score": 7,
+  "tags": [
+    "open-source models",
+    "LLM release",
+    "Ant Ling",
+    "Artificial Analysis benchmark",
+    "1M context"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.bjnews.com.cn/detail/1798260168129048.html",
+  "originalSite": "bjnews.com.cn",
+  "context": "",
+  "discussion": "需要长上下文的开发者可将该模型作为新的开源选项，并按公布的输入、输出与缓存命中价格评估 API 成本；但 Artificial Analysis 指数并不单独证明其在 100 万 Token 上下文下的实际表现，采用前仍需核对模型许可证与具体部署条件。",
+  "references": [
+    {
+      "title": "Ling 3.3 Flash: Intelligence, Performance &amp; Price Analysis",
+      "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
+    },
+    {
+      "title": "Ant Group Open-Sources Ling-3.3-flash with Major Agentic ...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ant-group-open-sources-ling-070000399.html?fr=sycsrp_catchall"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

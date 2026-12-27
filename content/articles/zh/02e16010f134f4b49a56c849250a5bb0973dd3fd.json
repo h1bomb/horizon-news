@@ -1,0 +1,36 @@
+{
+  "id": "02e16010f134f4b49a56c849250a5bb0973dd3fd",
+  "canonicalId": "f1d229086fa491eae5656980f1d808d370ad105f",
+  "slug": "agent-wechat声称以-rust-重写微信协议的开源项目",
+  "date": "2026-12-27",
+  "publishedAt": "2026-12-26T14:33:00Z",
+  "lang": "zh",
+  "title": "agent-wechat：声称以 Rust 重写微信协议的开源项目",
+  "summary": "GitHub 上出现名为 thisnick/agent-wechat 的项目，声称以纯 Rust 从零实现微信原生协议栈，不依赖官方客户端、DLL Hook 或 RPA，并支持直接读写微信 Linux 版加密数据库。该项目还宣称覆盖单聊与群组音视频通话、SILK 语音、视频号、朋友圈、收藏笔记、转账红包、公众号和小程序，并以同一套 Rust 实现提供桌面端、CLI、HTTP/SSE/WebSocket API 及 AI Agent 插件。作者称在不到 11 个月内、近乎单人借助 AI 完成了 75 万行代码。上述功能完整性、安全性和代码规模仅来自项目及 Telegram 投稿的说法，尚无独立验证。",
+  "score": 7,
+  "tags": [
+    "Rust",
+    "reverse engineering",
+    "messaging clients",
+    "open source",
+    "AI-assisted development"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://github.com/thisnick/agent-wechat",
+  "originalSite": "github.com",
+  "context": "第三方微信自动化通常需要运行官方桌面客户端，再通过 Windows DLL/内存 Hook、GUI 点击或无障碍抓取来驱动；这类 Hook 常在微信客户端更新后失效。该项目宣称的路线是绕过官方程序，直接用 Rust 实现微信原生协议，从而无需官方客户端即可登录和收发消息。",
+  "discussion": "项目声称可在原地读写微信官方 Linux 加密数据库并完全绕开官方客户端，但它目前仅有 Telegram 帖子作为来源，750 万行代码与功能完整性都缺少独立验证。计划基于它接入微信账号、导入历史数据或将 API 对接到 AI Agent 的开发者，应先自行审计协议实现与数据库写操作的可靠性，再决定是否让它接触真实账号凭据。",
+  "references": [
+    {
+      "title": "GitHub - thisnick/agent-wechat: Open source WeChat client ...",
+      "url": "https://github.com/thisnick/agent-wechat"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

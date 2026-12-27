@@ -1,0 +1,41 @@
+{
+  "id": "90d6e8f3f341705a9d266a89fa685736103baf09",
+  "canonicalId": "a9af9ae6594c0b33f77db891c779391c359e40c8",
+  "slug": "epoch-ai笔记本级开放权重模型约落后前沿-11-个月",
+  "date": "2026-12-27",
+  "publishedAt": "2026-12-26T16:19:00Z",
+  "lang": "zh",
+  "title": "Epoch AI：笔记本级开放权重模型约落后前沿 11 个月",
+  "summary": "Epoch AI 发布数据洞察称，可在笔记本电脑上运行的开放权重模型（约 30B 参数规模）在其 ECI 综合基准上比前沿模型落后约 11 个月。该结论依赖 ECI 这一聚合指标，并非单一任务测试或独立复现；由于未提供原始图表和计算口径，具体样本与比较细节无法核实。Hacker News 讨论中，有评论者质疑将 GPT-5 与 Qwen 3.8 27b 视为大致相当的合理性，并指出小模型集中在约 30B 规模主要受消费级设备内存和量化后容量限制。",
+  "score": 7,
+  "tags": [
+    "open-weight models",
+    "model benchmarks",
+    "AI progress",
+    "local inference",
+    "Epoch AI"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ksec",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51062875"
+    }
+  ],
+  "originalUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "originalSite": "epoch.ai",
+  "context": "",
+  "discussion": "对考虑用本地开放权重模型替代前沿 API 的开发者和团队，这一比较提示不能只看参数规模或单一综合分数：评论者报告小模型在上下文长度、上下文崩塌、函数调用和循环控制上仍有明显差距，旧款 Mac 的提示处理速度也可能成为本地部署瓶颈。",
+  "references": [
+    {
+      "title": "Laptop - sized open models match frontier 11 months later | Epoch AI",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "title": "Frontier AI capabilities reach 48GB laptops in 11 .2 months on...",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

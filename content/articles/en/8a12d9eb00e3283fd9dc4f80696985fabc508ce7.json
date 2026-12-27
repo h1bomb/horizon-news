@@ -1,0 +1,40 @@
+{
+  "id": "8a12d9eb00e3283fd9dc4f80696985fabc508ce7",
+  "canonicalId": "f1d229086fa491eae5656980f1d808d370ad105f",
+  "slug": "unverified-rust-wechat-client-claims-full-native-protocol-reimplementation",
+  "date": "2026-12-27",
+  "publishedAt": "2026-12-26T14:33:00Z",
+  "lang": "en",
+  "title": "Unverified Rust WeChat client claims full native protocol reimplementation",
+  "summary": "An open-source GitHub repository, thisnick/agent-wechat, is being promoted in a Telegram post as a pure-Rust WeChat client that reimplements the native protocol and can read and write WeChat&\\#x27;s official Linux encrypted database in place, without the official client, DLL hooks, or RPA. The post says the project covers 1:1 and group audio/video calls, SILK voice, Channels, Moments, favorites and notes, transfers and red packets, official accounts, and mini programs, and exposes desktop, CLI, HTTP/SSE/WebSocket API, and AI-agent plugin interfaces; it also claims a WASM-compilable core with no OpenSSL dependency. Those capabilities and the claim of roughly 750,000 lines written in under 11 months by an almost-solo developer with AI assistance are unverified, and the Telegram-only source provides no independent check of completeness or security.",
+  "score": 7,
+  "tags": [
+    "Rust",
+    "reverse engineering",
+    "messaging clients",
+    "open source",
+    "AI-assisted development"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://github.com/thisnick/agent-wechat",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - thisnick/agent-wechat: Open source WeChat client ...",
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "title": "agent-wechat/packages/native-client-rust at main · thisnick ...",
+      "url": "https://github.com/thisnick/agent-wechat/tree/main/packages/native-client-rust"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
