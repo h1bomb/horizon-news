@@ -1,0 +1,37 @@
+{
+  "id": "bca8082cb940b35089db7fada599f7647ffa6281",
+  "canonicalId": "9544241178bea17a5edb80ddc7e8165ed0b80ac0",
+  "slug": "缩减轮数-sha-512-碰撞攻击推进至-38-步",
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-27T11:10:00Z",
+  "lang": "zh",
+  "title": "缩减轮数 SHA-512 碰撞攻击推进至 38 步",
+  "summary": "一项新研究把针对缩减轮数 SHA-512 的实用碰撞攻击推进到 38 步，而完整算法为 80 步；分析摘要称，相关方法也可扩展到缩减轮数的 SHA-256。分析摘要称此类攻击的成本已大幅降低，但仍远未触及完整算法，因此不构成对现行 SHA-512 的实际攻破。",
+  "score": 7,
+  "tags": [
+    "cryptography",
+    "SHA-512",
+    "collision attacks",
+    "reduced-round cryptanalysis",
+    "security"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "quantumauditlab",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51072633"
+    }
+  ],
+  "originalUrl": "https://eprint.iacr.org/2026/3595",
+  "originalSite": "eprint.iacr.org",
+  "context": "SHA-512 共 80 步，密码分析通常通过减少步数来评估其安全余量。此前针对标准初始值的 SHA-512 实用碰撞仅达到 36 步，37、38 和 39 步攻击仍分别需要约 2^75.2、2^99.0 和 2^101 次压缩运算，尚未进入实用范围。",
+  "discussion": "对部署完整 80 步 SHA-512 或 SHA-256 的系统和开发者而言，这项结果目前不构成迁移或紧急更换算法的依据；它更直接地影响缩减轮数变体的安全评估，并表明不能把当前 38 步攻击的成本直接外推到完整算法。\n\n多位评论者对实际意义持保留态度，强调 38 步远低于 SHA-512 的 80 步，其中一位还提到已有针对 57 轮的已知攻击；也有人据此主张在参数选择上保留更大的安全裕度。另一条评论则关注 38 步后的成本跃升：从 37 到 38 步，工作量仅由 2^52.39 增至 2^53.58 次压缩，内存由 99 MiB 升至 7.06 GiB，而到 39 步工作量骤增至 2^93.01。",
+  "references": [
+    {
+      "title": "New Collision Attacks on SHA-512 - eprint.iacr.org",
+      "url": "https://eprint.iacr.org/2026/3595"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

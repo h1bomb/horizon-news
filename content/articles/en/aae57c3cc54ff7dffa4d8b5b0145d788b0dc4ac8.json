@@ -1,0 +1,41 @@
+{
+  "id": "aae57c3cc54ff7dffa4d8b5b0145d788b0dc4ac8",
+  "canonicalId": "9544241178bea17a5edb80ddc7e8165ed0b80ac0",
+  "slug": "collision-attacks-reach-38-steps-of-reduced-round-sha-512",
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-27T11:10:00Z",
+  "lang": "en",
+  "title": "Collision Attacks Reach 38 Steps of Reduced-Round SHA-512",
+  "summary": "New research extends practical collision attacks on reduced-round SHA-512 to 38 of the algorithm&\\#x27;s 80 steps, with the cost of a 38-step collision reported at 2^53.58 compressions \\(about 1,479 V100-hours\\), down from 2^99. The methods reportedly also apply to reduced-round SHA-256 at 38–39 steps. Full SHA-512 remains unbroken, so this is a cryptanalytic advance against a weakened variant rather than a practical attack on the standard algorithm.",
+  "score": 7,
+  "tags": [
+    "cryptography",
+    "SHA-512",
+    "collision attacks",
+    "reduced-round cryptanalysis",
+    "security"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "quantumauditlab",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51072633"
+    }
+  ],
+  "originalUrl": "https://eprint.iacr.org/2026/3595",
+  "originalSite": "eprint.iacr.org",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "New Collision Attacks on SHA-512 - eprint.iacr.org",
+      "url": "https://eprint.iacr.org/2026/3595"
+    },
+    {
+      "title": "SHA-512 38-Step Collision Attack: Is SHA-512 Broken?",
+      "url": "https://quantumauditlab.com/en/articles/sha-512-38-step-collision-attack-explained/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

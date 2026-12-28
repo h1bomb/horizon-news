@@ -1,0 +1,41 @@
+{
+  "id": "90eada03572369cac53a7037ce144998a990fdee",
+  "canonicalId": "53fdb9ebe7e8be2a7bee284fbd5da9a15babf10a",
+  "slug": "asahi-linux-74-进展报告触控板与音频驱动逆向工程",
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-27T10:13:00Z",
+  "lang": "zh",
+  "title": "Asahi Linux 7.4 进展报告：触控板与音频驱动逆向工程",
+  "summary": "Asahi Linux 发布 7.4 进展报告，介绍其面向 Apple Silicon 的驱动与逆向工程工作仍在推进。报告重点涉及触控板 Taptic Engine 的工作机制，以及音频采样率处理等技术细节。该内容是阶段性进展更新，并未宣布所有 Apple Silicon 设备已获得完整支持。",
+  "score": 8,
+  "tags": [
+    "Asahi Linux",
+    "Linux",
+    "Apple Silicon",
+    "reverse engineering",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "hjun1052",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51072336"
+    }
+  ],
+  "originalUrl": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "originalSite": "asahilinux.org",
+  "context": "Asahi Linux 是由社区推动的项目，通过反向工程未公开的硬件接口，让 Linux 能在 Apple Silicon 设备上运行；项目的进度报告一般随主线内核版本发布，Linux 7.4 发布后，Asahi Linux 团队继续向内核邮件列表提交补丁（tool-2-1）。据 Phoronix 报道，本轮进展包括为 Taptic Engine 加入 HID 驱动，这正是社区评论中提到的手感和触控板相关工作的前提（tool-2-3）。",
+  "discussion": "多位评论者称赞报告对 Taptic Engine 和音频采样率逆向工程的拆解，认为其技术细节超过他们此前所见。也有用户表示在 M1 Pro 上使用 NixOS 时更偏好 Asahi，并有人因 Touch ID 尚未支持而暂缓安装；另有评论者希望了解其他 ARM Mac Linux 项目的进展对比。",
+  "references": [
+    {
+      "title": "Progress Report : Linux 7 . 4 - Asahi Linux",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+    },
+    {
+      "title": "Asahi Linux Ending Out 2026 With Trackpad Improvements... - Phoronix",
+      "url": "https://www.phoronix.com/news/Asahi-Linux-EOY2026"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
