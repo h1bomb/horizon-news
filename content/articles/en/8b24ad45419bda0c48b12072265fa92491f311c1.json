@@ -1,0 +1,31 @@
+{
+  "id": "8b24ad45419bda0c48b12072265fa92491f311c1",
+  "canonicalId": "b1817f9acbe1217eb4d5329548e3e0e1a1a65c34",
+  "slug": "vime-v040-faster-reliable-rl-training",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "lang": "en",
+  "title": "vime v0.4.0: Faster, Reliable RL Training",
+  "summary": "rss · vLLM Blog · Dec 29, 00:00\n\n**「Background」** As reinforcement-learning policies evolve, rollout engines must continually receive updated weights. When training and generation overlap, long responses can span multiple weight updates and force recomputation, while growing clusters make request scheduling and weight synchronization bottlenecks.\n\n**「Solution」** vime v0.4.0 introduces distributed fully async rollout: Ray workers schedule, score, and filter samples in parallel while a global scheduler assembles training batches. With PipelineRL, vLLM pauses decoding during weight synchronization and retains request state and KV cache, allowing generation to resume without recomputing the prefix. On 2×16 NPUs with Qwen3.5-35B-A3B, the team reports rollout time per step fell 15.15% \\(451.65 s to 383.24 s\\) and end-to-end throughput rose 19.22%. For disaggregated deployments, sparse delta synchronization snapshots Megatron weight shards after the initial sync, compares them bit for bit, and transfers only changed values and indices. On Qwen3-30B-A3B, this reduced average payload by 99.33% \\(56.87 GiB to 0.38 GiB\\) and synchronization time by 60.2% \\(31.63 s to 12.58 s\\), with tests confirming identical tokens and log probabilities to a full checkpoint. Online DSpark and EAGLE3 draft models adapt as the policy changes, yielding a reported 2.02× rollout speedup and 1.21× full-step speedup for DSpark. For reliability, Weight Checker zeros target weights before the first sync so stale values cannot hide a missed transfer, then compares checksums; Trace Replay and recovery features help diagnose train-rollout mismatches and resume interrupted jobs. Native Ascend NPU support and ROCm fixes broaden hardware coverage.\n\n**「Takeaway」** The authors argue that efficient RL training depends as much on scheduling, synchronization, and consistency diagnostics as on model throughput, and that a common accelerator interface can bring the same workflow to NVIDIA, Ascend, and AMD hardware.\n\n**Tags**: `#RL training`, `#distributed systems`, `#speculative decoding`, `#weight synchronization`, `#benchmarking`",
+  "score": 7,
+  "tags": [
+    "RL training",
+    "distributed systems",
+    "speculative decoding",
+    "weight synchronization",
+    "benchmarking"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+  "originalSite": "vllm.ai",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

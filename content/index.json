@@ -1,6 +1,482 @@
 {
   "articles": [
     {
+      "id": "7dff1334f092e6b0df1b6ba44577efa83b9a9f8e",
+      "canonicalId": "b3a5f02cf741d6d10e159da874b1aa6431960bfc",
+      "slug": "openssh-107-发布大量安全修复并初步回应后量子关切",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "OpenSSH 10.7 发布：大量安全修复并初步回应后量子关切",
+      "score": 9,
+      "tags": [
+        "OpenSSH",
+        "security",
+        "post-quantum cryptography",
+        "cryptography",
+        "software release"
+      ],
+      "originalSite": "openssh.org"
+    },
+    {
+      "id": "edc9d6b5484f7d739b18da5a36b789663d51980e",
+      "canonicalId": "e462367be38adbf91783eb9bbe0f3f34809a5f8c",
+      "slug": "linux-man-pages-项目因缺乏资金停止维护",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "Linux man-pages 项目因缺乏资金停止维护",
+      "score": 8,
+      "tags": [
+        "linux",
+        "documentation",
+        "open source",
+        "maintenance funding",
+        "kernel"
+      ],
+      "originalSite": "lwn.net"
+    },
+    {
+      "id": "16b95034dd328a03411fdc5e391e3eb02e6565cc",
+      "canonicalId": "953aceacc5a14923277e7ab9c4e76b953ea7951c",
+      "slug": "中国首部人工智能法草案提请全国人大常委会初次审议",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "中国首部人工智能法草案提请全国人大常委会初次审议",
+      "score": 8,
+      "tags": [
+        "AI regulation",
+        "China AI law",
+        "AI governance",
+        "AI safety",
+        "policy"
+      ],
+      "originalSite": "news.cn"
+    },
+    {
+      "id": "c75c7cf3f9b4cb03d3ffb76893821c0efa322ee1",
+      "canonicalId": "919cf138cf122381aa754b93362e504ae916d150",
+      "slug": "ansible-galaxy-官方仓库遭重大入侵",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "Ansible Galaxy 官方仓库遭重大入侵",
+      "score": 7,
+      "tags": [
+        "supply chain security",
+        "Ansible",
+        "open source",
+        "security incident",
+        "DevOps"
+      ],
+      "originalSite": "lava.security"
+    },
+    {
+      "id": "53047efbdefc25e0ffed651a3b1c9bc5591b1415",
+      "canonicalId": "3222956589fe994fb7a42f78881293319884d62c",
+      "slug": "莫里斯蠕虫原始源代码-38-年后获还原",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "莫里斯蠕虫原始源代码 38 年后获还原",
+      "score": 7,
+      "tags": [
+        "cybersecurity history",
+        "Morris Worm",
+        "source code recovery",
+        "malware history",
+        "internet history"
+      ],
+      "originalSite": "stratosphereips.org"
+    },
+    {
+      "id": "5b3d5d5c09eb617b4ae1c3dc684deac34d19f7e4",
+      "canonicalId": "e95d5dcc5302b1b8fd6b8980b3f674156d0ac5b8",
+      "slug": "ccc-演讲披露对-starlink-用户终端的安全攻防研究",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "CCC 演讲披露对 Starlink 用户终端的安全攻防研究",
+      "score": 7,
+      "tags": [
+        "security research",
+        "Starlink",
+        "embedded systems",
+        "firmware hardening",
+        "responsible disclosure"
+      ],
+      "originalSite": "events.ccc.de"
+    },
+    {
+      "id": "2f556bbcd0d07ba1b9dd4930b0c3e10bda459b71",
+      "canonicalId": "3fc564507c07048e80a018876789c7c72da14bcc",
+      "slug": "claymation基于-threejs-的浏览器黏土动画工具",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "Claymation：基于 Three.js 的浏览器黏土动画工具",
+      "score": 7,
+      "tags": [
+        "three.js",
+        "web graphics",
+        "creative tools",
+        "stop-motion animation",
+        "open source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "e6507fcd279976b528a616982401099b2155bdb7",
+      "canonicalId": "50700b67e120f5a0922e1faf0eff0fe9f1908f26",
+      "slug": "中国机构报告针对-windows-ai-开发环境的挖矿窃密木马",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "中国机构报告针对 Windows AI 开发环境的挖矿窃密木马",
+      "score": 7,
+      "tags": [
+        "cybersecurity",
+        "malware",
+        "AI developer tools",
+        "credential theft",
+        "cryptojacking"
+      ],
+      "originalSite": "chinanews.com.cn"
+    },
+    {
+      "id": "e69a84d3b9946efcb08b3106f00325a0da4610f0",
+      "canonicalId": "ebbd21dbb85f03d7f8bbcf08d20c823564c47e37",
+      "slug": "cacti-严重漏洞特定-nginx-配置下可免登录创建管理员",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "Cacti 严重漏洞：特定 nginx 配置下可免登录创建管理员",
+      "score": 7,
+      "tags": [
+        "security vulnerability",
+        "Cacti",
+        "nginx",
+        "PHP-FPM",
+        "privilege escalation"
+      ],
+      "originalSite": "thehackernews.com"
+    },
+    {
+      "id": "e09b6aa778a8be9edae3bcda1cf3a1abbd4339cf",
+      "canonicalId": "90253346c85d5b6c84b31c6a50a8c628ada7e275",
+      "slug": "谷歌用-rust-原型重写-chrome-顶部界面尚未合入",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "谷歌用 Rust 原型重写 Chrome 顶部界面，尚未合入",
+      "score": 7,
+      "tags": [
+        "Rust",
+        "Chrome",
+        "Chromium",
+        "Browser UI",
+        "Performance"
+      ],
+      "originalSite": "windowslatest.com"
+    },
+    {
+      "id": "135b6f358c4d3cd6766ba59b5395dcf47ac54f66",
+      "canonicalId": "156fd9cfeedc3b61295fd779f8ef88e63ed18b9e",
+      "slug": "摩尔线程发布夸娥-30-十万卡集群",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "摩尔线程发布夸娥 3.0 十万卡集群",
+      "score": 7,
+      "tags": [
+        "AI infrastructure",
+        "GPU clusters",
+        "Moore Threads",
+        "large-scale training",
+        "MUSA ecosystem"
+      ],
+      "originalSite": "tech.ifeng.com"
+    },
+    {
+      "id": "722cff8403131329c30a28fd26c4d8232db42600",
+      "canonicalId": "aa6b5f67c1da08e28f057ee470ba28bc2c4535f1",
+      "slug": "vllm-omni-首日支持-482b-moe-扩散模型-magi-2",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "vLLM-Omni 首日支持 482B MoE 扩散模型 MAGI-2",
+      "score": 7,
+      "tags": [
+        "MoE inference",
+        "diffusion models",
+        "quantization NVFP4/MXFP8",
+        "all-to-all communication",
+        "weight offloading"
+      ],
+      "originalSite": "vllm.ai"
+    },
+    {
+      "id": "04b8f4d23180a9df5493896586ea724f57a934a4",
+      "canonicalId": "b1817f9acbe1217eb4d5329548e3e0e1a1a65c34",
+      "slug": "vime-v040rl-训练的同步与-rollout-加速",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "vime v0.4.0：RL 训练的同步与 rollout 加速",
+      "score": 7,
+      "tags": [
+        "RL training",
+        "distributed systems",
+        "speculative decoding",
+        "weight synchronization",
+        "benchmarking"
+      ],
+      "originalSite": "vllm.ai"
+    },
+    {
+      "id": "a0c54376844a0b1f0412eca0a036a20d9bf224db",
+      "canonicalId": "22fe071d1553dd031fe1552b8cbdb52facd04153",
+      "slug": "2026-年市场回顾标普-500-创新高后回调加息与油价冲击交织",
+      "date": "2026-12-29",
+      "lang": "zh",
+      "title": "2026 年市场回顾：标普 500 创新高后回调，加息与油价冲击交织",
+      "score": 7,
+      "tags": [
+        "markets",
+        "AI",
+        "Federal Reserve",
+        "oil",
+        "Nvidia"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "0f831d0cb27052f530d3228aaf40578926ed502b",
+      "canonicalId": "b3a5f02cf741d6d10e159da874b1aa6431960bfc",
+      "slug": "openssh-107-fixes-many-security-bugs-starts-post-quantum-response",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "OpenSSH 10.7 fixes many security bugs, starts post-quantum response",
+      "score": 9,
+      "tags": [
+        "OpenSSH",
+        "security",
+        "post-quantum cryptography",
+        "cryptography",
+        "software release"
+      ],
+      "originalSite": "openssh.org"
+    },
+    {
+      "id": "d4cbf581515609d0885fb8d447ac5f52a849f543",
+      "canonicalId": "e462367be38adbf91783eb9bbe0f3f34809a5f8c",
+      "slug": "linux-man-pages-project-halts-maintenance-over-lack-of-funding",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "Linux man-pages project halts maintenance over lack of funding",
+      "score": 8,
+      "tags": [
+        "linux",
+        "documentation",
+        "open source",
+        "maintenance funding",
+        "kernel"
+      ],
+      "originalSite": "lwn.net"
+    },
+    {
+      "id": "0e15d36dede153627811e1543db003e903312d2b",
+      "canonicalId": "953aceacc5a14923277e7ab9c4e76b953ea7951c",
+      "slug": "chinax27s-first-ai-law-draft-submitted-for-npc-review",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "China&\\#x27;s first AI law draft submitted for NPC review",
+      "score": 8,
+      "tags": [
+        "AI regulation",
+        "China AI law",
+        "AI governance",
+        "AI safety",
+        "policy"
+      ],
+      "originalSite": "news.cn"
+    },
+    {
+      "id": "33cce224c861cc6319a40a7ff5ac8d03e2c76b43",
+      "canonicalId": "919cf138cf122381aa754b93362e504ae916d150",
+      "slug": "ansible-galaxy-registry-breached-verify-downloads-since-december-7",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "Ansible Galaxy Registry Breached; Verify Downloads Since December 7",
+      "score": 7,
+      "tags": [
+        "supply chain security",
+        "Ansible",
+        "open source",
+        "security incident",
+        "DevOps"
+      ],
+      "originalSite": "lava.security"
+    },
+    {
+      "id": "a1b30681773210883c9fbfd80eb83a1980503ca1",
+      "canonicalId": "3222956589fe994fb7a42f78881293319884d62c",
+      "slug": "morris-worms-original-source-code-recovered-after-38-years",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "Morris Worm’s Original Source Code Recovered After 38 Years",
+      "score": 7,
+      "tags": [
+        "cybersecurity history",
+        "Morris Worm",
+        "source code recovery",
+        "malware history",
+        "internet history"
+      ],
+      "originalSite": "stratosphereips.org"
+    },
+    {
+      "id": "010b39faac9f13b54ccb3f66df02905afe4638eb",
+      "canonicalId": "e95d5dcc5302b1b8fd6b8980b3f674156d0ac5b8",
+      "slug": "starlink-terminal-hack-talk-reports-same-day-spacex-fix",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "Starlink Terminal Hack Talk Reports Same-Day SpaceX Fix",
+      "score": 7,
+      "tags": [
+        "security research",
+        "Starlink",
+        "embedded systems",
+        "firmware hardening",
+        "responsible disclosure"
+      ],
+      "originalSite": "events.ccc.de"
+    },
+    {
+      "id": "5dabaa27bea3ef09a386147c0cfb375751e0c445",
+      "canonicalId": "3fc564507c07048e80a018876789c7c72da14bcc",
+      "slug": "open-source-browser-claymation-tool-built-on-threejs",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "Open-source browser claymation tool built on Three.js",
+      "score": 7,
+      "tags": [
+        "three.js",
+        "web graphics",
+        "creative tools",
+        "stop-motion animation",
+        "open source"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "8c81b4caf1dee0d06f54a322ba21a19dcf457900",
+      "canonicalId": "50700b67e120f5a0922e1faf0eff0fe9f1908f26",
+      "slug": "china-reports-windows-trojan-targeting-ai-development-environments",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "China Reports Windows Trojan Targeting AI Development Environments",
+      "score": 7,
+      "tags": [
+        "cybersecurity",
+        "malware",
+        "AI developer tools",
+        "credential theft",
+        "cryptojacking"
+      ],
+      "originalSite": "chinanews.com.cn"
+    },
+    {
+      "id": "a292c2bf44c9027713c28476205b614de7fe6227",
+      "canonicalId": "ebbd21dbb85f03d7f8bbcf08d20c823564c47e37",
+      "slug": "critical-cacti-flaw-allows-unauthenticated-admin-creation-under-specific-nginx-configs",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "Critical Cacti Flaw Allows Unauthenticated Admin Creation Under Specific nginx Configs",
+      "score": 7,
+      "tags": [
+        "security vulnerability",
+        "Cacti",
+        "nginx",
+        "PHP-FPM",
+        "privilege escalation"
+      ],
+      "originalSite": "thehackernews.com"
+    },
+    {
+      "id": "c2d315fa1ca176fbe14af2f9a299048409524090",
+      "canonicalId": "90253346c85d5b6c84b31c6a50a8c628ada7e275",
+      "slug": "google-prototypes-rust-rewrite-of-chromex27s-top-interface",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "Google prototypes Rust rewrite of Chrome&\\#x27;s top interface",
+      "score": 7,
+      "tags": [
+        "Rust",
+        "Chrome",
+        "Chromium",
+        "Browser UI",
+        "Performance"
+      ],
+      "originalSite": "windowslatest.com"
+    },
+    {
+      "id": "bfafe87eaa37aeb45f59084fa0f70482cbedc74c",
+      "canonicalId": "156fd9cfeedc3b61295fd779f8ef88e63ed18b9e",
+      "slug": "moore-threads-announces-kuae-30-100000-gpu-cluster-for-10t-parameter-training",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "Moore Threads announces KUAE 3.0 100,000-GPU cluster for 10T+ parameter training",
+      "score": 7,
+      "tags": [
+        "AI infrastructure",
+        "GPU clusters",
+        "Moore Threads",
+        "large-scale training",
+        "MUSA ecosystem"
+      ],
+      "originalSite": "tech.ifeng.com"
+    },
+    {
+      "id": "df1e6f9b2be7f929abfeb3360b8c3690ae698f86",
+      "canonicalId": "aa6b5f67c1da08e28f057ee470ba28bc2c4535f1",
+      "slug": "magi-2-day-0-support-in-vllm-omni-serving-a-482b-moe-diffusion-model",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "MAGI-2 Day-0 Support in vLLM-Omni: Serving a 482B MoE Diffusion Model",
+      "score": 7,
+      "tags": [
+        "MoE inference",
+        "diffusion models",
+        "quantization NVFP4/MXFP8",
+        "all-to-all communication",
+        "weight offloading"
+      ],
+      "originalSite": "vllm.ai"
+    },
+    {
+      "id": "8b24ad45419bda0c48b12072265fa92491f311c1",
+      "canonicalId": "b1817f9acbe1217eb4d5329548e3e0e1a1a65c34",
+      "slug": "vime-v040-faster-reliable-rl-training",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "vime v0.4.0: Faster, Reliable RL Training",
+      "score": 7,
+      "tags": [
+        "RL training",
+        "distributed systems",
+        "speculative decoding",
+        "weight synchronization",
+        "benchmarking"
+      ],
+      "originalSite": "vllm.ai"
+    },
+    {
+      "id": "ae83b17d9f72ab875fa1f26dab3f51b88024bfb5",
+      "canonicalId": "22fe071d1553dd031fe1552b8cbdb52facd04153",
+      "slug": "cnbcx27s-2026-in-six-charts-record-sampp-500-a-correction-and-two-fed-rate-hikes",
+      "date": "2026-12-29",
+      "lang": "en",
+      "title": "CNBC&\\#x27;s 2026 in six charts: record S&amp;P 500, a correction, and two Fed rate hikes",
+      "score": 7,
+      "tags": [
+        "markets",
+        "AI",
+        "Federal Reserve",
+        "oil",
+        "Nvidia"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
       "id": "90eada03572369cac53a7037ce144998a990fdee",
       "canonicalId": "53fdb9ebe7e8be2a7bee284fbd5da9a15babf10a",
       "slug": "asahi-linux-74-进展报告触控板与音频驱动逆向工程",
@@ -4237,276 +4713,6 @@
         "legal challenge"
       ],
       "originalSite": "cnbc.com"
-    },
-    {
-      "id": "d089d13460589c90ba1c22c28abf9103f61d1bf9",
-      "canonicalId": "0786e71d42a925e32bb218d0fe29a5ac7502e3ce",
-      "slug": "github-项目演示-oneplus-pad-2-pro-运行原生-macos",
-      "date": "2026-12-14",
-      "lang": "zh",
-      "title": "GitHub 项目演示 OnePlus Pad 2 Pro 运行原生 macOS",
-      "score": 8,
-      "tags": [
-        "macOS",
-        "OS bring-up",
-        "ARM tablets",
-        "hardware hacking"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "c392d29f0353c5c2256805f59d28d7cdb55e6655",
-      "canonicalId": "9fc7dd53bac8cf0477de0e882ed85cf17cb313c7",
-      "slug": "gravity-linux-宣布-m4-mac-支持与-vulkan-14",
-      "date": "2026-12-14",
-      "lang": "zh",
-      "title": "Gravity Linux 宣布 M4 Mac 支持与 Vulkan 1.4",
-      "score": 7,
-      "tags": [
-        "linux",
-        "apple-silicon",
-        "vulkan",
-        "open-source",
-        "hardware"
-      ],
-      "originalSite": "gravitylinux.org"
-    },
-    {
-      "id": "2ab3906c28e66a1528edc94a347b7e5f36ff994a",
-      "canonicalId": "f6b56b6d7f0c14b74fe5c4c6e3e961618d25bd38",
-      "slug": "开发者用旧-echo-dot-语音生成-144-平方公里家乡-3d-世界",
-      "date": "2026-12-14",
-      "lang": "zh",
-      "title": "开发者用旧 Echo Dot 语音生成 144 平方公里家乡 3D 世界",
-      "score": 7,
-      "tags": [
-        "AI-generated 3D worlds",
-        "voice interfaces",
-        "LLM applications",
-        "game development",
-        "hobbyist project"
-      ],
-      "originalSite": "quesma.com"
-    },
-    {
-      "id": "9c4888d2eb4fd476c86778cadd4d3005402b75a8",
-      "canonicalId": "292fc8532a3172e1bfaccb6b516088c3e7c44a32",
-      "slug": "cve-2026-146431dropbear-ssh-定时侧信道可泄露-ecdsa-私钥",
-      "date": "2026-12-14",
-      "lang": "zh",
-      "title": "CVE-2026-146431：Dropbear SSH 定时侧信道可泄露 ECDSA 私钥",
-      "score": 7,
-      "tags": [
-        "security",
-        "SSH",
-        "Dropbear",
-        "vulnerability",
-        "embedded systems"
-      ],
-      "originalSite": "nvd.nist.gov"
-    },
-    {
-      "id": "2b31aff14a31fce4d6f8bbd291c401e032af0c86",
-      "canonicalId": "88d2f0568a25d78c5129201ad36147c878d0e9a5",
-      "slug": "rust-去中心化主张引发治理与停滞争论",
-      "date": "2026-12-14",
-      "lang": "zh",
-      "title": "Rust 去中心化主张引发治理与停滞争论",
-      "score": 7,
-      "tags": [
-        "Rust",
-        "open-source governance",
-        "programming languages",
-        "community",
-        "software culture"
-      ],
-      "originalSite": "jyn.dev"
-    },
-    {
-      "id": "a9590e442d672ca153665f5777428e0bcb31abc5",
-      "canonicalId": "bc7fdf24570d4300fc056cf1ff0343dfb11277c8",
-      "slug": "微软-azure-多区域存储基础设施故障逾-8-小时",
-      "date": "2026-12-14",
-      "lang": "zh",
-      "title": "微软 Azure 多区域存储基础设施故障逾 8 小时",
-      "score": 7,
-      "tags": [
-        "Azure",
-        "cloud outage",
-        "storage infrastructure",
-        "incident response",
-        "Microsoft"
-      ],
-      "originalSite": "m.sohu.com"
-    },
-    {
-      "id": "797796396a6881b850ef1a1181727f1e5c5f1ee7",
-      "canonicalId": "7d2787892ded9380a91d5b83510cfcb88a438752",
-      "slug": "atlas-950-superpod-上用-vllm-ascend-服务-deepseek-v41-flash",
-      "date": "2026-12-14",
-      "lang": "zh",
-      "title": "Atlas 950 SuperPoD 上用 vLLM Ascend 服务 DeepSeek-V4.1-Flash",
-      "score": 8,
-      "tags": [
-        "LLM inference",
-        "vLLM Ascend",
-        "wide expert parallelism",
-        "MoE quantization",
-        "Ascend NPU"
-      ],
-      "originalSite": "vllm.ai"
-    },
-    {
-      "id": "d744938cd5000bb24ed349320a52e5d09c89a3df",
-      "canonicalId": "7e9cc62d3fccd9f2c01f8010971af57ed33a56aa",
-      "slug": "三部门2027-年起小汽车等消费税改在零售环节征收",
-      "date": "2026-12-14",
-      "lang": "zh",
-      "title": "三部门：2027 年起小汽车等消费税改在零售环节征收",
-      "score": 7,
-      "tags": [
-        "consumption tax",
-        "auto industry",
-        "tax policy",
-        "retail collection",
-        "fireworks tax"
-      ],
-      "originalSite": "peopleapp.com"
-    },
-    {
-      "id": "4af5ccfc3eb67697bf7f2dab1901e014241f620f",
-      "canonicalId": "0786e71d42a925e32bb218d0fe29a5ac7502e3ce",
-      "slug": "native-macos-bring-up-project-targets-oneplus-pad-2-pro",
-      "date": "2026-12-14",
-      "lang": "en",
-      "title": "Native macOS Bring-Up Project Targets OnePlus Pad 2 Pro",
-      "score": 8,
-      "tags": [
-        "macOS",
-        "OS bring-up",
-        "ARM tablets",
-        "hardware hacking"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "a8f05f0f6835d8d80c36f35b7ab84fe87ab587c1",
-      "canonicalId": "9fc7dd53bac8cf0477de0e882ed85cf17cb313c7",
-      "slug": "gravity-linux-adds-m4-mac-support-with-vulkan-14",
-      "date": "2026-12-14",
-      "lang": "en",
-      "title": "Gravity Linux adds M4 Mac support with Vulkan 1.4",
-      "score": 7,
-      "tags": [
-        "linux",
-        "apple-silicon",
-        "vulkan",
-        "open-source",
-        "hardware"
-      ],
-      "originalSite": "gravitylinux.org"
-    },
-    {
-      "id": "5a6c32064d59083aaeb2ddd9d84da90da630ae0c",
-      "canonicalId": "f6b56b6d7f0c14b74fe5c4c6e3e961618d25bd38",
-      "slug": "developer-builds-144-km²-hometown-open-world-via-echo-dot-voice-commands",
-      "date": "2026-12-14",
-      "lang": "en",
-      "title": "Developer builds 144 km² hometown open world via Echo Dot voice commands",
-      "score": 7,
-      "tags": [
-        "AI-generated 3D worlds",
-        "voice interfaces",
-        "LLM applications",
-        "game development",
-        "hobbyist project"
-      ],
-      "originalSite": "quesma.com"
-    },
-    {
-      "id": "fb89266d75d6753132e8098ebb550b0c0ee1b304",
-      "canonicalId": "292fc8532a3172e1bfaccb6b516088c3e7c44a32",
-      "slug": "cve-2026-146431-dropbear-ssh-timing-leak-may-expose-ecdsa-host-keys",
-      "date": "2026-12-14",
-      "lang": "en",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak May Expose ECDSA Host Keys",
-      "score": 7,
-      "tags": [
-        "security",
-        "SSH",
-        "Dropbear",
-        "vulnerability",
-        "embedded systems"
-      ],
-      "originalSite": "nvd.nist.gov"
-    },
-    {
-      "id": "db13453dfb0d50a4201f43e6ed802cf8acadf610",
-      "canonicalId": "88d2f0568a25d78c5129201ad36147c878d0e9a5",
-      "slug": "rust-needs-to-decentralize",
-      "date": "2026-12-14",
-      "lang": "en",
-      "title": "Rust Needs to Decentralize",
-      "score": 7,
-      "tags": [
-        "Rust",
-        "open-source governance",
-        "programming languages",
-        "community",
-        "software culture"
-      ],
-      "originalSite": "jyn.dev"
-    },
-    {
-      "id": "1d970578f206983994ec940074c0a55595c8c836",
-      "canonicalId": "bc7fdf24570d4300fc056cf1ff0343dfb11277c8",
-      "slug": "azure-storage-outage-spans-multiple-regions-lasting-over-8-hours",
-      "date": "2026-12-14",
-      "lang": "en",
-      "title": "Azure storage outage spans multiple regions, lasting over 8 hours",
-      "score": 7,
-      "tags": [
-        "Azure",
-        "cloud outage",
-        "storage infrastructure",
-        "incident response",
-        "Microsoft"
-      ],
-      "originalSite": "m.sohu.com"
-    },
-    {
-      "id": "1113435f4e96cf8efc8e7902d9e5493d0504988e",
-      "canonicalId": "7d2787892ded9380a91d5b83510cfcb88a438752",
-      "slug": "serving-deepseek-v41-flash-on-atlas-950-with-vllm-ascend",
-      "date": "2026-12-14",
-      "lang": "en",
-      "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 with vLLM Ascend",
-      "score": 8,
-      "tags": [
-        "LLM inference",
-        "vLLM Ascend",
-        "wide expert parallelism",
-        "MoE quantization",
-        "Ascend NPU"
-      ],
-      "originalSite": "vllm.ai"
-    },
-    {
-      "id": "8d8b86a414d0e1daf568f945fbce0b8c62102b61",
-      "canonicalId": "7e9cc62d3fccd9f2c01f8010971af57ed33a56aa",
-      "slug": "china-to-shift-consumption-tax-on-cars-and-motorcycles-to-retail-stage-from-2027",
-      "date": "2026-12-14",
-      "lang": "en",
-      "title": "China to Shift Consumption Tax on Cars and Motorcycles to Retail Stage From 2027",
-      "score": 7,
-      "tags": [
-        "consumption tax",
-        "auto industry",
-        "tax policy",
-        "retail collection",
-        "fireworks tax"
-      ],
-      "originalSite": "peopleapp.com"
     }
   ]
 }

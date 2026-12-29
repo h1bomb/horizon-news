@@ -1,0 +1,45 @@
+{
+  "id": "33cce224c861cc6319a40a7ff5ac8d03e2c76b43",
+  "canonicalId": "919cf138cf122381aa754b93362e504ae916d150",
+  "slug": "ansible-galaxy-registry-breached-verify-downloads-since-december-7",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T17:00:00Z",
+  "lang": "en",
+  "title": "Ansible Galaxy Registry Breached; Verify Downloads Since December 7",
+  "summary": "Ansible Galaxy, the official registry for Ansible collections and roles, suffered a major breach, with the attack dated to December 7, 2026. Organizations that downloaded collections from Galaxy since then, whether directly or through a mirror or cache, should verify the integrity of those artifacts. The supplied material does not describe the attack mechanism or the full scope of affected packages.",
+  "score": 7,
+  "tags": [
+    "supply chain security",
+    "Ansible",
+    "open source",
+    "security incident",
+    "DevOps"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "geerlingguy",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51090466"
+    }
+  ],
+  "originalUrl": "https://lava.security/blog/ansible-galaxy-compromise",
+  "originalSite": "lava.security",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Lava Uncovers Breach of Ansible ’s Official Registry | LAVA",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "title": "Lava Uncovers Breach of Ansible ’s Official Registry | LAVA",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51079983"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

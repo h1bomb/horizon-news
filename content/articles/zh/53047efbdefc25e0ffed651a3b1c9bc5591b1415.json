@@ -1,0 +1,41 @@
+{
+  "id": "53047efbdefc25e0ffed651a3b1c9bc5591b1415",
+  "canonicalId": "3222956589fe994fb7a42f78881293319884d62c",
+  "slug": "莫里斯蠕虫原始源代码-38-年后获还原",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T22:13:00Z",
+  "lang": "zh",
+  "title": "莫里斯蠕虫原始源代码 38 年后获还原",
+  "summary": "一篇详细记述在莫里斯蠕虫（Morris Worm）事件 38 年后寻找并还原其原始源代码的文章已由 Stratosphere IPS 刊出。这被定位为对早期互联网恶意软件和源代码考古的回顾性记录，而非当前安全突破；有评论者同时贴出 Internet Archive 上名为“morris\\_worm\\_source\\_code\\_release”的条目。现有公开信息未说明源代码的完整程度、取得渠道及发布授权等关键细节。",
+  "score": 7,
+  "tags": [
+    "cybersecurity history",
+    "Morris Worm",
+    "source code recovery",
+    "malware history",
+    "internet history"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "WaluigiBSOD",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51095312"
+    }
+  ],
+  "originalUrl": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+  "originalSite": "stratosphereips.org",
+  "context": "莫里斯蠕虫于 1988 年 11 月 2 日出现，是一种感染 VAX 计算机以及运行 4.2、4.3 Berkeley UNIX 的 SUN-3 工作站的自复制程序。在本次恢复之前，其原始源代码在 38 年间一直未公开；据整理者称，他们通过负责异或操作的函数编译代码前 10 字节等线索，最终找回了原始源码。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Morris worm - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Morris_worm"
+    },
+    {
+      "title": "The recovery of the Morris Worm &#x27;s original source code , after 38 ...",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

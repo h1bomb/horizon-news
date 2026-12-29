@@ -1,0 +1,41 @@
+{
+  "id": "2f556bbcd0d07ba1b9dd4930b0c3e10bda459b71",
+  "canonicalId": "3fc564507c07048e80a018876789c7c72da14bcc",
+  "slug": "claymation基于-threejs-的浏览器黏土动画工具",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T16:52:00Z",
+  "lang": "zh",
+  "title": "Claymation：基于 Three.js 的浏览器黏土动画工具",
+  "summary": "名为 Claymation 的开源项目是一个基于 Three.js 的浏览器端黏土停格动画工具，因黏土绘制界面和易上手的创作流程在 Hacker News 获得关注。评论者 bensyverson 称其绘制界面“令人愉悦”，amadeusw 则报告孩子们喜欢使用，并在之后转去玩真实黏土。项目也收到具体代码反馈：pmorita 指出 recipe.js 中的表面标记调用 pair\\(p\\[2\\], 0\\)，而在把 x/y 坐标打包为 24 位对的格式中，每个样本因此浪费 12 位。上述评价来自社区评论，并非独立评测。",
+  "score": 7,
+  "tags": [
+    "three.js",
+    "web graphics",
+    "creative tools",
+    "stop-motion animation",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "\\_doctor\\_love",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51090336"
+    }
+  ],
+  "originalUrl": "https://github.com/fournarin/claymation",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "多位评论者称赞黏土绘制界面的体验，amadeusw 特别提到孩子喜欢这款非暴力工具，并在之后玩起真实黏土。AntonyGarand 则提出画面“过于完美”，认为它更像采用黏土风格的定格动画，而非传统黏土动画，缺少真人逐帧制作带来的材质差异。",
+  "references": [
+    {
+      "title": "GitHub - fournarin/claymation: Draw something and it comes ...",
+      "url": "https://github.com/fournarin/claymation"
+    },
+    {
+      "title": "claymation: draw something and it comes alive in clay",
+      "url": "https://fournarin.github.io/claymation/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

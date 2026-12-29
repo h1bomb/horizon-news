@@ -1,0 +1,31 @@
+{
+  "id": "e6507fcd279976b528a616982401099b2155bdb7",
+  "canonicalId": "50700b67e120f5a0922e1faf0eff0fe9f1908f26",
+  "slug": "中国机构报告针对-windows-ai-开发环境的挖矿窃密木马",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T06:00:00Z",
+  "lang": "zh",
+  "title": "中国机构报告针对 Windows AI 开发环境的挖矿窃密木马",
+  "summary": "中国国家计算机病毒应急处理中心等机构近日通报，境内发现一款针对 Windows 平台人工智能开发环境的木马病毒。该病毒伪装成 Windows 系统服务长期驻留后台，通过延时休眠和反调试等手段规避检测，并利用 CPU 和 GPU 算力“挖矿”。据通报，它可运行 7 款挖矿程序、挖掘 30 余个币种，还会窃取 Claude Code、Cursor IDE、Telegram、Discord 以及 18 款浏览器中保存的登录凭据。相关机构称，这可能造成敏感信息泄露和经济损失；上述内容来自检测机构的通报，尚非独立技术验证。",
+  "score": 7,
+  "tags": [
+    "cybersecurity",
+    "malware",
+    "AI developer tools",
+    "credential theft",
+    "cryptojacking"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml",
+  "originalSite": "chinanews.com.cn",
+  "context": "国家计算机病毒应急处理中心是中国负责计算机病毒应急响应的机构，此次由其等机构披露该木马。人工智能编程助手通常会在本地保存登录凭据或访问令牌，而木马正是利用这一点，在后台窃取 Claude Code、Cursor IDE 等工具的凭据，并占用 CPU 和 GPU 算力进行挖矿。这类集凭据窃取与挖矿于一体的恶意程序，对开发者而言意味着账号失陷和算力被滥用的双重风险。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

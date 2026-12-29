@@ -1,0 +1,31 @@
+{
+  "id": "04b8f4d23180a9df5493896586ea724f57a934a4",
+  "canonicalId": "b1817f9acbe1217eb4d5329548e3e0e1a1a65c34",
+  "slug": "vime-v040rl-训练的同步与-rollout-加速",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "lang": "zh",
+  "title": "vime v0.4.0：RL 训练的同步与 rollout 加速",
+  "summary": "rss · vLLM Blog · 12月29日 00:00\n\n**「背景」** 大规模强化学习训练中，推理 rollout、策略权重同步以及训练—推理一致性往往决定端到端效率与可靠性；随着模型和集群扩大，单 worker 调度和每次全量同步权重会逐渐成为瓶颈。\n\n**「方案」** vime v0.4.0 将全异步 rollout 的请求调度、评分与样本过滤分散到多个 Ray 节点，并由全局调度器按样本组组装训练批次；结合 PipelineRL 在权重同步期间暂停解码、保留请求状态与 KV cache，作者报告在 2×16 NPU、Qwen3.5-35B-A3B 上每步 rollout 时间从 451.65 秒降至 383.24 秒（−15.15%），端到端吞吐从 5,576 升至 6,648 tokens/s（+19.22%）。权重更新接入 vLLM 原生 Weight Transfer，并按位比较 Megatron 分片快照，只发送变化的值和索引；在 Qwen3-30B-A3B 上，单次更新负载（含索引）从 56.87 GiB 降至 0.38 GiB（−99.33%），同步时间从 31.63 秒降至 12.58 秒（−60.2%），且稀疏同步与完整检查点产生相同的 token、对数概率和结束原因。在线投机解码让 DSpark、EAGLE3 草稿模型随策略更新，DSpark k=3 将平均 rollout 从 93.1 秒降至 46.0 秒（2.02×），完整训练步从 178.3 秒降至 147.0 秒（1.21×）。此外，Weight Checker 在首次同步前清零目标权重以防止漏传被掩盖，Trace Replay 固定输入与输出序列以定位首个概率分歧，并增加请求级中止恢复、失效引擎重启、检查点回滚以及 Ascend NPU 原生支持与 ROCm 改进。\n\n**「启示」** 这一版的核心结论是，RL 训练效率来自采样、权重同步、缓存复用与一致性诊断的系统化协同，而非单一算法加速；统一的加速器抽象也让同一套训练流程扩展到 Ascend NPU 与 ROCm。\n\n**标签**: `#RL training`, `#distributed systems`, `#speculative decoding`, `#weight synchronization`, `#benchmarking`",
+  "score": 7,
+  "tags": [
+    "RL training",
+    "distributed systems",
+    "speculative decoding",
+    "weight synchronization",
+    "benchmarking"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+  "originalSite": "vllm.ai",
+  "context": "大规模强化学习训练中，推理 rollout、策略权重同步以及训练—推理一致性往往决定端到端效率与可靠性；随着模型和集群扩大，单 worker 调度和每次全量同步权重会逐渐成为瓶颈。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

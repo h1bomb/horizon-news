@@ -1,0 +1,41 @@
+{
+  "id": "7dff1334f092e6b0df1b6ba44577efa83b9a9f8e",
+  "canonicalId": "b3a5f02cf741d6d10e159da874b1aa6431960bfc",
+  "slug": "openssh-107-发布大量安全修复并初步回应后量子关切",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T13:41:00Z",
+  "lang": "zh",
+  "title": "OpenSSH 10.7 发布：大量安全修复并初步回应后量子关切",
+  "summary": "OpenSSH 10.7 已发布，项目称此次包含数量空前的缺陷修复，其中部分具有安全影响；从 OpenSSH 10.6 到 10.7 的约两个半月内提交的变更，已超过 2025 年全年的总量。该版本也是项目对经典密码学日益增长的不确定性的初步回应，特别提到有限域密码学和 256 位素数域上的椭圆曲线密码学。现有材料未提供完整发布说明，具体受影响算法、默认行为变化和升级建议尚不能确认。",
+  "score": 9,
+  "tags": [
+    "OpenSSH",
+    "security",
+    "post-quantum cryptography",
+    "cryptography",
+    "software release"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "hellcow",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51087429"
+    }
+  ],
+  "originalUrl": "https://www.openssh.org/releasenotes.html",
+  "originalSite": "openssh.org",
+  "context": "后量子密码学是指一类被认为能够抵抗量子计算机攻击的密码算法，区别于当前主流的经典密码体系。OpenSSH 10.7 的发布说明称，该版本是项目对经典密码学（尤其是有限域密码和 256 位素数域椭圆曲线密码）日益增长的不确定性的初步回应。",
+  "discussion": "评论者认可在 SSH 层移除压缩，认为这更符合关注点分离并减少密码学风险；也有人追问转回 ECDSA 后是否需要重新关注随机数重用和虚拟机熵源配置。另有用户分享 Ubuntu 24.04 的后量子密码 PPA（含 openssh-pq 软件包），并询问是否存在仅支持现代密码与认证协议、尽量缩小攻击面的 OpenSSH 精简方案。",
+  "references": [
+    {
+      "title": "Post - quantum cryptography - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+    },
+    {
+      "title": "openssh .org/txt/ release - 10 . 7",
+      "url": "https://www.openssh.org/txt/release-10.7"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

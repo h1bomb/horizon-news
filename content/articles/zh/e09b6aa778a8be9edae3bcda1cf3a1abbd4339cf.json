@@ -1,0 +1,36 @@
+{
+  "id": "e09b6aa778a8be9edae3bcda1cf3a1abbd4339cf",
+  "canonicalId": "90253346c85d5b6c84b31c6a50a8c628ada7e275",
+  "slug": "谷歌用-rust-原型重写-chrome-顶部界面尚未合入",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T01:11:00Z",
+  "lang": "zh",
+  "title": "谷歌用 Rust 原型重写 Chrome 顶部界面，尚未合入",
+  "summary": "Chromium 公开代码评审中出现两份独立的 Rust 界面原型，尝试重写 Chrome 的标签页、地址栏和工具栏；其中一份于 12 月 18 日提交，两份均未合入正式版本，工具栏原型默认关闭。原型覆盖 Windows、macOS、Linux 和 ChromeOS，重写范围不涉及 Blink 与 V8。谷歌同时也在探索用 HTML、CSS 和 TypeScript 构建顶层界面，早期测试显示新标签页启动时的显示速度约慢 13 至 14 毫秒。",
+  "score": 7,
+  "tags": [
+    "Rust",
+    "Chrome",
+    "Chromium",
+    "Browser UI",
+    "Performance"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/",
+  "originalSite": "windowslatest.com",
+  "context": "Chrome 的标签页、地址栏和工具栏属于浏览器外壳（browser chrome），与通过 Blink 和 V8 渲染网页内容的引擎是分开的组件，因此这次界面改造不涉及网页渲染引擎本身。谷歌同时评估 Rust 与 HTML/CSS/TypeScript 两种实现路径，说明这一层界面正处在技术选型阶段，而非对现有产品的既定改动。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Google Tests Rust and WebUI for Chrome’s Toolbar; Rust ...",
+      "url": "https://windowsforum.com/news/google-tests-rust-and-webui-for-chromes-toolbar-rust-prototype-starts-slower-on-linux.458902/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,44 @@
+{
+  "id": "a292c2bf44c9027713c28476205b614de7fe6227",
+  "canonicalId": "ebbd21dbb85f03d7f8bbcf08d20c823564c47e37",
+  "slug": "critical-cacti-flaw-allows-unauthenticated-admin-creation-under-specific-nginx-configs",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T13:57:00Z",
+  "lang": "en",
+  "title": "Critical Cacti Flaw Allows Unauthenticated Admin Creation Under Specific nginx Configs",
+  "summary": "Cacti versions 1.2.0 through 1.2.31 are affected by a critical vulnerability, rated CVSS 9.8 and tracked as GHSA-qpc4-4j9q-wc9g, that lets an attacker create a persistent administrator account without authentication. Exploitation depends on an nginx configuration that passes requests to PHP-FPM without first checking whether the requested file exists; researchers reproduced the flaw in a lab and said three configurations block the attack. No fixed release is available yet, no CVE identifier has been assigned, and there are no confirmed in-the-wild attacks, but public proof-of-concept code is already circulating. Recommended mitigations include restricting access to the affected interface, adding a file-existence check to the PHP location block \\(or setting cgi.fix\\_pathinfo=0\\), and auditing existing accounts and SNMP strings for signs of compromise.",
+  "score": 7,
+  "tags": [
+    "security vulnerability",
+    "Cacti",
+    "nginx",
+    "PHP-FPM",
+    "privilege escalation"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "originalSite": "thehackernews.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GHSA-qpc4-4j9q-wc9g (Cacti authentication bypass) explained",
+      "url": "https://ethiack.com/info-hub/cve-explained/ghsa-qpc4-4j9q-wc9g"
+    },
+    {
+      "title": "Cacti 1.2.31 and develop: a stranger without a login creates ...",
+      "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without...",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

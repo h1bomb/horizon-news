@@ -1,0 +1,40 @@
+{
+  "id": "135b6f358c4d3cd6766ba59b5395dcf47ac54f66",
+  "canonicalId": "156fd9cfeedc3b61295fd779f8ef88e63ed18b9e",
+  "slug": "摩尔线程发布夸娥-30-十万卡集群",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T04:22:00Z",
+  "lang": "zh",
+  "title": "摩尔线程发布夸娥 3.0 十万卡集群",
+  "summary": "12 月 29 日，在 MUSA 开发者大会·2026 上，摩尔线程发布夸娥 3.0 十万卡超级智算集群。官方称，该集群支持 10 万亿参数以上 AI 训练，AI 算力为 240 EFLOPS，系统内存 25PB、存储 350PB，采用十万卡单体液冷超节点设计，运行稳定性 95%以上，系统功率 185MW。摩尔线程同时发布 AI 训练套件，其中包含训练诊断工具 KUAE Insight、性能仿真工具 SimuMax 等，并支持强化学习常用框架。上述算力、规模与稳定性数据均来自摩尔线程公布的信息。",
+  "score": 7,
+  "tags": [
+    "AI infrastructure",
+    "GPU clusters",
+    "Moore Threads",
+    "large-scale training",
+    "MUSA ecosystem"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://tech.ifeng.com/c/8zFKuWqdsfW",
+  "originalSite": "tech.ifeng.com",
+  "context": "摩尔线程的夸娥（KUAE）智算中心于 2023 年 12 月推出，当时定位为以国产全功能 GPU 为底座的千卡级、面向千亿参数模型的训练平台。2026 年 11 月发布的夸娥 AI 训练套件 v2.2.0 已将大规模集群的实战经验整理为标准化工具；此次夸娥 3.0 进一步把集群规模提升至十万卡，并在训练套件中加入 KUAE Insight、SimuMax 等新工具。",
+  "discussion": "对于评估该集群的团队而言，现有信息只包含厂商给出的规模与能力指标，未说明交付时间、具体配置或第三方测试结果，需在采购或迁移前核实实际可用性与对强化学习框架的兼容性。",
+  "references": [
+    {
+      "title": "KUAE（夸娥）智算中心 - 百度百科",
+      "url": "https://baike.baidu.com/item/KUAE%EF%BC%88%E5%A4%B8%E5%A8%A5%EF%BC%89%E6%99%BA%E7%AE%97%E4%B8%AD%E5%BF%83/63862920"
+    },
+    {
+      "title": "摩尔线程发布新版本夸娥AI训练套件，国产算力支撑万卡万亿大模型工业...",
+      "url": "https://finance.eastmoney.com/a/202611243938306420.html"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

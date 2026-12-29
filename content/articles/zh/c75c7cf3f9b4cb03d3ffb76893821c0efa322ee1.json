@@ -1,0 +1,45 @@
+{
+  "id": "c75c7cf3f9b4cb03d3ffb76893821c0efa322ee1",
+  "canonicalId": "919cf138cf122381aa754b93362e504ae916d150",
+  "slug": "ansible-galaxy-官方仓库遭重大入侵",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T17:00:00Z",
+  "lang": "zh",
+  "title": "Ansible Galaxy 官方仓库遭重大入侵",
+  "summary": "Ansible Galaxy 官方仓库发生重大入侵。Lava Security 博客发布的通报建议，自 12 月 7 日以来下载过 collections 或 roles 的用户对内容进行完整性校验。通报列出的需校验范围包括直接下载的内容，以及通过镜像或缓存获取的内容，涉及使用该仓库的开发和运维团队。现有材料没有说明入侵手法、受影响的软件包数量，也没有说明官方是否确认，相关细节仍需以 Ansible 或 Galaxy 维护方的后续说明为准。",
+  "score": 7,
+  "tags": [
+    "supply chain security",
+    "Ansible",
+    "open source",
+    "security incident",
+    "DevOps"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "geerlingguy",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51090466"
+    }
+  ],
+  "originalUrl": "https://lava.security/blog/ansible-galaxy-compromise",
+  "originalSite": "lava.security",
+  "context": "Ansible Galaxy 是 Ansible 官方托管和分发 collections 与 roles 的注册表，\\`ansible-galaxy\\` 用户以及镜像、缓存通常直接把它当作供应链中的可信来源。Lava 在 12 月 26 日表示，攻击者利用一个零日漏洞入侵了 Galaxy 的生产基础设施；这正是公告要求对 12 月 7 日以来获取的内容进行完整性校验的直接背景。",
+  "discussion": "评论区中，有用户强调包管理器仓库当前风险最高，并提供了 Ansible 论坛上的跨帖说明，供用户核查本机已安装 collections 和 roles 的版本、路径、来源与日期；这些内容都是社区提供的排查建议，并非通报本身确认的事实。",
+  "references": [
+    {
+      "title": "Lava Uncovers Breach of Ansible ’s Official Registry | LAVA",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "title": "Lava Uncovers Breach of Ansible ’s Official Registry | LAVA",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51079983"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

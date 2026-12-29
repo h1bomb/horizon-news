@@ -1,0 +1,31 @@
+{
+  "id": "df1e6f9b2be7f929abfeb3360b8c3690ae698f86",
+  "canonicalId": "aa6b5f67c1da08e28f057ee470ba28bc2c4535f1",
+  "slug": "magi-2-day-0-support-in-vllm-omni-serving-a-482b-moe-diffusion-model",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "lang": "en",
+  "title": "MAGI-2 Day-0 Support in vLLM-Omni: Serving a 482B MoE Diffusion Model",
+  "summary": "rss · vLLM Blog · Dec 29, 00:00\n\n**「Background」** vLLM-Omni added day-0 support for Sand.ai’s MAGI-2, a 482B-parameter diffusion transformer that denoises video and stereo audio jointly; 463.86B parameters are routed experts, so memory and communication dominate serving.\n\n**「Solution」** The team shards the 36 MoE layers by routing head: each token uses 16 independent top-8 routers over 256-expert banks, and with eight-way Ulysses each GPU owns two heads and all 512 experts. Projecting before expert selection and reducing after a second all-to-all limits each exchange to one 512-value vector per head per token per direction—the local tensor moves from \\[T/8,16,512\\] to \\[T,2,512\\]—so eight active experts per head do not enlarge the payload; FlashInfer then batches GEMMs by expert with FP32 accumulation. On eight B300s, BF16-to-NVFP4 routed experts cut peak PyTorch allocation from 173.42 to 89.41 GiB \\(48.4%\\) while one 16-step run went from 113.36 to 111.58 s and RGB error rose from 1.44 to 7.23; MXFP8 landed at 114.73 GiB and 2.37 error, and audio and lip-sync were not scored. On B200, 22 resident layers cut transfer 43.6% but shortened the 40-layer step only 0.9% while adding 608.7 ms of initial copy. Sol-Attn reports up to 3.55× operator-level attention speedup while keeping audio, text and reference blocks dense, but the authors flag single-run timings and confounded GPU-count comparisons.\n\n**「Takeaway」** Head-sharded MHL-MoE with fixed-size per-head all-to-all exchanges can make a 482B joint video-audio diffusion model serveable, with routed-expert quantization buying roughly half the peak memory; the authors’ evidence supports memory savings more strongly than speedups and leaves audio quality unresolved.\n\n**Tags**: `#MoE inference`, `#diffusion models`, `#quantization NVFP4/MXFP8`, `#all-to-all communication`, `#weight offloading`",
+  "score": 7,
+  "tags": [
+    "MoE inference",
+    "diffusion models",
+    "quantization NVFP4/MXFP8",
+    "all-to-all communication",
+    "weight offloading"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+  "originalSite": "vllm.ai",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

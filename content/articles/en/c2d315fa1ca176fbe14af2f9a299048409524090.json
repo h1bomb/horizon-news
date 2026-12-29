@@ -1,0 +1,40 @@
+{
+  "id": "c2d315fa1ca176fbe14af2f9a299048409524090",
+  "canonicalId": "90253346c85d5b6c84b31c6a50a8c628ada7e275",
+  "slug": "google-prototypes-rust-rewrite-of-chromex27s-top-interface",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T01:11:00Z",
+  "lang": "en",
+  "title": "Google prototypes Rust rewrite of Chrome&\\#x27;s top interface",
+  "summary": "Google engineers have posted two independent, unmerged Chromium prototypes that rewrite Chrome&\\#x27;s tabs, address bar, and toolbar in Rust for Windows, macOS, Linux, and ChromeOS, with one submitted on December 18. The toolbar prototype is disabled by default, and Google is separately exploring an HTML, CSS, and TypeScript implementation of the top-level interface. Early tests reportedly show the new tab page taking about 13 to 14 milliseconds longer to appear at startup; the prototypes do not involve Blink or V8, and no product direction has been confirmed.",
+  "score": 7,
+  "tags": [
+    "Rust",
+    "Chrome",
+    "Chromium",
+    "Browser UI",
+    "Performance"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/",
+  "originalSite": "windowslatest.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Chrome Rust rewrite: toolbar and tabs tested",
+      "url": "https://news.ondevice-tools.com/articles/chrome-rust-rewrite-toolbar-tabs/"
+    },
+    {
+      "title": "Google Tests Rust and WebUI for Chrome’s Toolbar; Rust ...",
+      "url": "https://windowsforum.com/news/google-tests-rust-and-webui-for-chromes-toolbar-rust-prototype-starts-slower-on-linux.458902/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

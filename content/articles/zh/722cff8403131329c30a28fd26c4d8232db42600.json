@@ -1,0 +1,31 @@
+{
+  "id": "722cff8403131329c30a28fd26c4d8232db42600",
+  "canonicalId": "aa6b5f67c1da08e28f057ee470ba28bc2c4535f1",
+  "slug": "vllm-omni-首日支持-482b-moe-扩散模型-magi-2",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T00:00:00Z",
+  "lang": "zh",
+  "title": "vLLM-Omni 首日支持 482B MoE 扩散模型 MAGI-2",
+  "summary": "rss · vLLM Blog · 12月29日 00:00\n\n**「背景」** Sand.ai 的 MAGI-2 是 482B 参数、可同时生成视频与立体声音频的扩散 Transformer，中间 36 层为 MoE，每层 16 个路由头各从 256 个专家中选 8 个，单 token 激活 128/4096 个专家。其难点在于专家权重与全序列注意力的内存和通信开销。\n\n**「方案」** vLLM-Omni 按路由头切分专家：八路 Ulysses 下每卡持有两个头及其全部 512 个专家，本地完成选路与归约。关键设计是先投影并 all-to-all 再选专家，随后第二次 all-to-all 回传并归约，因此无论每头激活八专家与否，每方向每 token 的载荷都只是一个 512 维向量。八张 B300 上，FlashInfer 专家从 BF16 换到 MXFP8、NVFP4，峰值显存由 173.42 GiB 降至 114.73、89.41 GiB，生成时间为 113.36、114.15、111.58 秒，RGB 误差 1.44、2.37、7.23。Sol-Attn 用 64 token 块摘要近似部分视频块交互，同时保持音频、文本和参考块稠密，在 93,795 token 算子测试中于 RTX PRO 6000、RTX 5090 分别提速 3.55×、3.31×。B200 驻留层实验则显示，22 层比 8 层每步少传 43.6%，但 40 层前向仅快 16.9 ms（0.9%），初始拷贝多 608.7 ms；作者强调部分计时为单次、4 卡与 8 卡对比受布局变化混杂，且未评估音频与口型。\n\n**「启示」** 作者的核心结论是，这类超大 MoE 扩散模型的首日可用性取决于按路由结构组织并行与通信；量化、稀疏注意力和卸载的收益必须连同画质、通信耦合与测量边界一起衡量。\n\n**标签**: `#MoE inference`, `#diffusion models`, `#quantization NVFP4/MXFP8`, `#all-to-all communication`, `#weight offloading`",
+  "score": 7,
+  "tags": [
+    "MoE inference",
+    "diffusion models",
+    "quantization NVFP4/MXFP8",
+    "all-to-all communication",
+    "weight offloading"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+  "originalSite": "vllm.ai",
+  "context": "Sand.ai 的 MAGI-2 是 482B 参数、可同时生成视频与立体声音频的扩散 Transformer，中间 36 层为 MoE，每层 16 个路由头各从 256 个专家中选 8 个，单 token 激活 128/4096 个专家。其难点在于专家权重与全序列注意力的内存和通信开销。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

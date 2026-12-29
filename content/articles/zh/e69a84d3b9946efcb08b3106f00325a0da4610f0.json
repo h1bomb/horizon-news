@@ -1,0 +1,48 @@
+{
+  "id": "e69a84d3b9946efcb08b3106f00325a0da4610f0",
+  "canonicalId": "ebbd21dbb85f03d7f8bbcf08d20c823564c47e37",
+  "slug": "cacti-严重漏洞特定-nginx-配置下可免登录创建管理员",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T13:57:00Z",
+  "lang": "zh",
+  "title": "Cacti 严重漏洞：特定 nginx 配置下可免登录创建管理员",
+  "summary": "Cacti 1.2.0 至 1.2.31 存在一个 CVSS 评分为 9.8 的严重漏洞：当 nginx 在未先检查文件是否存在的情况下将请求交给 PHP-FPM 时，攻击者无需登录即可创建永久管理员账户。该问题以 GHSA-qpc4-4j9q-wc9g 跟踪，尚无 CVE 编号和修复版本，概念验证代码已公开；研究人员已在实验室复现，并指出三种配置可阻止攻击，目前没有确认的利用事件。建议限制访问、为 PHP 位置添加文件存在检查或设置 cgi.fix\\_pathinfo=0，并审查账户与 SNMP 字符串。",
+  "score": 7,
+  "tags": [
+    "security vulnerability",
+    "Cacti",
+    "nginx",
+    "PHP-FPM",
+    "privilege escalation"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "originalSite": "thehackernews.com",
+  "context": "该漏洞的关键前提是 nginx 配置未在将请求转交 PHP-FPM 前检查脚本文件是否存在；Cacti 维护者在安全公告 GHSA-qpc4-4j9q-wc9g 中将问题描述为未登录用户可创建管理员账户，并称其仅影响缺少文件检查的 nginx 配置（tool-1-2）。第三方对该公告的概述还确认其 CVSS 评分为 9.8，且已有公开概念验证代码（tool-1-1）。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GHSA-qpc4-4j9q-wc9g (Cacti authentication bypass) explained",
+      "url": "https://ethiack.com/info-hub/cve-explained/ghsa-qpc4-4j9q-wc9g"
+    },
+    {
+      "title": "Cacti 1.2.31 and develop: a stranger without a login creates ...",
+      "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without...",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    },
+    {
+      "title": "No login. Full admin access. No patch yet. A critical Cacti ...",
+      "url": "https://www.linkedin.com/posts/thehackernews_no-login-full-admin-access-no-patch-activity-7543191259834859520-6qJb"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

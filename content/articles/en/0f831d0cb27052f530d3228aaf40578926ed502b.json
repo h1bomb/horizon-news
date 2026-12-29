@@ -1,0 +1,41 @@
+{
+  "id": "0f831d0cb27052f530d3228aaf40578926ed502b",
+  "canonicalId": "b3a5f02cf741d6d10e159da874b1aa6431960bfc",
+  "slug": "openssh-107-fixes-many-security-bugs-starts-post-quantum-response",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T13:41:00Z",
+  "lang": "en",
+  "title": "OpenSSH 10.7 fixes many security bugs, starts post-quantum response",
+  "summary": "OpenSSH 10.7 has been released with an &quot;unprecedented&quot; number of bug fixes, some with security impact, and with the project&\\#x27;s initial response to growing uncertainty about classical cryptography—especially finite-field and elliptic-curve cryptography in 256-bit prime fields. The release notes say that in the 2.5 months between OpenSSH 10.6 and 10.7, more changes were committed than in all of 2025. The supplied excerpt does not list the individual fixes or the specific cryptographic changes.",
+  "score": 9,
+  "tags": [
+    "OpenSSH",
+    "security",
+    "post-quantum cryptography",
+    "cryptography",
+    "software release"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "hellcow",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51087429"
+    }
+  ],
+  "originalUrl": "https://www.openssh.org/releasenotes.html",
+  "originalSite": "openssh.org",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Post - quantum cryptography - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+    },
+    {
+      "title": "openssh .org/txt/ release - 10 . 7",
+      "url": "https://www.openssh.org/txt/release-10.7"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

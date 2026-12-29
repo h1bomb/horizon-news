@@ -1,0 +1,45 @@
+{
+  "id": "edc9d6b5484f7d739b18da5a36b789663d51980e",
+  "canonicalId": "e462367be38adbf91783eb9bbe0f3f34809a5f8c",
+  "slug": "linux-man-pages-项目因缺乏资金停止维护",
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-28T20:16:00Z",
+  "lang": "zh",
+  "title": "Linux man-pages 项目因缺乏资金停止维护",
+  "summary": "Linux man-pages 项目因缺乏资金已停止维护。该项目是系统调用、procfs 等内核与用户空间接口的规范手册页来源，因此 Linux 开发者和系统管理员将失去持续更新这些文档的维护渠道。当前条目未说明停止维护的具体范围、时间表或后续交接安排。",
+  "score": 8,
+  "tags": [
+    "linux",
+    "documentation",
+    "open source",
+    "maintenance funding",
+    "kernel"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "LawnGnome",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093501"
+    }
+  ],
+  "originalUrl": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+  "originalSite": "lwn.net",
+  "context": "Linux man-pages 项目是记录内核与用户空间接口（系统调用、procfs 等）的权威手册页集合，在线版本由 man7.org 发布。2024 年 9 月，Alejandro Colomar 在 LKML 的“Linux man-pages project maintenance”讨论中说明，自己已作为志愿者维护该项目四年；社区讨论中还提到 Michael Kerrisk 曾在 2004 至 2021 年间长期担任维护者。与这些志愿维护阶段不同，此次停止更新被归因于缺乏资金。",
+  "discussion": "有评论者认为 AI 对技术写作岗位造成了很大冲击，并以使用 Claude 编写文档的经历指出，LLM 输出会混杂有用信息、错误和过度解释，且缺少面向读者的组织，仍需大量人工指导。另有评论者回顾了 Michael Kerrisk 在 2004–2021 年间维护该项目的贡献，并称其继任者后来也停止了维护。",
+  "references": [
+    {
+      "title": "Linux man - pages are no longer maintained due to lack of funding",
+      "url": "https://news.ycombinator.com/item?id=51093501"
+    },
+    {
+      "title": "Michael Kerrisk - man 7.org",
+      "url": "https://man7.org/"
+    },
+    {
+      "title": "LKML: &quot; Michael Kerrisk (man7.org)&quot;: Re: Linux man - pages project ...",
+      "url": "https://lkml.org/lkml/2024/9/6/1217"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
