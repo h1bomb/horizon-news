@@ -1,0 +1,53 @@
+{
+  "id": "cee49687ebbcbd93ceb334f933215471ee4f1da3",
+  "canonicalId": "8aff43deddcae3a85a4e322e21cf05e9f5c03258",
+  "slug": "reported-26-year-old-glibc-flaw-allows-passwordless-root-access",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-29T20:01:00Z",
+  "lang": "en",
+  "title": "Reported 26-year-old glibc flaw allows passwordless root access",
+  "summary": "A report describes a 26-year-old glibc local privilege-escalation flaw that it says can give root access without a password. The supplied material does not specify affected versions or whether a patch exists, and its analysis cautions that the headline may overstate how easy exploitation is. The underlying report text and any exploit code were not included in the supplied material.",
+  "score": 8,
+  "tags": [
+    "glibc",
+    "security vulnerability",
+    "privilege escalation",
+    "Linux",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "MrFinch",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51109070"
+    }
+  ],
+  "originalUrl": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "originalSite": "wakefield.co",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate ...",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    },
+    {
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access ...",
+      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+    },
+    {
+      "title": "glibc local root bug, CVE-2026-136270 · Wakefield",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "title": "GitHub - suominen/ CVE -2026-136270: Tracking the glibc ...",
+      "url": "https://github.com/suominen/CVE-2026-136270"
+    },
+    {
+      "title": "CVE -2026-136270: How to Check and Update glibc on Linux",
+      "url": "https://www.ma-no.org/en/security/cve-2026-136270-how-to-check-and-update-glibc-on-linux"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

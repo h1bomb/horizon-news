@@ -1,0 +1,32 @@
+{
+  "id": "2699b8d451806e1a530c471c8ecfa49001c7b5fa",
+  "canonicalId": "d67f36dfc85e86ff8120694234b5bb897c2a7fe7",
+  "slug": "谷歌测试环境未授权外泄gemini-相关代码据报被窃",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-29T14:16:00Z",
+  "lang": "zh",
+  "title": "谷歌测试环境未授权外泄，Gemini 相关代码据报被窃",
+  "summary": "谷歌在一篇博客中披露，其一个测试环境发生未授权数据外泄；《卫报》和《纽约时报》的相关报道称，攻击者在圣诞节期间窃取了与 Gemini AI 模型相关的代码。官方博文未清楚说明被取走代码的具体性质和范围，也没有提供可独立核实的受影响系统或用户数据影响细节。",
+  "score": 7,
+  "tags": [
+    "security-incident",
+    "google-gemini",
+    "ai-model-security",
+    "data-exfiltration",
+    "incident-disclosure"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "acossta",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51104011"
+    }
+  ],
+  "originalUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "originalSite": "blog.google",
+  "context": "谷歌博客称，事件发生在 12 月 24 日至 25 日，涉及一个托管 Gemini 模型的独立云测试环境；路透社报道称被窃代码属于 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个模型。谷歌表示未发现用户数据受影响。",
+  "discussion": "在谷歌说明被取走代码的具体组件及其测试环境与生产系统的隔离情况之前，使用 Gemini 的企业和开发者无法判断自身部署是否受同一访问路径影响；目前公开信息未显示需要采取服务或兼容性变更。\n\nHN 评论者 gabriela\\_c 认为官方博文很难解读：文中一处称员工凭证被用于获取两个广泛可用 AI 模型版本的代码副本，另一处又称未发现攻击者访问其他模型，因此其推测被取走的可能是推理引擎而非完整模型权重。另有评论者 giwook 质疑，在用户数据未受影响的前提下谷歌为何主动公开此事；ljoshua 则关注，即便有 Zero Trust 等防护，测试环境权限隔离是否仍有缺口。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "90cdb794695a1cf2e16e2425bf9951793bad2c85",
+  "canonicalId": "8aff43deddcae3a85a4e322e21cf05e9f5c03258",
+  "slug": "26-年前-glibc-漏洞被指可无密码提权至-root",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-29T20:01:00Z",
+  "lang": "zh",
+  "title": "26 年前 glibc 漏洞被指可无密码提权至 root",
+  "summary": "一项公开报告称，glibc 中存在一个可追溯至约 26 年前的本地权限提升漏洞，本地攻击者据称可在无需密码的情况下获得 root 权限。报告将问题归因于不安全的字符串与环境变量处理，但未提供修补状态或受影响版本信息；现有材料也不足以确认标题所暗示的利用难度和实际影响范围。",
+  "score": 8,
+  "tags": [
+    "glibc",
+    "security vulnerability",
+    "privilege escalation",
+    "Linux",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "MrFinch",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51109070"
+    }
+  ],
+  "originalUrl": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "originalSite": "wakefield.co",
+  "context": "glibc 是 Linux 系统上大多数程序依赖的 C 标准库，包括需要以特权身份运行的 setuid 程序，因此它处理环境变量和字符集等字符串的方式会直接影响本地权限边界。外部报道将这一漏洞编号为 CVE-2026-136270，称其可让本地用户通过 setuid 程序提权至 root，并称研究者在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 和 Arch 上复现了该问题，Ubuntu 与 Debian 已提供修复。",
+  "discussion": "BoppreH 认为根因是过多的字符串操作，并指出特权环境变量黑名单遗漏了 \\`OUTPUT\\_CHARSET\\`、字符集名称可携带可编程替换规则、未知选项会被忽略从而可用于夹带字节、列表以 NUL 分隔，以及 NUL 在 UTF-7 中变成 \\`+AA\\` 后会改变计算出的长度等问题。tux1968 则表示文章似乎没有提供 \\`exploit.py\\`，因此无法复现或测试该漏洞。",
+  "references": [
+    {
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate ...",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    },
+    {
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access ...",
+      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/"
+    },
+    {
+      "title": "glibc local root bug, CVE-2026-136270 · Wakefield",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "title": "glibc local root bug, CVE -2026-136270 · Wakefield",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "title": "GitHub - suominen/ CVE -2026-136270: Tracking the glibc ...",
+      "url": "https://github.com/suominen/CVE-2026-136270"
+    },
+    {
+      "title": "CVE -2026-136270: How to Check and Update glibc on Linux",
+      "url": "https://www.ma-no.org/en/security/cve-2026-136270-how-to-check-and-update-glibc-on-linux"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

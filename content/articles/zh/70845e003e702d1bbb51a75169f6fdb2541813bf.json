@@ -1,0 +1,31 @@
+{
+  "id": "70845e003e702d1bbb51a75169f6fdb2541813bf",
+  "canonicalId": "a32904d385a62d74662b864c50b2e6e6c38595db",
+  "slug": "vllm-omni-推出-cloud-tpu-图像与视频生成后端",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "lang": "zh",
+  "title": "vLLM-Omni 推出 Cloud TPU 图像与视频生成后端",
+  "summary": "rss · vLLM Blog · 12月30日 00:00\n\n**「背景」** vLLM-Omni 将 vLLM 扩展到文本、图像、视频和音频等多模态模型，但此前其推理管线尚未覆盖 Cloud TPU。此次发布面向 TPU v7x（Ironwood）的图像与视频生成后端，目标是在 TPU 上匹配 vLLM-Omni 的模型覆盖范围。\n\n**「方案」** 该后端以 vllm-omni-torchtpu 0.34.0 发布，构建在 vllm-torchtpu 之上，作为 vLLM-Omni 的树外平台插件运行；作者称扩散引擎、worker、模型运行器、调度器和 OpenAI 兼容 API 服务均可无需修改地运行，插件只提供 TPU 专属的注意力、Pallas 内核与分布式初始化层。首版验证了 FLUX、Qwen-Image、Wan 和 LTX-2 四个模型家族，其中 FLUX.1 schnell、Qwen-Image-Edit、Wan 2.1 T2V 1.3B 进入 PR CI，其余多为 nightly 验证，输出与 diffusers 参考结果比对。加速手段包括默认的 Pallas flash attention（PyTorch SDPA 为回退）、针对 Wan 的融合 QK-norm/RoPE 内核，以及需通过 VLLM\\_OMNI\\_COMPILE 启用的 torch.compile（LTX-2 尚待支持）；并行支持 TP、CFG、Ulysses 序列并行和 ring attention，单主机最多 8 个 TPU v7x 设备。安装要求 Python 3.12，且 vllm-torchtpu 与 vllm-omni-torchtpu 版本及所补丁的 vLLM 版本必须匹配；当前默认 eager 模式，不支持多主机和 FP8，LTX-2 编译、多主机、v6e 配方和缓存等列入路线图。作者提醒，TPU 会在每个新分辨率、帧数或步数下重新编译，测延迟前应先发预热请求。\n\n**「启示」** 该发布把 vLLM-Omni 的图像与视频扩散服务栈带到了单机 Cloud TPU v7x，但目前仍是功能奠基版本：模型覆盖、并行与编译能力有限，且公告未给出性能基准，实际价值取决于后续对多主机、编译和缓存的补齐。\n\n**标签**: `#TPU`, `#vLLM`, `#diffusion-serving`, `#inference-optimization`, `#release-announcement`",
+  "score": 4,
+  "tags": [
+    "TPU",
+    "vLLM",
+    "diffusion-serving",
+    "inference-optimization",
+    "release-announcement"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+  "originalSite": "vllm.ai",
+  "context": "vLLM-Omni 将 vLLM 扩展到文本、图像、视频和音频等多模态模型，但此前其推理管线尚未覆盖 Cloud TPU。此次发布面向 TPU v7x（Ironwood）的图像与视频生成后端，目标是在 TPU 上匹配 vLLM-Omni 的模型覆盖范围。",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "3c55b60b57bc0fa50d364b367bfa46e6434ae478",
+  "canonicalId": "25301ba31b22a59b4a15cff7dda7638bba3adf3b",
+  "slug": "telegram-开源-tinyasr覆盖-75-种语言的端侧语音识别模型",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-29T16:11:00Z",
+  "lang": "zh",
+  "title": "Telegram 开源 TinyASR：覆盖 75 种语言的端侧语音识别模型",
+  "summary": "Telegram 已在 GitHub 和 Hugging Face 发布开源语音识别库 TinyASR，包含采用 INT4 量化的 Zipformer 模型，覆盖 75 种语言，单个模型约 30–38 MiB。项目称模型可在手机、电脑和浏览器中通过 WebAssembly 运行，任何人都可免费用于自己的项目。创始人 Pavel Durov 声称 TinyASR 在 Hugging Face 全类别排名第一，并且是 75 种语言中最好的端侧语音转文字模型；这些说法目前属于发布方表述，材料未提供具体基准、对比条件或独立验证结果。",
+  "score": 7,
+  "tags": [
+    "speech recognition",
+    "open source",
+    "on-device AI",
+    "model quantization",
+    "multilingual"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://github.com/dkaraush/tinyasr",
+  "originalSite": "github.com",
+  "context": "端侧语音识别长期需要在模型体积与识别精度之间取舍：Zipformer 是一类常用的语音识别编码器架构，而 INT4 量化把模型权重压缩为 4 位整数，可将多语言模型缩至几十 MiB 量级。此次发布的 tinyasr 库及其模型已分别托管在 GitHub 仓库与 Hugging Face 的 TelegramMessenger 页面上。",
+  "discussion": "对于希望在手机、桌面或浏览器中部署多语言转写功能的开发者，约 30–38 MiB 的单个模型体积和 WebAssembly 支持意味着识别可以放到终端侧，而不必依赖服务端。不过，现有材料没有给出准确率、延迟、功耗或独立基准，开发者选型时仍需自行测试。",
+  "references": [
+    {
+      "title": "GitHub - dkaraush/tinyasr: Lightweight speech recognition ...",
+      "url": "https://github.com/dkaraush/tinyasr"
+    },
+    {
+      "title": "TelegramMessenger/TinyASR · Hugging Face",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

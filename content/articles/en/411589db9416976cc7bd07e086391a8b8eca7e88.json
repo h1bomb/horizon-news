@@ -1,0 +1,31 @@
+{
+  "id": "411589db9416976cc7bd07e086391a8b8eca7e88",
+  "canonicalId": "a32904d385a62d74662b864c50b2e6e6c38595db",
+  "slug": "cloud-tpu-backend-for-vllm-omni-image-and-video-generation",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T00:00:00Z",
+  "lang": "en",
+  "title": "Cloud TPU Backend for vLLM-Omni Image and Video Generation",
+  "summary": "rss · vLLM Blog · Dec 30, 00:00\n\n**「Background」** vLLM-Omni extends vLLM to omni-modal models spanning text, image, video, and audio; to serve its diffusion pipelines on Cloud TPU without rewriting model code, Google and Inferact teams introduced the vllm-omni-torchtpu 0.34.0 backend, building on vllm-torchtpu from October 2026 and targeting TPU v7x \\(Ironwood\\).\n\n**「Solution」** The release is an out-of-tree platform plugin layered on vllm-torchtpu-core: vLLM-Omni&\\#x27;s diffusion engine, workers, model runner, schedulers, and OpenAI-compatible API server run unmodified, while the plugin supplies TPU attention, Pallas kernels, and distributed setup. It validates four model families—FLUX, Qwen-Image, Wan, and LTX-2—with some checkpoints in pull-request CI and the rest in nightly jobs, verified against diffusers references, and requires Python 3.12 plus same-version vllm-torchtpu and vllm-omni-torchtpu builds. Pallas flash attention is the default, PyTorch SDPA the fallback, and Wan uses a fused QK-norm and RoPE kernel. Models run eagerly unless compilation is opted into for FLUX, Qwen-Image, and Wan; LTX-2 compilation is pending. Serving scales to eight TPU v7x devices on one host using tensor, CFG, Ulysses, and ring parallelism, with multi-host unsupported. Because TPU recompiles for each new resolution, frame count, or step count, the authors advise a warm-up request before measuring latency; no performance numbers are provided.\n\n**「Takeaway」** The authors position the backend as a foundation: vLLM-Omni can run on Cloud TPU by confining hardware specifics to a plugin, but this first release remains single-host and eager-mode by default, with multi-host serving, FP8, caching, and broader model coverage still ahead.\n\n**Tags**: `#TPU`, `#vLLM`, `#diffusion-serving`, `#inference-optimization`, `#release-announcement`",
+  "score": 4,
+  "tags": [
+    "TPU",
+    "vLLM",
+    "diffusion-serving",
+    "inference-optimization",
+    "release-announcement"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "vLLM Blog"
+    }
+  ],
+  "originalUrl": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+  "originalSite": "vllm.ai",
+  "context": "",
+  "discussion": "",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

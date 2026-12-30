@@ -1,0 +1,45 @@
+{
+  "id": "118dcac74f563aea485c1a769ff3e323bcc1f3e1",
+  "canonicalId": "e14ef341ecf1ef67ccc28deb3c4fc7876b9dc539",
+  "slug": "confusedtcp-remote-linux-kernel-memory-corruption-on-default-configurations",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-29T20:17:00Z",
+  "lang": "en",
+  "title": "ConfusedTCP: remote Linux kernel memory corruption on default configurations",
+  "summary": "ConfusedTCP has been disclosed on the oss-security mailing list as a remotely triggerable Linux kernel memory corruption issue affecting default configurations. The report prompted mitigation discussion, including a suggested iptables rule. The available account does not establish exploitation, full affected-version scope, or independent confirmation.",
+  "score": 8,
+  "tags": [
+    "Linux kernel",
+    "security vulnerability",
+    "TCP/IP",
+    "IPv6",
+    "memory corruption"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "agusnicco",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51109304"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+  "originalSite": "openwall.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "oss-security - CVE-2026-157840 &quot; ConfusedTCP &quot;: Linux remote ...",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    },
+    {
+      "title": "ConfusedTCP (CVE-2026-157840): Linux Remote Crash Explained",
+      "url": "https://securityonline.info/confusedtcp-cve-2026-157840-linux/"
+    },
+    {
+      "title": "ConfusedTCP (CVE-2026-157840)",
+      "url": "https://agus.red/ConfusedTCP"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

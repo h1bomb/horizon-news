@@ -1,0 +1,45 @@
+{
+  "id": "2275990e7e12caefdca2a8b430e42f9042b10046",
+  "canonicalId": "e14ef341ecf1ef67ccc28deb3c4fc7876b9dc539",
+  "slug": "confusedtcplinux-默认配置下的远程内核内存破坏漏洞",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-29T20:17:00Z",
+  "lang": "zh",
+  "title": "ConfusedTCP：Linux 默认配置下的远程内核内存破坏漏洞",
+  "summary": "oss-security 邮件列表披露了名为 ConfusedTCP 的 Linux 内核内存破坏问题，公告称该问题可在默认配置下被远程触发，因此安全团队需尽快评估。现有材料未说明是否已被实际利用、受影响的完整内核版本范围，也未给出修复版本，这些细节需以原始公告和 agus.red 上的技术分析为准。",
+  "score": 8,
+  "tags": [
+    "Linux kernel",
+    "security vulnerability",
+    "TCP/IP",
+    "IPv6",
+    "memory corruption"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "agusnicco",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51109304"
+    }
+  ],
+  "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+  "originalSite": "openwall.com",
+  "context": "该漏洞编号为 CVE-2026-157840；oss-security 的披露指出，可远程触发的内核内存破坏自 Linux v3.6（2012 年 9 月 30 日）起便已存在。其机制是内核会跟随一个指针定位每 CPU 统计计数器并执行递增，从而写坏内核内存，可能导致内核崩溃，甚至存在被用于远程代码执行的可能。",
+  "discussion": "有评论者指出邮件列表归档把缓解用的 iptables 命令弄乱了，原因是其中一段被识别成电子邮件地址，并给出了修正后的命令：对非 lo 接口、使用 u32 匹配的 ICMP destination-unreachable 数据包执行 DROP。另一位评论者质疑“影响所有配置”的说法，称 7.4 并不受影响，同时抱怨这又是 IPv6 相关问题；还有人提到 OpenBSD 已移除从 IPv6 套接字使用 IPv4 的能力，并讨论在补丁发布后才公开的漏洞披露时序，以及超大规模代码库中修补缺陷可能引入新缺陷的担忧。",
+  "references": [
+    {
+      "title": "oss-security - CVE-2026-157840 &quot; ConfusedTCP &quot;: Linux remote ...",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    },
+    {
+      "title": "ConfusedTCP (CVE-2026-157840): Linux Remote Crash Explained",
+      "url": "https://securityonline.info/confusedtcp-cve-2026-157840-linux/"
+    },
+    {
+      "title": "ConfusedTCP (CVE-2026-157840)",
+      "url": "https://agus.red/ConfusedTCP"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

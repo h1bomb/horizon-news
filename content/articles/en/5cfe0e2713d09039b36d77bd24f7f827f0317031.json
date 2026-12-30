@@ -1,0 +1,44 @@
+{
+  "id": "5cfe0e2713d09039b36d77bd24f7f827f0317031",
+  "canonicalId": "25301ba31b22a59b4a15cff7dda7638bba3adf3b",
+  "slug": "telegram-open-sources-tinyasr-int4-zipformer-asr-for-75-languages",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-29T16:11:00Z",
+  "lang": "en",
+  "title": "Telegram Open-Sources TinyASR: INT4 Zipformer ASR for 75 Languages",
+  "summary": "Telegram has open-sourced TinyASR, a speech recognition library published on GitHub and Hugging Face that includes INT4-quantized Zipformer models covering 75 languages, with individual models approximately 30–38 MiB. The models are designed to run on phones and desktops and in browsers via WebAssembly, and anyone can use them free of charge in their own projects. Founder Pavel Durov claims TinyASR ranks first across all categories on Hugging Face and is the best on-device speech-to-text model for the 75 supported languages, but the supplied source provides no benchmark details or independent verification for those claims.",
+  "score": 7,
+  "tags": [
+    "speech recognition",
+    "open source",
+    "on-device AI",
+    "model quantization",
+    "multilingual"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://github.com/dkaraush/tinyasr",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - dkaraush/tinyasr: Lightweight speech recognition ...",
+      "url": "https://github.com/dkaraush/tinyasr"
+    },
+    {
+      "title": "TelegramMessenger/TinyASR · Hugging Face",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "title": "Telegram&#x27;s TinyASR: 75 languages in 34 MB, ranked 91st of 91 ...",
+      "url": "https://traictory.com/news/2026-12-28-telegram-tiny-asr"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
