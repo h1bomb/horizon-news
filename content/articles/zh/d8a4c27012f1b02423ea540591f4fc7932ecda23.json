@@ -1,0 +1,41 @@
+{
+  "id": "d8a4c27012f1b02423ea540591f4fc7932ecda23",
+  "canonicalId": "7cf1e042a0e8544f0fab50cd983e051afdb3bbc8",
+  "slug": "密码学过度应用之争理论威胁模型与可用性",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-30T21:55:00Z",
+  "lang": "zh",
+  "title": "密码学过度应用之争：理论威胁模型与可用性",
+  "summary": "一篇密码学邮件列表文章认为，安全工程常常过度应用密码学，并把理论威胁模型置于可用性之上。所给材料显示，这一观点在 Hacker News 引发广泛讨论，但没有提供原文正文，因此无法核实其具体案例和论证细节。评论者围绕这一批评展开争论：有人以“通过隐蔽获得安全”作类比，也有人认为密码学本就是缺少其他手段时的最后选择。",
+  "score": 7,
+  "tags": [
+    "cryptography",
+    "security usability",
+    "threat modeling",
+    "passkeys",
+    "community discussion"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "upofadown",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51125003"
+    }
+  ],
+  "originalUrl": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+  "originalSite": "metzdowd.com",
+  "context": "密码学通常被定义为在存在对抗行为的情况下保护通信与数据的技术，其核心是构建防止第三方读取或篡改信息的协议。自 cypherpunks 邮件列表时期起，密码学社区就在技术实现之外，长期围绕匿名、假名、名誉与隐私等议题展开政策与哲学层面的讨论，威胁如何界定一直是这类讨论的核心议题。",
+  "discussion": "有评论者认为，安全措施常以牺牲体验为代价来封堵极小的攻击面，并举例短会话期限、强制 2FA、苛刻的密码要求，以及 passkey 的证明（attestation）限制。另有评论者反驳称，密码学通常只在没有更好手段时使用，并称 DKIM 密钥虽弱，却因保护价值有限而少有人攻击；这些均为评论者观点，不构成事实定论或共识。",
+  "references": [
+    {
+      "title": "Cypherpunk - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cypherpunk"
+    },
+    {
+      "title": "Cryptography - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cryptography"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

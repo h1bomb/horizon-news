@@ -1,0 +1,41 @@
+{
+  "id": "50c246bb8b5e23f91d47cb6215fb063738d78509",
+  "canonicalId": "cb2b84efff2d59e04f48349b84aaacda4afe2876",
+  "slug": "terminal-emulators-fingerprinted-via-crafted-escape-sequences-and-timing",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-30T13:37:00Z",
+  "lang": "en",
+  "title": "Terminal emulators fingerprinted via crafted escape sequences and timing",
+  "summary": "A conference talk examines how terminal emulators can be fingerprinted and induced to leak information through carefully crafted escape sequences and timing side channels. The exposure is concentrated in terminal and TUI security rather than broad industry change. Community discussion adds related terminal-identification techniques, including Unicode width measurements and cursor-position report latency.",
+  "score": 7,
+  "tags": [
+    "terminal emulators",
+    "fingerprinting",
+    "security",
+    "privacy",
+    "escape sequences"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ryan-c",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51118740"
+    }
+  ],
+  "originalUrl": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+  "originalSite": "media.ccc.de",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "[40c3] Fingerprinting the Terminally Online: Lies, Damned ...",
+      "url": "https://events.ccc.de/congress/2026/hub/event/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color/"
+    },
+    {
+      "title": "Your Terminal Emulator Can Leak · 49 HN comments | Zeli",
+      "url": "https://zeli.app/story/51118740"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "59ad7b9e867e4dceba62057dfcb3526616b2c296",
+  "canonicalId": "28cf78d8474bbfaece413d5002d0c90e68f8d4a9",
+  "slug": "美五机构呼吁加速后量子密码迁移nist-设-2027-年禁用期限",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T01:54:00Z",
+  "lang": "zh",
+  "title": "美五机构呼吁加速后量子密码迁移，NIST 设 2027 年禁用期限",
+  "summary": "美国国家安全局等五家政府机构 12 月 30 日发布联合声明，呼吁加快向后量子密码迁移；NIST 同日更新指南，将小于 384 位的椭圆曲线算法列为现已弃用，并规定 2027 年 12 月 31 日后禁用。声明点名 DSA、已弃用的 Diffie-Hellman 组和配对密码，称这三类最脆弱、需立即缓解，P-256、Ed25519 等椭圆曲线算法也在受影响之列。指南还称 RSA 等算法将在 2028 年底后弃用，2032 年底后拟全面禁用。",
+  "score": 8,
+  "tags": [
+    "post-quantum cryptography",
+    "NIST",
+    "cybersecurity policy",
+    "cryptographic migration",
+    "software engineering"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+  "originalSite": "nsa.gov",
+  "context": "NSA 将该发布定位为美国政府关于后量子密码的“后续联合声明”（USG Follow-Up Joint Statement），表明此前已有一份联合声明确立了迁移的总体方向；本次则在原有方向上进一步细化了具体算法类别和禁用时间表。",
+  "discussion": "有评论者认为这是上次公告的重申，只是语气更急迫；也有人指出，本次针对特定算法类别乃至具体算法给出了更明确的指引，且官方来源本身有参考价值。另有评论者追问，这将如何影响 NIST 800-171/CMMC 2.0 中的 FIPS 加密要求。",
+  "references": [
+    {
+      "title": "Transition to Post - Quantum Cryptography Standards",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

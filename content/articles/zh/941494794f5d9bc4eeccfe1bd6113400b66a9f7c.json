@@ -1,0 +1,41 @@
+{
+  "id": "941494794f5d9bc4eeccfe1bd6113400b66a9f7c",
+  "canonicalId": "df0751f970661779eee4b8b509972dc560027611",
+  "slug": "深入-usb-c线缆能力差异与不合规充电",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-30T17:21:00Z",
+  "lang": "zh",
+  "title": "深入 USB-C：线缆能力差异与不合规充电",
+  "summary": "《Down the USB-C rabbit hole》是一篇解释性技术长文，梳理了 USB-C 在接口表面之下的复杂性和线缆能力差异，以及不合规的充电行为。文章面向硬件与系统读者，重点不在新标准或产品发布；现有摘要未给出具体测试数据、型号或定量结果。",
+  "score": 7,
+  "tags": [
+    "USB-C",
+    "hardware standards",
+    "power delivery",
+    "cables",
+    "technical deep-dive"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "speckx",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51121362"
+    }
+  ],
+  "originalUrl": "https://chuck.is/usb-c/",
+  "originalSite": "chuck.is",
+  "context": "USB-C 的供电协商依赖 CC 引脚：设备通常需要通过 5.1 kΩ 下拉电阻向充电器表明自身存在并请求供电。缺少这些电阻的设备往往无法从符合规范的 USB-C 充电器取电，却可通过 USB-A 转 USB-C 线从始终提供 5 V 的 USB-A 端口充电。",
+  "discussion": "讨论主要围绕标准化的收益与静默失败展开：at1as 认为复杂性只是被推到了更深一层，blfr 则认为统一线缆和充电器仍是明显的便利。pixelmonkey 推荐用 macOS 工具 whatcable 以及 Linux 项目 usbeehive（含 usbee GNOME 扩展）来识别线缆能力；zackmorris 则询问是否有可查询部件号合规性的登记库。",
+  "references": [
+    {
+      "title": "Why Some USB-C Cables Won&#x27;t Charge Your Device (and the Fix)",
+      "url": "https://plugable.com/blogs/news/understanding-usb-c-charging-issues"
+    },
+    {
+      "title": "USB-C “Fixer” for Missing CC Pins - Adafruit Industries USB-C Power Delivery Explained: Voltages, CC Pins &amp; 5.1k USB C CC Resistor Fixer Case - cdn-learn.adafruit.com USB Type-C Pinout: Why Are 5.1KΩ Pull-Down Resistors Needed? All About USB-C: Resistors And Emarkers - Hackaday",
+      "url": "https://blog.adafruit.com/2025/03/12/usb-c-fixer-for-missing-cc-pins/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

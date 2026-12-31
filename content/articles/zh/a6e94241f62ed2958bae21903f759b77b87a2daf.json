@@ -1,0 +1,40 @@
+{
+  "id": "a6e94241f62ed2958bae21903f759b77b87a2daf",
+  "canonicalId": "197dc74763208fd1ad4869609bef8b906ff24b10",
+  "slug": "开源工具-nv-uefi-unlocker-解锁多款-rtx-40-系锁核",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T00:00:00Z",
+  "lang": "zh",
+  "title": "开源工具 nv-uefi-unlocker 解锁多款 RTX 40 系锁核",
+  "summary": "GitHub 开源工具 nv-uefi-unlocker 据称可在 UEFI 阶段修改临时寄存器，唤醒多款 RTX 40 系显卡中被软件屏蔽的计算单元，无需刷写 VBIOS 或改卡，断电后即恢复原厂状态。社区实测称，RTX 4050 移动版核心数增至 3072 个、提升 20%，跑分提升 13%；RTX 4080 可解锁至追平 4080 Super，RTX 4090 核心数增至 16896 个。该工具无法绕过物理熔断，显存规格不变，且需调整安全启动设置，仅建议进阶用户尝鲜。",
+  "score": 7,
+  "tags": [
+    "GPU modding",
+    "UEFI",
+    "NVIDIA RTX 40",
+    "open source hardware",
+    "performance unlocking"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "originalSite": "github.com",
+  "context": "显卡“开核”传统上依赖刷写修改版 VBIOS 或硬件改卡，改动会持久保留。nv-uefi-unlocker 的发布说明显示，它是在 NVIDIA 驱动初始化之前的 UEFI 阶段运行的解锁器，通过修改临时寄存器状态唤醒被屏蔽的 TPC/CUDA 计算单元，这也是其无需刷写 VBIOS 的前提。",
+  "discussion": "对持有相关显卡的进阶用户而言，这意味着无需刷写 VBIOS 或进行硬件改造即可尝试恢复部分算力，但物理熔断和显存规格限制仍在，解锁后的显卡不能直接视为高一级型号。使用前还需调整安全启动设置，且断电后解锁状态会消失。",
+  "references": [
+    {
+      "title": "Releases · physicsdolphin/nv-uefi-unlocker · GitHub",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases"
+    },
+    {
+      "title": "New NVIDIA UEFI GPU Unlocker Brings Up To 75% Higher AI ...",
+      "url": "https://wccftech.com/new-nvidia-uefi-gpu-unlocker-brings-up-to-75-higher-ai-compute-performance-to-rtx-20-30-40-series-gpus-on-windows/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "8e551f937d6e93b7236c5b711b4bb5d206b0ee85",
+  "canonicalId": "b612e2aaf432ab3e3c97fcdd71732c11ebf8d8c8",
+  "slug": "独立浏览器引擎-ladybird-推出-windows-alpha-版",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-30T16:50:00Z",
+  "lang": "zh",
+  "title": "独立浏览器引擎 Ladybird 推出 Windows Alpha 版",
+  "summary": "独立浏览器引擎 Ladybird 于 2026 年 12 月 30 日发布了 Windows 平台 Alpha 版，为该项目新增了一个桌面平台目标。该项目定位为 Chromium 之外的浏览与嵌入选择，但此次版本仍处于早期测试阶段，公告未提供性能、兼容性或嵌入接口方面的技术数据。",
+  "score": 7,
+  "tags": [
+    "browser-engines",
+    "open-source",
+    "Ladybird",
+    "Windows",
+    "web-platform"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "frabjoused",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51120999"
+    }
+  ],
+  "originalUrl": "https://ladybird.org/posts/windows-alpha/",
+  "originalSite": "ladybird.org",
+  "context": "Ladybird 是由非营利组织 Ladybird Browser Initiative 开发的独立开源浏览器引擎，采用 BSD 2-Clause 许可。其 alpha 版本此前已提供 macOS 和 Linux 构建；据 Ladybird 官方博客，这次发布的 Windows alpha 为版本 2026.53.0，Windows 由此与 macOS、Linux 并列成为受支持平台。",
+  "discussion": "有评论者高度评价其嵌入前景，称它是首个适合嵌入的非 Chromium 引擎，并预期会出现基于它的 Electron/Tauri 式项目。另有用户报告在 macOS 上画布密集站点略慢于 Chrome、WASM 乐器延迟高出约 50–100 毫秒，以及从空载 112MB 到多开重站点约 1.5GB 的内存占用，但关闭后能迅速回落到 180MB。",
+  "references": [
+    {
+      "title": "Ladybird (web browser ) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ladybird_%28web_browser%29"
+    },
+    {
+      "title": "Ladybird is now available for Windows - Ladybird",
+      "url": "https://ladybird.org/posts/windows-alpha/"
+    },
+    {
+      "title": "Ladybird is a truly independent web browser , backed by a non -profit.",
+      "url": "https://ladybird.org/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

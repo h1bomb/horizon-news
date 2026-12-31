@@ -1,0 +1,52 @@
+{
+  "id": "e66e75ac6d87399b6516a043dc9d767e481fa796",
+  "canonicalId": "e8489d1ec8dbeebba587c7c2c6aa3ceefc2e79e7",
+  "slug": "spacex-被指用-anthropic-模型训练-grok访问遭切断",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-30T15:59:00Z",
+  "lang": "zh",
+  "title": "SpaceX 被指用 Anthropic 模型训练 Grok，访问遭切断",
+  "summary": "据《纽约时报》报道（经 Telegram 转述），SpaceX 工程师被指曾秘密使用 Anthropic 的 AI 模型训练 Grok。Anthropic 高管提出异议后，SpaceX 立即切断了员工对 Anthropic 模型的访问，并叫停了一项涉及数百名员工的 Grok 训练项目；特斯拉工程师的访问也在同期被切断。数日后，特斯拉和部分 SpaceX 工程师恢复了访问权限，但参与 Grok 训练者被永久切断访问。该消息来自二手转述，材料未提供所用模型、具体使用方式或合同条款等细节，相关方也未在材料中确认。",
+  "score": 7,
+  "tags": [
+    "Anthropic",
+    "Grok",
+    "AI training",
+    "model access",
+    "AI policy"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "originalSite": "nytimes.com",
+  "context": "",
+  "discussion": "据外部资料，Anthropic 的使用政策与条款限制未经事先授权使用 Claude 输出训练 AI 模型，并禁止借此开发竞争性产品（tool-3-1、tool-3-2、tool-3-3）。若报道属实，这说明 Anthropic 的处理方式主要是切断访问权限：报道提到特斯拉工程师和部分 SpaceX 工程师后来恢复了访问，而参与 Grok 训练的人员被永久切断，这意味着按此判断被认定违规的团队后续可能无法继续使用该模型。",
+  "references": [
+    {
+      "title": "&#x27;To Be Clear, I Cut Them Off &#x27;: Musk Slams NYT After... | ZeroHedge",
+      "url": "https://www.zerohedge.com/technology/spacex-accused-training-grok-claude-self-policing-report"
+    },
+    {
+      "title": "Elon Musk Says SpaceX ’s Anthropic Access Restored... - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+    },
+    {
+      "title": "Can you train on AI outputs? What provider terms say",
+      "url": "https://infro.io/blog/distillation-terms-of-service-model-outputs"
+    },
+    {
+      "title": "Claude: Training AI Models Under Anthropic &#x27;s Terms of Service and...",
+      "url": "https://smartscope.blog/en/blog/claude-training-ai-models-under-anthropics-terms-service-2026/"
+    },
+    {
+      "title": "License to Distill: The Law of Distillation and Where Anthropic Goes...",
+      "url": "https://www.linkedin.com/pulse/license-distill-law-distillation-where-anthropic-goes-sabina-beleuz-s8cse"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

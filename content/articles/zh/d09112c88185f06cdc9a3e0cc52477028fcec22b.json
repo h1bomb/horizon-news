@@ -1,0 +1,37 @@
+{
+  "id": "d09112c88185f06cdc9a3e0cc52477028fcec22b",
+  "canonicalId": "cb2b84efff2d59e04f48349b84aaacda4afe2876",
+  "slug": "40c3-演讲终端模拟器可被转义序列指纹识别",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-30T13:37:00Z",
+  "lang": "zh",
+  "title": "40C3 演讲：终端模拟器可被转义序列指纹识别",
+  "summary": "在 40C3 的一场演讲中，讲者分析了终端模拟器如何通过精心构造的转义序列被指纹识别，并被诱导泄露信息，其中还涉及计时侧信道。其影响集中在终端模拟器和 TUI 的隐私与安全边界，而不是广泛的行业变化。",
+  "score": 7,
+  "tags": [
+    "terminal emulators",
+    "fingerprinting",
+    "security",
+    "privacy",
+    "escape sequences"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ryan-c",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51118740"
+    }
+  ],
+  "originalUrl": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+  "originalSite": "media.ccc.de",
+  "context": "终端转义序列的安全问题由来已久：据 40C3 活动介绍，PK Safe ANSI 在上世纪 90 年代就曾阻止键盘重映射攻击，HD Moore 2003 年的《Terminal Emulator Security Issues》则重点记录了通过窗口标题应答序列实施命令注入。此次演讲将关注点从代码执行转向终端模拟器可能泄露的信息。",
+  "discussion": "对使用终端运行不可信 TUI 程序或连接远程服务的用户而言，终端对转义序列的自动响应可能成为额外指纹；终端和 TUI 开发者在设计查询与自动响应能力时，需要评估这种信息暴露。\n\njquast 报告称，他已研究多年，可通过独特的 Unicode 宽度测量以及光标位置报告自动响应的延迟来识别不愿自报身份的终端；nuc1e0n 则反对依赖不可靠的自动检测启发式，认为应直接向用户展示输出并询问。icecheese 还提出字体识别对 ASCII 艺术导出 PNG/GIF 有实际用途，并特别提到 Ghostty 的文件系统泄露演示。",
+  "references": [
+    {
+      "title": "[40c3] Fingerprinting the Terminally Online: Lies, Damned ...",
+      "url": "https://events.ccc.de/congress/2026/hub/event/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

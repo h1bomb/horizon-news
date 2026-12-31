@@ -1,0 +1,40 @@
+{
+  "id": "ba9410a366cb7f0df6da740d89bd6e853104680b",
+  "canonicalId": "197dc74763208fd1ad4869609bef8b906ff24b10",
+  "slug": "open-source-uefi-tool-reportedly-unlocks-disabled-rtx-40-series-cuda-cores",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T00:00:00Z",
+  "lang": "en",
+  "title": "Open-source UEFI tool reportedly unlocks disabled RTX 40-series CUDA cores",
+  "summary": "An open-source UEFI tool, nv-uefi-unlocker, reportedly enables disabled CUDA cores on several RTX 40-series GPUs by modifying temporary registers during UEFI startup, without hardware modification or a VBIOS flash. Community tests cited by the report claim a 20% core-count increase on the RTX 4050 mobile to 3,072 cores and a 13% benchmark gain, an RTX 4080 configuration matching the 4080 Super, and 16,896 cores on the RTX 4090. The tool cannot bypass physical fusing, leaves VRAM unchanged, and requires changing Secure Boot settings; the source recommends it only for advanced hardware enthusiasts. The report says power cycling restores the factory state.",
+  "score": 7,
+  "tags": [
+    "GPU modding",
+    "UEFI",
+    "NVIDIA RTX 40",
+    "open source hardware",
+    "performance unlocking"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Releases · physicsdolphin/nv-uefi-unlocker · GitHub",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases"
+    },
+    {
+      "title": "nv-uefi-unlocker Re-Enables RTX 40 CUDA Cores Without Flashing",
+      "url": "https://innovative-production.jp/en/news/nv-uefi-unlocker-rtx40-cuda-cores-4080-super-4050-guide"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

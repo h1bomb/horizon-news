@@ -1,0 +1,32 @@
+{
+  "id": "d85d09a53dd804a5996a7315edecb26a9afed807",
+  "canonicalId": "b3d738b4e099d68b91acb118481a53bbbd361597",
+  "slug": "nist-加密算法迁移页面引发后量子时间表讨论",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-30T22:47:00Z",
+  "lang": "zh",
+  "title": "NIST 加密算法迁移页面引发后量子时间表讨论",
+  "summary": "NIST 的“加密算法迁移”项目页面在 Hacker News 上引发讨论，焦点是后量子密码迁移时间表以及 RSA/ECC 的弃用安排。评论者指出，页面并未提供太多新细节，较明显的变化是更激进地要求全面转向后量子算法，而不是只迁移到更大的椭圆曲线。有评论者引用页面称，2028 年 12 月 31 日之后，RSA 以及 P-384 及以上曲线的椭圆曲线密码将被弃用；该时间表来自评论转述，需以 NIST 官方页面核实。",
+  "score": 7,
+  "tags": [
+    "post-quantum cryptography",
+    "NIST standards",
+    "cybersecurity",
+    "cryptographic migration",
+    "RSA/ECC deprecation"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jacobedawson",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51125724"
+    }
+  ],
+  "originalUrl": "https://csrc.nist.gov/projects/crypto-transitions",
+  "originalSite": "csrc.nist.gov",
+  "context": "",
+  "discussion": "按评论者转述的时间表，仍在使用 RSA 或 P-384 及以上椭圆曲线密码的系统需要在 2028 年底前规划密钥、证书和协议栈的替换；若该节点准确，安全团队应尽早盘点依赖并评估后量子算法兼容性，但具体弃用范围仍应以 NIST 原文为准。\n\n有评论者认为，把弃用节点设在 2028 年底对当前快速变化的威胁环境而言过慢，也有人猜测所谓 256 位 EC 的突破可能是经典攻击而非量子计算，并趁算法轮换推动后量子迁移。另有用户询问现阶段 SSH 密钥和 JWT 应选择什么算法，显示实际迁移指引仍受关注。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

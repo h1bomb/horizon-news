@@ -1,6 +1,482 @@
 {
   "articles": [
     {
+      "id": "59ad7b9e867e4dceba62057dfcb3526616b2c296",
+      "canonicalId": "28cf78d8474bbfaece413d5002d0c90e68f8d4a9",
+      "slug": "美五机构呼吁加速后量子密码迁移nist-设-2027-年禁用期限",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "美五机构呼吁加速后量子密码迁移，NIST 设 2027 年禁用期限",
+      "score": 8,
+      "tags": [
+        "post-quantum cryptography",
+        "NIST",
+        "cybersecurity policy",
+        "cryptographic migration",
+        "software engineering"
+      ],
+      "originalSite": "nsa.gov"
+    },
+    {
+      "id": "d85d09a53dd804a5996a7315edecb26a9afed807",
+      "canonicalId": "b3d738b4e099d68b91acb118481a53bbbd361597",
+      "slug": "nist-加密算法迁移页面引发后量子时间表讨论",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "NIST 加密算法迁移页面引发后量子时间表讨论",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "NIST standards",
+        "cybersecurity",
+        "cryptographic migration",
+        "RSA/ECC deprecation"
+      ],
+      "originalSite": "csrc.nist.gov"
+    },
+    {
+      "id": "941494794f5d9bc4eeccfe1bd6113400b66a9f7c",
+      "canonicalId": "df0751f970661779eee4b8b509972dc560027611",
+      "slug": "深入-usb-c线缆能力差异与不合规充电",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "深入 USB-C：线缆能力差异与不合规充电",
+      "score": 7,
+      "tags": [
+        "USB-C",
+        "hardware standards",
+        "power delivery",
+        "cables",
+        "technical deep-dive"
+      ],
+      "originalSite": "chuck.is"
+    },
+    {
+      "id": "d8a4c27012f1b02423ea540591f4fc7932ecda23",
+      "canonicalId": "7cf1e042a0e8544f0fab50cd983e051afdb3bbc8",
+      "slug": "密码学过度应用之争理论威胁模型与可用性",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "密码学过度应用之争：理论威胁模型与可用性",
+      "score": 7,
+      "tags": [
+        "cryptography",
+        "security usability",
+        "threat modeling",
+        "passkeys",
+        "community discussion"
+      ],
+      "originalSite": "metzdowd.com"
+    },
+    {
+      "id": "8e551f937d6e93b7236c5b711b4bb5d206b0ee85",
+      "canonicalId": "b612e2aaf432ab3e3c97fcdd71732c11ebf8d8c8",
+      "slug": "独立浏览器引擎-ladybird-推出-windows-alpha-版",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "独立浏览器引擎 Ladybird 推出 Windows Alpha 版",
+      "score": 7,
+      "tags": [
+        "browser-engines",
+        "open-source",
+        "Ladybird",
+        "Windows",
+        "web-platform"
+      ],
+      "originalSite": "ladybird.org"
+    },
+    {
+      "id": "d09112c88185f06cdc9a3e0cc52477028fcec22b",
+      "canonicalId": "cb2b84efff2d59e04f48349b84aaacda4afe2876",
+      "slug": "40c3-演讲终端模拟器可被转义序列指纹识别",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "40C3 演讲：终端模拟器可被转义序列指纹识别",
+      "score": 7,
+      "tags": [
+        "terminal emulators",
+        "fingerprinting",
+        "security",
+        "privacy",
+        "escape sequences"
+      ],
+      "originalSite": "media.ccc.de"
+    },
+    {
+      "id": "dc985d0ff673fc69c6fb4e3f7b810f4dde1e4df5",
+      "canonicalId": "08cbb68abef39a623aae545725473f0f9dd7f76e",
+      "slug": "小米发布-xiaomi-robotics-2宣称可连续作业-20-小时",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "小米发布 Xiaomi-Robotics-2，宣称可连续作业 20 小时",
+      "score": 7,
+      "tags": [
+        "embodied AI",
+        "robotics",
+        "Xiaomi",
+        "model release",
+        "manufacturing automation"
+      ],
+      "originalSite": "t.cj.sina.com.cn"
+    },
+    {
+      "id": "a6c2c90d3bd44800330ef7628ec885fa0610f6b6",
+      "canonicalId": "8ab93d0b705d2f14874d910900077892ebd8579b",
+      "slug": "中国首个-l2-辅助驾驶强制性国标-2027-年-1-月-1-日实施",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "中国首个 L2 辅助驾驶强制性国标 2027 年 1 月 1 日实施",
+      "score": 7,
+      "tags": [
+        "autonomous driving",
+        "safety standards",
+        "automotive software",
+        "China regulation",
+        "L2 ADAS"
+      ],
+      "originalSite": "cs.com.cn"
+    },
+    {
+      "id": "e66e75ac6d87399b6516a043dc9d767e481fa796",
+      "canonicalId": "e8489d1ec8dbeebba587c7c2c6aa3ceefc2e79e7",
+      "slug": "spacex-被指用-anthropic-模型训练-grok访问遭切断",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "SpaceX 被指用 Anthropic 模型训练 Grok，访问遭切断",
+      "score": 7,
+      "tags": [
+        "Anthropic",
+        "Grok",
+        "AI training",
+        "model access",
+        "AI policy"
+      ],
+      "originalSite": "nytimes.com"
+    },
+    {
+      "id": "a6e94241f62ed2958bae21903f759b77b87a2daf",
+      "canonicalId": "197dc74763208fd1ad4869609bef8b906ff24b10",
+      "slug": "开源工具-nv-uefi-unlocker-解锁多款-rtx-40-系锁核",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "开源工具 nv-uefi-unlocker 解锁多款 RTX 40 系锁核",
+      "score": 7,
+      "tags": [
+        "GPU modding",
+        "UEFI",
+        "NVIDIA RTX 40",
+        "open source hardware",
+        "performance unlocking"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "720740551d1df3774112a58d3a20969b25c2df7d",
+      "canonicalId": "31e5409405530f43fea7e92ee53517b76b3b6983",
+      "slug": "美联储会议纪要官员预计还将加息部分人支持更大幅度行动",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "美联储会议纪要：官员预计还将加息，部分人支持更大幅度行动",
+      "score": 9,
+      "tags": [
+        "Federal Reserve",
+        "monetary policy",
+        "interest rates",
+        "inflation",
+        "FOMC minutes"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "cea66b45f1ff5088ecb45e6ed7b5fcc8d6aec226",
+      "canonicalId": "88aa34c35e346a30e54349745321bb4df84746cc",
+      "slug": "市场监管总局发布外卖补贴规范十条",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "市场监管总局发布外卖补贴规范十条",
+      "score": 8,
+      "tags": [
+        "regulation",
+        "China",
+        "food delivery",
+        "platform economy",
+        "competition policy"
+      ],
+      "originalSite": "content-static.cctvnews.cctv.com"
+    },
+    {
+      "id": "1a0b0831be3e0fa77d9299b0552957449bb8c018",
+      "canonicalId": "651958b78707b4f1e8f3d70d3e31aaf967a13049",
+      "slug": "工信部与市场监管总局赴比亚迪赛力斯等企业现场督导账期管理",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "工信部与市场监管总局赴比亚迪、赛力斯等企业现场督导账期管理",
+      "score": 7,
+      "tags": [
+        "China auto industry",
+        "supply chain payments",
+        "regulatory oversight",
+        "SME financing",
+        "battery sector"
+      ],
+      "originalSite": "cls.cn"
+    },
+    {
+      "id": "bce232147c4f231426540df9c15d85255b2e841a",
+      "canonicalId": "de3b78703832ace89256fe0d27d21d6fd7039554",
+      "slug": "三星据报要求苹果接受移动-dram-涨价约-30",
+      "date": "2026-12-31",
+      "lang": "zh",
+      "title": "三星据报要求苹果接受移动 DRAM 涨价约 30%",
+      "score": 7,
+      "tags": [
+        "mobile DRAM",
+        "memory pricing",
+        "Samsung",
+        "Apple",
+        "NAND"
+      ],
+      "originalSite": "en.sedaily.com"
+    },
+    {
+      "id": "169e9929ea29fa39eb7b86972ccd15971ee5a87d",
+      "canonicalId": "28cf78d8474bbfaece413d5002d0c90e68f8d4a9",
+      "slug": "five-us-agencies-urge-faster-post-quantum-migration-nist-sets-2027-ban",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "Five US agencies urge faster post-quantum migration, NIST sets 2027 ban",
+      "score": 8,
+      "tags": [
+        "post-quantum cryptography",
+        "NIST",
+        "cybersecurity policy",
+        "cryptographic migration",
+        "software engineering"
+      ],
+      "originalSite": "nsa.gov"
+    },
+    {
+      "id": "91e23f3f2c49cf1d37d53ef9437c135453a41164",
+      "canonicalId": "b3d738b4e099d68b91acb118481a53bbbd361597",
+      "slug": "nist-crypto-transition-page-draws-discussion-of-post-quantum-timelines-and-rsaecc-deprecation",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "NIST Crypto Transition Page Draws Discussion of Post-Quantum Timelines and RSA/ECC Deprecation",
+      "score": 7,
+      "tags": [
+        "post-quantum cryptography",
+        "NIST standards",
+        "cybersecurity",
+        "cryptographic migration",
+        "RSA/ECC deprecation"
+      ],
+      "originalSite": "csrc.nist.gov"
+    },
+    {
+      "id": "ff327f89c8f0bda37fb993e4486cc60403fc8b17",
+      "canonicalId": "df0751f970661779eee4b8b509972dc560027611",
+      "slug": "down-the-usb-c-rabbit-hole-cable-and-charging-complexity",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "Down the USB-C Rabbit Hole: Cable and Charging Complexity",
+      "score": 7,
+      "tags": [
+        "USB-C",
+        "hardware standards",
+        "power delivery",
+        "cables",
+        "technical deep-dive"
+      ],
+      "originalSite": "chuck.is"
+    },
+    {
+      "id": "84f724839fa8c707321ac11e54a6dfe0c9d6f14e",
+      "canonicalId": "7cf1e042a0e8544f0fab50cd983e051afdb3bbc8",
+      "slug": "essay-argues-cryptography-culture-overapplies-crypto-and-harms-usability",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "Essay Argues Cryptography Culture Overapplies Crypto and Harms Usability",
+      "score": 7,
+      "tags": [
+        "cryptography",
+        "security usability",
+        "threat modeling",
+        "passkeys",
+        "community discussion"
+      ],
+      "originalSite": "metzdowd.com"
+    },
+    {
+      "id": "df8d5ee8538157ac1e2cb886751c984c36b2c118",
+      "canonicalId": "b612e2aaf432ab3e3c97fcdd71732c11ebf8d8c8",
+      "slug": "ladybird-independent-browser-engine-ships-windows-alpha",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "Ladybird independent browser engine ships Windows alpha",
+      "score": 7,
+      "tags": [
+        "browser-engines",
+        "open-source",
+        "Ladybird",
+        "Windows",
+        "web-platform"
+      ],
+      "originalSite": "ladybird.org"
+    },
+    {
+      "id": "50c246bb8b5e23f91d47cb6215fb063738d78509",
+      "canonicalId": "cb2b84efff2d59e04f48349b84aaacda4afe2876",
+      "slug": "terminal-emulators-fingerprinted-via-crafted-escape-sequences-and-timing",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "Terminal emulators fingerprinted via crafted escape sequences and timing",
+      "score": 7,
+      "tags": [
+        "terminal emulators",
+        "fingerprinting",
+        "security",
+        "privacy",
+        "escape sequences"
+      ],
+      "originalSite": "media.ccc.de"
+    },
+    {
+      "id": "1932dfd9142485a510b5b822fa1bf096ab39b2fb",
+      "canonicalId": "08cbb68abef39a623aae545725473f0f9dd7f76e",
+      "slug": "xiaomi-releases-xiaomi-robotics-2-with-claims-of-20-hour-factory-operation",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "Xiaomi Releases Xiaomi-Robotics-2 With Claims of 20-Hour Factory Operation",
+      "score": 7,
+      "tags": [
+        "embodied AI",
+        "robotics",
+        "Xiaomi",
+        "model release",
+        "manufacturing automation"
+      ],
+      "originalSite": "t.cj.sina.com.cn"
+    },
+    {
+      "id": "d41d886fed65169e29e45df9a02030be4b663c44",
+      "canonicalId": "8ab93d0b705d2f14874d910900077892ebd8579b",
+      "slug": "china-sets-first-mandatory-l2-driving-assistance-standard-for-2027",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "China Sets First Mandatory L2 Driving Assistance Standard for 2027",
+      "score": 7,
+      "tags": [
+        "autonomous driving",
+        "safety standards",
+        "automotive software",
+        "China regulation",
+        "L2 ADAS"
+      ],
+      "originalSite": "cs.com.cn"
+    },
+    {
+      "id": "77bec7302c3378e3c25021f0a67868cafab8d314",
+      "canonicalId": "e8489d1ec8dbeebba587c7c2c6aa3ceefc2e79e7",
+      "slug": "spacex-reportedly-used-anthropic-models-to-train-grok-prompting-access-cutoff",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "SpaceX Reportedly Used Anthropic Models to Train Grok, Prompting Access Cutoff",
+      "score": 7,
+      "tags": [
+        "Anthropic",
+        "Grok",
+        "AI training",
+        "model access",
+        "AI policy"
+      ],
+      "originalSite": "nytimes.com"
+    },
+    {
+      "id": "ba9410a366cb7f0df6da740d89bd6e853104680b",
+      "canonicalId": "197dc74763208fd1ad4869609bef8b906ff24b10",
+      "slug": "open-source-uefi-tool-reportedly-unlocks-disabled-rtx-40-series-cuda-cores",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "Open-source UEFI tool reportedly unlocks disabled RTX 40-series CUDA cores",
+      "score": 7,
+      "tags": [
+        "GPU modding",
+        "UEFI",
+        "NVIDIA RTX 40",
+        "open source hardware",
+        "performance unlocking"
+      ],
+      "originalSite": "github.com"
+    },
+    {
+      "id": "b2924f04902989d8d16dba5417bf6e1462594a01",
+      "canonicalId": "31e5409405530f43fea7e92ee53517b76b3b6983",
+      "slug": "fed-minutes-signal-more-rate-hikes-ahead-some-open-to-larger-moves",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "Fed Minutes Signal More Rate Hikes Ahead, Some Open to Larger Moves",
+      "score": 9,
+      "tags": [
+        "Federal Reserve",
+        "monetary policy",
+        "interest rates",
+        "inflation",
+        "FOMC minutes"
+      ],
+      "originalSite": "cnbc.com"
+    },
+    {
+      "id": "2db94051fb31faa587d17c154fac56f5fc8e0c1a",
+      "canonicalId": "88aa34c35e346a30e54349745321bb4df84746cc",
+      "slug": "chinax27s-market-regulator-issues-ten-rules-curbing-food-delivery-subsidy-practices",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "China&\\#x27;s Market Regulator Issues Ten Rules Curbing Food Delivery Subsidy Practices",
+      "score": 8,
+      "tags": [
+        "regulation",
+        "China",
+        "food delivery",
+        "platform economy",
+        "competition policy"
+      ],
+      "originalSite": "content-static.cctvnews.cctv.com"
+    },
+    {
+      "id": "3831786d807408e3ebabb713785ef3e257c9535e",
+      "canonicalId": "651958b78707b4f1e8f3d70d3e31aaf967a13049",
+      "slug": "chinax27s-industry-and-market-regulators-review-payment-terms-at-byd-seres-and-other-suppliers",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "China&\\#x27;s Industry and Market Regulators Review Payment Terms at BYD, Seres and Other Suppliers",
+      "score": 7,
+      "tags": [
+        "China auto industry",
+        "supply chain payments",
+        "regulatory oversight",
+        "SME financing",
+        "battery sector"
+      ],
+      "originalSite": "cls.cn"
+    },
+    {
+      "id": "9e36237aaf26eb5ffd482540c82a55b7c74cf5dd",
+      "canonicalId": "de3b78703832ace89256fe0d27d21d6fd7039554",
+      "slug": "三星据报向苹果提出移动-dram-涨价约-30",
+      "date": "2026-12-31",
+      "lang": "en",
+      "title": "三星据报向苹果提出移动 DRAM 涨价约 30%",
+      "score": 7,
+      "tags": [
+        "mobile DRAM",
+        "memory pricing",
+        "Samsung",
+        "Apple",
+        "NAND"
+      ],
+      "originalSite": "en.sedaily.com"
+    },
+    {
       "id": "90cdb794695a1cf2e16e2425bf9951793bad2c85",
       "canonicalId": "8aff43deddcae3a85a4e322e21cf05e9f5c03258",
       "slug": "26-年前-glibc-漏洞被指可无密码提权至-root",
@@ -4241,378 +4717,6 @@
         "5G调制解调器"
       ],
       "originalSite": "macrumors.com"
-    },
-    {
-      "id": "ecbe994057fc56e722832ab8cfcf2c0ba2ccb7bf",
-      "canonicalId": "9665f5212c75249cb414a8075ccbc41e8233578c",
-      "slug": "commaai-发布-openpilot-10端到端学习版本",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "Comma.ai 发布 OpenPilot 1.0：端到端学习版本",
-      "score": 8,
-      "tags": [
-        "openpilot",
-        "autonomous driving",
-        "open source",
-        "end-to-end learning",
-        "ADAS"
-      ],
-      "originalSite": "blog.comma.ai"
-    },
-    {
-      "id": "9e5c0c2598881f4a8e8262e062480ad576d3a854",
-      "canonicalId": "8929de08e238cd1ae440050dac7ac14daab8c4b5",
-      "slug": "anthropic-与-openai-go-sdk-导致二进制膨胀约-75-mb",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "Anthropic 与 OpenAI Go SDK 导致二进制膨胀约 75 MB",
-      "score": 8,
-      "tags": [
-        "Go",
-        "binary size",
-        "SDKs",
-        "dependency analysis",
-        "OpenAI"
-      ],
-      "originalSite": "jo3-l.dev"
-    },
-    {
-      "id": "896c0df6212d0436b72a268225e5c57ebd2c0ea0",
-      "canonicalId": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
-      "slug": "rtings-称发现电视固件针对其测试改变行为",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "Rtings 称发现电视固件针对其测试改变行为",
-      "score": 7,
-      "tags": [
-        "TV hardware",
-        "benchmark cheating",
-        "firmware",
-        "consumer electronics",
-        "hardware reviews"
-      ],
-      "originalSite": "youtube.com"
-    },
-    {
-      "id": "416c0512cd05da806d2c645ca47aaa7a52acb519",
-      "canonicalId": "69aa693c4a92cd92bb9a975824195a487d0e3d32",
-      "slug": "ai-攻击工具放大企业技术债风险",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "AI 攻击工具放大企业技术债风险",
-      "score": 7,
-      "tags": [
-        "AI security",
-        "cybersecurity",
-        "automated attacks",
-        "technical debt",
-        "software engineering"
-      ],
-      "originalSite": "krebsonsecurity.com"
-    },
-    {
-      "id": "9aec0ed42cf7c6430b0658fca0b0582e84552258",
-      "canonicalId": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
-      "slug": "go-项目要求贡献者先自审代码再请求维护者评审",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "Go 项目要求贡献者先自审代码再请求维护者评审",
-      "score": 7,
-      "tags": [
-        "Go",
-        "open source",
-        "AI-assisted coding",
-        "software engineering",
-        "developer policy"
-      ],
-      "originalSite": "go.dev"
-    },
-    {
-      "id": "2294c0d1200b9ff5823828ce6a9eb7ea1b6f2d10",
-      "canonicalId": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
-      "slug": "研究员未获苹果回应后公开-ios-零日漏洞",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "研究员未获苹果回应后公开 iOS 零日漏洞",
-      "score": 7,
-      "tags": [
-        "iOS security",
-        "zero-day disclosure",
-        "bug bounty",
-        "sandbox isolation",
-        "Apple"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "1ac75afc24d8dbfdfd4388b7811922626d2e006d",
-      "canonicalId": "4ff0dc14799fdb3fa106755b8e6c18855bb5464c",
-      "slug": "用-fly-sprites-为-datasette-agent-提供沙箱代码执行",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "用 Fly Sprites 为 Datasette Agent 提供沙箱代码执行",
-      "score": 7,
-      "tags": [
-        "Datasette Agent",
-        "sandboxing",
-        "code execution",
-        "AI agents",
-        "open source"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "38d1cb0e783a045725c4213b00bc6bac37f7c3fc",
-      "canonicalId": "169888abbaf4f6150d6b250c4e207030b6311a3b",
-      "slug": "google-向免费-gemini-mac-用户开放后台-computer-use",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "Google 向免费 Gemini Mac 用户开放后台 Computer Use",
-      "score": 7,
-      "tags": [
-        "Google Gemini",
-        "AI agents",
-        "Computer Use",
-        "macOS",
-        "product update"
-      ],
-      "originalSite": "the-decoder.com"
-    },
-    {
-      "id": "7b26a502b979ea014b5dd4bcbd8bb98fcad215f1",
-      "canonicalId": "ef4a7b41035e3f12bf15dd46e4164bf770f6db9c",
-      "slug": "在-mi355x-上用-vllm-多节点分离推理扩展-kimi-k31-pro",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "在 MI355X 上用 vLLM 多节点分离推理扩展 Kimi K3.1 Pro",
-      "score": 8,
-      "tags": [
-        "vLLM",
-        "disaggregated inference",
-        "AMD MI355X",
-        "MoE",
-        "KV cache"
-      ],
-      "originalSite": "vllm.ai"
-    },
-    {
-      "id": "a27fd93fa1f8313c28c2d3e8732b6d742fb80508",
-      "canonicalId": "e3beefe83364317eeceae0b73a368eb0d64506ba",
-      "slug": "英伟达-49-个交易日股价腰斩市值蒸发约-29-万亿美元",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "英伟达 49 个交易日股价腰斩，市值蒸发约 2.9 万亿美元",
-      "score": 9,
-      "tags": [
-        "Nvidia",
-        "semiconductor stocks",
-        "market selloff",
-        "market capitalization"
-      ],
-      "originalSite": "marketwatch.com"
-    },
-    {
-      "id": "4efc5abc116d0df3b5e97bbedfe4c9e2d1dbf231",
-      "canonicalId": "5451871e3d9a8b204eb358b96d0697991d7529f5",
-      "slug": "纽约联储威廉姆斯明年可能需进一步加息称-ai-推高通胀",
-      "date": "2026-12-16",
-      "lang": "zh",
-      "title": "纽约联储威廉姆斯：明年可能需进一步加息，称 AI 推高通胀",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "Monetary policy",
-        "Interest rates",
-        "Inflation",
-        "Artificial intelligence"
-      ],
-      "originalSite": "cnbc.com"
-    },
-    {
-      "id": "7937c72859f1cab42c57f471b45fd68dbb62d780",
-      "canonicalId": "9665f5212c75249cb414a8075ccbc41e8233578c",
-      "slug": "commaai-publishes-openpilot-10",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "comma.ai Publishes openpilot 1.0",
-      "score": 8,
-      "tags": [
-        "openpilot",
-        "autonomous driving",
-        "open source",
-        "end-to-end learning",
-        "ADAS"
-      ],
-      "originalSite": "blog.comma.ai"
-    },
-    {
-      "id": "f0649855929776e8eea23aac84eaade9aa071a3d",
-      "canonicalId": "8929de08e238cd1ae440050dac7ac14daab8c4b5",
-      "slug": "anthropic-and-openai-go-sdks-added-75-mb-to-a-binary",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "Anthropic and OpenAI Go SDKs added 75 MB to a binary",
-      "score": 8,
-      "tags": [
-        "Go",
-        "binary size",
-        "SDKs",
-        "dependency analysis",
-        "OpenAI"
-      ],
-      "originalSite": "jo3-l.dev"
-    },
-    {
-      "id": "1c81d46f9c81166177965acde551bbf38957f29e",
-      "canonicalId": "774f7412d1a369d1c04ab0bb964614cd55e7e294",
-      "slug": "lg-tv-firmware-recognized-rtings-tests-update-fixes-judder",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "LG TV Firmware Recognized Rtings Tests; Update Fixes Judder",
-      "score": 7,
-      "tags": [
-        "TV hardware",
-        "benchmark cheating",
-        "firmware",
-        "consumer electronics",
-        "hardware reviews"
-      ],
-      "originalSite": "youtube.com"
-    },
-    {
-      "id": "c5028d1a5c715f8decbdd053c895c70058102438",
-      "canonicalId": "69aa693c4a92cd92bb9a975824195a487d0e3d32",
-      "slug": "ai-attack-tools-pressure-technical-debt",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "AI attack tools pressure technical debt",
-      "score": 7,
-      "tags": [
-        "AI security",
-        "cybersecurity",
-        "automated attacks",
-        "technical debt",
-        "software engineering"
-      ],
-      "originalSite": "krebsonsecurity.com"
-    },
-    {
-      "id": "01bed4aaa4f01ceda5eface22e6bfea20e287a1f",
-      "canonicalId": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
-      "slug": "go-project-asks-contributors-to-self-review-ai-assisted-code",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "Go project asks contributors to self-review AI-assisted code",
-      "score": 7,
-      "tags": [
-        "Go",
-        "open source",
-        "AI-assisted coding",
-        "software engineering",
-        "developer policy"
-      ],
-      "originalSite": "go.dev"
-    },
-    {
-      "id": "defc3bc5309bc2941335cae283177b3900dbd5e1",
-      "canonicalId": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
-      "slug": "researcher-releases-ios-exploit-saying-apple-did-not-respond",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "Researcher releases iOS exploit, saying Apple did not respond",
-      "score": 7,
-      "tags": [
-        "iOS security",
-        "zero-day disclosure",
-        "bug bounty",
-        "sandbox isolation",
-        "Apple"
-      ],
-      "originalSite": "github.com"
-    },
-    {
-      "id": "a7b7fd0c4f5aac04dc1443f5cf20f03cad608c74",
-      "canonicalId": "4ff0dc14799fdb3fa106755b8e6c18855bb5464c",
-      "slug": "fly-sprites-20-backend-adds-sandboxed-code-execution-to-datasette-agent",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "Fly Sprites 2.0 backend adds sandboxed code execution to Datasette Agent",
-      "score": 7,
-      "tags": [
-        "Datasette Agent",
-        "sandboxing",
-        "code execution",
-        "AI agents",
-        "open source"
-      ],
-      "originalSite": "simonwillison.net"
-    },
-    {
-      "id": "e0a861271127f15648db3425dac7c5788ae775be",
-      "canonicalId": "169888abbaf4f6150d6b250c4e207030b6311a3b",
-      "slug": "google-opens-background-computer-use-to-free-gemini-mac-users",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "Google Opens Background Computer Use to Free Gemini Mac Users",
-      "score": 7,
-      "tags": [
-        "Google Gemini",
-        "AI agents",
-        "Computer Use",
-        "macOS",
-        "product update"
-      ],
-      "originalSite": "the-decoder.com"
-    },
-    {
-      "id": "fa4c00b331aabb88421adb3ca87e411a2c144b5b",
-      "canonicalId": "ef4a7b41035e3f12bf15dd46e4164bf770f6db9c",
-      "slug": "scaling-kimi-k31-pro-with-multi-node-disaggregated-inference-on-mi355x",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "Scaling Kimi K3.1 Pro with multi-node disaggregated inference on MI355X",
-      "score": 8,
-      "tags": [
-        "vLLM",
-        "disaggregated inference",
-        "AMD MI355X",
-        "MoE",
-        "KV cache"
-      ],
-      "originalSite": "vllm.ai"
-    },
-    {
-      "id": "58436ed63c911d0d85ee616ea1028861f548674f",
-      "canonicalId": "e3beefe83364317eeceae0b73a368eb0d64506ba",
-      "slug": "nvidia-shares-halve-in-49-trading-days-erasing-29-trillion",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "Nvidia shares halve in 49 trading days, erasing $2.9 trillion",
-      "score": 9,
-      "tags": [
-        "Nvidia",
-        "semiconductor stocks",
-        "market selloff",
-        "market capitalization"
-      ],
-      "originalSite": "marketwatch.com"
-    },
-    {
-      "id": "24a980dbc5cd32c13163fb4b289bf33378c3a8dc",
-      "canonicalId": "5451871e3d9a8b204eb358b96d0697991d7529f5",
-      "slug": "new-york-fedx27s-williams-signals-more-rate-hikes-citing-ai-driven-price-pressures",
-      "date": "2026-12-16",
-      "lang": "en",
-      "title": "New York Fed&\\#x27;s Williams signals more rate hikes, citing AI-driven price pressures",
-      "score": 8,
-      "tags": [
-        "Federal Reserve",
-        "Monetary policy",
-        "Interest rates",
-        "Inflation",
-        "Artificial intelligence"
-      ],
-      "originalSite": "cnbc.com"
     }
   ]
 }
