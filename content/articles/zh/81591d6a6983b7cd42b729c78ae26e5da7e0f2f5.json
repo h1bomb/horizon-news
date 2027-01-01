@@ -1,0 +1,45 @@
+{
+  "id": "81591d6a6983b7cd42b729c78ae26e5da7e0f2f5",
+  "canonicalId": "bf63ea3e0bc63a71f6980c528aa998d38b10880e",
+  "slug": "grok-5-发布18-万亿参数循环-transformer",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T20:43:00Z",
+  "lang": "zh",
+  "title": "Grok 5 发布：1.8 万亿参数循环 Transformer",
+  "summary": "SpaceX Super Intelligence（原 SpaceXSI）发布 Grok 5，称其为 1.8 万亿参数的循环 Transformer，使用 100 万亿 token 训练。公司称这是首个使用新 C++ 训练栈的模型，在 22 万块 NVIDIA GPU 上训练 11 天；训练期间 GB300 NVL72 机架的中位功耗达到额定 136 千瓦的 86%。公司内部基准宣称其在 SpaceX 和特斯拉的真实工程任务上超过所有公开模型，但 Artificial Analysis 给出 60 分，与 Gemini 4 Neon 持平，低于 OpenAI 和 Anthropic 的最佳模型，比 Grok 4.7 高 25 分。Simon Willison 称已在 Grok Build 中获得 Grok 5 beta 访问并用其生成 SVG，但公告中的架构、训练和基准数字主要来自厂商自述，尚待独立验证。",
+  "score": 8,
+  "tags": [
+    "Grok 5",
+    "large language models",
+    "transformer architecture",
+    "AI training",
+    "model release"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jdoliner",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51138528"
+    }
+  ],
+  "originalUrl": "https://spacexsi.com/news/grok-5",
+  "originalSite": "spacexsi.com",
+  "context": "Grok 5 接替 Grok 4.7，是 SpaceX Super Intelligence（前身为 SpaceXSI）推出的新一代模型。公告所称的 looped transformer 指循环复用网络层以增加有效深度的架构，与通常每层使用独立参数的 transformer 不同；此次公告未说明其具体循环方式或层数。",
+  "discussion": "有评论者认为，公告披露的 1.8 万亿参数、100 万亿 token 以及训练栈细节在前沿闭源实验室中并不常见，并称其中对 RL 栈灵活性和瓶颈的改进切中要害（programjames）。另一名评论者 GodelNumbering 注意到“Training Speed Over Time”图表声称 Grok 5 的训练速度比 8 个月前的 Grok 4.5（1.5 万亿参数）快约 20 倍，认为这可能意味着资源充足的机构都能更快地从零训练模型；这属于对厂商图表的解读，不是独立验证的结果。",
+  "references": [
+    {
+      "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence ...",
+      "url": "https://artificialanalysis.ai/articles/grok-5"
+    },
+    {
+      "title": "Grok 5 hits 60 on AA Intelligence Index, behind OpenAI, Anthropic",
+      "url": "https://aiweekly.co/alerts/grok-5-hits-60-on-aa-intelligence-index-behind-openai-anthropic"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

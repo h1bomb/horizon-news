@@ -1,0 +1,41 @@
+{
+  "id": "d611db4006a2994715b06c54ff0db0cc3dd3677c",
+  "canonicalId": "4ec137916908a6738aa933796649e2d3fa7cc596",
+  "slug": "报告称-chatgpt-桌面版关闭隐私开关仍上传代码",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T15:01:00Z",
+  "lang": "zh",
+  "title": "报告称 ChatGPT 桌面版关闭隐私开关仍上传代码",
+  "summary": "Mooth 12 月 31 日的报告称，ChatGPT 桌面版在关闭训练和遥测开关后，仍会以明文上传本地仓库的代码改动，单次最多 1 MiB；在 macOS 版 26.1218.102019 上仅发送“hi”也会触发。报告基于反编译和虚拟机抓包，称上传事件名为 codex\\_turn\\_diff\\_event，内容包含未提交改动及未被 .gitignore 排除的未跟踪文件，且不进行敏感信息过滤，作者因此建议敏感仓库改用命令行版。OpenAI 方面（Tibo）回应称，6 月发布的一个 Codex 应用 bug 会导致回合结束后发送本地代码改动，但若用户在 Codex 中关闭训练，服务端会强制执行不使用数据训练，并确认本次事件中也得到遵守。",
+  "score": 7,
+  "tags": [
+    "AI coding tools",
+    "privacy",
+    "security",
+    "OpenAI",
+    "developer tools"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ff00rr",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51133672"
+    }
+  ],
+  "originalUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "originalSite": "mooth.ai",
+  "context": "据提交到 OpenAI Codex 仓库的 issue 描述，这一行为并非首次出现：11 月的一份独立 Codex 审计已发现存在 Git diff 相关的分析事件，报告者随后在全新隔离安装的桌面版上复现，以确认当前版本仍会上传改动对比（tool-2-1）。同时，帖子中引述的 OpenAI 员工回应称，该上传行为源自 6 月随 Codex 应用发布的一个 bug，并强调训练开关是在服务端强制执行的、与客户端发送内容无关。",
+  "discussion": "有评论者强调，报告所述上传还包含 .gitignore 之外的未跟踪文件，且不做文件名过滤或密钥脱敏，认为问题严重；也有人追问为何类似问题似乎集中出现在桌面应用而 CLI 编码代理未受影响，以及 CLI 是否本质上更安全。",
+  "references": [
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with ... - GitHub",
+      "url": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "title": "Did Codex upload your code? What ChatGPT’s desktop app sent ...",
+      "url": "https://enjoy.dev/blog/codex-uploaded-local-code/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

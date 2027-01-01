@@ -1,0 +1,49 @@
+{
+  "id": "72ef7b8a3015c7d6f38d98daac1465e0b183a133",
+  "canonicalId": "4ec137916908a6738aa933796649e2d3fa7cc596",
+  "slug": "report-chatgpt-desktop-uploads-local-code-with-privacy-toggles-off",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T15:01:00Z",
+  "lang": "en",
+  "title": "Report: ChatGPT Desktop Uploads Local Code With Privacy Toggles Off",
+  "summary": "A Mooth report alleges that ChatGPT Desktop uploaded local repository changes in plaintext even with training and telemetry toggles disabled, in payloads of up to 1 MiB, and that on macOS version 26.1218.102019 even sending &quot;hi&quot; triggered an upload. Based on decompilation and VM packet capture, the report says an event named codex\\_turn\\_diff\\_event sent uncommitted changes and untracked files not excluded by .gitignore, with no secret filtering, and recommends the command-line version for sensitive repositories. In a response quoted in the discussion, OpenAI&\\#x27;s Tibo said the training opt-out is enforced server-side and was respected in this case, while acknowledging a June bug in the Codex app that caused it to send local code changes after a turn.",
+  "score": 7,
+  "tags": [
+    "AI coding tools",
+    "privacy",
+    "security",
+    "OpenAI",
+    "developer tools"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "ff00rr",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51133672"
+    }
+  ],
+  "originalUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "originalSite": "mooth.ai",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with ... - GitHub",
+      "url": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "title": "ChatGPT Desktop Uploads Local Code? What Is Verified ...",
+      "url": "https://www.explainx.ai/blog/chatgpt-desktop-uploads-local-code-training-analytics-off-codex-turn-diff-claimed-vs-verified-december-2026"
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and ...",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+      "title": "Did Codex upload your code? What ChatGPT’s desktop app sent ...",
+      "url": "https://enjoy.dev/blog/codex-uploaded-local-code/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

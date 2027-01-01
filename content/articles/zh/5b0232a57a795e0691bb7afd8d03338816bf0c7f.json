@@ -1,0 +1,40 @@
+{
+  "id": "5b0232a57a795e0691bb7afd8d03338816bf0c7f",
+  "canonicalId": "d7bbdb02832e75fdb48ff27f3655f0fef5d2bf19",
+  "slug": "reconx-称逾-2000-网站植入-iphone-零点击攻击工具",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T07:55:00Z",
+  "lang": "zh",
+  "title": "ReconX 称逾 2000 网站植入 iPhone 零点击攻击工具",
+  "summary": "安全研究机构 ReconX 声称，截至 12 月 30 日已在超过 2000 个网站发现 DarkSword、Coruna 等针对 iPhone 的攻击工具，其中 500 多个网站属于公共机构、银行、学校、医院、企业和媒体。ReconX 称这些工具无需用户点击或下载，iOS 18.4 至 18.7.2 设备访问被感染网页后可能遭 DarkSword 攻击，攻击者可读取信息、已存密码和加密钱包。该机构还称攻击者正针对 iOS 26，并曾在 26.0.0 上成功；但现有条目仅来自 Telegram 的二手摘要，未提供利用链、补丁状态、检测指标或独立验证，因此相关说法应视为尚未核实的研究机构声明。",
+  "score": 7,
+  "tags": [
+    "iPhone安全",
+    "水坑攻击",
+    "iOS漏洞",
+    "网络安全",
+    "零点击攻击"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://reconx.io/research/darksword-iphone-hack-infected-websites",
+  "originalSite": "reconx.io",
+  "context": "DarkSword 和 Coruna 都是 iPhone 漏洞利用工具包：Coruna 覆盖 iOS 13 至 17.2.1，DarkSword 覆盖 iOS 18.4 至 18.7.2，可串联多个软件漏洞从浏览器逃逸并深入 iOS 系统。此类工具通常借助被入侵或恶意网站投放，设备访问页面即可能触发利用链。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "DarkSword iPhone hack: how it works, which sites carry it",
+      "url": "https://reconx.io/research/darksword-iphone-hack-infected-websites"
+    },
+    {
+      "title": "Coruna and DarkSword Exploit Kits Can Fully Compromise ...",
+      "url": "https://cybersecuritynews.com/coruna-and-darksword/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

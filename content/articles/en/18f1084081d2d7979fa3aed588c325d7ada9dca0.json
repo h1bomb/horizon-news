@@ -1,0 +1,37 @@
+{
+  "id": "18f1084081d2d7979fa3aed588c325d7ada9dca0",
+  "canonicalId": "30ad3e9051d1066c6ad2d017784ce5c03e0f7792",
+  "slug": "claude-desktop-reportedly-sent-plaintext-chat-titles-to-sift-tracker",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T16:22:00Z",
+  "lang": "en",
+  "title": "Claude Desktop reportedly sent plaintext chat titles to Sift tracker",
+  "summary": "A GitHub evidence repository published by David Bellamy, alongside his report on X, claims that Claude Desktop transmitted plaintext titles of private conversations — including a personal health query — plus chat URLs and a detailed hardware fingerprint to the fraud-detection vendor Sift through what appears to be a cloaked anthropic.com subdomain \\(s-cdn.anthropic.com\\), with the evidence drawn from his Mac&\\#x27;s local cache across hundreds of background requests. Anthropic subsequently updated its support page acknowledging that it had inadvertently sent chat, project, and Artifacts titles, and in some cases mobile device location data, to Sift, saying Sift did not need the data and should not have received it. The company said the affected surfaces include Claude&\\#x27;s web and desktop clients \\(spanning June 2024 to December 2026\\) and Claude Code, while entry points such as the Claude API were not involved; mobile users are told to update to version 1.260709 or later. Sift said it will not use the titles to train models and is cooperating in deleting the data, and Anthropic CTO Rahul Patil has apologized for two privacy incidents disclosed in the past week, promising a vendor review, deletion of unnecessary data, and public disclosure of its collection practices.",
+  "score": 8,
+  "tags": [
+    "privacy",
+    "telemetry",
+    "anthropic-claude",
+    "security",
+    "data-tracking"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "saaaaaam",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51134890"
+    }
+  ],
+  "originalUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift ...",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

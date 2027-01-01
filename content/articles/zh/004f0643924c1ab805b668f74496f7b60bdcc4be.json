@@ -1,0 +1,43 @@
+{
+  "id": "004f0643924c1ab805b668f74496f7b60bdcc4be",
+  "canonicalId": "34469059a7d0684cf8bffc161ed1057ce828d14b",
+  "slug": "unkernel-将-linux-内核编译为-webassembly",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T23:47:00Z",
+  "lang": "zh",
+  "title": "unkernel 将 Linux 内核编译为 WebAssembly",
+  "summary": "由 Nitro、H3 和 UnJS 的创建者 Pooya Parsa 发起的开源项目 unkernel，将真实的 Linux 内核编译为 WebAssembly，并由内核直接处理系统调用，而不像 v86 那样模拟整台计算机。该项目于 2026 年 11 月发布，目前相关开发活动已相当活跃，但这篇介绍没有给出基准测试或架构细节。配套的 unkernel-rs 通过 Wasmtime 运行 Linux 7.x 微型虚拟机；Simon Willison 用 uv 命令得到的 uname 输出显示系统为 Linux 7.3.4+、架构为 aarch64。他还指出，unkernel 在浏览器中运行良好，并可能成为服务端代码的沙箱；Steve Faulkner 的 computerplease 已在 Cloudflare Durable Objects 中用它来运行成本极低的完整 Linux 机器。",
+  "score": 7,
+  "tags": [
+    "WebAssembly",
+    "Linux kernel",
+    "sandboxing",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "originalSite": "simonwillison.net",
+  "context": "常见的 WebAssembly 沙箱通常让程序运行在模拟 CPU 上，由运行时响应系统调用，因此只能覆盖运行时自身实现的 Linux 接口（tool-2-1）。unkernel 走的是另一条路线：它把 Linux 内核直接编译为 WebAssembly，用户程序运行在用 Zig 编写并链接进内核的 aarch64 CPU 模拟器 kwemu 上，内存管理直接使用内核自身的页表；项目文档称其不到一秒即可启动到 shell（tool-2-3、tool-2-2）。",
+  "discussion": "对于需要隔离服务端代码的开发者，unkernel 提供了一条可直接尝试的路径：使用 Wasmtime 承载 Linux 7.x 微型虚拟机，并通过 unkernel-rs 的 Python 包调用；但在把它当作安全沙箱之前，仍需自行验证性能和依赖条件，因为现有介绍没有提供基准测试或架构细节。",
+  "references": [
+    {
+      "title": "GitHub - pithings/unkernel: A real Linux kernel, compiled to ...",
+      "url": "https://github.com/pithings/unkernel"
+    },
+    {
+      "title": "! unkernel",
+      "url": "https://unkernel.dev/"
+    },
+    {
+      "title": "Introduction - unkernel",
+      "url": "https://docs.unkernel.dev/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

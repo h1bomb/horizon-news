@@ -1,0 +1,37 @@
+{
+  "id": "f67ae68f48694924db392729dd1b614ce5576368",
+  "canonicalId": "30ad3e9051d1066c6ad2d017784ce5c03e0f7792",
+  "slug": "claude-desktop-被指经隐藏子域向-sift-发送明文聊天标题",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T16:22:00Z",
+  "lang": "zh",
+  "title": "Claude Desktop 被指经隐藏子域向 Sift 发送明文聊天标题",
+  "summary": "Anthropic 更新官方支持页面，承认误将用户的聊天、项目和 Artifacts 标题发送给反欺诈供应商 Sift，部分情况下还共享了移动设备位置数据，并称 Sift 不需要这些数据、本不应发送；受影响的是 Claude 网页版、桌面版（覆盖 2024 年 6 月至 2026 年 12 月）及 Claude Code，API 等入口未涉及，移动端需升级至 1.260709 或更高版本。报告作者称，其本地缓存证据显示 Claude Desktop 通过 s-cdn.anthropic.com 这个伪装成 Anthropic 域名的子域，在数百次后台请求中向 Sift 发送账户 ID、硬件指纹、具体聊天 URL，以及包含个人健康查询的明文私聊标题。Sift 表示不会用这些标题训练模型，正配合删除数据；Anthropic 首席技术官 Rahul Patil 随后就过去一周披露的两起隐私事件道歉，承诺审查与所有供应商的合作并公开数据收集范围。",
+  "score": 8,
+  "tags": [
+    "privacy",
+    "telemetry",
+    "anthropic-claude",
+    "security",
+    "data-tracking"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "saaaaaam",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51134890"
+    }
+  ],
+  "originalUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "originalSite": "github.com",
+  "context": "",
+  "discussion": "有用户认为发送明文私聊标题（包括健康查询）无法辩护，并担心 Claude Code 二进制文件中也存在类似行为。一名自称曾在 Sift 任职的评论者解释，Sift 通常按客户设定的阈值标记欺诈并触发额外验证，试图说明这类数据的用途，而非为事件辩护。",
+  "references": [
+    {
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift ...",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

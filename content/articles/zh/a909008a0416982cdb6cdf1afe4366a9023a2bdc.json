@@ -1,0 +1,32 @@
+{
+  "id": "a909008a0416982cdb6cdf1afe4366a9023a2bdc",
+  "canonicalId": "90f724a692a382dd8272e65b809ca641883bb692",
+  "slug": "river-ai-发布-266t-参数-river-1-base-开放权重模型",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T18:35:00Z",
+  "lang": "zh",
+  "title": "River AI 发布 2.66T 参数 River-1-Base 开放权重模型",
+  "summary": "River AI 宣布发布 River-1-Base，声称这是一个 2.66 万亿参数、完整权重已开放于 Hugging Face 的模型；其宽松许可证要求下游模型名称保留“River”。公司同时提出，用户可在共享模型调用 trace 的条件下免费使用 Kimi 3.1 Pro 和 DeepSeek V4.1 Flash。现有材料未提供独立基准结果或完整技术细节，因此参数规模与能力目前仍属厂商说法。",
+  "score": 8,
+  "tags": [
+    "open-weight models",
+    "large language models",
+    "AI licensing",
+    "data privacy",
+    "Hugging Face"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jasondavies",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51136885"
+    }
+  ],
+  "originalUrl": "https://river.ai/river-1-base",
+  "originalSite": "river.ai",
+  "context": "River-1-Base 是 River AI 在 Hugging Face 发布的开放权重模型，仓库附有 LICENSE 和 NOTICE 文件；其 River Open Model License 允许不受限商业使用，但要求下游模型名称保留“River”。River AI 由 xAI 联合创始人 Igor Babuschkin 创办。",
+  "discussion": "评论对发布条件看法不一：simonw 追问 2.66T 是否已是最大的开放权重模型，nxtfari 赞同命名要求可避免下游模型淡化来源，knhash 则认为以共享 trace 换取免费模型使用权是一项需要主动权衡隐私的选择。potsandpans 还表达了对未来获取权重可能附加生物识别等门槛的担忧。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

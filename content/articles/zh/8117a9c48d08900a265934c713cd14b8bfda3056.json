@@ -1,0 +1,45 @@
+{
+  "id": "8117a9c48d08900a265934c713cd14b8bfda3056",
+  "canonicalId": "3359edddece38a18ab28eddb2380b3d96387f2c0",
+  "slug": "brendan-gregg-谈-llm-性能优化的提示词写法",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T12:15:00Z",
+  "lang": "zh",
+  "title": "Brendan Gregg 谈 LLM 性能优化的提示词写法",
+  "summary": "Brendan Gregg 发表《Performance Prompts》一文，面向使用大语言模型和代理进行性能优化的开发者给出提示词建议。现有材料未包含文章正文，分析摘要仅将其概括为实践导向的提示建议，而非新的工具发布或实测结果，具体技巧仍需以原文为准。",
+  "score": 7,
+  "tags": [
+    "LLM agents",
+    "performance optimization",
+    "profiling",
+    "prompt engineering",
+    "developer tools"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mfrw",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51131787"
+    }
+  ],
+  "originalUrl": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "originalSite": "brendangregg.com",
+  "context": "Brendan Gregg 将 AI 提示、技能和代理驱动的性能工作视为继“性能数学”（1960 年代至 2000 年代）和“性能工具”（2000 年代至 2020 年代）之后的第三个性能工程阶段。他在相关演讲和文章中分享了用于代码分析、基准测试、系统指标和 CPU 分析的性能提示，并强调应先用生产环境剖析数据确定优化重点，再让编码代理修改代码。",
+  "discussion": "如果提示要求代理找出固定数量的优化点，它在证据不足时可能编造候选；因此使用者应提供真实剖析数据，并允许只报告少量或零个可靠结果。\n\nstiglitz 认为，“找出 10 个可优化点”这类配额会迫使代理在只有少数真实机会时补出可信但无效的条目；musjleman 也表示，对已经较快的原生代码，笼统让模型剖析收效有限。TheMrZZ 则称代理已能在未被指示时自行运行 CPU 剖析，但仍不可靠；jcalabro 强调提供正确数据是代理做好性能工作的前提。",
+  "references": [
+    {
+      "title": "Performance Prompts - brendangregg.com",
+      "url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html"
+    },
+    {
+      "title": "Performance Prompts — Brendan Gregg | Intelligent Artifact",
+      "url": "https://intelligentartifact.com/posts/performance-prompts/"
+    },
+    {
+      "title": "Performance Prompts | USENIX",
+      "url": "https://www.usenix.org/conference/srecon26emea/presentation/plenary-gregg"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

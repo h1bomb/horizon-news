@@ -1,0 +1,43 @@
+{
+  "id": "92072a9ece77257dd110a024d5e1f1f8058876dd",
+  "canonicalId": "34469059a7d0684cf8bffc161ed1057ce828d14b",
+  "slug": "unkernel-compiles-a-real-linux-kernel-to-webassembly",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T23:47:00Z",
+  "lang": "en",
+  "title": "unkernel compiles a real Linux kernel to WebAssembly",
+  "summary": "unkernel is a new open-source project from Pooya Parsa, the creator of Nitro, H3, and UnJS, that compiles a real Linux kernel to WebAssembly. Unlike v86, which emulates an entire computer in WebAssembly, unkernel handles syscalls directly from the kernel running as native WASM, which its author describes as a smaller and faster mechanism. The project launched in November and is reportedly attracting rapid activity, though the roundup item contains no benchmarks, architecture details, or adoption data. A companion project, unkernel-rs, packages it for Rust and Python using Wasmtime; the author reports that a one-line \\`uv\\` command booted a micro-VM printing \\`Linux unkernel 7.3.4+ ... aarch64\\`.",
+  "score": 7,
+  "tags": [
+    "WebAssembly",
+    "Linux kernel",
+    "sandboxing",
+    "open source"
+  ],
+  "sources": [
+    {
+      "platform": "rss",
+      "author": "Simon Willison"
+    }
+  ],
+  "originalUrl": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "originalSite": "simonwillison.net",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "GitHub - pithings/unkernel: A real Linux kernel, compiled to ...",
+      "url": "https://github.com/pithings/unkernel"
+    },
+    {
+      "title": "! unkernel",
+      "url": "https://unkernel.dev/"
+    },
+    {
+      "title": "Introduction - unkernel",
+      "url": "https://docs.unkernel.dev/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

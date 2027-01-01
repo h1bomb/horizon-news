@@ -1,0 +1,49 @@
+{
+  "id": "2cc557249a8f85db91d836acb11c7e5d81c35df7",
+  "canonicalId": "bf63ea3e0bc63a71f6980c528aa998d38b10880e",
+  "slug": "grok-5-18t-parameter-looped-transformer-trained-on-100t-tokens",
+  "date": "2027-01-01",
+  "publishedAt": "2027-12-31T20:43:00Z",
+  "lang": "en",
+  "title": "Grok 5: 1.8T-parameter looped transformer trained on 100T tokens",
+  "summary": "SpaceX Super Intelligence \\(renamed from SpaceXSI\\) announced Grok 5, which it describes as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens — architectural and compute detail rarely disclosed by closed frontier labs. The company says it is the first model trained on a new C++ stack, ran across 220,000 NVIDIA GPUs in 11 days, and that its GB300 NVL72 racks ran at a median 86% of their 136 kW rated power, with the next model already at 91%. SpaceX&\\#x27;s own benchmarks claim Grok 5 exceeds all publicly available models on internal SpaceX and Tesla engineering tasks, while Artificial Analysis scored it at 60 — equal to Gemini 4 Neon and 25 points above Grok 4.7, but behind OpenAI&\\#x27;s and Anthropic&\\#x27;s best models. Simon Willison reports having beta access through Grok Build; the training-speed and utilization figures come from the announcement itself and have not been independently verified.",
+  "score": 8,
+  "tags": [
+    "Grok 5",
+    "large language models",
+    "transformer architecture",
+    "AI training",
+    "model release"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "jdoliner",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51138528"
+    }
+  ],
+  "originalUrl": "https://spacexsi.com/news/grok-5",
+  "originalSite": "spacexsi.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence ...",
+      "url": "https://artificialanalysis.ai/articles/grok-5"
+    },
+    {
+      "title": "Grok 5 hits 60 on AA Intelligence Index, behind OpenAI, Anthropic",
+      "url": "https://aiweekly.co/alerts/grok-5-hits-60-on-aa-intelligence-index-behind-openai-anthropic"
+    },
+    {
+      "title": "Artificial Analysis on X: &quot;Grok 5 scores 60 on the Artificial ...",
+      "url": "https://x.com/ArtificialAnlys/status/2138740972381184323"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
