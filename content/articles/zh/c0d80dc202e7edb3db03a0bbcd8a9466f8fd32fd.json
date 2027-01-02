@@ -1,0 +1,45 @@
+{
+  "id": "c0d80dc202e7edb3db03a0bbcd8a9466f8fd32fd",
+  "canonicalId": "16424d3f7c685a39bf9576ddc92df9922b440e90",
+  "slug": "18-kib-纯-c-语音活动检测器无需神经网络",
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-01T20:54:00Z",
+  "lang": "zh",
+  "title": "18 KiB 纯 C 语音活动检测器，无需神经网络",
+  "summary": "一篇论文介绍了一个约 18 KiB、用纯 C 编写且不依赖神经网络的声音活动检测器（VAD），其显式 DSP 代码通过对照固定评估门槛反复迭代、手工精修而成。它检测的是是否存在语音活动，并不进行语音转文字。论文作者将这种开发方式称为“启发式学习”（heuristic-learning）流程；评论者则分享了 Silero VAD 对比测试和代码仓库链接，目前没有独立的性能复现结果。",
+  "score": 7,
+  "tags": [
+    "voice-activity-detection",
+    "digital-signal-processing",
+    "embedded-systems",
+    "heuristic-learning",
+    "arxiv-paper"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "freelaptops",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51152038"
+    }
+  ],
+  "originalUrl": "https://arxiv.org/abs/2612.49265",
+  "originalSite": "arxiv.org",
+  "context": "语音活动检测（VAD）只判断一段音频中是否有人在说话，并不做语音转文字；它是传统电话通信栈中的基础组件。Hacker News 讨论中有读者指出，贝尔实验室早在 20 世纪 70 年代就为电话用途研究过这类方法。论文摘要则把当前主流的流式 VAD 方案描述为依赖不透明的神经网络和外部运行时，导致判断不易审计或解释。",
+  "discussion": "有评论者提醒，这项工作的目标是检测语音活动，并非语音转文字；也有人根据实际使用经验认为，这类检测器更像是在判断是否存在非背景声音，而不是识别人声。一位评论者报告曾将它与 Silero VAD 做基准测试，并称该代码需要编译器调优才能提速约 60%，但评论中“Silero 更快”的说法与 180 ms、150 ms 的数值对应关系并不清楚；另一位评论者提供了代码仓库 github.com/cnbeining/code-vad。",
+  "references": [
+    {
+      "title": "[2612.49265] code - vad : Explainable Pure-Code Streaming Voice ...",
+      "url": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51152038"
+    },
+    {
+      "title": "Voice Activity Detection : Silero vs WebRTC | Oyma",
+      "url": "https://www.getoyma.com/blog/vad-benchmarks-silero-webrtc-apple-silicon"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

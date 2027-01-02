@@ -1,0 +1,31 @@
+{
+  "id": "72dd849b15faf10bf3d6020fa3e21984e9414f90",
+  "canonicalId": "73250d03df4e6739e8e631315ae353d729c0c5b0",
+  "slug": "matt-godbolt-发布-ooopsie-乱序执行流水线模拟器",
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-01T13:29:00Z",
+  "lang": "zh",
+  "title": "Matt Godbolt 发布 OoOpsie 乱序执行流水线模拟器",
+  "summary": "Matt Godbolt 在 Show HN 上展示了 OoOpsie（ooopsie.dev），这是一个用于交互式探索乱序执行 CPU 流水线的模拟与可视化工具，并提供多种 CPU 微架构供实验。该项目由 Godbolt 创建，他明确说明网站是在大量 AI 协助下完成的。其定位是教学与探索工具，而非新的处理器、性能基准或真实硬件实测；用户可以借此观察不同微架构的流水线行为。",
+  "score": 7,
+  "tags": [
+    "out-of-order execution",
+    "CPU microarchitecture",
+    "performance visualization",
+    "computer architecture education"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "mattgodbolt",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51146566"
+    }
+  ],
+  "originalUrl": "https://ooopsie.dev/",
+  "originalSite": "ooopsie.dev",
+  "context": "乱序执行是现代高性能 CPU 隐藏访存延迟和长延迟指令停顿的核心机制：处理器根据操作数是否就绪来调度指令，而不严格遵循程序顺序，并通过按序提交等方式保持架构状态正确。理解流水线各阶段、执行端口和依赖关系，通常需要借助周期级可视化工具来观察不同微架构下的实际调度行为。",
+  "discussion": "评论者 nvme0n1p1 指出，命令行下可用 llvm-mca 获得类似的流水线时间线信息；MayeulC 认为该工具信息密集、在手机屏幕上不易使用，并建议去掉 3D 界面，因为其模糊且缓慢。也有评论者认为它适合作为教学工具，并期待作者制作讲解视频。",
+  "references": [],
+  "image": null,
+  "fullText": null
+}

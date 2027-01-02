@@ -1,0 +1,48 @@
+{
+  "id": "6573de3be2cec03887baeda31f54e1eba11c84e7",
+  "canonicalId": "6724a0e454462d317ff51a536f4953d1581b6784",
+  "slug": "anthropic-says-it-mistakenly-sent-claude-titles-and-location-data-to-sift",
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-01T03:23:00Z",
+  "lang": "en",
+  "title": "Anthropic says it mistakenly sent Claude titles and location data to Sift",
+  "summary": "Anthropic disclosed that it unintentionally sent Claude chat, project, and Artifacts titles to anti-fraud vendor Sift, and in some cases mobile device location data. The company said Sift did not need the data and that it should not have been sent; it is fixing the issue and working with Sift to delete the data. The affected services include Claude web and desktop from June 2024 through December 2026 and Claude Code, while Claude API was not involved; mobile users were told to upgrade to version 1.260709 or higher. CTO Rahul Patil apologized for two privacy incidents disclosed over the past week, acknowledged failures in privacy protection, anti-fraud systems, and timely user notification, and pledged to publish privacy principles, review all vendor relationships and data collection practices, delete unnecessary data, and add staff and infrastructure.",
+  "score": 7,
+  "tags": [
+    "data privacy",
+    "AI governance",
+    "Anthropic",
+    "security incident",
+    "vendor data sharing"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://x.com/AnthropicAI/status/2138823726552809906",
+  "originalSite": "x.com",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Anthropic shared Claude chat titles with fraud detection firm ...",
+      "url": "https://internet-analysis.com/articles/anthropic-shared-claude-chat-titles-with-fraud-detection-firm-sift-by-mistake"
+    },
+    {
+      "title": "Anthropic Admits Claude Shared Private Chat Titles With ...",
+      "url": "https://cybersecuritynews.com/claude-shared-private-chat-titles/"
+    },
+    {
+      "title": "Anthropic to audit data practices, vendor ties after privacy ...",
+      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+    },
+    {
+      "title": "Anthropic CTO Apologizes for Claude Privacy Lapses and ...",
+      "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

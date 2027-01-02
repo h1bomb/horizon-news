@@ -1,0 +1,45 @@
+{
+  "id": "4e893f608a6d3012360a5a7f9727bc772b7cfaee",
+  "canonicalId": "16424d3f7c685a39bf9576ddc92df9922b440e90",
+  "slug": "an-18-kib-non-neural-voice-activity-detector-in-c",
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-01T20:54:00Z",
+  "lang": "en",
+  "title": "An 18 KiB non-neural voice activity detector in C",
+  "summary": "A new paper presents a roughly 18 KiB voice activity detector written in plain C without neural networks. The detector is built from explicit DSP code that was refined through an iterative heuristic-learning workflow against fixed evaluation gates, according to the paper passage quoted in discussion. It detects the presence of speech activity rather than transcribing speech, a distinction commenters highlighted as easy to misunderstand.",
+  "score": 7,
+  "tags": [
+    "voice-activity-detection",
+    "digital-signal-processing",
+    "embedded-systems",
+    "heuristic-learning",
+    "arxiv-paper"
+  ],
+  "sources": [
+    {
+      "platform": "hackernews",
+      "author": "freelaptops",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51152038"
+    }
+  ],
+  "originalUrl": "https://arxiv.org/abs/2612.49265",
+  "originalSite": "arxiv.org",
+  "context": "",
+  "discussion": "",
+  "references": [
+    {
+      "title": "[2612.49265] code - vad : Explainable Pure-Code Streaming Voice ...",
+      "url": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51152038"
+    },
+    {
+      "title": "FireRedTeam/FireRedVAD: A SOTA Industrial-Grade Voice Activity ...",
+      "url": "https://github.com/FireRedTeam/FireRedVAD"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}

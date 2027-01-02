@@ -1,0 +1,36 @@
+{
+  "id": "98b31c7b9de285ad0570dc7cedc7a5590f687d7b",
+  "canonicalId": "6724a0e454462d317ff51a536f4953d1581b6784",
+  "slug": "anthropic-承认向-sift-误传聊天标题与位置数据",
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-01T03:23:00Z",
+  "lang": "zh",
+  "title": "Anthropic 承认向 Sift 误传聊天标题与位置数据",
+  "summary": "Anthropic 更新官方支持页面，承认无意中将 Claude 用户的聊天、项目及 Artifacts 标题发送给了反欺诈供应商 Sift，并在部分情况下共享了移动设备位置数据；公司称 Sift 不需要这些数据、本不应发送，目前正在修复，并与 Sift 合作从其系统中删除相关数据。受影响范围包括 2024 年 6 月至 2026 年 12 月期间的 Claude 网页版和桌面版、Claude Code 等，Claude API 等入口未涉及；Sift 表示不会用这些标题训练模型，移动端用户需升级到 1.260709 或更高版本。Anthropic 首席技术官 Rahul Patil 还就过去一周披露的两起隐私事件道歉，承诺发布隐私工作原则、全面审查并公布对所有供应商合作关系的审查结果、重新审视数据收集并删除不必要数据，同时增加人员和基础设施投入以防再次发生。",
+  "score": 7,
+  "tags": [
+    "data privacy",
+    "AI governance",
+    "Anthropic",
+    "security incident",
+    "vendor data sharing"
+  ],
+  "sources": [
+    {
+      "platform": "telegram",
+      "author": "zaihuapd"
+    }
+  ],
+  "originalUrl": "https://x.com/AnthropicAI/status/2138823726552809906",
+  "originalSite": "x.com",
+  "context": "Sift 是 Anthropic 用于识别虚假账户和欺诈行为的外部供应商；Anthropic 表示，Sift 并不需要这些标题数据，公司本不应发送。Anthropic 首席技术官 Rahul Patil 的道歉涉及过去一周披露的两起隐私事件，他同时承诺审查与所有供应商的合作关系并重新审视数据收集实践。",
+  "discussion": "",
+  "references": [
+    {
+      "title": "Anthropic to audit data practices, vendor ties after privacy ...",
+      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+    }
+  ],
+  "image": null,
+  "fullText": null
+}
